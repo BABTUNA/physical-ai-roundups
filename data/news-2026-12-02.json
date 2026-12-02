@@ -1,0 +1,620 @@
+{
+ "kind": "news",
+ "date": "2026-12-02",
+ "date_label": "Wednesday, December 2, 2026",
+ "title": "Physical AI News Daily — Dec 2, 2026",
+ "description": "China puts export licenses on big legged robots, TerraFirma raises $290M, Cognex closes RealSense, and Motional goes driverless on Uber. Dec 1–2, 2026. Every item links to its source.",
+ "og_image": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
+ "lede": "China puts export licenses on big legged robots, TerraFirma raises $290M, Cognex closes RealSense, and Motional goes driverless on Uber. Covers Dec 1–2, 2026 across X, YouTube, Reddit, Hacker News and the press. Every item links to its source.",
+ "metrics": [
+  {
+   "v": "$388.5M",
+   "l": "Disclosed USD rounds",
+   "d": "4 rounds; RMB & undisclosed not summed"
+  },
+  {
+   "v": "$290M",
+   "l": "TerraFirma Series B",
+   "d": "Largest round of the day"
+  },
+  {
+   "v": "~$500M",
+   "l": "Cognex × RealSense",
+   "d": "Acquisition closed"
+  },
+  {
+   "v": "Dec 29",
+   "l": "China's export controls start",
+   "d": "Legged robots + tech"
+  }
+ ],
+ "top3": [
+  {
+   "title": "China puts export licenses on high-end legged robots",
+   "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+   "body": "From Dec 29, large legged and wheel-legged robots, robot joints, robot OS and sim/training tech need a license. Unitree's shares fell; XPENG says IRON is unaffected.",
+   "refs": [
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+    ],
+    [
+     "MOFCOM notice",
+     "https://www.mofcom.gov.cn/zfxxgk/fdzdgknr/ztfl/blgg/art/2026/art_a8622cfc2b124b97b60c31f6ff0b3cc1.html"
+    ]
+   ],
+   "meta": "Dec 1"
+  },
+  {
+   "title": "TerraFirma raises $290M at a $2.9B valuation",
+   "url": "https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/",
+   "body": "Series B led by Felicis for remotely piloted construction robots, less than five months after its last raise.",
+   "refs": [
+    [
+     "SiliconANGLE",
+     "https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/"
+    ],
+    [
+     "Business Wire",
+     "https://www.businesswire.com/news/home/20261201217174/en/TerraFirma-Raises-$290-Million-Series-B-Led-by-Felicis-to-Grow-Its-Robotic-Construction-Operations"
+    ]
+   ],
+   "meta": "Dec 1"
+  },
+  {
+   "title": "Cognex closes its ~$500M RealSense acquisition",
+   "url": "https://investor.cognex.com/news/news-details/2026/Cognex-Completes-Acquisition-of-RealSense/default.aspx",
+   "body": "The machine-vision leader takes in RealSense's depth cameras, a little over a year after the Intel spinout.",
+   "refs": [
+    [
+     "Cognex",
+     "https://investor.cognex.com/news/news-details/2026/Cognex-Completes-Acquisition-of-RealSense/default.aspx"
+    ],
+    [
+     "The Robot Report",
+     "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/"
+    ]
+   ],
+   "meta": "Dec 1–2"
+  }
+ ],
+ "brief": [
+  "<strong>Beijing licenses robot exports.</strong> <a href=\"https://www.mofcom.gov.cn/zfxxgk/fdzdgknr/ztfl/blgg/art/2026/art_a8622cfc2b124b97b60c31f6ff0b3cc1.html\">MOFCOM Notice No. 63</a> puts big legged robots, joints, robot OS and sim/training tech under license from Dec 29.",
+  "<strong>Construction robots draw big money.</strong> <a href=\"https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/\">TerraFirma</a> ($290M at $2.9B) led a day that also had <a href=\"https://tech.eu/2026/12/01/cenotian-raises-48m-to-make-industrial-robotics-a-new-asset-class-and-power-the-west-s-industrial-automation-ambitions\">Cenotian</a> and <a href=\"https://tech.eu/2026/12/01/sunrise-robotics-raises-40m/\">Sunrise Robotics</a>.",
+  "<strong>Perception consolidates.</strong> <a href=\"https://investor.cognex.com/news/news-details/2026/Cognex-Completes-Acquisition-of-RealSense/default.aspx\">Cognex closed RealSense</a> for about $500M in cash.",
+  "<strong>Autonomy ships.</strong> <a href=\"https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/\">Motional</a> is driverless on Uber in Las Vegas, and <a href=\"https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-launches-shared-space-foundation-model-bringing\">Serve</a> put an end-to-end model on its sidewalk fleet."
+ ],
+ "lead_story": {
+  "heading": "Front page: China puts export licenses on high-end legged robots",
+  "img": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
+  "alt": "Unitree humanoid at a Hangzhou robot exhibition",
+  "caption": "Unitree R1 at a Hangzhou exhibition. Image: Costfoto/NurPhoto/Getty via CNBC",
+  "kicker": "Policy · Dec 1",
+  "body": "Starting Dec 29, exporting large, powerful legged and wheel-legged robots will need a Commerce Ministry license, the ministry and customs said in a <a href=\"https://www.mofcom.gov.cn/zfxxgk/fdzdgknr/ztfl/blgg/art/2026/art_a8622cfc2b124b97b60c31f6ff0b3cc1.html\">joint notice</a> that cites national security. <a href=\"https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html\">CNBC</a> reports the rules also cover software and dexterous-hand technology. Unitree's consumer robots fall well below the weight criteria, yet its shares tumbled (<a href=\"https://www.reuters.com/5f374b32b07b/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/\">Reuters</a>). <a href=\"https://cnevpost.com/2026/12/02/xpeng-china-legged-robot-export-controls-wont-affect-iron/\">XPENG says</a> IRON passed a compliance review, and its H2 2027 global deliveries are unchanged. Explainers: <a href=\"https://apnews.com/article/china-robots-military-us-export-5c50feae62b29f1343907cf921716242\">AP</a> and <a href=\"https://news.ycombinator.com/item?id=50716029\">HN thread</a> (5 pts).",
+  "stat": "Effective Dec 29, 2026 · covers robots, joints, robot OS and sim/training tech",
+  "tags": [
+   "News",
+   "HN"
+  ]
+ },
+ "ledger": {
+  "heading": "Funding ledger, Nov 30 – Dec 2",
+  "note": "The USD total of $388.5M = TerraFirma 290 + Cenotian 48 + Sunrise 40 + Polarity 10.5. The Cenotian and Sunrise rounds include debt. RMB and undisclosed rounds are not converted or summed. The NEURA figure is a single secondary report of a planned round, not a closed one. Cognex–RealSense is an acquisition, not funding.",
+  "rows": [
+   [
+    "TerraFirma",
+    "https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/",
+    "$290M",
+    "Series B ($2.9B val.)",
+    "Felicis (lead)",
+    "Dec 1",
+    "Business Wire",
+    "https://www.businesswire.com/news/home/20261201217174/en/TerraFirma-Raises-$290-Million-Series-B-Led-by-Felicis-to-Grow-Its-Robotic-Construction-Operations"
+   ],
+   [
+    "Cenotian",
+    "https://tech.eu/2026/12/01/cenotian-raises-48m-to-make-industrial-robotics-a-new-asset-class-and-power-the-west-s-industrial-automation-ambitions",
+    "$48M",
+    "Pre-seed (equity + debt)",
+    "Plural (lead); Revent, Pareto, 2100",
+    "Dec 1",
+    "Tech.eu",
+    "https://tech.eu/2026/12/01/cenotian-raises-48m-to-make-industrial-robotics-a-new-asset-class-and-power-the-west-s-industrial-automation-ambitions"
+   ],
+   [
+    "Sunrise Robotics",
+    "https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics",
+    "$40M",
+    "Series A (equity + debt)",
+    "Atomico (lead); Plural, Seedcamp, Speedinvest",
+    "Dec 1",
+    "Tech.eu",
+    "https://tech.eu/2026/12/01/sunrise-robotics-raises-40m/"
+   ],
+   [
+    "Polarity Surgical",
+    "https://www.axios.com/pro/health-tech-deals/2026/12/01/polarity-surgical-10m-seed-round",
+    "$10.5M",
+    "Seed",
+    "n/d",
+    "Dec 1",
+    "Axios",
+    "https://www.axios.com/pro/health-tech-deals/2026/12/01/polarity-surgical-10m-seed-round"
+   ],
+   [
+    "RhOS",
+    "https://eu.36kr.com/en/p/4091817594960259",
+    "Hundreds of millions of yuan",
+    "Angel + Pre-A",
+    "Vision Plus (angel); Ant Group (Pre-A)",
+    "Nov 30",
+    "36Kr",
+    "https://eu.36kr.com/en/p/4091817594960259"
+   ],
+   [
+    "JTIBOT",
+    "https://robotics.world/news/jtibot-series-a-outdoor-cleaning-robots",
+    "~RMB 100M",
+    "Series A",
+    "Qingke Capital (lead)",
+    "Nov 30",
+    "Robotics.world",
+    "https://robotics.world/news/jtibot-series-a-outdoor-cleaning-robots"
+   ],
+   [
+    "VLAI Robotics",
+    "https://www.globenewswire.com/news-release/2026/12/02/3413622/0/en/vlai-robotics-future-power-completes-three-consecutive-financing-rounds-mass-production-of-physical-ai-manipulation-foundation-lands-covering-over-70-of-industry-clients.html",
+    "Undisclosed",
+    "Angel / Angel+ / Angel++",
+    "Nanshan SEI, MIZUHO LEAGUER, MiraclePlus",
+    "Dec 1",
+    "GlobeNewswire",
+    "https://www.globenewswire.com/news-release/2026/12/02/3413622/0/en/vlai-robotics-future-power-completes-three-consecutive-financing-rounds-mass-production-of-physical-ai-manipulation-foundation-lands-covering-over-70-of-industry-clients.html"
+   ],
+   [
+    "NEURA Robotics (reported, not closed)",
+    "https://www.akm.ru/eng/news/german-startup-neura-robotics-intends-to-raise-1-2-billion-in-a-funding-round/",
+    "Up to €1B sought",
+    "Planned round",
+    "n/d",
+    "Dec 2",
+    "AKM (single secondary report)",
+    "https://www.akm.ru/eng/news/german-startup-neura-robotics-intends-to-raise-1-2-billion-in-a-funding-round/"
+   ]
+  ]
+ },
+ "sections": [
+  {
+   "heading": "Funding",
+   "items": [
+    {
+     "title": "TerraFirma raises $290M at a $2.9B valuation for robotic earthworks",
+     "url": "https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/",
+     "body": "The Austin company retrofits excavators, bulldozers and loaders. Remote <a href=\"https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/\">robot pilots</a> each supervise 3–4 machines from its Mission Control. The Series B was led by <a href=\"https://www.businesswire.com/news/home/20261201217174/en/TerraFirma-Raises-$290-Million-Series-B-Led-by-Felicis-to-Grow-Its-Robotic-Construction-Operations\">Felicis</a>, less than five months after its last raise.",
+     "stat": "$290M Series B · $2.9B valuation",
+     "byline": "Dec 1",
+     "tags": [
+      "News",
+      "X"
+     ],
+     "refs": [
+      [
+       "Read: SiliconANGLE",
+       "https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/"
+      ]
+     ],
+     "img": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/terrafirma.png",
+     "img_alt": "TerraFirma raises $290M at a $2.9B valuation for robotic earthworks",
+     "caption": "TerraFirma (SiliconANGLE)"
+    },
+    {
+     "title": "Sunrise Robotics: $40M Series A for AI factory work cells",
+     "url": "https://tech.eu/2026/12/01/sunrise-robotics-raises-40m/",
+     "body": "This Ljubljana startup trains each robot cell in a virtual replica of the customer's line before it goes onto the floor. The round mixes equity and debt. <a href=\"https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics\">Atomico</a> led it, and Hugging Face co-founder Thomas Wolf joined as an angel.",
+     "stat": "$40M (equity + debt)",
+     "byline": "Dec 1",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Read: Tech.eu",
+       "https://tech.eu/2026/12/01/sunrise-robotics-raises-40m/"
+      ]
+     ],
+     "img": "https://cdn.tech.eu/uploads/2026/12/smart-2-479.jpg",
+     "img_alt": "Sunrise Robotics: $40M Series A for AI factory work cells",
+     "caption": "Sunrise Robotics (Tech.eu)"
+    },
+    {
+     "title": "Cenotian: $48M pre-seed to make industrial robots an asset class",
+     "url": "https://tech.eu/2026/12/01/cenotian-raises-48m-to-make-industrial-robotics-a-new-asset-class-and-power-the-west-s-industrial-automation-ambitions",
+     "body": "Founded in April 2026 by the Foundamental co-founders, Cenotian gives machine builders and factories the capital and technical assurance to deploy more automation. Plural led the round, a mix of equity and debt.",
+     "stat": "$48M pre-seed",
+     "byline": "Dec 1",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Read: Tech.eu",
+       "https://tech.eu/2026/12/01/cenotian-raises-48m-to-make-industrial-robotics-a-new-asset-class-and-power-the-west-s-industrial-automation-ambitions"
+      ]
+     ],
+     "img": "https://cdn.tech.eu/uploads/2026/11/untitled-design-51-485.png",
+     "img_alt": "Cenotian: $48M pre-seed to make industrial robots an asset class",
+     "caption": "Cenotian (Tech.eu)"
+    },
+    {
+     "title": "Polarity Surgical: $10.5M seed for an MRI-guided surgical robot",
+     "url": "https://www.axios.com/pro/health-tech-deals/2026/12/01/polarity-surgical-10m-seed-round",
+     "body": "The goal is to detect and treat tumors without taking patients out of the MRI machine. The money funds its path to FDA approval (Axios exclusive).",
+     "stat": "$10.5M seed",
+     "byline": "Dec 1",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Read: Axios",
+       "https://www.axios.com/pro/health-tech-deals/2026/12/01/polarity-surgical-10m-seed-round"
+      ]
+     ]
+    },
+    {
+     "title": "China roundup: RhOS, JTIBOT and VLAI Robotics close rounds",
+     "url": "https://eu.36kr.com/en/p/4091817594960259",
+     "body": "<a href=\"https://eu.36kr.com/en/p/4091817594960259\">RhOS</a> (physical-AI data, SJTU spinout) closed angel and Pre-A rounds totaling hundreds of millions of yuan, with the Pre-A led by Ant Group. <a href=\"https://robotics.world/news/jtibot-series-a-outdoor-cleaning-robots\">JTIBOT</a> raised nearly RMB 100M for outdoor sweeper robots. <a href=\"https://www.globenewswire.com/news-release/2026/12/02/3413622/0/en/vlai-robotics-future-power-completes-three-consecutive-financing-rounds-mass-production-of-physical-ai-manipulation-foundation-lands-covering-over-70-of-industry-clients.html\">VLAI Robotics</a> announced three angel rounds without amounts.",
+     "stat": "Amounts in RMB or undisclosed, not summed",
+     "byline": "Nov 30 – Dec 1",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Read: 36Kr",
+       "https://eu.36kr.com/en/p/4091817594960259"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Deployments & Industry",
+   "items": [
+    {
+     "title": "Cognex closes its ~$500M RealSense acquisition",
+     "url": "https://investor.cognex.com/news/news-details/2026/Cognex-Completes-Acquisition-of-RealSense/default.aspx",
+     "body": "RealSense's depth cameras now sit inside the machine-vision leader. Less than 17 months after spinning out of Intel, RealSense had been preparing for a possible 2028 IPO (<a href=\"https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/\">The Robot Report</a>; also <a href=\"https://reddit.com/r/robotics/comments/1yay0nr/realsense_left_one_big_company_why_is_it_joining/\">shared on r/robotics</a>). The price comes from <a href=\"https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/cgnx-20261201.htm\">Cognex's 8-K</a>.",
+     "stat": "~$500M cash",
+     "byline": "Dec 1–2",
+     "tags": [
+      "News",
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Read: Cognex investor news",
+       "https://investor.cognex.com/news/news-details/2026/Cognex-Completes-Acquisition-of-RealSense/default.aspx"
+      ]
+     ]
+    },
+    {
+     "title": "NVIDIA at GTC D.C.: GR00T 2, Alpamayo 2 Edge and an Agile Robots research humanoid",
+     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+     "body": "Rev Lebaredian announced GR00T 2, an open model NVIDIA says reaches 95% task success after five demos. He also announced the open navigation model Alpamayo 2 Edge and the Agile ONE SN research humanoid, which arrives in early 2027. <a href=\"https://x.com/adcock_brett/status/2127905524897481145\">Brett Adcock posted Figure robots at the show</a> (609 likes).",
+     "stat": "95% after 5 demos (NVIDIA claim)",
+     "byline": "Dec 1",
+     "tags": [
+      "News",
+      "X"
+     ],
+     "refs": [
+      [
+       "Read: NVIDIA blog",
+       "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
+      ]
+     ],
+     "img": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-scaled.jpg",
+     "img_alt": "NVIDIA at GTC D.C.: GR00T 2, Alpamayo 2 Edge and an Agile Robots research humanoid",
+     "caption": "NVIDIA GTC Washington, D.C. (NVIDIA blog)"
+    },
+    {
+     "title": "Motional goes fully driverless on Uber in Las Vegas",
+     "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+     "body": "Hyundai-backed Motional's IONIQ 5 robotaxis now carry riders with no safety driver. UberX and Comfort riders in the active zones can be matched to one (<a href=\"https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas\">Motional</a>). This is the payoff from its AI-first rebuild. <a href=\"https://x.com/TechCrunch/status/2128116745944633798\">TechCrunch on X</a>.",
+     "stat": "Strip, Downtown, Town Square · noon–10 pm",
+     "byline": "Dec 2",
+     "tags": [
+      "News",
+      "X"
+     ],
+     "refs": [
+      [
+       "Read: TechCrunch",
+       "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
+      ]
+     ]
+    },
+    {
+     "title": "Serve Robotics ships a “Shared-Space” foundation model for sidewalks",
+     "url": "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-launches-shared-space-foundation-model-bringing",
+     "body": "An end-to-end model trained on the fleet's real sidewalk and hallway miles now runs across Serve's delivery robots. CEO Ali Kashani: sidewalks are “a social problem, not just navigation.”",
+     "stat": "Interventions −⅓ · speed +50% in crowds (company)",
+     "byline": "Dec 2",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Read: Serve Robotics",
+       "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-launches-shared-space-foundation-model-bringing"
+      ]
+     ]
+    },
+    {
+     "title": "Hai Robotics lands its 100th EMEA deal: 5,000+ climbing robots",
+     "url": "https://theroboticsmedia.com/article/hai-robotics-100th-emea-warehouse-automation-project",
+     "body": "A returning fast-fashion retailer is putting HaiPick Climb robots into a newly acquired 1 million m² site in Eastern Europe. More than 80% of Hai's H1 orders came from existing customers.",
+     "stat": "5,000+ robots · 1M m² site",
+     "byline": "Dec 1",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Read: The Robotics Media",
+       "https://theroboticsmedia.com/article/hai-robotics-100th-emea-warehouse-automation-project"
+      ]
+     ],
+     "img": "https://theroboticsmedia.com/storage/og/article-4191-28b37e1e53.jpg",
+     "img_alt": "Hai Robotics lands its 100th EMEA deal: 5,000+ climbing robots",
+     "caption": "Hai Robotics (The Robotics Media)"
+    },
+    {
+     "title": "Epicland (Dongfeng × Huawei) and Unitree team up on “vehicle-robot” products",
+     "url": "https://www.ehangzhou.gov.cn/2026-12/02/c_299855.htm",
+     "body": "The latest tie-up between Chinese carmakers and robot makers. Epicland announced it on Weibo, and local media say the two will jointly develop an integrated car-and-robot product.",
+     "stat": "Strategic partnership",
+     "byline": "Dec 1",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Read: Hangzhou government",
+       "https://www.ehangzhou.gov.cn/2026-12/02/c_299855.htm"
+      ]
+     ]
+    },
+    {
+     "title": "LG shows a two-legged CLOiD for the first time, ahead of CES 2027",
+     "url": "https://www.chosun.com/english/industry-en/2026/12/01/7DV7VIBFCNEKRE67BL2CVSGG7A/",
+     "body": "LG's CES “World Premiere” invite shows its home robot CLOiD standing on two legs. The earlier versions rolled on wheels. (<a href=\"https://x.com/CyberRobooo/status/2127930459065917944\">@CyberRobooo</a>)",
+     "stat": "CES 2027 · Jan 5 preview",
+     "byline": "Dec 1",
+     "tags": [
+      "News",
+      "X"
+     ],
+     "refs": [
+      [
+       "Read: The Chosun Daily",
+       "https://www.chosun.com/english/industry-en/2026/12/01/7DV7VIBFCNEKRE67BL2CVSGG7A/"
+      ]
+     ],
+     "img": "https://www.chosun.com/resizer/v2/GY2DQNRYGA2GIYLGME4WGNLGGA.jpg?auth=99c105a1a74e1a48872e9f3a92ccda1cbdae90e59752a8ec2392895c1dbadd3b&width=1200&height=630&smart=true",
+     "img_alt": "LG shows a two-legged CLOiD for the first time, ahead of CES 2027",
+     "caption": "LG CLOiD (The Chosun Daily)"
+    },
+    {
+     "title": "India's iHub Robotics unveils KARNA, a heavy-industry biped",
+     "url": "https://startuppedia.in/trending/startup-news/keralams-ihub-robotics-unveils-karna-a-bipedal-humanoid-robot-designed-for-heavy-industrial-automation-12857163",
+     "body": "This third-generation humanoid from Kerala debuted at Bengaluru Tech Summit with hot-swappable batteries and autonomous task execution. <a href=\"https://x.com/indstartupnews/status/2127787307247784115\">Launch clip on X</a>.",
+     "stat": "60 kg full-body lift",
+     "byline": "Dec 1",
+     "tags": [
+      "News",
+      "X"
+     ],
+     "refs": [
+      [
+       "Read: Startuppedia",
+       "https://startuppedia.in/trending/startup-news/keralams-ihub-robotics-unveils-karna-a-bipedal-humanoid-robot-designed-for-heavy-industrial-automation-12857163"
+      ]
+     ],
+     "img": "https://img-cdn.publive.online/fit-in/1200x675/startuppedia/media/media_files/2026/12/01/founders-of-ihub-robotics-2026-12-01-18-30-57.png",
+     "img_alt": "India's iHub Robotics unveils KARNA, a heavy-industry biped",
+     "caption": "iHub Robotics founders (Startuppedia)"
+    }
+   ]
+  },
+  {
+   "heading": "Maker / Arduino / ESP32",
+   "items": [
+    {
+     "title": "Microcontrôland: a fictional country run by 7 ESP32-S3 boards",
+     "url": "https://www.microcontroland.org/en/projet.html",
+     "body": "120 tiny neural-net “brains” stand in for 1.2M citizens who vote, riot and react to real markets. It runs on 6.4 W and writes its own newspaper every night. <a href=\"https://news.ycombinator.com/item?id=50721509\">HN thread</a>.",
+     "stat": "99 HN points · 23 comments",
+     "byline": "Dec 1",
+     "tags": [
+      "HN"
+     ],
+     "refs": [
+      [
+       "Read: project page",
+       "https://www.microcontroland.org/en/projet.html"
+      ]
+     ],
+     "img": "https://branbriere.github.io/microcontroland/apercu.png",
+     "img_alt": "Microcontrôland: a fictional country run by 7 ESP32-S3 boards",
+     "caption": "Microcontrôland (project page)"
+    },
+    {
+     "title": "Arduino Cloud MCP opens in public preview",
+     "url": "https://blog.arduino.cc/2026/12/01/build-and-manage-iot-projects-with-ai-using-the-arduino-cloud-mcp/",
+     "body": "AI agents can now configure Cloud projects, dashboards, variables and notifications, and query sensor data, while you stay in control of the hardware and firmware.",
+     "stat": "Public preview · paid Cloud plans",
+     "byline": "Dec 1",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Read: Arduino blog",
+       "https://blog.arduino.cc/2026/12/01/build-and-manage-iot-projects-with-ai-using-the-arduino-cloud-mcp/"
+      ]
+     ],
+     "img": "https://blog.arduino.cc/wp-content/uploads/2026/12/Arduino.cc-Blogpost-Featured385x289.jpg",
+     "img_alt": "Arduino Cloud MCP opens in public preview",
+     "caption": "Arduino blog"
+    },
+    {
+     "title": "ESP32 builds of the day",
+     "url": "https://reddit.com/r/esp32/comments/1yatehy/halo_a_modern_opensource_desk_lamp_for_your_cozy/",
+     "body": "<a href=\"https://reddit.com/r/esp32/comments/1yatehy/halo_a_modern_opensource_desk_lamp_for_your_cozy/\">Halo, an open-source desk lamp</a> (23 upvotes); <a href=\"https://reddit.com/r/esp32/comments/1yarwyt/built_an_esp32s3_storytelling_and_learning_device/\">an ESP32-S3 storytelling device with RFID cards</a> (14); and <a href=\"https://reddit.com/r/esp32/comments/1yash76/streaming_5_ghz_camera_video_with_an_esp32p4/\">5 GHz camera streaming with an ESP32-P4 + C5</a> (10).",
+     "stat": "r/esp32 top posts",
+     "byline": "Dec 1–2",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": []
+    },
+    {
+     "title": "“You only build things for our son” — wife",
+     "url": "https://reddit.com/r/arduino/comments/1yao2q6/you_only_build_things_for_our_son_wife/",
+     "body": "The day's top r/arduino post, a maker's very relatable project backlog. Also on Reddit: <a href=\"https://reddit.com/r/ROS/comments/1ya8lcl/ros_2_kilted_kaiju_is_now_endoflife_all_swag_30/\">ROS 2 Kilted Kaiju reached end-of-life</a>.",
+     "stat": "37 upvotes · top r/arduino",
+     "byline": "Dec 1",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Read: r/arduino",
+       "https://reddit.com/r/arduino/comments/1yao2q6/you_only_build_things_for_our_son_wife/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Community",
+   "items": [
+    {
+     "title": "Robotics is now Hugging Face's #2 dataset category",
+     "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+     "body": "According to Hugging Face's State of Open Source report, robotics datasets beat every category except text generation in 2026. Thousands of people are uploading telemetry from their own robots (TechCrunch).",
+     "stat": "#2 dataset category on HF",
+     "byline": "Dec 1",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Read: TechCrunch",
+       "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+      ]
+     ]
+    },
+    {
+     "title": "OpenArm V1.1 Pro gets dual arms, a vertical lift and 4-wheel steering",
+     "url": "https://reddit.com/r/robotics/comments/1yay3va/dual_arms_vertical_lifting_and_4wheel_independent/",
+     "body": "A mobile-manipulator test video of the open-source arm platform, posted to r/robotics.",
+     "stat": "Builder video",
+     "byline": "Dec 2",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Read: r/robotics",
+       "https://reddit.com/r/robotics/comments/1yay3va/dual_arms_vertical_lifting_and_4wheel_independent/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Videos",
+   "items": [
+    {
+     "title": "Figure robots walk the GTC D.C. floor",
+     "url": "https://x.com/adcock_brett/status/2127905524897481145",
+     "body": "A 13-second clip of a humanoid navigating a crowded exhibit hall, reposted by Figure's CEO.",
+     "stat": "609 likes · 44.7K views",
+     "byline": "Dec 1",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Watch: Brett Adcock on X",
+       "https://x.com/adcock_brett/status/2127905524897481145"
+      ]
+     ]
+    },
+    {
+     "title": "POV: you run a robotic stone-carving shop in Brooklyn",
+     "url": "https://x.com/IlirAliu_/status/2128021491757244703",
+     "body": "Founder Micah Springut walks through <a href=\"https://www.monumentallabs.co/company\">Monumental Labs</a>, where robot arms mill the marble and humans do the finishing.",
+     "stat": "Shop tour · @IlirAliu_",
+     "byline": "Dec 2",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Watch: @IlirAliu_ on X",
+       "https://x.com/IlirAliu_/status/2128021491757244703"
+      ]
+     ],
+     "img": "https://www.monumentallabs.co/social.png",
+     "img_alt": "POV: you run a robotic stone-carving shop in Brooklyn",
+     "caption": "Monumental Labs"
+    },
+    {
+     "title": "NVIDIA: “Reindustrializing America: Building the Factories of the Future”",
+     "url": "https://www.youtube.com/watch?v=25I8ht0uqmg",
+     "body": "NVIDIA's GTC D.C. film on robot-filled factories. You can also watch the <a href=\"https://www.youtube.com/watch?v=RqZM1E16sDc\">livestreamed spotlight sessions</a>.",
+     "stat": "NVIDIA YouTube",
+     "byline": "Dec 1",
+     "tags": [
+      "YouTube"
+     ],
+     "refs": [
+      [
+       "Watch: YouTube",
+       "https://www.youtube.com/watch?v=25I8ht0uqmg"
+      ]
+     ],
+     "img": "https://img.youtube.com/vi/25I8ht0uqmg/hqdefault.jpg",
+     "img_alt": "NVIDIA: “Reindustrializing America: Building the Factories of the Future”",
+     "caption": "NVIDIA on YouTube"
+    },
+    {
+     "title": "A builder's weekly robot-news video",
+     "url": "https://www.youtube.com/watch?v=H8be2JZic3M",
+     "body": "This week: chat models went 0 for 72 on real robot arms (<a href=\"https://reddit.com/r/ROS/comments/1ya5ffh/i_make_a_weekly_robot_news_video_this_week_chat/\">posted to r/ROS</a>).",
+     "stat": "Community recap",
+     "byline": "Dec 1",
+     "tags": [
+      "YouTube",
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Watch: YouTube",
+       "https://www.youtube.com/watch?v=H8be2JZic3M"
+      ]
+     ],
+     "img": "https://img.youtube.com/vi/H8be2JZic3M/hqdefault.jpg",
+     "img_alt": "A builder's weekly robot-news video",
+     "caption": "Weekly robot-news video (YouTube)"
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Dec 2, 2026 for Latent Worlds DevRel. Papers and technical launches are covered in depth in the separate Research Daily. Figures are as reported by the linked sources, and company claims are labeled. Reddit scores, HN points and X likes are snapshots from the morning of Dec 2. LinkedIn surfaced no fresh indexed posts in this window, so no item is tagged LinkedIn today."
+}

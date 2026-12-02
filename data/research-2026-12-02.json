@@ -1,0 +1,779 @@
+{
+ "kind": "research",
+ "date": "2026-12-02",
+ "date_label": "Wednesday, December 2, 2026",
+ "title": "Physical AI Research Daily — Dec 2, 2026",
+ "description": "Today's theme: world-action models. Top 3: Cléo (agent builds the sim, data and policy), Xiaomi-Robotics-U1 (open 34B robot-data editor), Motubrain 2.0 (open 20B world-action model). 25 papers and launches, by field.",
+ "og_image": "https://www.junyi42.com/rats-enpire/blog-assets/v2/air-hockey-hero-start.jpg",
+ "lede": "<strong>Papers and launches only.</strong> 25 papers and technical launches from Nov 29 – Dec 2, 2026 (a few strong Nov 26 papers that hadn't been covered yet), skipping items in the Nov 28, Nov 30 and Dec 1 editions. Ranked by HF upvotes, GitHub stars, X engagement and released code. Company specs and self-run evals are the company's own claims. <strong>Front-page read:</strong> world-action models (WAMs) are the theme of the day — Motubrain 2.0, LeanWAM, Kairos 3.2 and Contact-WAM all landed, while agent-built sims (Cléo, RoMA) are replacing human demos.",
+ "hero": {
+  "img": "https://www.junyi42.com/rats-enpire/blog-assets/v2/air-hockey-hero-start.jpg",
+  "alt": "Cléo air hockey against a person",
+  "caption": "Lead story: Cléo's distilled policy playing air hockey against a person (image from cleo.blog)."
+ },
+ "top3": [
+  {
+   "title": "Cléo",
+   "url": "https://cleo.blog/",
+   "body": "An agent that rebuilds the scene in sim, generates demos and distills a real-time π0.5 policy: real-robot pickup success 18.3% → 88.3% (V1 to V6, 60 trials each). 577 likes on the launch post on X.",
+   "refs": [
+    [
+     "Project page",
+     "https://cleo.blog/"
+    ],
+    [
+     "X",
+     "https://x.com/junyi42/status/2127845681163599947"
+    ]
+   ],
+   "meta": "Dec 1, 2026"
+  },
+  {
+   "title": "Xiaomi-Robotics-U1",
+   "url": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html",
+   "body": "Open 34B multi-view generator/editor for robot data from Xiaomi Robotics: XR-1 out-of-distribution success 11.1% → 82.2% on 5 real bimanual tasks with U1-edited demos. Code + weights released.",
+   "refs": [
+    [
+     "arXiv",
+     "https://arxiv.org/abs/2612.01730"
+    ],
+    [
+     "GitHub",
+     "https://github.com/XiaomiRobotics/Xiaomi-Robotics-U1"
+    ],
+    [
+     "HF Models",
+     "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-U1"
+    ],
+    [
+     "X",
+     "https://x.com/XiaomiTech_/status/2128096853220593905"
+    ]
+   ],
+   "meta": "Dec 2, 2026"
+  },
+  {
+   "title": "Motubrain 2.0",
+   "url": "https://github.com/shengshu-ai/Motubrain-2.0",
+   "body": "ShengShu open-sourced a 20B world-action model trained on ~500,000 h of embodied data, with weights and inference code (Dec 1); an 8.33B Nano-Base runs on Astribot S1.",
+   "refs": [
+    [
+     "GitHub",
+     "https://github.com/shengshu-ai/Motubrain-2.0"
+    ],
+    [
+     "HF Models",
+     "https://huggingface.co/collections/GensPI/motubrain-20"
+    ]
+   ],
+   "meta": "Dec 1, 2026"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "World Models / 3D / SLAM",
+   "items": [
+    {
+     "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+     "url": "https://arxiv.org/abs/2612.02452",
+     "img": "https://archernsy.github.io/CohereWorld/assets/images/social-preview.png",
+     "img_alt": "CohereWorld paper preview",
+     "caption": "CohereWorld paper preview (project page)",
+     "body": "RL post-training with cross-action and loop-closure rewards targets the biggest failure of interactive video worlds: forgetting the scene when the camera turns away and comes back.",
+     "stat": "31 upvotes — the top world-model paper on today's HF Daily Papers",
+     "byline": "Junyuan Xiao, Yawen Shao, Siyu Ren, Xin Zhou et al. · Dec 1, 2026",
+     "refs": [
+      [
+       "Stat source: 31 upvotes",
+       "https://huggingface.co/papers/2612.02452"
+      ],
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2612.02452"
+      ],
+      [
+       "Project",
+       "https://archernsy.github.io/CohereWorld/"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers",
+      "Project"
+     ]
+    },
+    {
+     "title": "DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
+     "url": "https://huggingface.co/papers/2612.02403",
+     "img": "https://infaaa.github.io/DominoPlanner/assets/img/teaser_fig.jpg",
+     "img_alt": "DominoPlanner teaser figure",
+     "caption": "DominoPlanner teaser figure (project page)",
+     "body": "A planner writes and verifies executable physics plans, then passes the controls to frozen video generators. Cause-and-effect chains become something you can program instead of something you hope the model gets right.",
+     "stat": "DominoPlanner-100K — verified tool trajectories released for training; 21 HF upvotes",
+     "byline": "Meta (Jinfa Huang, Yusheng Xie et al.) · Dec 1, 2026",
+     "refs": [
+      [
+       "Stat source: DominoPlanner-100K",
+       "https://arxiv.org/abs/2612.02403"
+      ],
+      [
+       "HF Papers",
+       "https://huggingface.co/papers/2612.02403"
+      ],
+      [
+       "Code",
+       "https://github.com/inFaaa/DominoPlanner"
+      ],
+      [
+       "Project",
+       "https://infaaa.github.io/DominoPlanner"
+      ],
+      [
+       "X · @_akhaliq, 30 likes",
+       "https://x.com/_akhaliq/status/2128038475824087484"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers",
+      "GitHub",
+      "X"
+     ]
+    },
+    {
+     "title": "ProxyVerse-15K: Editable 3D Proxies for Real Video",
+     "url": "https://huggingface.co/papers/2611.36315",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.36315.png",
+     "img_alt": "ProxyVerse-15K paper preview",
+     "caption": "ProxyVerse-15K paper preview (Hugging Face)",
+     "body": "A dataset pairing real driving, walking and egocentric clips with editable 4D proxy scenes. You can re-render a clip from new views or edit it object by object, which suits world-model control and inverse video-to-3D work.",
+     "stat": "14,923 clips · 112 h — removing proxy control drops PSNR by 3.5–5.2 dB",
+     "byline": "Kehong Gong, Guanli Hou, Xiaoxu Zheng et al. · Nov 26, 2026",
+     "refs": [
+      [
+       "Stat source: 14,923 clips · 112 h",
+       "https://arxiv.org/abs/2611.36315"
+      ],
+      [
+       "HF Papers",
+       "https://huggingface.co/papers/2611.36315"
+      ],
+      [
+       "Code + data",
+       "https://github.com/Garfield-kh/ProxyVerse-15K"
+      ],
+      [
+       "Project",
+       "https://garfield-kh.github.io/ProxyVerse-15K/"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers",
+      "GitHub"
+     ]
+    },
+    {
+     "title": "WorldOlympiad 2.0: Evaluating Embodied World Models",
+     "url": "https://huggingface.co/papers/2611.41757",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41757.png",
+     "img_alt": "WorldOlympiad 2.0 paper preview",
+     "caption": "WorldOlympiad 2.0 paper preview (Hugging Face)",
+     "body": "A self-evolving evaluation harness plus Continuous Action Evaluation. It shows that good visual ratings can hide trajectory errors in embodied world models.",
+     "stat": "67 GitHub stars — 11 HF upvotes",
+     "byline": "ZIP Lab / Alibaba DAMO Academy · Nov 30, 2026",
+     "refs": [
+      [
+       "Stat source: 67 GitHub stars",
+       "https://github.com/alibaba-damo-academy/WorldOlympiad"
+      ],
+      [
+       "HF Papers",
+       "https://huggingface.co/papers/2611.41757"
+      ],
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2611.41757"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers",
+      "GitHub"
+     ]
+    },
+    {
+     "title": "Stable3R: Streaming 3D Reconstruction with Stable Geometric References",
+     "url": "https://huggingface.co/papers/2611.41722",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41722.png",
+     "img_alt": "Stable3R paper preview",
+     "caption": "Stable3R paper preview (Hugging Face)",
+     "body": "Lookahead-augmented attention and prefix-anchored poses fix the early-frame bias that destabilizes KV-cache streaming reconstructors.",
+     "stat": "NeurIPS 2026 — code released, 15 GitHub stars",
+     "byline": "Alibaba AMAP CV Lab · Nov 30, 2026",
+     "refs": [
+      [
+       "Stat source: NeurIPS 2026",
+       "https://github.com/venite-xjc/Stable3R"
+      ],
+      [
+       "HF Papers",
+       "https://huggingface.co/papers/2611.41722"
+      ],
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2611.41722"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers",
+      "GitHub"
+     ]
+    },
+    {
+     "title": "Splat-to-Model: from Gaussian splats to collision-free Blender scenes",
+     "url": "https://github.com/hinderling/splat-to-model",
+     "img": "https://opengraph.githubassets.com/29fadf4c373d8f1d7ecba9420069ab7ad4f4068bbdac74325ddc984e77327270/hinderling/splat-to-model",
+     "img_alt": "splat-to-model repository card",
+     "caption": "splat-to-model (GitHub)",
+     "body": "An open workflow where builder and reviewer agents turn a room walkthrough into a drift-free 3DGS and then into a clean, editable Cycles model. That is the missing step between capture and sim-ready assets.",
+     "stat": "188 GitHub stars — in 3 days (repo created Nov 29)",
+     "byline": "hinderling (open-source) · Nov 29, 2026",
+     "refs": [
+      [
+       "Stat source: 188 GitHub stars",
+       "https://github.com/hinderling/splat-to-model"
+      ]
+     ],
+     "tags": [
+      "GitHub"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "VLAs & Robot Policies",
+   "items": [
+    {
+     "title": "Motubrain 2.0: open 20B agentic world-action model",
+     "url": "https://github.com/shengshu-ai/Motubrain-2.0",
+     "img": "https://opengraph.githubassets.com/9385993003d187a69e06970b29b62cb5bd38515e3572d5e447ff27f27db839fe/shengshu-ai/Motubrain-2.0",
+     "img_alt": "Motubrain 2.0 repository card",
+     "caption": "Motubrain 2.0 (GitHub)",
+     "body": "ShengShu released inference code and weights for a 20B WAM that predicts future camera views and actions together. Policy serving has already been merged into SGLang Diffusion and vLLM-Omni.",
+     "stat": "~500,000 h embodied data — 20B params; an 8.33B Nano-Base runs on Astribot S1",
+     "byline": "ShengShu (GensPI) · Dec 1, 2026",
+     "refs": [
+      [
+       "Stat source: ~500,000 h embodied data",
+       "https://github.com/shengshu-ai/Motubrain-2.0"
+      ],
+      [
+       "Weights",
+       "https://huggingface.co/collections/GensPI/motubrain-20"
+      ],
+      [
+       "Blog",
+       "https://www.motubrain.cn/en/blog/motubrain-2/"
+      ]
+     ],
+     "tags": [
+      "GitHub",
+      "HF Models"
+     ]
+    },
+    {
+     "title": "LeanWAM: Lean Imagination for Efficient World Action Model Training",
+     "url": "https://huggingface.co/papers/2612.02077",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02077.png",
+     "img_alt": "LeanWAM paper preview",
+     "caption": "LeanWAM paper preview (Hugging Face)",
+     "body": "Future-frame tokens skip most layers through boundary-anchored sparse depth routing. That cuts the full-depth imagination cost that WAMs inherit from video generators.",
+     "stat": "27 HF upvotes — code out, 22 GitHub stars",
+     "byline": "National University of Singapore · Dec 1, 2026",
+     "refs": [
+      [
+       "Stat source: 27 HF upvotes",
+       "https://huggingface.co/papers/2612.02077"
+      ],
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2612.02077"
+      ],
+      [
+       "Code",
+       "https://github.com/Lexie-YU/LeanWAM"
+      ],
+      [
+       "Project",
+       "https://lexie-yu.github.io/LeanWAM_project_page/"
+      ],
+      [
+       "X · @_akhaliq, 31 likes",
+       "https://x.com/_akhaliq/status/2128039595715825672"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers",
+      "GitHub",
+      "X"
+     ]
+    },
+    {
+     "title": "Kairos 3.2: Steerability-Centric World-Action Pretraining",
+     "url": "https://arxiv.org/abs/2612.00978",
+     "body": "It treats steerability, meaning following instructions that change mid-episode at any granularity, as the core WAM requirement for agent loops. Egocentric pretraining scales to 200K hours.",
+     "stat": "96.5% LIBERO-Plus — 90.6% RoboTwin 2.0, 84.2% RoboCasa50; real few-shot 46.4%→75.0% from 50K→200K h",
+     "byline": "Shan You, Fei Wang, Wenhao Li et al. (Kairos3.2 Technical Report) · Dec 1, 2026",
+     "refs": [
+      [
+       "Stat source: 96.5% LIBERO-Plus",
+       "https://arxiv.org/abs/2612.00978"
+      ]
+     ],
+     "tags": [
+      "arXiv"
+     ]
+    },
+    {
+     "title": "Contact-WAM: Unifying Geometry and Touch in World Action Models",
+     "url": "https://roboforce-ai.github.io/contact-wam/",
+     "img": "https://roboforce-ai.github.io/contact-wam/static/images/architecture.png",
+     "img_alt": "Contact-WAM architecture figure",
+     "caption": "Contact-WAM architecture figure (project page)",
+     "body": "A 10.5B WAM that predicts future appearance, 3D geometry and touch, using a tactile expert in a Mixture of Transformers. Its ODE decoder emits each action chunk in a single pass.",
+     "stat": "90% USB insertion — vs 23% for π0.5; drops to 30% without touch",
+     "byline": "RoboForce (Arman Akbari, Fan Zhang et al.) · Dec 1, 2026",
+     "refs": [
+      [
+       "Stat source: 90% USB insertion",
+       "https://arxiv.org/abs/2612.01086"
+      ],
+      [
+       "Project",
+       "https://roboforce-ai.github.io/contact-wam/"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "Project"
+     ]
+    },
+    {
+     "title": "Mem-TTT: Plug-in Memory for Pretrained VLAs",
+     "url": "https://huggingface.co/papers/2611.35793",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35793.png",
+     "img_alt": "Mem-TTT paper preview",
+     "caption": "Mem-TTT paper preview (Hugging Face)",
+     "body": "A self-supervised, recall-trained memory bank that bolts onto existing VLAs. It separates episodic memory from the action loss, and policy optimization steps run 7.1× faster.",
+     "stat": "23.4% → 79.9% — GR00T N1.7 on RMBench with Mem-TTT",
+     "byline": "Sharpa · Nov 30, 2026",
+     "refs": [
+      [
+       "Stat source: 23.4% → 79.9%",
+       "https://arxiv.org/abs/2611.35793"
+      ],
+      [
+       "HF Papers",
+       "https://huggingface.co/papers/2611.35793"
+      ],
+      [
+       "Project",
+       "https://mem-ttt.github.io/"
+      ],
+      [
+       "X · @OWW",
+       "https://x.com/OWW/status/2127912025250472383"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers",
+      "X"
+     ]
+    },
+    {
+     "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+     "url": "https://huggingface.co/papers/2611.41797",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41797.png",
+     "img_alt": "RoMA paper preview",
+     "caption": "RoMA paper preview (Hugging Face)",
+     "body": "A VLM coding agent synthesizes executable sim environments with automatic success checks, then post-trains a 27B VLM in them. It uses no external robot data or human demos and transfers zero-shot to real hardware.",
+     "stat": "5,000 environments — RoMA-27B, zero robot data in post-training",
+     "byline": "MMLab@NTU · Nov 30, 2026",
+     "refs": [
+      [
+       "Stat source: 5,000 environments",
+       "https://arxiv.org/abs/2611.41797"
+      ],
+      [
+       "HF Papers",
+       "https://huggingface.co/papers/2611.41797"
+      ],
+      [
+       "Code",
+       "https://github.com/vlm-as-policy/RoMA"
+      ],
+      [
+       "Project",
+       "https://vlm-as-policy.github.io/RoMA/"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers",
+      "GitHub"
+     ]
+    },
+    {
+     "title": "Perceptive whole-body loco-manipulation in the wild",
+     "url": "https://arxiv.org/abs/2612.00607",
+     "body": "One perceptive whole-body policy combines rough-terrain locomotion with precise end-effector twist tracking, on both quadruped-with-arm and humanoid robots. Planners and foundation models get a single interface that works anywhere.",
+     "stat": "1.58 cm / 0.91° — average end-effector precision on hardware; writes cursive while climbing stairs",
+     "byline": "ETH Zurich (Marco Hutter et al.) · Science Robotics · Dec 1, 2026",
+     "refs": [
+      [
+       "Stat source: 1.58 cm / 0.91°",
+       "https://arxiv.org/abs/2612.00607"
+      ]
+     ],
+     "tags": [
+      "arXiv"
+     ]
+    },
+    {
+     "title": "MemJev: Hierarchical Action Policy with Recurrent Visual Memory",
+     "url": "https://huggingface.co/papers/2611.35688",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35688.png",
+     "img_alt": "MemJev paper preview",
+     "caption": "MemJev paper preview (Hugging Face)",
+     "body": "It keeps visual history in a fixed-size recurrent state, so memory cost stays bounded no matter how long the episode runs. A frozen low-level policy then executes the chosen subgoals.",
+     "stat": "22 HF upvotes — evaluated on all 16 RoboMME tasks; code released",
+     "byline": "KAIST AI · Nov 26, 2026",
+     "refs": [
+      [
+       "Stat source: 22 HF upvotes",
+       "https://huggingface.co/papers/2611.35688"
+      ],
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2611.35688"
+      ],
+      [
+       "Code",
+       "https://github.com/jhq1234/MemJev"
+      ],
+      [
+       "Project",
+       "https://memjev.github.io/"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers",
+      "GitHub"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Sim & Robot Learning / Data",
+   "items": [
+    {
+     "title": "Cléo: a robot-dev agent that builds the sim, makes the data and trains the policy",
+     "url": "https://cleo.blog/",
+     "img": "https://www.junyi42.com/rats-enpire/blog-assets/v2/air-hockey-hero-start.jpg",
+     "img_alt": "Cléo air hockey against a person",
+     "caption": "Cléo's distilled policy playing air hockey against a person (cleo.blog)",
+     "body": "Rather than have a frontier model puppet the robot, Cléo rebuilds the scene in sim, generates demos with no task-specific human data and distills a real-time π0.5 student. The agent then steps out of the control loop.",
+     "stat": "18.3% → 88.3% — real-robot pickup success from policy V1 to V6 (60 trials each)",
+     "byline": "UC Berkeley · CMU · Magenta Labs (Junyi Zhang, Wenli Xiao, Zihan Wang, Jiaxin Ge, Pieter Abbeel, Guanya Shi, Trevor Darrell, Angjoo Kanazawa et al.) · Dec 1, 2026",
+     "refs": [
+      [
+       "Stat source: 18.3% → 88.3%",
+       "https://cleo.blog/"
+      ],
+      [
+       "X · @junyi42, 577 likes",
+       "https://x.com/junyi42/status/2127845681163599947"
+      ],
+      [
+       "X · @_wenlixiao, 435 likes",
+       "https://x.com/_wenlixiao/status/2127845916606660813"
+      ],
+      [
+       "X · @IlirAliu_",
+       "https://x.com/IlirAliu_/status/2128066798297718920"
+      ]
+     ],
+     "tags": [
+      "Project",
+      "X"
+     ]
+    },
+    {
+     "title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
+     "url": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html",
+     "img": "https://robotics.xiaomi.com/robot-static-resource/xiaomi-robotics-u1/image/model/architecture_base.png",
+     "img_alt": "Xiaomi-Robotics-U1 model architecture",
+     "caption": "Xiaomi-Robotics-U1 model architecture (project page)",
+     "body": "An open 34B autoregressive editor that rewrites tablecloths, lighting and clutter consistently across the head and both wrist cameras. The original action labels stay valid, so a few hours of demos stretch much further.",
+     "stat": "11.1% → 82.2% — XR-1 out-of-distribution success on 5 real bimanual tasks with U1-edited demos",
+     "byline": "Xiaomi Robotics · Dec 2, 2026",
+     "refs": [
+      [
+       "Stat source: 11.1% → 82.2%",
+       "https://robotics.xiaomi.com/xiaomi-robotics-u1.html"
+      ],
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2612.01730"
+      ],
+      [
+       "Code",
+       "https://github.com/XiaomiRobotics/Xiaomi-Robotics-U1"
+      ],
+      [
+       "Weights",
+       "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-U1"
+      ],
+      [
+       "X · @XiaomiTech_, 36 likes",
+       "https://x.com/XiaomiTech_/status/2128096853220593905"
+      ],
+      [
+       "X · @ModelScope2022",
+       "https://x.com/ModelScope2022/status/2128071685891088580"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "GitHub",
+      "HF Models",
+      "X"
+     ]
+    },
+    {
+     "title": "RoboEscape: Verifiable Escape Rooms for Long-Horizon Robot-Use Agents",
+     "url": "https://huggingface.co/papers/2612.02012",
+     "img": "https://fudancvl.github.io/robotics/roboescape/static/hero.jpg",
+     "img_alt": "RoboEscape project hero",
+     "caption": "RoboEscape (project page)",
+     "body": "It procedurally composes physical puzzle mechanisms and validates them with symbolic planning plus execution in Isaac Sim. The result is a long-horizon agent benchmark with automatic progress scoring.",
+     "stat": "60% / 18.8% — best escape rate on single- vs multi-room levels across 11 models",
+     "byline": "FudanCVL · Dec 1, 2026",
+     "refs": [
+      [
+       "Stat source: 60% / 18.8%",
+       "https://arxiv.org/abs/2612.02012"
+      ],
+      [
+       "HF Papers",
+       "https://huggingface.co/papers/2612.02012"
+      ],
+      [
+       "Code",
+       "https://github.com/FudanCVL/RoboEscape"
+      ],
+      [
+       "Project",
+       "https://fudancvl.github.io/robotics/roboescape/"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers",
+      "GitHub"
+     ]
+    },
+    {
+     "title": "LocoMan: Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation",
+     "url": "https://arxiv.org/abs/2612.01678",
+     "body": "Immersive whole-body teleop data across 121 tasks that actively use the legs, rendered into 384 3DGS scenes, with benchmarks for sim-to-real and unseen-task generalization.",
+     "stat": "14,510 trajectories · 42.37 h — 301 objects, 121 tasks",
+     "byline": "Tengjie Zhu, Guanzhu Ren, Tianshuo Yang et al. · Dec 1, 2026",
+     "refs": [
+      [
+       "Stat source: 14,510 trajectories · 42.37 h",
+       "https://arxiv.org/abs/2612.01678"
+      ]
+     ],
+     "tags": [
+      "arXiv"
+     ]
+    },
+    {
+     "title": "SafeWorld × NVIDIA: public physical-AI safety benchmark on Isaac Lab-Arena",
+     "url": "https://isaaclabarena.safeworld.ai/",
+     "body": "A public, rerunnable scorecard for task completion, human detection and stopping performance around people, so teams can regression-test safety before every software release.",
+     "stat": "25 scenarios — Office Motion suite on LinearBot and Unitree G1",
+     "byline": "SafeWorld (Ding Zhao, CMU) with NVIDIA · Dec 1, 2026",
+     "refs": [
+      [
+       "Stat source: 25 scenarios",
+       "https://isaaclabarena.safeworld.ai/"
+      ],
+      [
+       "Announcement",
+       "https://www.roboticstomorrow.com/news/2026/12/01/safeworld-and-nvidia-collaborate-to-advance-robot-safety-with-benchmark-leaderboard-and-openshell-integration-/27456"
+      ],
+      [
+       "TNW",
+       "https://thenextweb.com/news/safeworld-nvidia-robot-safety-benchmark"
+      ],
+      [
+       "HN thread, 2 pts",
+       "https://news.ycombinator.com/item?id=50722672"
+      ]
+     ],
+     "tags": [
+      "Web",
+      "HN"
+     ]
+    },
+    {
+     "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
+     "url": "https://huggingface.co/papers/2611.40699",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40699.png",
+     "img_alt": "EZCAM paper preview",
+     "caption": "EZCAM paper preview (Hugging Face)",
+     "body": "Frames camera placement as a 6-DoF embodied policy problem, with a 49-scene interactive 3DGS benchmark and a flow-matching policy.",
+     "stat": "443,811 records — Internet, game-engine and 3DGS trajectories pairing RGB with 6-DoF motion",
+     "byline": "IPEC, Shanghai AI Laboratory · Nov 30, 2026",
+     "refs": [
+      [
+       "Stat source: 443,811 records",
+       "https://arxiv.org/abs/2611.40699"
+      ],
+      [
+       "HF Papers",
+       "https://huggingface.co/papers/2611.40699"
+      ],
+      [
+       "Code",
+       "https://github.com/SHAILAB-IPEC/EZCAM"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers",
+      "GitHub"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Hardware & Sensors",
+   "items": [
+    {
+     "title": "Proception Pro-1: two-armed dexterous research robot built around ProHand Gen 2",
+     "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
+     "img": "https://www.therobotreport.com/wp-content/uploads/2026/12/Proception-Pro-1-Press-Hero-4096x6144-1.png",
+     "img_alt": "Proception Pro-1",
+     "caption": "Proception Pro-1 (The Robot Report)",
+     "body": "A shipping, hands-first bimanual platform with tendon-driven tactile hands and a matching data glove. Proception reports 81.7% average success on three short tasks using human-demo-only policies.",
+     "stat": "59 DoF · $65,000 — 20 DoF per hand, 5 kg per arm, 1 kHz EtherCAT, Jetson Orin joint control",
+     "byline": "Proception · Dec 1, 2026",
+     "refs": [
+      [
+       "Stat source: 59 DoF · $65,000",
+       "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/"
+      ],
+      [
+       "ProHand Gen 2",
+       "https://www.proception.ai/product/pro-hand/gen2"
+      ],
+      [
+       "X · @IlirAliu_, 30 likes",
+       "https://x.com/IlirAliu_/status/2127847851262722327"
+      ],
+      [
+       "X · @JayLiStanford",
+       "https://x.com/JayLiStanford/status/2127810082020954478"
+      ],
+      [
+       "Reddit r/robotics",
+       "https://www.reddit.com/r/robotics/comments/1yahmr7/proception_bot_pro1/"
+      ]
+     ],
+     "tags": [
+      "Web",
+      "X",
+      "Reddit"
+     ]
+    },
+    {
+     "title": "NVIDIA IGX Thor SoC certified for IEC 61508 by TÜV Rheinland",
+     "url": "https://blogs.nvidia.com/gtc-washington-dc-2026-news/",
+     "body": "A functional-safety-certified robot compute chip is the hardware base of NVIDIA's Halos safety stack, and teams pursuing their own certification can now build on a verified part.",
+     "stat": "IEC 61508 — conformity certified by TÜV Rheinland, announced at GTC Washington, D.C.",
+     "byline": "NVIDIA · Dec 1, 2026",
+     "refs": [
+      [
+       "Stat source: IEC 61508",
+       "https://blogs.nvidia.com/gtc-washington-dc-2026-news/"
+      ],
+      [
+       "Keynote recap",
+       "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
+      ]
+     ],
+     "tags": [
+      "Web"
+     ]
+    },
+    {
+     "title": "SwapBot In The Wild: Sensorized Tool-Centric End-Effectors",
+     "url": "https://arxiv.org/abs/2612.00125",
+     "body": "Handheld sensorized spoons, knives, chopsticks and tongs record image, motion and touch, and Tactile-as-Action trains policies to predict tactile trajectories alongside pose.",
+     "stat": "33% → 83% — average success on long-horizon contact-rich tasks vs baselines",
+     "byline": "Yunchu Zhang, Yuchen Yang, Ryan Ruihan Gao et al. · Dec 1, 2026",
+     "refs": [
+      [
+       "Stat source: 33% → 83%",
+       "https://arxiv.org/abs/2612.00125"
+      ]
+     ],
+     "tags": [
+      "arXiv"
+     ]
+    },
+    {
+     "title": "Anchorless Robot SLAM with UWB Radar",
+     "url": "https://arxiv.org/abs/2612.01307",
+     "body": "Five off-the-shelf Qorvo IEEE 802.15.4z transceivers give per-reflection range and angle of arrival, enough for metric loop closure where cameras and LiDAR fail.",
+     "stat": "ATE 1.562 m → 0.138 m — median error with loop closure at highest odometry noise; 98.4% loop-closure precision",
+     "byline": "Thomas Vreys, Anton Lambrecht et al. · Dec 1, 2026",
+     "refs": [
+      [
+       "Stat source: ATE 1.562 m → 0.138 m",
+       "https://arxiv.org/abs/2612.01307"
+      ]
+     ],
+     "tags": [
+      "arXiv"
+     ]
+    },
+    {
+     "title": "TickTac: Long-Context Tactile Diffusion Policy",
+     "url": "https://arxiv.org/abs/2612.00926",
+     "body": "Adds low-dimensional pneumatic pressure sensing to Diffusion Policy one feature at a time and shows that how touch enters the policy matters as much as having it.",
+     "stat": "30% → 80% — blackberry-picking success with closed-loop grip pressure; vision-free sorting 83.3% vs 36.7%",
+     "byline": "Rahul Krishna, Cosima du Pasquier · Dec 1, 2026",
+     "refs": [
+      [
+       "Stat source: 30% → 80%",
+       "https://arxiv.org/abs/2612.00926"
+      ]
+     ],
+     "tags": [
+      "arXiv"
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Dec 2, 2026 for Latent Worlds DevRel. Sources: <a href=\"https://huggingface.co/papers\">Hugging Face Daily Papers</a>, arXiv cs.RO, <a href=\"https://github.com\">GitHub</a>, public posts on X, <a href=\"https://www.therobotreport.com/\">The Robot Report</a>, <a href=\"https://blogs.nvidia.com/\">NVIDIA blog</a>, <a href=\"https://www.roboticstomorrow.com/\">RoboticsTomorrow</a>, <a href=\"https://thenextweb.com/\">TNW</a>, lab project pages. GitHub stars and X engagement as checked on the morning of Dec 2, 2026 (ET). Reddit r/robotics and Hacker News were checked; YouTube and LinkedIn had no qualifying new items in this window."
+}
