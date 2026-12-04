@@ -26,6 +26,10 @@ index.html                    dates, newest first (generated)
 research/, news/              legacy redirect stubs (generated)
 assets/style.css              shared newspaper CSS (white background)
 data/<kind>-YYYY-MM-DD.json   source content for each paper
+archive/index.html            archive index: quarters and months, newest first (generated)
+archive/<YYYY-Qn>/            quarterly archive: index.html + research.html, news.html, viral.html (generated)
+archive/<YYYY-MM>/            monthly archive: same three papers for one month (generated)
+data/archive/<kind>-<YYYY-Qn|YYYY-MM>.json   source content for each archive paper
 tools/build.py                renders data/*.json -> HTML (stdlib only)
 .nojekyll                     tells Pages to serve files as-is
 ```
@@ -44,5 +48,32 @@ tools/build.py                renders data/*.json -> HTML (stdlib only)
 3. `git add -A && git commit -m "Add <kind> <date>" && git push origin main`. Pages rebuilds in about 1 minute.
 4. Verify: `curl -s -o /dev/null -w "%{http_code}" https://babtuna.github.io/physical-ai-roundups/<date>/<kind>.html` returns `200`.
 5. Share that URL in Slack (plain text, bare URL). Every page carries Open Graph tags, so Slack unfurls it.
+
+## Recipe: archive papers (quarterly and monthly)
+
+The archive at `https://babtuna.github.io/physical-ai-roundups/archive/` holds longer papers that summarize a whole quarter (`2026-Q1` … `2026-Q4`) or month (`2027-01`, …). They use the same three kinds and section layouts as the dailies: `research`, `news` and `viral`. The home page links the archive in a banner under the masthead.
+
+**Monthly rule:** on the 1st of each month, from Jan 1, 2027, publish `research`, `news` and `viral` for the month that just ended. Each one covers every edition from that month. On Jan 1, 2027 also finalize `2026-Q4`: extend it to Dec 31, drop `status_note` and "(in progress)", and remove "(so far)" from `top10_heading`. Do the same for each later quarter when it ends.
+
+1. Write `data/archive/<kind>-<period>.json`. `kind` is `research`, `news` or `viral`. `period` is `YYYY-Qn` for a quarter or `YYYY-MM` for a month. Copy the shape of `data/archive/<kind>-2026-Q3.json`.
+   - Required keys: `kind`, `period`, `period_label` (for example `"November 1 – 30, 2026"`), `title`, `description` (Slack unfurl text), `og_image` (a public image URL), `lede` (1–2 sentences of HTML), `top10` and `sections`, plus `footer` (a "Compiled <date> ..." line; the builder appends the source list).
+   - `top10`: exactly 10 items, each `{title, url, body, refs, badges, meta}` (meta is the date, e.g. `"Nov 12"`). `top10_heading` is `"Top 10 of the month"` for monthly papers and `"Top 10 of the quarter"` for quarterly ones; it renders as a numbered strip.
+   - `timeline` (needed for quarters, optional for months): `[{month: "October", events: ["<b>Oct 7</b> <a href=…>Mecka $60M</a>", …]}]`.
+   - `status_note` (optional): HTML for a highlighted box under the masthead. Use it for a period that is still in progress.
+   - `sections`: each one is `{heading, intro?, notes?, items?, groups?, ledger?}`.
+     - `items` uses the same item keys as the dailies (`title, url, img, body, badges, byline, refs, tags, stat`).
+     - `groups` is `[{subhead, intro?, items}]`, for month or platform subheads (Viral in Physical AI uses X / YouTube / Hacker News / Reddit).
+     - `notes` is a list of one-line HTML strings.
+     - `ledger` is `{heading, rows, total}`, with the same row shape as the daily news ledger. Use it once in News → Funding.
+   - Section order:
+     - **news**: Funding (image cards, then the ledger), Autonomous Vehicles, Robotics Labs, Policy, Defense & Security.
+     - **research**: World Models / 3D / SLAM, VLAs & Robot Policies, Sim & Robot Learning / Data, Hardware & Sensors. Research has no hero image; its `lede` is the opening.
+     - **viral**: Maker / Arduino / ESP32, Viral in Physical AI (`groups` by platform), Cool Ideas & Concepts for Latent Worlds, Viral in Tech, Videos.
+   - Funding total: count only closed rounds with a disclosed USD amount, each with its own primary or press source. Rounds that are RMB-only, "up to", approximate, reported only, in talks, IPOs, or secondary/stock deals get a row with `counted: "No (...)"`. The `total` line says what was left out.
+   - Every item needs a direct inline link. Use only real counts, read on the build date. Use public image URLs, check each returns 200, and keep to about 25 per paper. Dates must fall inside the period.
+   - Links to every dated edition in the period (`<YYYY-MM-DD>/<kind>.html`) are added automatically from the date folders. The archive index and period landing pages are generated too.
+2. Run `python3 tools/build.py`. It writes `archive/<period>/<kind>.html`, `archive/<period>/index.html`, `archive/index.html` and the home banner.
+3. `git add -A && git commit -m "Archive <period>" && git push origin main`.
+4. Verify that `curl -s -o /dev/null -w "%{http_code}" https://babtuna.github.io/physical-ai-roundups/archive/<period>/<kind>.html` returns `200` for each paper and for `archive/` and `archive/<period>/`.
 
 Pages setup (one time): Settings → Pages → Deploy from a branch → `main` / `(root)`.
