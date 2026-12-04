@@ -1,0 +1,1217 @@
+{
+ "kind": "research",
+ "period": "2026-Q4",
+ "period_label": "October 1 – December 4, 2026 (in progress)",
+ "title": "Physical AI Research · Q4 2026 (Oct–Dec, to date)",
+ "status_note": "<b>In progress:</b> this paper covers Oct 1 – Dec 4, 2026 so far. It will be finalized on Jan 1, 2027. The last week draws on the <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-11-30/research.html\">Nov 30</a>, <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-02/research.html\">Dec 2</a> and <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-04/research.html\">Dec 4</a> research editions.",
+ "description": "Q4 2026 so far in Physical AI research: Genie 4, Atlas opened to everyone, Gemini 4 Argon and Hydrogen for robots, the Pi API, NVIDIA's Flora and Isaac Lab 3.0, Motion Mamba 2.0, and cheap open hardware like Stringman and MABEL.",
+ "og_image": "https://img.youtube.com/vi/sFfPkUJd_Jk/hqdefault.jpg",
+ "lede": "<strong>World models became products this quarter:</strong> <a href=\"https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/\">Genie 4</a> and an <a href=\"https://x.com/theworldlabs/status/2120942033401717108\">open Atlas</a> put interactive worlds in public hands, while <a href=\"https://developers.googleblog.com/gemini-4-argon-for-robotics/\">Gemini 4</a> and the <a href=\"https://x.com/physical_int/status/2110115571681690051\">Pi API</a> let developers call robot brains directly.",
+ "top10_heading": "Top 10 of the quarter (so far)",
+ "top10": [
+  {
+   "title": "Genie 4",
+   "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+   "body": "DeepMind's interactive world model.",
+   "refs": [],
+   "badges": [
+    [
+     "23.8K likes",
+     "https://x.com/GoogleDeepMind/status/2115114028338962672",
+     "x"
+    ],
+    [
+     "1044 HN points",
+     "https://news.ycombinator.com/item?id=50261319",
+     "hn"
+    ]
+   ],
+   "meta": "Oct 27"
+  },
+  {
+   "title": "World Labs Atlas, open to all",
+   "url": "https://x.com/theworldlabs/status/2120942033401717108",
+   "body": "Apps and API.",
+   "refs": [],
+   "badges": [
+    [
+     "4.3K likes",
+     "https://x.com/theworldlabs/status/2120942033401717108",
+     "x"
+    ]
+   ],
+   "meta": "Nov 12"
+  },
+  {
+   "title": "Gemini 4 Argon for Robotics",
+   "url": "https://developers.googleblog.com/gemini-4-argon-for-robotics/",
+   "body": "Learns cornhole from a video.",
+   "refs": [],
+   "badges": [
+    [
+     "3.4K likes",
+     "https://x.com/GoogleDeepMind/status/2110078384617464201",
+     "x"
+    ],
+    [
+     "235 HN points",
+     "https://news.ycombinator.com/item?id=50074869",
+     "hn"
+    ]
+   ],
+   "meta": "Oct 13"
+  },
+  {
+   "title": "Pi API beta",
+   "url": "https://x.com/physical_int/status/2110115571681690051",
+   "body": "Physical Intelligence opens its models.",
+   "refs": [],
+   "badges": [
+    [
+     "2.4K likes",
+     "https://x.com/physical_int/status/2110115571681690051",
+     "x"
+    ]
+   ],
+   "meta": "Oct 13"
+  },
+  {
+   "title": "Flora data engine",
+   "url": "https://x.com/DrJimFan/status/2112597587987689912",
+   "body": "Open weights from NVIDIA GEAR.",
+   "refs": [],
+   "badges": [
+    [
+     "1.8K likes",
+     "https://x.com/DrJimFan/status/2112597587987689912",
+     "x"
+    ]
+   ],
+   "meta": "Oct 20"
+  },
+  {
+   "title": "Isaac Lab 3.0",
+   "url": "https://x.com/NVIDIARobotics/status/2113407332747293131",
+   "body": "Modular robot learning in sim.",
+   "refs": [],
+   "badges": [
+    [
+     "1.4K likes",
+     "https://x.com/NVIDIARobotics/status/2113407332747293131",
+     "x"
+    ]
+   ],
+   "meta": "Oct 22"
+  },
+  {
+   "title": "Motion Mamba 2.0",
+   "url": "https://huggingface.co/papers/2611.29897",
+   "body": "The quarter's top HF robotics paper.",
+   "refs": [],
+   "badges": [
+    [
+     "234 HF upvotes",
+     "https://huggingface.co/papers/2611.29897",
+     "hf"
+    ]
+   ],
+   "meta": "Nov 24"
+  },
+  {
+   "title": "Stringman",
+   "url": "https://news.ycombinator.com/item?id=50354358",
+   "body": "An $800 room-scale gripper robot.",
+   "refs": [],
+   "badges": [
+    [
+     "844 HN points",
+     "https://news.ycombinator.com/item?id=50354358",
+     "hn"
+    ]
+   ],
+   "meta": "Nov 3"
+  },
+  {
+   "title": "MABEL",
+   "url": "https://x.com/thejerrycheng/status/2117980190840127637",
+   "body": "An $8K open bimanual robot.",
+   "refs": [],
+   "badges": [
+    [
+     "1K likes",
+     "https://x.com/thejerrycheng/status/2117980190840127637",
+     "x"
+    ]
+   ],
+   "meta": "Nov 4"
+  },
+  {
+   "title": "EmbodiVerse",
+   "url": "https://huggingface.co/papers/2612.04362",
+   "body": "A physical-intelligence benchmark.",
+   "refs": [],
+   "badges": [
+    [
+     "215 HF upvotes",
+     "https://huggingface.co/papers/2612.04362",
+     "hf"
+    ]
+   ],
+   "meta": "Dec 3"
+  }
+ ],
+ "timeline": [
+  {
+   "month": "October",
+   "events": [
+    "<b>Oct 4</b> <a href=\"https://x.com/lukas_m_ziegler/status/2106668014670078000\">$5 tactile sensor</a>",
+    "<b>Oct 13</b> <a href=\"https://developers.googleblog.com/gemini-4-argon-for-robotics/\">Gemini 4 Argon</a>; <a href=\"https://x.com/physical_int/status/2110115571681690051\">Pi API</a>",
+    "<b>Oct 16–20</b> <a href=\"https://x.com/DrJimFan/status/2111128797181567466\">ASPIRE</a>; <a href=\"https://x.com/DrJimFan/status/2112597587987689912\">Flora</a>",
+    "<b>Oct 22</b> <a href=\"https://x.com/NVIDIARobotics/status/2113407332747293131\">Isaac Lab 3.0</a>",
+    "<b>Oct 27</b> <a href=\"https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/\">Genie 4</a>"
+   ]
+  },
+  {
+   "month": "November",
+   "events": [
+    "<b>Nov 3–4</b> <a href=\"https://neufangled.com/\">Stringman</a>; <a href=\"https://x.com/thejerrycheng/status/2117980190840127637\">MABEL</a>",
+    "<b>Nov 12</b> <a href=\"https://x.com/theworldlabs/status/2120942033401717108\">Atlas for everyone</a>",
+    "<b>Nov 17–18</b> <a href=\"https://x.com/GoogleDeepMind/status/2122767521925230896\">Gemini 4 Hydrogen plugin</a>; <a href=\"https://x.com/GoogleDeepMind/status/2123117733709586849\">Project Genie + Genie 4</a>",
+    "<b>Nov 24</b> <a href=\"https://huggingface.co/papers/2611.29897\">Motion Mamba 2.0</a>"
+   ]
+  },
+  {
+   "month": "December (to Dec 4)",
+   "events": [
+    "<b>Dec 1</b> <a href=\"https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries\">GR00T 2</a>",
+    "<b>Dec 3</b> <a href=\"https://huggingface.co/papers/2612.04362\">EmbodiVerse</a>",
+    "<b>Dec 4</b> <a href=\"https://arxiv.org/abs/2612.04352\">Praxis-1</a>; <a href=\"https://huggingface.co/papers/2612.05086\">Seoul World Model 2</a>"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "heading": "World Models / 3D / SLAM",
+   "items": [
+    {
+     "title": "Genie 4: DeepMind's most realistic interactive world model",
+     "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+     "body": "<a href=\"https://deepmind.google/\">Google DeepMind</a> launched Genie 4 (<a href=\"https://x.com/GoogleDeepMind/status/2115114028338962672\">launch post</a>, <a href=\"https://news.ycombinator.com/item?id=50261319\">HN</a>), then put it in <a href=\"https://x.com/GoogleDeepMind/status/2123117733709586849\">Project Genie</a> with native audio and real-time editing (<a href=\"https://www.youtube.com/watch?v=EDp4IoAUsXY\">video</a>).",
+     "byline": "Oct 27 – Nov 18",
+     "tags": [
+      "World model",
+      "Launch"
+     ],
+     "img": "https://img.youtube.com/vi/sFfPkUJd_Jk/hqdefault.jpg",
+     "img_alt": "Genie 4: DeepMind's most realistic interactive world model",
+     "refs": [],
+     "badges": [
+      [
+       "23.8K likes",
+       "https://x.com/GoogleDeepMind/status/2115114028338962672",
+       "x"
+      ],
+      [
+       "3.59M views",
+       "https://x.com/GoogleDeepMind/status/2115114028338962672",
+       "x"
+      ],
+      [
+       "1044 HN points",
+       "https://news.ycombinator.com/item?id=50261319",
+       "hn"
+      ],
+      [
+       "3.31M YouTube views",
+       "https://www.youtube.com/watch?v=EDp4IoAUsXY",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "World Labs opens Atlas to everyone, with apps and an API",
+     "url": "https://x.com/theworldlabs/status/2120942033401717108",
+     "body": "<a href=\"https://www.worldlabs.ai/\">World Labs</a> made Atlas public: prompt a 3D world and export keyframes, video or Gaussian splats.",
+     "byline": "Nov 12",
+     "tags": [
+      "World model",
+      "3D",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2120937817954250752/img/fcPCc9iV0d4kLhzd.jpg",
+     "img_alt": "World Labs opens Atlas to everyone, with apps and an API",
+     "refs": [],
+     "badges": [
+      [
+       "4.3K likes",
+       "https://x.com/theworldlabs/status/2120942033401717108",
+       "x"
+      ],
+      [
+       "565.5K views",
+       "https://x.com/theworldlabs/status/2120942033401717108",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Hy-Nomas: free-form interactive world generation",
+     "url": "https://hy-nomas.hy.tencent.com/",
+     "body": "<a href=\"https://x.com/TencentHunyuan/status/2113676827114053892\">Tencent Hunyuan</a> open-sources a free-form interactive video world model with text and camera control.",
+     "badges": [
+      [
+       "109 HF upvotes",
+       "https://huggingface.co/papers/2610.36729",
+       "hf"
+      ],
+      [
+       "626 GitHub stars",
+       "https://github.com/Tencent-Hunyuan/Hy-Nomas",
+       "gh"
+      ],
+      [
+       "940 likes",
+       "https://x.com/TencentHunyuan/status/2113676827114053892",
+       "x"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2610.36729"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2610.36729"
+      ],
+      [
+       "Code",
+       "https://github.com/Tencent-Hunyuan/Hy-Nomas"
+      ],
+      [
+       "Project page",
+       "https://hy-nomas.hy.tencent.com/"
+      ]
+     ],
+     "byline": "Tencent Hunyuan · arXiv 2610.36729 · on HF Daily Papers 2026-10-28",
+     "tags": [
+      "World model",
+      "Open source"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2610.36729.png",
+     "img_alt": "Hy-Nomas: Towards Free-form Interactive World Generation"
+    },
+    {
+     "title": "Open video-to-3D mapping in real time, no LiDAR",
+     "url": "https://x.com/AiwithYasir/status/2126432776442499330",
+     "body": "Robbyant's <a href=\"https://technology.robbyant.com/lingbot-map-v2\">LingBot-Map</a> rebuilds scenes in 3D from one plain camera at about 20 FPS and stays stable past 10,000 frames (the poster's claims).",
+     "byline": "Nov 27",
+     "tags": [
+      "SLAM",
+      "3D",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2126432748600758272/img/tCmBXz2XeP6KrRE1.jpg",
+     "img_alt": "Open video-to-3D mapping in real time, no LiDAR",
+     "refs": [],
+     "badges": [
+      [
+       "975 likes",
+       "https://x.com/AiwithYasir/status/2126432776442499330",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "ABot-World 0.5: open interactive world model with a Chain of Causation",
+     "url": "https://amap-cvlab.github.io/ABot-World/",
+     "body": "Amap's world model lets you steer a character with WASD, move the camera and rewrite the prompt mid-stream, while a dropped object stays dropped later on. Weights for the 5B <a href=\"https://huggingface.co/acvlab/ABot-World-0-5-5B-Iris\">Iris</a> model plus a bidirectional teacher ship with Docker and a Gradio demo; a 30B Halo variant adds synced audio (480p/24 FPS on one B200, per <a href=\"https://www.aireport.net/Gn_4c2f1b99f6dd\">AIReport</a>).",
+     "stat": "2,634 GitHub stars · ~21 FPS on one RTX 5090 (vendor-reported)",
+     "byline": "Dec 1–4",
+     "refs": [
+      [
+       "Stat source: GitHub",
+       "https://github.com/amap-cvlab/ABot-World"
+      ],
+      [
+       "HF weights",
+       "https://huggingface.co/acvlab/ABot-World-0-5-5B-Iris"
+      ],
+      [
+       "AIReport",
+       "https://www.aireport.net/Gn_4c2f1b99f6dd"
+      ]
+     ],
+     "tags": [
+      "GitHub",
+      "HF",
+      "Project"
+     ],
+     "badges": [
+      [
+       "★ 2,634 GitHub stars",
+       "https://github.com/amap-cvlab/ABot-World",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/amap-cvlab/ABot-World",
+       "code"
+      ],
+      [
+       "✓ Weights released",
+       "https://huggingface.co/acvlab/ABot-World-0-5-5B-Iris",
+       "code"
+      ]
+     ]
+    },
+    {
+     "title": "After 600 experiments: what one researcher learned about JEPA world models",
+     "url": "https://haddyalchaer.com/jepa",
+     "body": "<a href=\"https://haddyalchaer.com/jepa\">Haddy Alchaer</a> (<a href=\"https://news.ycombinator.com/item?id=50487185\">HN thread</a>, 50 comments)",
+     "byline": "Hacker News · 2026-11-13",
+     "tags": [
+      "World model",
+      "JEPA",
+      "HN"
+     ],
+     "img": "https://haddyalchaer.com/images/stories/jepa-thumbs/planning.png",
+     "img_alt": "After 600 experiments: what one researcher learned about JEPA world models",
+     "refs": [],
+     "badges": [
+      [
+       "298 HN points",
+       "https://news.ycombinator.com/item?id=50487185",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "A tiny world model running games on a Raspberry Pi Pico 2 W",
+     "url": "https://github.com/SheepSeb/tinyworldformer",
+     "body": "<a href=\"https://github.com/SheepSeb/tinyworldformer\">GitHub</a> (<a href=\"https://news.ycombinator.com/item?id=50295450\">HN thread</a>, 19 comments)",
+     "byline": "Hacker News · 2026-10-29",
+     "tags": [
+      "World model",
+      "Edge",
+      "HN"
+     ],
+     "img": "https://opengraph.githubassets.com/21a672854061c8a6eb37c26637dbb71e7162022b45a8e5c87cea0092ea0b093e/SheepSeb/tinyworldformer",
+     "img_alt": "A tiny world model running games on a Raspberry Pi Pico 2 W",
+     "refs": [],
+     "badges": [
+      [
+       "272 HN points",
+       "https://news.ycombinator.com/item?id=50295450",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Seoul World Model 2",
+     "url": "https://seoul-world-model-2.github.io/",
+     "body": "<a href=\"https://github.com/naver-ai/seoul-world-model-2\">NAVER AI Lab</a> simulates what-if scenarios such as floods in a real city, from street level to the sky.",
+     "badges": [
+      [
+       "80 HF upvotes",
+       "https://huggingface.co/papers/2612.05086",
+       "hf"
+      ],
+      [
+       "29 GitHub stars",
+       "https://github.com/naver-ai/seoul-world-model-2",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2612.05086"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2612.05086"
+      ],
+      [
+       "Code",
+       "https://github.com/naver-ai/seoul-world-model-2"
+      ],
+      [
+       "Project page",
+       "https://seoul-world-model-2.github.io/"
+      ]
+     ],
+     "byline": "NAVER AI Lab · arXiv 2612.05086 · on HF Daily Papers 2026-12-04",
+     "tags": [
+      "World model",
+      "City-scale"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05086.png",
+     "img_alt": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky"
+    }
+   ]
+  },
+  {
+   "heading": "VLAs & Robot Policies",
+   "items": [
+    {
+     "title": "Gemini 4 Argon for Robotics, then a Hydrogen robotics plugin",
+     "url": "https://developers.googleblog.com/gemini-4-argon-for-robotics/",
+     "body": "Argon <a href=\"https://www.youtube.com/watch?v=9PICEmtfpWU\">taught Apptronik's Apollo cornhole</a> from a video by writing its own simulation; a month later <a href=\"https://x.com/GoogleDeepMind/status/2122767521925230896\">Gemini 4 Hydrogen</a> came with an Antigravity plugin that drives a real arm through MuJoCo using plain conversation.",
+     "byline": "Oct 13 – Nov 17",
+     "tags": [
+      "Foundation model",
+      "Launch"
+     ],
+     "img": "https://img.youtube.com/vi/9PICEmtfpWU/hqdefault.jpg",
+     "img_alt": "Gemini 4 Argon for Robotics, then a Hydrogen robotics plugin",
+     "refs": [],
+     "badges": [
+      [
+       "3.4K likes",
+       "https://x.com/GoogleDeepMind/status/2110078384617464201",
+       "x"
+      ],
+      [
+       "235 HN points",
+       "https://news.ycombinator.com/item?id=50074869",
+       "hn"
+      ],
+      [
+       "2.98M YouTube views",
+       "https://www.youtube.com/watch?v=9PICEmtfpWU",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "Physical Intelligence opens the Pi API beta",
+     "url": "https://x.com/physical_int/status/2110115571681690051",
+     "body": "<a href=\"https://www.pi.website/\">Physical Intelligence</a>'s robot models are now callable by partner companies in several industries.",
+     "byline": "Oct 13",
+     "tags": [
+      "API",
+      "VLA",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2110114891558490112/img/vxPgb6XJ-d9vKdgV.jpg",
+     "img_alt": "Physical Intelligence opens the Pi API beta",
+     "refs": [],
+     "badges": [
+      [
+       "2.4K likes",
+       "https://x.com/physical_int/status/2110115571681690051",
+       "x"
+      ],
+      [
+       "443.9K views",
+       "https://x.com/physical_int/status/2110115571681690051",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Jim Fan's lab: Flora data engine and ASPIRE v1.0",
+     "url": "https://x.com/DrJimFan/status/2112597587987689912",
+     "body": "NVIDIA's GEAR lab open-sourced <a href=\"https://x.com/DrJimFan/status/2112597587987689912\">Flora</a>, which turns raw footage into training signals at what it says is 125x lower cost, and <a href=\"https://x.com/DrJimFan/status/2111128797181567466\">ASPIRE v1.0</a>, an agentic framework for discovering robot skills.",
+     "byline": "Oct 16 – 20",
+     "tags": [
+      "Data",
+      "Agents",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2112589725337083904/img/4Fy5XFx6jbgKIYgv.jpg",
+     "img_alt": "Jim Fan's lab: Flora data engine and ASPIRE v1.0",
+     "refs": [],
+     "badges": [
+      [
+       "1.8K likes",
+       "https://x.com/DrJimFan/status/2112597587987689912",
+       "x"
+      ],
+      [
+       "1.3K likes",
+       "https://x.com/DrJimFan/status/2111128797181567466",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Has GPT-6-Astra achieved embodied intelligence?",
+     "url": "https://sensenova.ai/has-gpt-6-astra-achieved-embodied-intelligence",
+     "body": "<a href=\"https://github.com/OpenSenseNova/SenseNova-RoboRSI\">SenseNova</a> stress-tests GPT-6-Astra's in-context robot skills and finds real deployment gaps.",
+     "badges": [
+      [
+       "133 HF upvotes",
+       "https://huggingface.co/papers/2610.22471",
+       "hf"
+      ],
+      [
+       "1.4K GitHub stars",
+       "https://github.com/OpenSenseNova/SenseNova-RoboRSI",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2610.22471"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2610.22471"
+      ],
+      [
+       "Code",
+       "https://github.com/OpenSenseNova/SenseNova-RoboRSI"
+      ],
+      [
+       "Project page",
+       "https://sensenova.ai/has-gpt-6-astra-achieved-embodied-intelligence"
+      ]
+     ],
+     "byline": "SenseNova · arXiv 2610.22471 · on HF Daily Papers 2026-10-19",
+     "tags": [
+      "Evaluation",
+      "Foundation model"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2610.22471.png",
+     "img_alt": "Has GPT-6-Astra Achieved Embodied Intelligence?"
+    },
+    {
+     "title": "LingBot-Touch: heterogeneous tactile representation",
+     "url": "https://technology.robbyant.com/lingbot-touch",
+     "body": "<a href=\"https://technology.robbyant.com/lingbot-touch\">Robbyant</a>'s LingBot-Touch learns one tactile representation across different sensors, as plug-and-play tokens for manipulation policies.",
+     "badges": [
+      [
+       "107 HF upvotes",
+       "https://huggingface.co/papers/2611.12806",
+       "hf"
+      ],
+      [
+       "935 GitHub stars",
+       "https://github.com/Robbyant/lingbot-touch",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2611.12806"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2611.12806"
+      ],
+      [
+       "Code",
+       "https://github.com/Robbyant/lingbot-touch"
+      ],
+      [
+       "Project page",
+       "https://technology.robbyant.com/lingbot-touch"
+      ]
+     ],
+     "byline": "Robbyant · arXiv 2611.12806 · on HF Daily Papers 2026-11-10",
+     "tags": [
+      "Tactile",
+      "Foundation model"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.12806.png",
+     "img_alt": "Learning Heterogeneous Tactile Representation for General Dexterous Manipulation"
+    },
+    {
+     "title": "PDRVLA",
+     "url": "https://arxiv.org/abs/2610.37381",
+     "body": "Conditions robot actions on physical-dynamics tokens without generating video online.",
+     "badges": [
+      [
+       "152 HF upvotes",
+       "https://huggingface.co/papers/2610.37381",
+       "hf"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2610.37381"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2610.37381"
+      ]
+     ],
+     "byline": "arXiv 2610.37381 · on HF Daily Papers 2026-10-28",
+     "tags": [
+      "VLA",
+      "Physics"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2610.37381.png",
+     "img_alt": "PDRVLA: A Vision-Language-Action Model with Physical Dynamics Representations"
+    },
+    {
+     "title": "GreenWAM",
+     "url": "https://greenvla.github.io/GreenWAM/",
+     "body": "<a href=\"https://greenvla.github.io/GreenWAM/\">Sber Robotics</a> (makers of Green-VLA) trains one model as both world model and policy across robot bodies.",
+     "badges": [
+      [
+       "90 HF upvotes",
+       "https://huggingface.co/papers/2610.18774",
+       "hf"
+      ],
+      [
+       "13 GitHub stars",
+       "https://github.com/greenvla/GreenWAM",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2610.18774"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2610.18774"
+      ],
+      [
+       "Code",
+       "https://github.com/greenvla/GreenWAM"
+      ],
+      [
+       "Project page",
+       "https://greenvla.github.io/GreenWAM/"
+      ]
+     ],
+     "byline": "Sber Robotics Center · arXiv 2610.18774 · on HF Daily Papers 2026-10-14",
+     "tags": [
+      "World-action model"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2610.18774.png",
+     "img_alt": "GreenWAM: A World Foundation Model for Robotics"
+    },
+    {
+     "title": "NVIDIA GR00T 2 listed as an open world-action model",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+     "img": "https://therobotdaily.com/og-nvidia-gtc-dc-groot-2-alpamayo-igx-thor.jpg",
+     "img_alt": "NVIDIA GTC DC robotics",
+     "caption": "GTC Washington D.C. (image: <a href=\"https://therobotdaily.com/nvidia-gtc-dc-groot-2-alpamayo-igx-thor\">The Robot Daily</a>)",
+     "body": "Built on Cosmos, GR00T 2 learns from human video and handheld-device demos and transfers skills to robots that never practiced the task; a reasoning agent can drive it through an API and call recovery skills. Early access is \"coming soon\", with code due in December per <a href=\"https://therobotdaily.com/nvidia-gtc-dc-groot-2-alpamayo-igx-thor\">The Robot Daily</a>.",
+     "stat": "≥97% success assembling each of 3 toys with the reasoning agent, up from 71–84% without (NVIDIA's own eval)",
+     "byline": "Dec 1",
+     "refs": [
+      [
+       "Stat source: NVIDIA Newsroom",
+       "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+      ],
+      [
+       "X · @NVIDIARobotics, 263 likes",
+       "https://x.com/NVIDIARobotics/status/2127877176745709824"
+      ]
+     ],
+     "tags": [
+      "Press",
+      "X"
+     ],
+     "badges": [
+      [
+       "♥ 274 likes on X · @NVIDIARobotics",
+       "https://x.com/NVIDIARobotics/status/2127877176745709824",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Praxis-1: From Video Pretraining to Robot Control (Runway)",
+     "url": "https://arxiv.org/abs/2612.04352",
+     "img": "https://img.youtube.com/vi/sXiLq_3TaAI/hqdefault.jpg",
+     "img_alt": "Introducing Praxis-1 video",
+     "caption": "<a href=\"https://www.youtube.com/watch?v=sXiLq_3TaAI\">Introducing Praxis-1</a> (YouTube)",
+     "body": "The technical report behind Runway's open world-action model: a small action expert reads a 27B MoE video backbone and both denoise future video and actions together. Error analysis on DROID shows the imagined future is ~5× more error-prone than the true one, so better video prediction is the next lever. Two joint denoising steps give real-time control on one GPU; weights were already on <a href=\"https://www.therobotreport.com/runways-praxis-1-world-action-model-for-robotics-is-now-available/\">GitHub and Hugging Face with LeRobot support</a>.",
+     "stat": "RoboLab-120: 555 / 1,200 episodes — top open model at release; real Franka 88/100 vs 80/100 for FLUX 3 Action",
+     "byline": "Dec 4",
+     "refs": [
+      [
+       "Stat source: arXiv",
+       "https://arxiv.org/abs/2612.04352"
+      ],
+      [
+       "The Robot Report",
+       "https://www.therobotreport.com/runways-praxis-1-world-action-model-for-robotics-is-now-available/"
+      ],
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=sXiLq_3TaAI"
+      ],
+      [
+       "X · @asierarranz sim demo, 74 likes",
+       "https://x.com/asierarranz/status/2127637464257065330"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "YouTube",
+      "X"
+     ],
+     "badges": [
+      [
+       "♥ 74 likes on X · @asierarranz",
+       "https://x.com/asierarranz/status/2127637464257065330",
+       "x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Sim & Robot Learning / Data",
+   "items": [
+    {
+     "title": "Motion Mamba 2.0",
+     "url": "https://aigeeksgroup.github.io/MotionMamba2.0/",
+     "body": "<a href=\"https://aigeeksgroup.github.io/MotionMamba2.0/\">Peking University</a>'s autoregressive diffusion Mamba for real-time, long-horizon humanoid motion. It was the most-upvoted robotics paper of the quarter on HF.",
+     "badges": [
+      [
+       "234 HF upvotes",
+       "https://huggingface.co/papers/2611.29897",
+       "hf"
+      ],
+      [
+       "54 GitHub stars",
+       "https://github.com/AIGeeksGroup/MotionMamba2.0",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2611.29897"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2611.29897"
+      ],
+      [
+       "Code",
+       "https://github.com/AIGeeksGroup/MotionMamba2.0"
+      ],
+      [
+       "Project page",
+       "https://aigeeksgroup.github.io/MotionMamba2.0/"
+      ]
+     ],
+     "byline": "Peking University · arXiv 2611.29897 · on HF Daily Papers 2026-11-24",
+     "tags": [
+      "Humanoids",
+      "Control"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.29897.png",
+     "img_alt": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control"
+    },
+    {
+     "title": "EmbodiVerse",
+     "url": "https://embodiverse.github.io",
+     "body": "<a href=\"https://embodiverse.github.io\">MirroS Lab</a> benchmarks physical intelligence across unfamiliar bodies and conditions.",
+     "badges": [
+      [
+       "215 HF upvotes",
+       "https://huggingface.co/papers/2612.04362",
+       "hf"
+      ],
+      [
+       "96 GitHub stars",
+       "https://github.com/MirroS-Lab/EmbodiVerse",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2612.04362"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2612.04362"
+      ],
+      [
+       "Code",
+       "https://github.com/MirroS-Lab/EmbodiVerse"
+      ],
+      [
+       "Project page",
+       "https://embodiverse.github.io"
+      ]
+     ],
+     "byline": "MirroS · arXiv 2612.04362 · on HF Daily Papers 2026-12-03",
+     "tags": [
+      "Benchmark"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04362.png",
+     "img_alt": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments"
+    },
+    {
+     "title": "Learning from Fleet Experience",
+     "url": "https://cel-robot-learning.github.io",
+     "body": "Robot fleets share failures and successes to improve one policy, with no extra expert corrections.",
+     "badges": [
+      [
+       "112 HF upvotes",
+       "https://huggingface.co/papers/2610.25736",
+       "hf"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2610.25736"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2610.25736"
+      ],
+      [
+       "Project page",
+       "https://cel-robot-learning.github.io"
+      ]
+     ],
+     "byline": "arXiv 2610.25736 · on HF Daily Papers 2026-10-20",
+     "tags": [
+      "Fleet learning"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2610.25736.png",
+     "img_alt": "Learning from Fleet Experience: A Collective Learning Paradigm for Robots"
+    },
+    {
+     "title": "Embo-Harness",
+     "url": "https://dravenalg.github.io/projects/Embo-Harness/",
+     "body": "<a href=\"https://dravenalg.github.io/projects/Embo-Harness/\">MMLab@NTU</a> shows frontier multimodal models can serve as robot policies with the right harness.",
+     "badges": [
+      [
+       "109 HF upvotes",
+       "https://huggingface.co/papers/2611.31201",
+       "hf"
+      ],
+      [
+       "83 GitHub stars",
+       "https://github.com/DravenALG/Embo-Harness",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2611.31201"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2611.31201"
+      ],
+      [
+       "Code",
+       "https://github.com/DravenALG/Embo-Harness"
+      ],
+      [
+       "Project page",
+       "https://dravenalg.github.io/projects/Embo-Harness/"
+      ]
+     ],
+     "byline": "MMLab@NTU · arXiv 2611.31201 · on HF Daily Papers 2026-11-24",
+     "tags": [
+      "Agents",
+      "Harness"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.31201.png",
+     "img_alt": "Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness"
+    },
+    {
+     "title": "NVIDIA Isaac Lab 3.0 and the SOMA Retargeter",
+     "url": "https://x.com/NVIDIARobotics/status/2113407332747293131",
+     "body": "A modular Isaac Lab with multi-physics and multi-rendering support; <a href=\"https://x.com/NVIDIARobotics/status/2122827648669773860\">SOMA</a> maps human motion onto different humanoids.",
+     "byline": "Oct 22 – Nov 17",
+     "tags": [
+      "Simulation",
+      "Open source",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2113406445874245632/img/m2sVj3rIi7U4P9yD.jpg",
+     "img_alt": "NVIDIA Isaac Lab 3.0 and the SOMA Retargeter",
+     "refs": [],
+     "badges": [
+      [
+       "1.4K likes",
+       "https://x.com/NVIDIARobotics/status/2113407332747293131",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Cléo: a robot-dev agent that builds the sim, makes the data and trains the policy",
+     "url": "https://cleo.blog/",
+     "img": "https://www.junyi42.com/rats-enpire/blog-assets/v2/air-hockey-hero-start.jpg",
+     "img_alt": "Cléo air hockey against a person",
+     "caption": "Cléo's distilled policy playing air hockey against a person (cleo.blog)",
+     "body": "Rather than have a frontier model puppet the robot, Cléo rebuilds the scene in sim, generates demos with no task-specific human data and distills a real-time π0.5 student. The agent then steps out of the control loop.",
+     "stat": "18.3% → 88.3% — real-robot pickup success from policy V1 to V6 (60 trials each)",
+     "byline": "Nov 30 – Dec 2",
+     "refs": [
+      [
+       "Stat source: 18.3% → 88.3%",
+       "https://cleo.blog/"
+      ],
+      [
+       "X · @junyi42, 577 likes",
+       "https://x.com/junyi42/status/2127845681163599947"
+      ],
+      [
+       "X · @_wenlixiao, 435 likes",
+       "https://x.com/_wenlixiao/status/2127845916606660813"
+      ],
+      [
+       "X · @IlirAliu_",
+       "https://x.com/IlirAliu_/status/2128066798297718920"
+      ]
+     ],
+     "tags": [
+      "Project",
+      "X"
+     ],
+     "badges": [
+      [
+       "♥ 769 likes on X · @junyi42",
+       "https://x.com/junyi42/status/2127845681163599947",
+       "x"
+      ],
+      [
+       "♥ 567 likes on X · @_wenlixiao",
+       "https://x.com/_wenlixiao/status/2127845916606660813",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "The End of Robot Learning and the Last Research Agenda",
+     "url": "https://vedder.io/misc/end_of_robot_learning.html",
+     "body": "<a href=\"https://vedder.io/misc/end_of_robot_learning.html\">Kyle Vedder</a> (<a href=\"https://news.ycombinator.com/item?id=50692592\">HN thread</a>, 47 comments)",
+     "byline": "Hacker News · 2026-11-29",
+     "tags": [
+      "Essay",
+      "HN"
+     ],
+     "img": "https://vedder.io/img/static/end_of_robot_learning/teaser.jpg",
+     "img_alt": "The End of Robot Learning and the Last Research Agenda",
+     "refs": [],
+     "badges": [
+      [
+       "80 HN points",
+       "https://news.ycombinator.com/item?id=50692592",
+       "hn"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Hardware & Sensors",
+   "items": [
+    {
+     "title": "Stringman: an $800 open-source room-scale gripper robot",
+     "url": "https://neufangled.com/",
+     "body": "<a href=\"https://neufangled.com/\">Neufangled</a> (<a href=\"https://news.ycombinator.com/item?id=50354358\">HN thread</a>, 251 comments)",
+     "byline": "Hacker News · 2026-11-03",
+     "tags": [
+      "Open hardware",
+      "HN"
+     ],
+     "img": "https://storage.googleapis.com/nf-site-assets-prod-a/assets/exploded.webp",
+     "img_alt": "Stringman: an $800 open-source room-scale gripper robot",
+     "refs": [],
+     "badges": [
+      [
+       "844 HN points",
+       "https://news.ycombinator.com/item?id=50354358",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "MABEL: an open-source mobile bimanual robot for $8K in parts",
+     "url": "https://x.com/thejerrycheng/status/2117980190840127637",
+     "body": "Built at NYU and U of T, with hardware, firmware, teleop, controllers and a digital twin all open (author claims).",
+     "byline": "Nov 4",
+     "tags": [
+      "Open hardware",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2117861987472318464/img/M3Tq0sPT-5B96FMM.jpg",
+     "img_alt": "MABEL: an open-source mobile bimanual robot for $8K in parts",
+     "refs": [],
+     "badges": [
+      [
+       "1K likes",
+       "https://x.com/thejerrycheng/status/2117980190840127637",
+       "x"
+      ],
+      [
+       "2.53M views",
+       "https://x.com/thejerrycheng/status/2117980190840127637",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "The Grid: a factory-scale robot in Massachusetts that builds PCBs on demand",
+     "url": "https://www.circuithub.com/post/unveiling-the-grid",
+     "body": "<a href=\"https://www.circuithub.com/post/unveiling-the-grid\">CircuitHub</a> (<a href=\"https://news.ycombinator.com/item?id=50243060\">HN thread</a>, 264 comments)",
+     "byline": "Hacker News · 2026-10-26",
+     "tags": [
+      "Manufacturing",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "The Grid: a factory-scale robot in Massachusetts that builds PCBs on demand",
+     "refs": [],
+     "badges": [
+      [
+       "570 HN points",
+       "https://news.ycombinator.com/item?id=50243060",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "A $5 open-source magnetic tactile sensor from NYU",
+     "url": "https://x.com/lukas_m_ziegler/status/2106668014670078000",
+     "body": "Cheap and easy to fabricate, aimed at robots that need to feel forces in homes and offices.",
+     "byline": "Oct 4",
+     "tags": [
+      "Tactile",
+      "Open hardware",
+      "X"
+     ],
+     "img": "",
+     "img_alt": "A $5 open-source magnetic tactile sensor from NYU",
+     "refs": [],
+     "badges": [
+      [
+       "1.8K likes",
+       "https://x.com/lukas_m_ziegler/status/2106668014670078000",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "A $300 robot hand with 18 motors",
+     "url": "https://www.youtube.com/watch?v=Sk0x-xMNQks",
+     "body": "Mahdi Designs walks through a DIY dexterous hand.",
+     "byline": "Mahdi Designs on YouTube · 2026-11-02 · 15:06",
+     "tags": [
+      "Open hardware",
+      "YouTube"
+     ],
+     "img": "",
+     "img_alt": "A $300 robot hand with 18 motors",
+     "refs": [],
+     "badges": [
+      [
+       "421.8K views",
+       "https://www.youtube.com/watch?v=Sk0x-xMNQks",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "The $2,200 open-source robot arm",
+     "url": "https://www.youtube.com/watch?v=5r9cEZqyCss",
+     "body": "Nikodem Bartnik's build.",
+     "byline": "Nikodem Bartnik on YouTube · 2026-11-24 · 23:26",
+     "tags": [
+      "Open hardware",
+      "YouTube"
+     ],
+     "img": "",
+     "img_alt": "The $2,200 open-source robot arm",
+     "refs": [],
+     "badges": [
+      [
+       "73.9K views",
+       "https://www.youtube.com/watch?v=5r9cEZqyCss",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "Pollen's Microducks on stage at NVIDIA GTC",
+     "url": "https://x.com/pollenrobotics/status/2112892178535985356",
+     "body": "Open-source mini duck robots joined Jensen Huang's keynote (<a href=\"https://www.youtube.com/watch?v=Nt6d62vN7CU\">DPCcars video</a>).",
+     "byline": "Oct 21",
+     "tags": [
+      "Open hardware",
+      "X"
+     ],
+     "img": "",
+     "img_alt": "Pollen's Microducks on stage at NVIDIA GTC",
+     "refs": [],
+     "badges": [
+      [
+       "3.4K likes",
+       "https://x.com/pollenrobotics/status/2112892178535985356",
+       "x"
+      ],
+      [
+       "4.53M views",
+       "https://x.com/pollenrobotics/status/2112892178535985356",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Jumper: open-source 22-DoF crab robot with a MuJoCo training toolkit",
+     "url": "https://github.com/KingKongRobotics/jumper",
+     "img": "",
+     "img_alt": "Jumper crab robot",
+     "caption": "Jumper (KingKong)",
+     "body": "KingKong Technology opened the <a href=\"https://github.com/KingKongRobotics/jumper\">AI toolkit</a> for its 1.8 kg crab robot: MuJoCo Warp/PPO motion training (tripod walk, jump, dance), ONNX export and bundles that run on the robot, in a browser or in local replay. <a href=\"https://kingkong.tech/en/jumper\">Specs</a>: 22 servos, 400×400×200 mm, ≥0.5 m/s, ≥400 mm jump, 1 kg grasp load, ~2 h battery. Note the repo says RKNN inference is not yet verified on the board.",
+     "stat": "22 servos · 1.8 kg · ≥400 mm jump (vendor specs)",
+     "byline": "Dec 2–4",
+     "refs": [
+      [
+       "GitHub",
+       "https://github.com/KingKongRobotics/jumper"
+      ],
+      [
+       "Specs",
+       "https://kingkong.tech/en/jumper"
+      ],
+      [
+       "X post",
+       "https://x.com/i/status/2128109472753086587"
+      ]
+     ],
+     "tags": [
+      "GitHub",
+      "Hardware",
+      "X"
+     ],
+     "badges": [
+      [
+       "★ 3,309 GitHub stars",
+       "https://github.com/KingKongRobotics/jumper",
+       "gh"
+      ],
+      [
+       "♥ 24 likes · 2,272 views on X",
+       "https://x.com/i/status/2128109472753086587",
+       "x"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/KingKongRobotics/jumper",
+       "code"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Dec 4, 2026 for Latent Worlds DevRel from Hugging Face Daily Papers (every day Oct 1 – Dec 4 pulled via the HF API), arXiv, GitHub, Hacker News (Algolia API), X (X API), YouTube, lab pages and this site's Nov 30 – Dec 4 research editions. HF upvotes, GitHub stars, X counts, YouTube views and HN points are lifetime counts read Dec 4, 2026; December papers have had only days to collect upvotes. Performance numbers are the authors' claims. To be finalized Jan 1, 2027."
+}

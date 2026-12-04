@@ -1,0 +1,860 @@
+{
+ "kind": "news",
+ "period": "2026-Q4",
+ "period_label": "October 1 – December 4, 2026 (in progress)",
+ "title": "Physical AI News · Q4 2026 (Oct–Dec, to date)",
+ "status_note": "<b>In progress:</b> this paper covers Oct 1 – Dec 4, 2026 so far. It will be finalized on Jan 1, 2027 with the rest of December. The last week draws on the <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-11-30/news.html\">Nov 30</a>, <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-02/news.html\">Dec 2</a> and <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-04/news.html\">Dec 4</a> editions.",
+ "description": "Q4 2026 so far in Physical AI business: Zipline's $1.5B, Bedrock's $600M, Genesis AI and Agile Robots at $500M each, Agility on Nasdaq, FSD V15, California's Waymo freeway ban. $4.13B in 16 closed USD rounds through Dec 4.",
+ "og_image": "https://a-us.storyblok.com/f/1003963/1440x1191/9af4d86c57/melanie_01.jpg/m/1200x630",
+ "top10_heading": "Top 10 of the quarter (so far)",
+ "top10": [
+  {
+   "title": "Zipline raises $1.5B",
+   "url": "https://www.zipline.com/newsroom/zipline-raises-1-5-billion-to-build-nationwide-drone-delivery-network",
+   "body": "$21.5B valuation.",
+   "refs": [],
+   "badges": [],
+   "meta": "Nov 5"
+  },
+  {
+   "title": "Bedrock Robotics raises $600M",
+   "url": "https://www.globenewswire.com/news-release/2026/10/26/3388197/0/en/bedrock-robotics-raises-600m-series-c-at-4-1b-valuation-to-transform-the-trillion-dollar-construction-industry.html",
+   "body": "Self-driving excavators.",
+   "refs": [],
+   "badges": [],
+   "meta": "Oct 26"
+  },
+  {
+   "title": "Tesla FSD V15",
+   "url": "https://x.com/elonmusk/status/2124294755316310346",
+   "body": "A new architecture.",
+   "refs": [],
+   "badges": [
+    [
+     "24.5K likes",
+     "https://x.com/elonmusk/status/2124294755316310346",
+     "x"
+    ]
+   ],
+   "meta": "Nov 22"
+  },
+  {
+   "title": "Agility lists on Nasdaq",
+   "url": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+   "body": "The first US pure-play humanoid stock.",
+   "refs": [],
+   "badges": [],
+   "meta": "November"
+  },
+  {
+   "title": "Genesis AI raises $500M",
+   "url": "https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html",
+   "body": "Dexterous robots.",
+   "refs": [],
+   "badges": [],
+   "meta": "Nov 17"
+  },
+  {
+   "title": "Agile Robots raises $500M",
+   "url": "https://www.agile-robots.com/en/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/",
+   "body": "$8.5B valuation.",
+   "refs": [],
+   "badges": [],
+   "meta": "Nov 12"
+  },
+  {
+   "title": "California bans Waymo from freeways",
+   "url": "https://news.ycombinator.com/item?id=50538841",
+   "body": "A setback for highway robotaxis.",
+   "refs": [],
+   "badges": [
+    [
+     "68 HN points",
+     "https://news.ycombinator.com/item?id=50538841",
+     "hn"
+    ]
+   ],
+   "meta": "Nov 17"
+  },
+  {
+   "title": "China blocks SoftBank–ABB Robotics",
+   "url": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+   "body": "Data-security grounds.",
+   "refs": [],
+   "badges": [],
+   "meta": "November"
+  },
+  {
+   "title": "OpenAI disbands its robotics team",
+   "url": "https://news.ycombinator.com/item?id=50487184",
+   "body": "General models take over.",
+   "refs": [],
+   "badges": [
+    [
+     "181 HN points",
+     "https://news.ycombinator.com/item?id=50487184",
+     "hn"
+    ]
+   ],
+   "meta": "Nov 13"
+  },
+  {
+   "title": "Boston Dynamics' new CEO and Atlas hand",
+   "url": "https://www.youtube.com/watch?v=4whgw2gLBS8",
+   "body": "13-DoF hands for production.",
+   "refs": [],
+   "badges": [],
+   "meta": "October"
+  }
+ ],
+ "timeline": [
+  {
+   "month": "October",
+   "events": [
+    "<b>Oct 1</b> <a href=\"https://www.youtube.com/watch?v=4whgw2gLBS8\">Atlas hands</a>",
+    "<b>Oct 7</b> <a href=\"https://www.mecka.ai/news/series-b\">Mecka $60M</a>",
+    "<b>Oct 13</b> <a href=\"https://x.com/physical_int/status/2110115571681690051\">Pi API beta</a>",
+    "<b>Oct 16</b> <a href=\"https://waymo.com/blog/2026/10/waymo-in-toronto/\">Waymo Toronto</a>",
+    "<b>Oct 26</b> <a href=\"https://www.globenewswire.com/news-release/2026/10/26/3388197/0/en/bedrock-robotics-raises-600m-series-c-at-4-1b-valuation-to-transform-the-trillion-dollar-construction-industry.html\">Bedrock $600M</a>",
+    "<b>Oct 28</b> <a href=\"https://x.com/elonmusk/status/2115501119296463056\">Robotaxi Houston</a>"
+   ]
+  },
+  {
+   "month": "November",
+   "events": [
+    "<b>Nov 5</b> <a href=\"https://www.zipline.com/newsroom/zipline-raises-1-5-billion-to-build-nationwide-drone-delivery-network\">Zipline $1.5B</a>",
+    "<b>Nov 10–12</b> <a href=\"https://www.path-robotics.com/news/path-robotics-announces-300-million-series-e-led-by-georgian\">Path $300M</a>; <a href=\"https://www.agile-robots.com/en/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/\">Agile Robots $500M</a>",
+    "<b>Nov 13</b> <a href=\"https://news.ycombinator.com/item?id=50487184\">OpenAI disbands robotics team</a>",
+    "<b>Nov 17</b> <a href=\"https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html\">Genesis AI $500M</a>; <a href=\"https://news.ycombinator.com/item?id=50538841\">California Waymo freeway ban</a>",
+    "<b>Nov 22–23</b> <a href=\"https://x.com/elonmusk/status/2124294755316310346\">FSD V15</a>; <a href=\"https://embo.com/introducing-embo\">Embo $110M</a>"
+   ]
+  },
+  {
+   "month": "December (to Dec 4)",
+   "events": [
+    "<b>Dec 1</b> <a href=\"https://www.businesswire.com/news/home/20261201217174/en/TerraFirma-Raises-$290-Million-Series-B-Led-by-Felicis-to-Grow-Its-Robotic-Construction-Operations\">TerraFirma $290M</a>; <a href=\"https://investor.cognex.com/news/news-details/2026/Cognex-Completes-Acquisition-of-RealSense/default.aspx\">Cognex closes RealSense</a>",
+    "<b>Dec 2</b> <a href=\"https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/\">Motional driverless on Uber</a>; <a href=\"https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes/\">Stretch 50M boxes</a>",
+    "<b>Dec 3</b> <a href=\"https://www.chinadaily.com.cn/a/202612/03/WS6b1149e5e4b03ebf851a0247.html\">China humanoid standards</a>; <a href=\"https://x.com/Tesla/status/2128604219531989330\">1,000+ Cybercabs</a>"
+   ]
+  }
+ ],
+ "lede": "<strong>Construction robots and drones drew the money:</strong> <a href=\"https://www.zipline.com/newsroom/zipline-raises-1-5-billion-to-build-nationwide-drone-delivery-network\">Zipline</a>, <a href=\"https://www.globenewswire.com/news-release/2026/10/26/3388197/0/en/bedrock-robotics-raises-600m-series-c-at-4-1b-valuation-to-transform-the-trillion-dollar-construction-industry.html\">Bedrock</a> and <a href=\"https://www.businesswire.com/news/home/20261201217174/en/TerraFirma-Raises-$290-Million-Series-B-Led-by-Felicis-to-Grow-Its-Robotic-Construction-Operations\">TerraFirma</a> led a quarter where <a href=\"https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/\">Agility</a> went public. Our ledger counts $4.13B across 16 closed, USD-disclosed rounds through Dec 4.",
+ "sections": [
+  {
+   "heading": "Funding",
+   "intro": "Image cards for the biggest rounds, then the full ledger. Only closed rounds with a disclosed USD amount count toward the total.",
+   "items": [
+    {
+     "title": "Zipline raises $1.5B for a nationwide drone network",
+     "url": "https://www.zipline.com/newsroom/zipline-raises-1-5-billion-to-build-nationwide-drone-delivery-network",
+     "body": "<a href=\"https://www.zipline.com/\">Zipline</a> hit a $21.5B valuation as Walmart expanded its bet (<a href=\"https://techcrunch.com/2026/11/05/zipline-hits-21-5b-valuation-as-walmart-expands-bet-on-drone-delivery/\">TechCrunch</a>).",
+     "stat": "$1.5B",
+     "byline": "Nov 5",
+     "tags": [
+      "Funding",
+      "Drones"
+     ],
+     "img": "https://a-us.storyblok.com/f/1003963/1440x1191/9af4d86c57/melanie_01.jpg/m/1200x630",
+     "img_alt": "Zipline raises $1.5B for a nationwide drone network",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Bedrock Robotics raises $600M for self-driving excavators",
+     "url": "https://www.globenewswire.com/news-release/2026/10/26/3388197/0/en/bedrock-robotics-raises-600m-series-c-at-4-1b-valuation-to-transform-the-trillion-dollar-construction-industry.html",
+     "body": "CapitalG and Emergence co-led at a $4.1B valuation (<a href=\"https://techcrunch.com/2026/10/26/this-startups-self-driving-excavators-help-dig-up-600m-in-new-funding/\">TechCrunch</a>).",
+     "stat": "$600M Series C",
+     "byline": "Oct 26",
+     "tags": [
+      "Funding",
+      "Construction"
+     ],
+     "img": "",
+     "img_alt": "Bedrock Robotics raises $600M for self-driving excavators",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Genesis AI raises $500M for glove-trained dexterous robots",
+     "url": "https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html",
+     "body": "Khosla, Premji Invest and Eclipse led at a $3.5B valuation (<a href=\"https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/\">TechCrunch</a>).",
+     "stat": "$500M Series A",
+     "byline": "Nov 17",
+     "tags": [
+      "Funding",
+      "Dexterity"
+     ],
+     "img": "https://i.ytimg.com/vi/VeYie2A9iGk/hqdefault.jpg",
+     "img_alt": "Genesis AI raises $500M for glove-trained dexterous robots",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Agile Robots raises $500M at $8.5B",
+     "url": "https://www.agile-robots.com/en/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/",
+     "body": "Munich's <a href=\"https://www.agile-robots.com/\">Agile Robots</a> will expand production; NVIDIA later showed an Agile research humanoid at <a href=\"https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/\">GTC D.C.</a>.",
+     "stat": "$500M Series F",
+     "byline": "Nov 12",
+     "tags": [
+      "Funding",
+      "Europe"
+     ],
+     "img": "https://www.agile-robots.com/media/_processed_/c/1/csm_Agile_Robots_Zhaopeng_Chen_CEO_Founder_with_Agile_ONE_Portrait_HighRes_LeopoldFiala_535823e114.jpg",
+     "img_alt": "Agile Robots raises $500M at $8.5B",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Path Robotics raises $300M to go beyond welding",
+     "url": "https://www.path-robotics.com/news/path-robotics-announces-300-million-series-e-led-by-georgian",
+     "body": "Georgian led at about $2.45B post-money (<a href=\"https://siliconangle.com/2026/11/10/industrial-automation-startup-path-robotics-raises-300m-in-funding/\">SiliconANGLE</a>).",
+     "stat": "$300M Series E",
+     "byline": "Nov 10",
+     "tags": [
+      "Funding",
+      "Manufacturing"
+     ],
+     "img": "https://mhwhartwdpbuj44w.public.blob.vercel-storage.com/blog-images/series-e-andy-alex-og-1200x630-6ZYnpwixJqVcSr0BO1cIaMnD00YarX.jpg",
+     "img_alt": "Path Robotics raises $300M to go beyond welding",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "TerraFirma raises $290M for robotic earthworks",
+     "url": "https://www.businesswire.com/news/home/20261201217174/en/TerraFirma-Raises-$290-Million-Series-B-Led-by-Felicis-to-Grow-Its-Robotic-Construction-Operations",
+     "body": "Felicis led at a $2.9B valuation (<a href=\"https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/\">SiliconANGLE</a>).",
+     "stat": "$290M Series B",
+     "byline": "Dec 1",
+     "tags": [
+      "Funding",
+      "Construction"
+     ],
+     "img": "",
+     "img_alt": "TerraFirma raises $290M for robotic earthworks",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Embo launches with a $110M seed for world-model robot brains",
+     "url": "https://embo.com/introducing-embo",
+     "body": "<a href=\"https://a16z.com/announcement/investing-in-embo/\">a16z</a> led; Khosla, DST and NVentures joined.",
+     "stat": "$110M seed",
+     "byline": "Nov 23",
+     "tags": [
+      "Funding",
+      "World models"
+     ],
+     "img": "https://embo.com/images/posts/introducing-embo/banner.jpg",
+     "img_alt": "Embo launches with a $110M seed for world-model robot brains",
+     "refs": [],
+     "badges": []
+    }
+   ],
+   "ledger": {
+    "heading": "Q4 2026 funding ledger (to Dec 4)",
+    "rows": [
+     {
+      "company": "Mecka",
+      "company_url": "https://www.mecka.ai/",
+      "location": "US",
+      "location_url": "https://www.mecka.ai/news/series-b",
+      "what": "Robot training data at scale",
+      "amount": "$60M",
+      "stage": "Series B",
+      "status": "Closed · Oct 7",
+      "counted": "Yes",
+      "investors": "Sequoia Capital (lead)",
+      "source": "Mecka",
+      "source_url": "https://www.mecka.ai/news/series-b"
+     },
+     {
+      "company": "DexForce",
+      "company_url": "https://therobotdaily.com/dexforce-1b-yuan-series-b",
+      "location": "China",
+      "location_url": "https://therobotdaily.com/dexforce-1b-yuan-series-b",
+      "what": "Virtual training data for humanoids",
+      "amount": "RMB 1B",
+      "stage": "Series B",
+      "status": "Closed · October",
+      "counted": "No (RMB-denominated)",
+      "investors": "Not itemized",
+      "source": "The Robot Daily",
+      "source_url": "https://therobotdaily.com/dexforce-1b-yuan-series-b"
+     },
+     {
+      "company": "Field AI",
+      "company_url": "https://www.fieldai.com/",
+      "location": "Irvine, California, US",
+      "location_url": "https://www.businessinsider.com/robotics-startup-fieldai-raises-at-10b-valuation-in-new-round-2026-10",
+      "what": "Field foundation models for robots in unstructured sites",
+      "amount": "$700M (term sheet)",
+      "stage": "Unspecified",
+      "status": "Reported · October",
+      "counted": "No (term sheet only, per report)",
+      "investors": "Not itemized",
+      "source": "Business Insider",
+      "source_url": "https://www.businessinsider.com/robotics-startup-fieldai-raises-at-10b-valuation-in-new-round-2026-10"
+     },
+     {
+      "company": "Bedrock Robotics",
+      "company_url": "https://bedrockrobotics.com/",
+      "location": "San Francisco, California, US",
+      "location_url": "https://www.globenewswire.com/news-release/2026/10/26/3388197/0/en/bedrock-robotics-raises-600m-series-c-at-4-1b-valuation-to-transform-the-trillion-dollar-construction-industry.html",
+      "what": "Autonomy kits for excavators and construction equipment",
+      "amount": "$600M",
+      "stage": "Series C",
+      "status": "Closed · Oct 26",
+      "counted": "Yes",
+      "investors": "CapitalG, Emergence Capital (co-leads)",
+      "source": "GlobeNewswire",
+      "source_url": "https://www.globenewswire.com/news-release/2026/10/26/3388197/0/en/bedrock-robotics-raises-600m-series-c-at-4-1b-valuation-to-transform-the-trillion-dollar-construction-industry.html"
+     },
+     {
+      "company": "Zipline",
+      "company_url": "https://www.zipline.com/",
+      "location": "South San Francisco, California, US",
+      "location_url": "https://www.zipline.com/newsroom/zipline-raises-1-5-billion-to-build-nationwide-drone-delivery-network",
+      "what": "Autonomous delivery drones",
+      "amount": "$1.5B",
+      "stage": "Growth round",
+      "status": "Closed · Nov 5",
+      "counted": "Yes",
+      "investors": "Paradigm, WCM, Layer Global (leads)",
+      "source": "Zipline",
+      "source_url": "https://www.zipline.com/newsroom/zipline-raises-1-5-billion-to-build-nationwide-drone-delivery-network"
+     },
+     {
+      "company": "Humble Robotics",
+      "company_url": "https://www.businesswire.com/news/home/20261105576352/en/Humble-Robotics-Raises-%2451-Million-Series-A-to-Scale-Its-Unified-Approach-to-Autonomous-and-Electric-Freight",
+      "location": "US",
+      "location_url": "https://www.businesswire.com/news/home/20261105576352/en/Humble-Robotics-Raises-%2451-Million-Series-A-to-Scale-Its-Unified-Approach-to-Autonomous-and-Electric-Freight",
+      "what": "Autonomous electric dock-to-dock freight vehicles",
+      "amount": "$51M",
+      "stage": "Series A",
+      "status": "Closed · Nov 5",
+      "counted": "Yes",
+      "investors": "Not itemized",
+      "source": "Business Wire",
+      "source_url": "https://www.businesswire.com/news/home/20261105576352/en/Humble-Robotics-Raises-%2451-Million-Series-A-to-Scale-Its-Unified-Approach-to-Autonomous-and-Electric-Freight"
+     },
+     {
+      "company": "Path Robotics",
+      "company_url": "https://www.path-robotics.com/",
+      "location": "Columbus, Ohio, US",
+      "location_url": "https://www.path-robotics.com/news/path-robotics-announces-300-million-series-e-led-by-georgian",
+      "what": "AI robotic welding, expanding to other factory tasks",
+      "amount": "$300M",
+      "stage": "Series E",
+      "status": "Closed · Nov 10",
+      "counted": "Yes",
+      "investors": "Georgian (lead)",
+      "source": "Path Robotics",
+      "source_url": "https://www.path-robotics.com/news/path-robotics-announces-300-million-series-e-led-by-georgian"
+     },
+     {
+      "company": "Agile Robots",
+      "company_url": "https://www.agile-robots.com/",
+      "location": "Munich, Germany",
+      "location_url": "https://www.agile-robots.com/en/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/",
+      "what": "Robot arms, humanoids and physical-AI systems",
+      "amount": "$500M",
+      "stage": "Series F",
+      "status": "Closed · Nov 12",
+      "counted": "Yes",
+      "investors": "Not itemized",
+      "source": "Agile Robots",
+      "source_url": "https://www.agile-robots.com/en/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/"
+     },
+     {
+      "company": "Remedy Robotics",
+      "company_url": "https://www.remedyrobotics.com/",
+      "location": "US",
+      "location_url": "https://www.remedyrobotics.com/articles/series-b",
+      "what": "AI-enabled endovascular robot (N1)",
+      "amount": "$62M",
+      "stage": "Series B",
+      "status": "Closed · Nov 16",
+      "counted": "Yes",
+      "investors": "DCVC (lead)",
+      "source": "Remedy Robotics",
+      "source_url": "https://www.remedyrobotics.com/articles/series-b"
+     },
+     {
+      "company": "Genesis AI",
+      "company_url": "https://genesis-ai.company/",
+      "location": "US / Paris",
+      "location_url": "https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html",
+      "what": "Dexterous general-purpose robots trained with data gloves and simulation",
+      "amount": "$500M",
+      "stage": "Series A",
+      "status": "Closed · Nov 17",
+      "counted": "Yes",
+      "investors": "Khosla Ventures, Premji Invest, Eclipse (leads)",
+      "source": "PR Newswire",
+      "source_url": "https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html"
+     },
+     {
+      "company": "Embo",
+      "company_url": "https://embo.com/introducing-embo",
+      "location": "San Francisco, California, US",
+      "location_url": "https://embo.com/introducing-embo",
+      "what": "World-model robot brains",
+      "amount": "$110M",
+      "stage": "Seed",
+      "status": "Closed · Nov 23",
+      "counted": "Yes",
+      "investors": "Andreessen Horowitz (lead), Khosla, DST Global, NVentures",
+      "source": "Embo",
+      "source_url": "https://embo.com/introducing-embo"
+     },
+     {
+      "company": "TerraFirma",
+      "company_url": "https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/",
+      "location": "Austin, Texas, US",
+      "location_url": "https://www.businesswire.com/news/home/20261201217174/en/TerraFirma-Raises-$290-Million-Series-B-Led-by-Felicis-to-Grow-Its-Robotic-Construction-Operations",
+      "what": "Robot-piloted earthmoving and site prep",
+      "amount": "$290M",
+      "stage": "Series B",
+      "status": "Closed · Dec 1",
+      "counted": "Yes",
+      "investors": "Felicis (lead)",
+      "source": "Business Wire",
+      "source_url": "https://www.businesswire.com/news/home/20261201217174/en/TerraFirma-Raises-$290-Million-Series-B-Led-by-Felicis-to-Grow-Its-Robotic-Construction-Operations"
+     },
+     {
+      "company": "Cenotian",
+      "company_url": "https://tech.eu/2026/12/01/cenotian-raises-48m-to-make-industrial-robotics-a-new-asset-class-and-power-the-west-s-industrial-automation-ambitions",
+      "location": "Dublin, Ireland",
+      "location_url": "https://tech.eu/2026/12/01/cenotian-raises-48m-to-make-industrial-robotics-a-new-asset-class-and-power-the-west-s-industrial-automation-ambitions",
+      "what": "Financing for factory robot deployments",
+      "amount": "$48M",
+      "stage": "Pre-seed (equity + debt)",
+      "status": "Closed · Dec 1",
+      "counted": "Yes (includes debt)",
+      "investors": "Plural (lead)",
+      "source": "Tech.eu",
+      "source_url": "https://tech.eu/2026/12/01/cenotian-raises-48m-to-make-industrial-robotics-a-new-asset-class-and-power-the-west-s-industrial-automation-ambitions"
+     },
+     {
+      "company": "Sunrise Robotics",
+      "company_url": "https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics",
+      "location": "Ljubljana, Slovenia",
+      "location_url": "https://tech.eu/2026/12/01/sunrise-robotics-raises-40m/",
+      "what": "AI-trained dual-arm robot cells",
+      "amount": "$40M",
+      "stage": "Series A (equity + debt)",
+      "status": "Closed · Dec 1",
+      "counted": "Yes (includes debt)",
+      "investors": "Atomico (lead)",
+      "source": "Tech.eu",
+      "source_url": "https://tech.eu/2026/12/01/sunrise-robotics-raises-40m/"
+     },
+     {
+      "company": "Rangeview",
+      "company_url": "https://www.rangeview.com/",
+      "location": "El Segundo, California, US",
+      "location_url": "https://www.globenewswire.com/news-release/2026/12/02/3413922/0/en/rangeview-raises-43-million-series-a-led-by-sequoia-capital-to-expand-u-s-manufacturing-capacity.html",
+      "what": "Automated foundry with 3D-printed molds and robotics",
+      "amount": "$43M",
+      "stage": "Series A",
+      "status": "Closed · Dec 2",
+      "counted": "Yes",
+      "investors": "Sequoia Capital (lead)",
+      "source": "GlobeNewswire",
+      "source_url": "https://www.globenewswire.com/news-release/2026/12/02/3413922/0/en/rangeview-raises-43-million-series-a-led-by-sequoia-capital-to-expand-u-s-manufacturing-capacity.html"
+     },
+     {
+      "company": "Polarity Surgical",
+      "company_url": "https://www.axios.com/pro/health-tech-deals/2026/12/01/polarity-surgical-10m-seed-round",
+      "location": "n/d",
+      "location_url": "https://www.axios.com/pro/health-tech-deals/2026/12/01/polarity-surgical-10m-seed-round",
+      "what": "MRI-guided surgical robot",
+      "amount": "$10.5M",
+      "stage": "Seed",
+      "status": "Closed · Dec 1",
+      "counted": "Yes",
+      "investors": "n/d",
+      "source": "Axios",
+      "source_url": "https://www.axios.com/pro/health-tech-deals/2026/12/01/polarity-surgical-10m-seed-round"
+     },
+     {
+      "company": "ANRA Technologies",
+      "company_url": "https://www.anratechnologies.com/home/about-us/",
+      "location": "Washington, DC, US",
+      "location_url": "https://dronelife.com/2026/12/02/anra-technologies-funding-airspace-management/",
+      "what": "Airspace management for drone fleets",
+      "amount": "$10.3M",
+      "stage": "Growth equity",
+      "status": "Closed · Dec 2",
+      "counted": "Yes",
+      "investors": "Harbert Growth Partners (lead)",
+      "source": "DroneLife",
+      "source_url": "https://dronelife.com/2026/12/02/anra-technologies-funding-airspace-management/"
+     },
+     {
+      "company": "Applied Impact Robotics",
+      "company_url": "https://pulse2.com/applied-impact-robotics-raises-5-million-series-a-to-commercialize-oil-tank-inspection-robots/",
+      "location": "Sterling, Virginia, US",
+      "location_url": "https://pulse2.com/applied-impact-robotics-raises-5-million-series-a-to-commercialize-oil-tank-inspection-robots/",
+      "what": "Robots that inspect crude-oil tanks through sludge",
+      "amount": "$5M",
+      "stage": "Series A",
+      "status": "Closed · Dec 2",
+      "counted": "Yes",
+      "investors": "Chrysalix VC (lead)",
+      "source": "Pulse 2.0",
+      "source_url": "https://pulse2.com/applied-impact-robotics-raises-5-million-series-a-to-commercialize-oil-tank-inspection-robots/"
+     },
+     {
+      "company": "Dyna Robotics",
+      "company_url": "https://www.dyna.co/",
+      "location": "Redwood City, California, US",
+      "location_url": "https://www.businessinsider.com/dyna-robotics-in-talks-for-3-billion-valuation-2026-12",
+      "what": "Robot foundation models and arms",
+      "amount": "$300M sought",
+      "stage": "In talks",
+      "status": "In talks · Dec 2",
+      "counted": "No (talks, not closed)",
+      "investors": "n/d",
+      "source": "Business Insider",
+      "source_url": "https://www.businessinsider.com/dyna-robotics-in-talks-for-3-billion-valuation-2026-12"
+     }
+    ],
+    "total": "Quarter-to-date total: $4.13B across 16 closed rounds with a disclosed USD amount (Oct 1 – Dec 4, 2026; Cenotian and Sunrise include debt). Not counted: RMB-only rounds (DexForce, and RMB-converted figures the weekly Chronicle counted, such as Guangxiang and Qianshu), Field AI's term sheet, and rounds still in talks, such as Dyna. This will be finalized Jan 1, 2027."
+   }
+  },
+  {
+   "heading": "Autonomous Vehicles",
+   "items": [
+    {
+     "title": "Tesla: Robotaxi to Houston, FSD V15, 1,000+ Cybercabs",
+     "url": "https://x.com/elonmusk/status/2124294755316310346",
+     "body": "Musk announced <a href=\"https://x.com/elonmusk/status/2115501119296463056\">Robotaxi Houston</a> (Oct 28) and a new-architecture <a href=\"https://x.com/elonmusk/status/2124294755316310346\">FSD V15</a> (Nov 22); Tesla said it has <a href=\"https://x.com/Tesla/status/2128604219531989330\">1,000+ Cybercabs</a> in Texas and set Dec 10 for Miami Cybercab rides (<a href=\"https://www.morningstar.com/news/marketwatch/20261202161/tesla-google-and-amazon-are-dukin\">MarketWatch</a>). Company claims.",
+     "byline": "Oct 28 – Dec 3",
+     "tags": [
+      "AV",
+      "X"
+     ],
+     "img": "",
+     "img_alt": "Tesla: Robotaxi to Houston, FSD V15, 1,000+ Cybercabs",
+     "refs": [],
+     "badges": [
+      [
+       "24.5K likes",
+       "https://x.com/elonmusk/status/2124294755316310346",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "California bans Waymo from state freeways",
+     "url": "https://apnews.com/article/waymo-driverless-vehicle-california-freeway-ban-37bcd5371a4699a1850b7666b271946b",
+     "body": "<a href=\"https://apnews.com/article/waymo-driverless-vehicle-california-freeway-ban-37bcd5371a4699a1850b7666b271946b\">AP</a> (<a href=\"https://news.ycombinator.com/item?id=50538841\">HN thread</a>, 39 comments)",
+     "byline": "Hacker News · 2026-11-17",
+     "tags": [
+      "AV",
+      "Policy",
+      "HN"
+     ],
+     "img": "https://img.youtube.com/vi/X-YZEjS6020/hqdefault.jpg",
+     "img_alt": "California bans Waymo from state freeways",
+     "refs": [],
+     "badges": [
+      [
+       "68 HN points",
+       "https://news.ycombinator.com/item?id=50538841",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Waymo announces Toronto",
+     "url": "https://waymo.com/blog/2026/10/waymo-in-toronto/",
+     "body": "<a href=\"https://waymo.com/blog/2026/10/waymo-in-toronto/\">Waymo</a>'s first Canadian city; in December it opened teen accounts in six more cities (<a href=\"https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/\">TechCrunch</a>) (<a href=\"https://news.ycombinator.com/item?id=50118981\">HN thread</a>, 450 comments)",
+     "byline": "Hacker News · 2026-10-16",
+     "tags": [
+      "AV",
+      "HN"
+     ],
+     "img": "https://lh3.googleusercontent.com/oT69lnzKavWqyUu7BiCQCRwO5_quNkMhToRgNG_txw-llzetBvuR1663he58eSjZiEfPPVIzga1NGPvOJSlF-PbJfiAQVSboho1oVbK3Q6phCM2t",
+     "img_alt": "Waymo announces Toronto",
+     "refs": [],
+     "badges": [
+      [
+       "330 HN points",
+       "https://news.ycombinator.com/item?id=50118981",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Motional goes driverless on Uber in Las Vegas; Uber and Nuro test Lucid SUVs",
+     "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+     "body": "<a href=\"https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/\">TechCrunch</a> on Motional, and on <a href=\"https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/\">Uber and Nuro</a> testing driverless Lucid Gravity SUVs in San Francisco.",
+     "byline": "Nov 29 – Dec 2",
+     "tags": [
+      "AV"
+     ],
+     "img": "https://techcrunch.com/wp-content/uploads/2026/12/motional-las-vegas.jpg?resize=1200,800",
+     "img_alt": "Motional goes driverless on Uber in Las Vegas; Uber and Nuro test Lucid SUVs",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "NHTSA petition alleges Tesla robotaxis blow through school zones",
+     "url": "https://www.extremetech.com/cars/teslas-robotaxis-blow-through-school-zones-nhtsa-petition-alleges",
+     "body": "<a href=\"https://www.extremetech.com/cars/teslas-robotaxis-blow-through-school-zones-nhtsa-petition-alleges\">ExtremeTech</a> (<a href=\"https://news.ycombinator.com/item?id=50090662\">HN thread</a>, 117 comments)",
+     "byline": "Hacker News · 2026-10-14",
+     "tags": [
+      "AV",
+      "Safety",
+      "HN"
+     ],
+     "img": "https://i.extremetech.com/imagery/content-types/04Le3hrNODDe9OlCsiP5jZ4/hero-image.fill.size_1200x675.png",
+     "img_alt": "NHTSA petition alleges Tesla robotaxis blow through school zones",
+     "refs": [],
+     "badges": [
+      [
+       "146 HN points",
+       "https://news.ycombinator.com/item?id=50090662",
+       "hn"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Robotics Labs",
+   "items": [
+    {
+     "title": "Boston Dynamics names a new CEO, a new Atlas hand and Atlas on wheels",
+     "url": "https://www.youtube.com/watch?v=4whgw2gLBS8",
+     "body": "Boston Dynamics showed <a href=\"https://www.youtube.com/watch?v=4whgw2gLBS8\">new 13-DoF Atlas hands</a> built for mass production, named ex-Amazon exec Rohit Prasad CEO (<a href=\"https://www.therobotreport.com/top-10-robotics-developments-october-2026/\">The Robot Report</a>), put <a href=\"https://www.youtube.com/watch?v=NL65Awuv8gU\">Atlas on a roll</a>, and said Stretch passed <a href=\"https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes/\">50 million boxes</a>.",
+     "byline": "Oct 1 – Dec 2",
+     "tags": [
+      "Labs",
+      "Humanoids",
+      "YouTube"
+     ],
+     "img": "https://img.youtube.com/vi/4whgw2gLBS8/hqdefault.jpg",
+     "img_alt": "Boston Dynamics names a new CEO, a new Atlas hand and Atlas on wheels",
+     "refs": [],
+     "badges": [
+      [
+       "2.68M views",
+       "https://www.youtube.com/watch?v=4whgw2gLBS8",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "Agility lists on Nasdaq as AGLT",
+     "url": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+     "body": "Agility opened at $11.26 after its SPAC closed (<a href=\"https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/\">The Robot Report</a>); the US Air Force will test <a href=\"https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/\">Digit on aircraft inspections</a>.",
+     "byline": "November",
+     "tags": [
+      "Labs",
+      "IPO"
+     ],
+     "img": "https://www.therobotreport.com/wp-content/uploads/2026/12/TRRTop10Nov26-featured.jpg",
+     "img_alt": "Agility lists on Nasdaq as AGLT",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "China blocks SoftBank's ABB Robotics deal",
+     "url": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+     "body": "Regulators cited AI training data leaving China (<a href=\"https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/\">The Robot Report</a>). Cognex closed its <a href=\"https://investor.cognex.com/news/news-details/2026/Cognex-Completes-Acquisition-of-RealSense/default.aspx\">~$500M RealSense deal</a> on Dec 1.",
+     "byline": "November – Dec 1",
+     "tags": [
+      "Labs",
+      "M&A",
+      "Policy"
+     ],
+     "img": "https://www.therobotreport.com/wp-content/uploads/2026/12/TRRTop10Nov26-featured.jpg",
+     "img_alt": "China blocks SoftBank's ABB Robotics deal",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "OpenAI disbands its robotics team as general models start running robots",
+     "url": "https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/",
+     "body": "<a href=\"https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/\">Fortune</a> (<a href=\"https://news.ycombinator.com/item?id=50487184\">HN thread</a>, 74 comments)",
+     "byline": "Hacker News · 2026-11-13",
+     "tags": [
+      "Labs",
+      "HN"
+     ],
+     "img": "https://fortune.com/img-assets/wp-content/uploads/2026/11/GettyImages-2304572308-e1794587995495.jpg?resize=1200,600",
+     "img_alt": "OpenAI disbands its robotics team as general models start running robots",
+     "refs": [],
+     "badges": [
+      [
+       "181 HN points",
+       "https://news.ycombinator.com/item?id=50487184",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Figure's F.03 walks 9 straight days and visits F1 Las Vegas",
+     "url": "https://x.com/adcock_brett/status/2112227583643509174",
+     "body": "<a href=\"https://x.com/adcock_brett/status/2112227583643509174\">Brett Adcock</a>: 348 miles and 1.2M steps on a treadmill (company figures); F.03s also went to <a href=\"https://x.com/Figure_robot/status/2123837601379721637\">F1 Las Vegas</a> with T-Mobile.",
+     "byline": "Oct 19 – Nov 22",
+     "tags": [
+      "Labs",
+      "Humanoids",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2112227376558120960/img/uW8PI1t5J9sQ42dO.jpg",
+     "img_alt": "Figure's F.03 walks 9 straight days and visits F1 Las Vegas",
+     "refs": [],
+     "badges": [
+      [
+       "7.2K likes",
+       "https://x.com/adcock_brett/status/2112227583643509174",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Unitree H2-X 'Kung Fu Legend Guardian'",
+     "url": "https://x.com/UnitreeRobotics/status/2112819774573179175",
+     "body": "The most-liked robot launch post of the quarter we found.",
+     "byline": "@UnitreeRobotics on X · 2026-10-21",
+     "tags": [
+      "Labs",
+      "Humanoids",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2112814220194828288/img/RL8lXu0dfq4qop9M.jpg",
+     "img_alt": "Unitree H2-X 'Kung Fu Legend Guardian'",
+     "refs": [],
+     "badges": [
+      [
+       "28.7K likes",
+       "https://x.com/UnitreeRobotics/status/2112819774573179175",
+       "x"
+      ],
+      [
+       "18.17M views",
+       "https://x.com/UnitreeRobotics/status/2112819774573179175",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Physical Intelligence opens the Pi API beta",
+     "url": "https://x.com/physical_int/status/2110115571681690051",
+     "body": "<a href=\"https://www.pi.website/\">Physical Intelligence</a> opened a beta API so outside companies can call its robot models.",
+     "byline": "Oct 13",
+     "tags": [
+      "Labs",
+      "API",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2110114891558490112/img/vxPgb6XJ-d9vKdgV.jpg",
+     "img_alt": "Physical Intelligence opens the Pi API beta",
+     "refs": [],
+     "badges": [
+      [
+       "2.4K likes",
+       "https://x.com/physical_int/status/2110115571681690051",
+       "x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Policy, Defense & Security",
+   "items": [
+    {
+     "title": "Ukraine claims the first drone evacuation of a wounded soldier",
+     "url": "https://www.nbcnews.com/world/ukraine/ukraine-first-drone-evacuation-wounded-soldier-frontlines-hexacopter-rcna604310",
+     "body": "<a href=\"https://www.nbcnews.com/world/ukraine/ukraine-first-drone-evacuation-wounded-soldier-frontlines-hexacopter-rcna604310\">NBC News</a> (<a href=\"https://news.ycombinator.com/item?id=50153664\">HN thread</a>, 341 comments)",
+     "byline": "Hacker News · 2026-10-19",
+     "tags": [
+      "Defense",
+      "Drones",
+      "HN"
+     ],
+     "img": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-10/261019-drone-rs-bd64e5.jpg",
+     "img_alt": "Ukraine claims the first drone evacuation of a wounded soldier",
+     "refs": [],
+     "badges": [
+      [
+       "420 HN points",
+       "https://news.ycombinator.com/item?id=50153664",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "The US is expected to block a global ban on killer robots",
+     "url": "https://www.newsweek.com/us-expected-to-block-killer-robot-treaty-talks-12722369",
+     "body": "<a href=\"https://www.newsweek.com/us-expected-to-block-killer-robot-treaty-talks-12722369\">Newsweek</a> (<a href=\"https://news.ycombinator.com/item?id=50524728\">HN thread</a>, 134 comments)",
+     "byline": "Hacker News · 2026-11-16",
+     "tags": [
+      "Policy",
+      "Defense",
+      "HN"
+     ],
+     "img": "https://assets.newsweek.com/wp-content/uploads/2026/11/GettyImages-2304868307.jpg?w=1200&crop=1",
+     "img_alt": "The US is expected to block a global ban on killer robots",
+     "refs": [],
+     "badges": [
+      [
+       "94 HN points",
+       "https://news.ycombinator.com/item?id=50524728",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "China drafts nine mandatory humanoid standards; NORINCO shows a 'robot soldier'",
+     "url": "https://www.chinadaily.com.cn/a/202612/03/WS6b1149e5e4b03ebf851a0247.html",
+     "body": "<a href=\"https://www.chinadaily.com.cn/a/202612/03/WS6b1149e5e4b03ebf851a0247.html\">China Daily</a> on the standards; <a href=\"https://www.scmp.com/news/china/military/article/3376760/chinese-military-unveils-life-size-humanoid-combat-support-robot\">SCMP</a> and a <a href=\"https://x.com/CyberRobooo/status/2128414158135644463\">CCTV clip</a> on NORINCO's humanoid. An armed robot dog also went into combat against <a href=\"https://www.telegraph.co.uk/world-news/2026/12/03/robot-gun-dogs-combat-first-time-haiti/\">gangs in Haiti</a>.",
+     "byline": "Dec 3",
+     "tags": [
+      "Policy",
+      "Defense",
+      "China"
+     ],
+     "img": "",
+     "img_alt": "China drafts nine mandatory humanoid standards; NORINCO shows a 'robot soldier'",
+     "refs": [],
+     "badges": [
+      [
+       "1.4K likes",
+       "https://x.com/CyberRobooo/status/2128414158135644463",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Starlink limits hit Ukraine's drones",
+     "url": "https://defence24.com/geopolitics/starlink-limit-hits-ukraines-drones-the-battlefield-depends-on-spacex",
+     "body": "<a href=\"https://defence24.com/geopolitics/starlink-limit-hits-ukraines-drones-the-battlefield-depends-on-spacex\">Defence24</a> (<a href=\"https://news.ycombinator.com/item?id=50084622\">HN thread</a>, 184 comments)",
+     "byline": "Hacker News · 2026-10-14",
+     "tags": [
+      "Defense",
+      "Drones",
+      "HN"
+     ],
+     "img": "https://cdn.defence24.pl/2026/03/31/1920x1080px/3Tn0eJsp5oYuAYemtRhwYykv78O0Sh44Z1GansN1.hyuk.jpg",
+     "img_alt": "Starlink limits hit Ukraine's drones",
+     "refs": [],
+     "badges": [
+      [
+       "180 HN points",
+       "https://news.ycombinator.com/item?id=50084622",
+       "hn"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Dec 4, 2026 for Latent Worlds DevRel, covering Oct 1 – Dec 4, 2026; to be finalized Jan 1, 2027. Figures are as reported by the linked sources; company claims are labeled. X, YouTube and HN counts are lifetime counts read Dec 4, 2026, so late-quarter items have had less time to accumulate. The Physical AI Voices tracker was used only as a lead; each counted round links its own source."
+}
