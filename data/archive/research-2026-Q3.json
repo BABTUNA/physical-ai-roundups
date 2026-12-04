@@ -1,0 +1,1300 @@
+{
+ "kind": "research",
+ "period": "2026-Q3",
+ "period_label": "July 1 – September 30, 2026",
+ "title": "Physical AI Research · Q3 2026 (Jul–Sep)",
+ "description": "Q3 2026 in Physical AI research: World Labs Atlas, Gemini Robotics 2, Xiaomi-Robotics-1, Mistral's Robostral, GEN-1.5, Orca, Zetta, LeRobot v0.6 and a sub-$5K open humanoid.",
+ "og_image": "https://worldlabs.ai/images/atlas-og.jpg",
+ "lede": "<strong>Big labs shipped robot brains this quarter:</strong> <a href=\"https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/\">Gemini Robotics 2</a>, <a href=\"https://robotics.xiaomi.com/xiaomi-robotics-1.html\">Xiaomi-Robotics-1</a> and <a href=\"https://mistral.ai/news/robostral-navigate/\">Mistral</a> all launched, while <a href=\"https://www.worldlabs.ai/blog/atlas\">World Labs Atlas</a> became the most-liked world-model launch of the year so far.",
+ "top10_heading": "Top 10 of the quarter",
+ "top10": [
+  {
+   "title": "World Labs Atlas",
+   "url": "https://www.worldlabs.ai/blog/atlas",
+   "body": "A multimodal 3D world model.",
+   "refs": [],
+   "badges": [
+    [
+     "32.3K likes",
+     "https://x.com/theworldlabs/status/2094839756329041984",
+     "x"
+    ],
+    [
+     "271 HN points",
+     "https://news.ycombinator.com/item?id=49525160",
+     "hn"
+    ]
+   ],
+   "meta": "Sep 1"
+  },
+  {
+   "title": "Gemini Robotics 2",
+   "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+   "body": "Whole-body intelligence for any robot.",
+   "refs": [],
+   "badges": [
+    [
+     "5.4K likes",
+     "https://x.com/GoogleDeepMind/status/2082844162928381956",
+     "x"
+    ],
+    [
+     "620 HN points",
+     "https://news.ycombinator.com/item?id=49111237",
+     "hn"
+    ]
+   ],
+   "meta": "Jul 30"
+  },
+  {
+   "title": "Xiaomi-Robotics-1",
+   "url": "https://robotics.xiaomi.com/xiaomi-robotics-1.html",
+   "body": "A VLA trained on 100K+ hours.",
+   "refs": [],
+   "badges": [
+    [
+     "528 HN points",
+     "https://news.ycombinator.com/item?id=48974454",
+     "hn"
+    ]
+   ],
+   "meta": "Jul 20"
+  },
+  {
+   "title": "Mistral Robostral Navigate",
+   "url": "https://mistral.ai/news/robostral-navigate/",
+   "body": "Mistral enters robotics.",
+   "refs": [],
+   "badges": [
+    [
+     "488 HN points",
+     "https://news.ycombinator.com/item?id=48832212",
+     "hn"
+    ]
+   ],
+   "meta": "Jul 8"
+  },
+  {
+   "title": "Orca",
+   "url": "https://huggingface.co/papers/2606.30534",
+   "body": "A unified latent world space.",
+   "refs": [],
+   "badges": [
+    [
+     "154 HF upvotes",
+     "https://huggingface.co/papers/2606.30534",
+     "hf"
+    ]
+   ],
+   "meta": "Jul 1"
+  },
+  {
+   "title": "Zetta",
+   "url": "https://huggingface.co/papers/2608.16590",
+   "body": "Self-evolving embodied harness.",
+   "refs": [],
+   "badges": [
+    [
+     "138 HF upvotes",
+     "https://huggingface.co/papers/2608.16590",
+     "hf"
+    ]
+   ],
+   "meta": "Aug 20"
+  },
+  {
+   "title": "Generalist GEN-1.5",
+   "url": "https://x.com/DrJimFan/status/2090465981240086992",
+   "body": "In-context robot learning.",
+   "refs": [],
+   "badges": [
+    [
+     "1.1K likes",
+     "https://x.com/DrJimFan/status/2090465981240086992",
+     "x"
+    ]
+   ],
+   "meta": "Aug 20"
+  },
+  {
+   "title": "Berkeley Humanoid Lite",
+   "url": "https://x.com/simplifyinAI/status/2105130625808347511",
+   "body": "An open humanoid under $5K.",
+   "refs": [],
+   "badges": [
+    [
+     "786 likes",
+     "https://x.com/simplifyinAI/status/2105130625808347511",
+     "x"
+    ]
+   ],
+   "meta": "Sep 30"
+  },
+  {
+   "title": "LeRobot v0.6.0",
+   "url": "https://x.com/LeRobotHF/status/2074372843819941936",
+   "body": "Imagine, evaluate, improve.",
+   "refs": [],
+   "badges": [
+    [
+     "626 likes",
+     "https://x.com/LeRobotHF/status/2074372843819941936",
+     "x"
+    ]
+   ],
+   "meta": "Jul 7"
+  },
+  {
+   "title": "NVIDIA Hydra-0",
+   "url": "https://x.com/NVIDIARobotics/status/2094515571501015339",
+   "body": "Actions as pixel motion.",
+   "refs": [],
+   "badges": [
+    [
+     "611 likes",
+     "https://x.com/NVIDIARobotics/status/2094515571501015339",
+     "x"
+    ]
+   ],
+   "meta": "Aug 31"
+  }
+ ],
+ "timeline": [
+  {
+   "month": "July",
+   "events": [
+    "<b>Jul 1</b> <a href=\"https://huggingface.co/papers/2606.30534\">Orca</a>",
+    "<b>Jul 7</b> <a href=\"https://x.com/LeRobotHF/status/2074372843819941936\">LeRobot v0.6.0</a>",
+    "<b>Jul 8</b> <a href=\"https://mistral.ai/news/robostral-navigate/\">Robostral Navigate</a>",
+    "<b>Jul 20</b> <a href=\"https://robotics.xiaomi.com/xiaomi-robotics-1.html\">Xiaomi-Robotics-1</a>",
+    "<b>Jul 30</b> <a href=\"https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/\">Gemini Robotics 2</a>"
+   ]
+  },
+  {
+   "month": "August",
+   "events": [
+    "<b>Aug 12</b> <a href=\"https://x.com/NVIDIARobotics/status/2087643078899458384\">SONIC in Science</a>",
+    "<b>Aug 20</b> <a href=\"https://x.com/DrJimFan/status/2090465981240086992\">GEN-1.5</a>; <a href=\"https://huggingface.co/papers/2608.16590\">Zetta</a>",
+    "<b>Aug 27</b> <a href=\"https://x.com/LeRobotHF/status/2093074808141385788\">Claude Code on SO-ARM101</a>",
+    "<b>Aug 31</b> <a href=\"https://x.com/NVIDIARobotics/status/2094515571501015339\">Hydra-0</a>"
+   ]
+  },
+  {
+   "month": "September",
+   "events": [
+    "<b>Sep 1</b> <a href=\"https://www.worldlabs.ai/blog/atlas\">World Labs Atlas</a>",
+    "<b>Sep 2</b> <a href=\"https://huggingface.co/papers/2609.00111\">Qwen-Drive-1.0</a>",
+    "<b>Sep 9–10</b> <a href=\"https://x.com/robbyant_brain/status/2097707488472895728\">Robbyant hours-long world</a>; <a href=\"https://huggingface.co/papers/2609.10522\">Show-Harness</a>",
+    "<b>Sep 22</b> <a href=\"https://huggingface.co/papers/2609.24984\">WorldCrafter</a>",
+    "<b>Sep 30</b> <a href=\"https://x.com/simplifyinAI/status/2105130625808347511\">Berkeley Humanoid Lite</a>"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "heading": "World Models / 3D / SLAM",
+   "items": [
+    {
+     "title": "World Labs Atlas: a multimodal world model with pixel-perfect camera control",
+     "url": "https://www.worldlabs.ai/blog/atlas",
+     "body": "<a href=\"https://www.worldlabs.ai/\">World Labs</a> unveiled Atlas, which generates, reconstructs and simulates 3D scenes from images or video (<a href=\"https://www.worldlabs.ai/blog/atlas\">blog</a>). The <a href=\"https://x.com/theworldlabs/status/2094839756329041984\">launch post</a> was the quarter's most-liked research launch.",
+     "byline": "World Labs · Sep 1",
+     "tags": [
+      "World model",
+      "Launch"
+     ],
+     "img": "https://worldlabs.ai/images/atlas-og.jpg",
+     "img_alt": "World Labs Atlas: a multimodal world model with pixel-perfect camera control",
+     "refs": [],
+     "badges": [
+      [
+       "32.3K likes",
+       "https://x.com/theworldlabs/status/2094839756329041984",
+       "x"
+      ],
+      [
+       "10.93M views",
+       "https://x.com/theworldlabs/status/2094839756329041984",
+       "x"
+      ],
+      [
+       "271 HN points",
+       "https://news.ycombinator.com/item?id=49525160",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Orca: The World is in Your Mind",
+     "url": "https://orca-wm.github.io/",
+     "body": "Orca learns a unified latent world space through next-state prediction on multimodal data; the most-upvoted world-model paper of the quarter.",
+     "badges": [
+      [
+       "154 HF upvotes",
+       "https://huggingface.co/papers/2606.30534",
+       "hf"
+      ],
+      [
+       "892 GitHub stars",
+       "https://github.com/orca-wm/Orca",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2606.30534"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2606.30534"
+      ],
+      [
+       "Code",
+       "https://github.com/orca-wm/Orca"
+      ],
+      [
+       "Project page",
+       "https://orca-wm.github.io/"
+      ]
+     ],
+     "byline": "arXiv 2606.30534 · on HF Daily Papers 2026-07-01",
+     "tags": [
+      "World model"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2606.30534.png",
+     "img_alt": "Orca: The World is in Your Mind"
+    },
+    {
+     "title": "WorldCrafter: Consistent Video World Model with Implicit 3D-aware Memory",
+     "url": "https://drexubery.github.io/WorldCrafter",
+     "body": "<a href=\"https://github.com/TencentARC\">Tencent ARC Lab</a> keeps long explorations consistent with a camera-queryable implicit 3D memory.",
+     "badges": [
+      [
+       "143 HF upvotes",
+       "https://huggingface.co/papers/2609.24984",
+       "hf"
+      ],
+      [
+       "572 GitHub stars",
+       "https://github.com/TencentARC/WorldCrafter",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2609.24984"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2609.24984"
+      ],
+      [
+       "Code",
+       "https://github.com/TencentARC/WorldCrafter"
+      ],
+      [
+       "Project page",
+       "https://drexubery.github.io/WorldCrafter"
+      ]
+     ],
+     "byline": "ARC Lab, Tencent · arXiv 2609.24984 · on HF Daily Papers 2026-09-22",
+     "tags": [
+      "World model",
+      "3D memory"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2609.24984.png",
+     "img_alt": "WorldCrafter: Consistent Video World Model with Implicit 3D-aware Memory"
+    },
+    {
+     "title": "SolarWM: Open Data and Scalable Training for Long-Horizon Video World Models",
+     "url": "https://junchao-cs.github.io/SolarWM-Web/",
+     "body": "<a href=\"https://huggingface.co/papers/2609.02886\">CUHK-Shenzhen</a> releases open data and one training recipe for long-horizon interactive video world models.",
+     "badges": [
+      [
+       "112 HF upvotes",
+       "https://huggingface.co/papers/2609.02886",
+       "hf"
+      ],
+      [
+       "897 GitHub stars",
+       "https://github.com/Junchao-cs/SolarWM",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2609.02886"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2609.02886"
+      ],
+      [
+       "Code",
+       "https://github.com/Junchao-cs/SolarWM"
+      ],
+      [
+       "Project page",
+       "https://junchao-cs.github.io/SolarWM-Web/"
+      ]
+     ],
+     "byline": "Chinese University of Hong Kong, Shenzhen · arXiv 2609.02886 · on HF Daily Papers 2026-09-03",
+     "tags": [
+      "World model",
+      "Open data"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2609.02886.png",
+     "img_alt": "SolarWM: Open Data and Scalable Training for Long-Horizon Video World Models"
+    },
+    {
+     "title": "PhiZero: A World Model Built Around Physical Language",
+     "url": "https://phi-zero.github.io/",
+     "body": "<a href=\"https://huggingface.co/papers/2607.28624\">CASIA</a> reasons about dynamics in a discrete \"physical language\" before rendering frames.",
+     "badges": [
+      [
+       "103 HF upvotes",
+       "https://huggingface.co/papers/2607.28624",
+       "hf"
+      ],
+      [
+       "452 GitHub stars",
+       "https://github.com/yaoyao-jpg/PhiZero",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2607.28624"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2607.28624"
+      ],
+      [
+       "Code",
+       "https://github.com/yaoyao-jpg/PhiZero"
+      ],
+      [
+       "Project page",
+       "https://phi-zero.github.io/"
+      ]
+     ],
+     "byline": "Chinese Academic of Science Institute of Automation · arXiv 2607.28624 · on HF Daily Papers 2026-07-31",
+     "tags": [
+      "World model",
+      "Physics"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2607.28624.png",
+     "img_alt": "PhiZero: A World Model Built Around Physical Language"
+    },
+    {
+     "title": "ABot-World-0: Infinite Interactive World Rollout on a Single Desktop GPU",
+     "url": "https://abot-world.amap.com/",
+     "body": "<a href=\"https://github.com/amap-cvlab\">Alibaba AMAP</a> runs an infinite action-conditioned world rollout on a single desktop GPU.",
+     "badges": [
+      [
+       "72 HF upvotes",
+       "https://huggingface.co/papers/2607.19191",
+       "hf"
+      ],
+      [
+       "2.6K GitHub stars",
+       "https://github.com/amap-cvlab/ABot-World",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2607.19191"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2607.19191"
+      ],
+      [
+       "Code",
+       "https://github.com/amap-cvlab/ABot-World"
+      ],
+      [
+       "Project page",
+       "https://abot-world.amap.com/"
+      ]
+     ],
+     "byline": "Alibaba AMAP CV Lab · arXiv 2607.19191 · on HF Daily Papers 2026-07-22",
+     "tags": [
+      "World model",
+      "Real-time"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2607.19191.png",
+     "img_alt": "ABot-World-0: Infinite Interactive World Rollout on a Single Desktop GPU"
+    },
+    {
+     "title": "Robbyant: an AI world that keeps running for hours",
+     "url": "https://x.com/robbyant_brain/status/2097707488472895728",
+     "body": "<a href=\"https://huggingface.co/Robbyant\">Robbyant</a> (Ant Group) showed a persistent, responsive generated world.",
+     "byline": "@robbyant_brain · Sep 9",
+     "tags": [
+      "World model",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2097706783376908288/img/NRofsKRcsDFFmzIs.jpg",
+     "img_alt": "Robbyant: an AI world that keeps running for hours",
+     "refs": [],
+     "badges": [
+      [
+       "755 likes",
+       "https://x.com/robbyant_brain/status/2097707488472895728",
+       "x"
+      ],
+      [
+       "2M views",
+       "https://x.com/robbyant_brain/status/2097707488472895728",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "MIRA: multiplayer interactive world models trained on Rocket League",
+     "url": "https://mira-wm.com/",
+     "body": "<a href=\"https://mira-wm.com/\">Project page</a> (<a href=\"https://news.ycombinator.com/item?id=48839355\">HN thread</a>, 31 comments)",
+     "byline": "Hacker News · 2026-07-09",
+     "tags": [
+      "World model",
+      "Games",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "MIRA: multiplayer interactive world models trained on Rocket League",
+     "refs": [],
+     "badges": [
+      [
+       "99 HN points",
+       "https://news.ycombinator.com/item?id=48839355",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "LeMario: training a JEPA world model on Super Mario Bros",
+     "url": "https://www.benjamin-bai.com/projects/lemario",
+     "body": "<a href=\"https://www.benjamin-bai.com/projects/lemario\">Benjamin Bai</a> (<a href=\"https://news.ycombinator.com/item?id=48913763\">HN thread</a>, 15 comments)",
+     "byline": "Hacker News · 2026-07-14",
+     "tags": [
+      "World model",
+      "JEPA",
+      "HN"
+     ],
+     "img": "https://www.benjamin-bai.com/project-assets/lemario/architecture.png",
+     "img_alt": "LeMario: training a JEPA world model on Super Mario Bros",
+     "refs": [],
+     "badges": [
+      [
+       "136 HN points",
+       "https://news.ycombinator.com/item?id=48913763",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Training Object Permanence in World Models",
+     "url": "https://www.object-permanence.world/",
+     "body": "<a href=\"https://huggingface.co/papers/2609.28654\">CMU</a> builds a cognitive-science benchmark and data to teach video world models object permanence.",
+     "badges": [
+      [
+       "81 HF upvotes",
+       "https://huggingface.co/papers/2609.28654",
+       "hf"
+      ],
+      [
+       "38 GitHub stars",
+       "https://github.com/hokindeng/object-permanence",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2609.28654"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2609.28654"
+      ],
+      [
+       "Code",
+       "https://github.com/hokindeng/object-permanence"
+      ],
+      [
+       "Project page",
+       "https://www.object-permanence.world/"
+      ]
+     ],
+     "byline": "Carnegie Mellon University · arXiv 2609.28654 · on HF Daily Papers 2026-09-25",
+     "tags": [
+      "World model",
+      "Benchmark"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2609.28654.png",
+     "img_alt": "Training Object Permanence in World Models"
+    }
+   ]
+  },
+  {
+   "heading": "VLAs & Robot Policies",
+   "items": [
+    {
+     "title": "Gemini Robotics 2: one brain for any robot, now whole-body",
+     "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+     "body": "<a href=\"https://deepmind.google/\">Google DeepMind</a> launched its next-generation robot model with <a href=\"https://apptronik.com/\">Apptronik</a> (<a href=\"https://x.com/GoogleDeepMind/status/2082844162928381956\">launch post</a>, <a href=\"https://www.youtube.com/watch?v=4lSQnrMC6nY\">video</a> with 6.04M views).",
+     "byline": "Google DeepMind · Jul 30",
+     "tags": [
+      "VLA",
+      "Launch"
+     ],
+     "img": "",
+     "img_alt": "Gemini Robotics 2: one brain for any robot, now whole-body",
+     "refs": [],
+     "badges": [
+      [
+       "5.4K likes",
+       "https://x.com/GoogleDeepMind/status/2082844162928381956",
+       "x"
+      ],
+      [
+       "2.63M views",
+       "https://x.com/GoogleDeepMind/status/2082844162928381956",
+       "x"
+      ],
+      [
+       "620 HN points",
+       "https://news.ycombinator.com/item?id=49111237",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Xiaomi-Robotics-1",
+     "url": "https://robotics.xiaomi.com/xiaomi-robotics-1.html",
+     "body": "<a href=\"https://robotics.xiaomi.com/xiaomi-robotics-1.html\">Xiaomi Robotics</a> trains a VLA on 100K+ hours of real trajectories for mobile manipulation in unseen homes.",
+     "badges": [
+      [
+       "69 HF upvotes",
+       "https://huggingface.co/papers/2607.15330",
+       "hf"
+      ],
+      [
+       "774 GitHub stars",
+       "https://github.com/XiaomiRobotics/Xiaomi-Robotics-1",
+       "gh"
+      ],
+      [
+       "528 HN points",
+       "https://news.ycombinator.com/item?id=48974454",
+       "hn"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2607.15330"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2607.15330"
+      ],
+      [
+       "Code",
+       "https://github.com/XiaomiRobotics/Xiaomi-Robotics-1"
+      ],
+      [
+       "Project page",
+       "https://robotics.xiaomi.com/xiaomi-robotics-1.html"
+      ]
+     ],
+     "byline": "Xiaomi Robotics · arXiv 2607.15330 · on HF Daily Papers 2026-07-20",
+     "tags": [
+      "VLA",
+      "Data scale"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2607.15330.png",
+     "img_alt": "Xiaomi-Robotics-1: Scaling Vision-Language-Action Models with over 100K Hours of Real-World Trajectories"
+    },
+    {
+     "title": "Mistral's Robostral Navigate",
+     "url": "https://mistral.ai/news/robostral-navigate/",
+     "body": "<a href=\"https://mistral.ai/news/robostral-navigate/\">Mistral AI</a> enters robotics with a navigation model it calls state of the art (<a href=\"https://news.ycombinator.com/item?id=48832212\">HN thread</a>, 111 comments)",
+     "byline": "Hacker News · 2026-07-08",
+     "tags": [
+      "Navigation",
+      "Launch",
+      "HN"
+     ],
+     "img": "https://mistral.ai/cms-media/api/media/file/Robostral-navigate.jpg",
+     "img_alt": "Mistral's Robostral Navigate",
+     "refs": [],
+     "badges": [
+      [
+       "488 HN points",
+       "https://news.ycombinator.com/item?id=48832212",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Generalist GEN-1.5 and in-context robot learning",
+     "url": "https://x.com/DrJimFan/status/2090465981240086992",
+     "body": "<a href=\"https://generalistai.com/\">Generalist AI</a>'s GEN-1.5 set off a \"hype wave,\" as NVIDIA's Jim Fan put it; with <a href=\"https://x.com/austinapatel/status/2092717963262755046\">Skild's S1</a> it pointed to robots learning from in-context demonstrations.",
+     "byline": "Aug 20 – 26",
+     "tags": [
+      "Foundation model",
+      "X"
+     ],
+     "img": "",
+     "img_alt": "Generalist GEN-1.5 and in-context robot learning",
+     "refs": [],
+     "badges": [
+      [
+       "1.1K likes",
+       "https://x.com/DrJimFan/status/2090465981240086992",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "NVIDIA Hydra-0: robot actions as motion in pixel space",
+     "url": "https://x.com/NVIDIARobotics/status/2094515571501015339",
+     "body": "<a href=\"https://research.nvidia.com/\">NVIDIA Research</a>'s generalist world-action model; Jim Fan's team also scaled a robot model to <a href=\"https://x.com/DrJimFan/status/2077414142340988962\">8,000 timesteps of context</a> (about 5 minutes of memory).",
+     "byline": "NVIDIA · Jul 15 – Aug 31",
+     "tags": [
+      "World-action model",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/media/HREwOedWUAEjf8E.jpg",
+     "img_alt": "NVIDIA Hydra-0: robot actions as motion in pixel space",
+     "refs": [],
+     "badges": [
+      [
+       "611 likes",
+       "https://x.com/NVIDIARobotics/status/2094515571501015339",
+       "x"
+      ],
+      [
+       "1.3K likes",
+       "https://x.com/DrJimFan/status/2077414142340988962",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Qwen-Drive-1.0: An Initial Step towards a Vision-Language Foundation Model for Autonomous Driving",
+     "url": "https://qwen.ai/blog?id=qwen-drive-1.0",
+     "body": "<a href=\"https://huggingface.co/Qwen\">Qwen</a> unifies 3D perception, VQA and motion planning in one driving foundation model.",
+     "badges": [
+      [
+       "127 HF upvotes",
+       "https://huggingface.co/papers/2609.00111",
+       "hf"
+      ],
+      [
+       "584 GitHub stars",
+       "https://github.com/QwenLM/Qwen-Drive-1.0",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2609.00111"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2609.00111"
+      ],
+      [
+       "Code",
+       "https://github.com/QwenLM/Qwen-Drive-1.0"
+      ],
+      [
+       "Project page",
+       "https://qwen.ai/blog?id=qwen-drive-1.0"
+      ]
+     ],
+     "byline": "Qwen · arXiv 2609.00111 · on HF Daily Papers 2026-09-02",
+     "tags": [
+      "AV",
+      "Foundation model"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2609.00111.png",
+     "img_alt": "Qwen-Drive-1.0: An Initial Step towards a Vision-Language Foundation Model for Autonomous Driving"
+    },
+    {
+     "title": "Show-Harness: Just a VLM Agent Can Play Robots",
+     "url": "https://showlab.github.io/Show-Harness/",
+     "body": "<a href=\"https://github.com/showlab\">Show Lab</a> shows a plain VLM agent can drive robots through discrete semantic actions.",
+     "badges": [
+      [
+       "98 HF upvotes",
+       "https://huggingface.co/papers/2609.10522",
+       "hf"
+      ],
+      [
+       "662 GitHub stars",
+       "https://github.com/showlab/Show-Harness",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2609.10522"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2609.10522"
+      ],
+      [
+       "Code",
+       "https://github.com/showlab/Show-Harness"
+      ],
+      [
+       "Project page",
+       "https://showlab.github.io/Show-Harness/"
+      ]
+     ],
+     "byline": "Show Lab · arXiv 2609.10522 · on HF Daily Papers 2026-09-10",
+     "tags": [
+      "Agents",
+      "VLA"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2609.10522.png",
+     "img_alt": "Show-Harness: Just a VLM Agent Can Play Robots"
+    },
+    {
+     "title": "Beyond Data Scaling: Representation-Centric Continued Pre-training for Vision-Language-Action Models",
+     "url": "https://starvla.github.io/VLAct",
+     "body": "The <a href=\"https://github.com/starVLA/starVLA\">starVLA</a> community recipe for continued VLA pretraining, one of the most-starred VLA codebases of the year.",
+     "badges": [
+      [
+       "68 HF upvotes",
+       "https://huggingface.co/papers/2608.27550",
+       "hf"
+      ],
+      [
+       "4K GitHub stars",
+       "https://github.com/starVLA/starVLA",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2608.27550"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2608.27550"
+      ],
+      [
+       "Code",
+       "https://github.com/starVLA/starVLA"
+      ],
+      [
+       "Project page",
+       "https://starvla.github.io/VLAct"
+      ]
+     ],
+     "byline": "Star Vision Language Action Models · arXiv 2608.27550 · on HF Daily Papers 2026-08-31",
+     "tags": [
+      "VLA",
+      "Open source"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2608.27550.png",
+     "img_alt": "Beyond Data Scaling: Representation-Centric Continued Pre-training for Vision-Language-Action Models"
+    },
+    {
+     "title": "OpenWAM: An Open, Modular Exploration Towards Systematic World-Action Model Pretraining",
+     "url": "https://openwam-official.github.io/",
+     "body": "An open, modular study of world-action model pretraining with real-robot results.",
+     "badges": [
+      [
+       "69 HF upvotes",
+       "https://huggingface.co/papers/2609.07398",
+       "hf"
+      ],
+      [
+       "1.2K GitHub stars",
+       "https://github.com/OpenWAM-Official/OpenWAM",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2609.07398"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2609.07398"
+      ],
+      [
+       "Code",
+       "https://github.com/OpenWAM-Official/OpenWAM"
+      ],
+      [
+       "Project page",
+       "https://openwam-official.github.io/"
+      ]
+     ],
+     "byline": "OpenWAM · arXiv 2609.07398 · on HF Daily Papers 2026-09-09",
+     "tags": [
+      "World-action model",
+      "Open source"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2609.07398.png",
+     "img_alt": "OpenWAM: An Open, Modular Exploration Towards Systematic World-Action Model Pretraining"
+    },
+    {
+     "title": "N_0-VTLA: Scaling Vision-Tactile-Language-Action Model with Latent Tactile Tokens",
+     "url": "https://research.neoteai.com/n0-vtla/",
+     "body": "<a href=\"https://github.com/neoteai\">NeoteAI</a> adds latent tactile tokens to a VLA for contact-rich manipulation.",
+     "badges": [
+      [
+       "64 HF upvotes",
+       "https://huggingface.co/papers/2607.23782",
+       "hf"
+      ],
+      [
+       "206 GitHub stars",
+       "https://github.com/neoteai/N0-VTLA",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2607.23782"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2607.23782"
+      ],
+      [
+       "Code",
+       "https://github.com/neoteai/N0-VTLA"
+      ],
+      [
+       "Project page",
+       "https://research.neoteai.com/n0-vtla/"
+      ]
+     ],
+     "byline": "NeoteAI · arXiv 2607.23782 · on HF Daily Papers 2026-08-03",
+     "tags": [
+      "Tactile",
+      "VLA"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2607.23782.png",
+     "img_alt": "N_0-VTLA: Scaling Vision-Tactile-Language-Action Model with Latent Tactile Tokens"
+    }
+   ]
+  },
+  {
+   "heading": "Sim & Robot Learning / Data",
+   "items": [
+    {
+     "title": "Zetta: a self-evolving embodied harness",
+     "url": "https://air-embodied-brain.github.io/zetta/",
+     "body": "A closed-loop embodied harness that evolves runtime critics and recovery skills online; the most-upvoted robotics paper of the quarter on HF.",
+     "badges": [
+      [
+       "138 HF upvotes",
+       "https://huggingface.co/papers/2608.16590",
+       "hf"
+      ],
+      [
+       "1.3K GitHub stars",
+       "https://github.com/air-embodied-brain/Zetta-Embodiment",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2608.16590"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2608.16590"
+      ],
+      [
+       "Code",
+       "https://github.com/air-embodied-brain/Zetta-Embodiment"
+      ],
+      [
+       "Project page",
+       "https://air-embodied-brain.github.io/zetta/"
+      ]
+     ],
+     "byline": "arXiv 2608.16590 · on HF Daily Papers 2026-08-20",
+     "tags": [
+      "Agents",
+      "Robot learning"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2608.16590.png",
+     "img_alt": "Zetta ζ: An Efficient Closed-Loop Embodied Harness for Self-Evolving Physical Intelligence"
+    },
+    {
+     "title": "Claude Code drives a real SO-ARM101",
+     "url": "https://x.com/LeRobotHF/status/2093074808141385788",
+     "body": "<a href=\"https://github.com/huggingface/lerobot\">LeRobot</a> tested Anthropic's MHS research preview on a real arm.",
+     "byline": "LeRobot · Aug 27",
+     "tags": [
+      "Agents",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2093069349636501504/img/vyjk3fJLAeYqijpy.jpg",
+     "img_alt": "Claude Code drives a real SO-ARM101",
+     "refs": [],
+     "badges": [
+      [
+       "652 likes",
+       "https://x.com/LeRobotHF/status/2093074808141385788",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "LeRobot v0.6.0: Imagine, Evaluate, Improve",
+     "url": "https://x.com/LeRobotHF/status/2074372843819941936",
+     "body": "<a href=\"https://github.com/huggingface/lerobot\">Hugging Face</a> closed the robot-learning loop with world-model tooling, evals and <a href=\"https://x.com/LeRobotHF/status/2079544420173844869\">3D depth input</a>.",
+     "byline": "LeRobot · Jul 7",
+     "tags": [
+      "Open source",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2074185878314901504/img/3g_OrYyAytmxdUIh.jpg",
+     "img_alt": "LeRobot v0.6.0: Imagine, Evaluate, Improve",
+     "refs": [],
+     "badges": [
+      [
+       "626 likes",
+       "https://x.com/LeRobotHF/status/2074372843819941936",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "NVIDIA SONIC published in Science",
+     "url": "https://x.com/NVIDIARobotics/status/2087643078899458384",
+     "body": "NVIDIA's large-scale motion-tracking approach to humanoid whole-body control.",
+     "byline": "NVIDIA · Aug 12",
+     "tags": [
+      "Humanoids",
+      "Control"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2087642869838548992/img/QNQZql7y5TyhBFHH.jpg",
+     "img_alt": "NVIDIA SONIC published in Science",
+     "refs": [],
+     "badges": [
+      [
+       "417 likes",
+       "https://x.com/NVIDIARobotics/status/2087643078899458384",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Grounded API: hand tracking and SLAM for egocentric data",
+     "url": "https://x.com/GroundedSI/status/2100269168629317698",
+     "body": "Grounded claims state-of-the-art hand tracking (<1 cm) and SLAM; <a href=\"https://x.com/LeRobotHF/status/2100271714730979630\">LeRobot</a> supports its exports (company benchmark claims).",
+     "byline": "Sep 16",
+     "tags": [
+      "Data",
+      "Egocentric"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2100269065743081472/img/u-IVrv9MT4alsA_y.jpg",
+     "img_alt": "Grounded API: hand tracking and SLAM for egocentric data",
+     "refs": [],
+     "badges": [
+      [
+       "466 likes",
+       "https://x.com/GroundedSI/status/2100269168629317698",
+       "x"
+      ],
+      [
+       "178.1K views",
+       "https://x.com/GroundedSI/status/2100269168629317698",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Open-AoE: An Open Egocentric Manipulation Dataset and Toolchain for Embodied Learning",
+     "url": "https://arxiv.org/abs/2607.14183",
+     "body": "<a href=\"https://huggingface.co/inclusionAI\">inclusionAI</a> (Ant) open-sources smartphone-captured egocentric manipulation data and tools.",
+     "badges": [
+      [
+       "64 HF upvotes",
+       "https://huggingface.co/papers/2607.14183",
+       "hf"
+      ],
+      [
+       "190 GitHub stars",
+       "https://github.com/ant-research/Open-AoE",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2607.14183"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2607.14183"
+      ],
+      [
+       "Code",
+       "https://github.com/ant-research/Open-AoE"
+      ]
+     ],
+     "byline": "inclusionAI · arXiv 2607.14183 · on HF Daily Papers 2026-07-21",
+     "tags": [
+      "Dataset",
+      "Egocentric"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2607.14183.png",
+     "img_alt": "Open-AoE: An Open Egocentric Manipulation Dataset and Toolchain for Embodied Learning"
+    },
+    {
+     "title": "HumanCLAW: Can Vision-Language Models Act Through a Body?",
+     "url": "https://human-claw.github.io/",
+     "body": "<a href=\"https://huggingface.co/papers/2607.27180\">Meta</a> tests whether VLMs can act through a body by separating decisions from motor control.",
+     "badges": [
+      [
+       "72 HF upvotes",
+       "https://huggingface.co/papers/2607.27180",
+       "hf"
+      ],
+      [
+       "131 GitHub stars",
+       "https://github.com/Human-CLAW/HumanCLAW",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2607.27180"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2607.27180"
+      ],
+      [
+       "Code",
+       "https://github.com/Human-CLAW/HumanCLAW"
+      ],
+      [
+       "Project page",
+       "https://human-claw.github.io/"
+      ]
+     ],
+     "byline": "Meta Research · arXiv 2607.27180 · on HF Daily Papers 2026-07-30",
+     "tags": [
+      "Benchmark",
+      "Embodied"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2607.27180.png",
+     "img_alt": "HumanCLAW: Can Vision-Language Models Act Through a Body?"
+    },
+    {
+     "title": "Needle2: a 14 MB agentic LLM for phones, wearables and robots",
+     "url": "https://cactuscompute.com/needle",
+     "body": "<a href=\"https://cactuscompute.com/needle\">Cactus Compute</a> (<a href=\"https://news.ycombinator.com/item?id=49246804\">HN thread</a>, 185 comments)",
+     "byline": "Hacker News · 2026-08-10",
+     "tags": [
+      "Edge AI",
+      "HN"
+     ],
+     "img": "https://cactuscompute.com/opengraph-image?9df76a35fe8276e2",
+     "img_alt": "Needle2: a 14 MB agentic LLM for phones, wearables and robots",
+     "refs": [],
+     "badges": [
+      [
+       "537 HN points",
+       "https://news.ycombinator.com/item?id=49246804",
+       "hn"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Hardware & Sensors",
+   "items": [
+    {
+     "title": "Berkeley Humanoid Lite: an open humanoid under $5,000",
+     "url": "https://x.com/simplifyinAI/status/2105130625808347511",
+     "body": "UC Berkeley's open humanoid uses low-cost actuators, with a reported <a href=\"https://x.com/21nemus/status/2090029679382032827\">$4,312 bill of materials</a>.",
+     "byline": "Aug 19 – Sep 30",
+     "tags": [
+      "Open hardware",
+      "Humanoids",
+      "X"
+     ],
+     "img": "",
+     "img_alt": "Berkeley Humanoid Lite: an open humanoid under $5,000",
+     "refs": [],
+     "badges": [
+      [
+       "786 likes",
+       "https://x.com/simplifyinAI/status/2105130625808347511",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "OpenArm: an open-source 7-DOF humanoid arm",
+     "url": "https://github.com/enactic/OpenArm",
+     "body": "<a href=\"https://github.com/enactic/OpenArm\">GitHub</a> (<a href=\"https://news.ycombinator.com/item?id=49684289\">HN thread</a>, 57 comments)",
+     "byline": "Hacker News · 2026-09-13",
+     "tags": [
+      "Open hardware",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "OpenArm: an open-source 7-DOF humanoid arm",
+     "refs": [],
+     "badges": [
+      [
+       "215 HN points",
+       "https://news.ycombinator.com/item?id=49684289",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Launch HN: Nori Robotics, a low-cost humanoid for development",
+     "url": "https://www.norirobotics.com/",
+     "body": "<a href=\"https://www.norirobotics.com/\">Nori Robotics</a> (<a href=\"https://news.ycombinator.com/item?id=49525153\">HN thread</a>, 66 comments)",
+     "byline": "Hacker News · 2026-09-01",
+     "tags": [
+      "Humanoids",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "Launch HN: Nori Robotics, a low-cost humanoid for development",
+     "refs": [],
+     "badges": [
+      [
+       "201 HN points",
+       "https://news.ycombinator.com/item?id=49525153",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Oomwoo: an open-source robot vacuum you build yourself",
+     "url": "https://makerspet.com/blog/building-an-open-source-robot-vacuum-meet-oomwoo/",
+     "body": "<a href=\"https://makerspet.com/blog/building-an-open-source-robot-vacuum-meet-oomwoo/\">Makerspet</a>; <a href=\"https://github.com/makerspet/oomwoo\">GitHub</a> (<a href=\"https://news.ycombinator.com/item?id=48755005\">HN thread</a>, 98 comments)",
+     "byline": "Hacker News · 2026-07-02",
+     "tags": [
+      "Open hardware",
+      "Makers",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "Oomwoo: an open-source robot vacuum you build yourself",
+     "refs": [],
+     "badges": [
+      [
+       "480 HN points",
+       "https://news.ycombinator.com/item?id=48755005",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Jim Fan on touch: the most under-explored modality",
+     "url": "https://x.com/DrJimFan/status/2090832821036470626",
+     "body": "NVIDIA and Berkeley also open-sourced <a href=\"https://x.com/Humanoidguide/status/2090866888901337425\">T-Rex</a>, pairing fast tactile feedback with slower visual planning.",
+     "byline": "Aug 21",
+     "tags": [
+      "Tactile",
+      "X"
+     ],
+     "img": "",
+     "img_alt": "Jim Fan on touch: the most under-explored modality",
+     "refs": [],
+     "badges": [
+      [
+       "952 likes",
+       "https://x.com/DrJimFan/status/2090832821036470626",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Unitree Dex5-S: a 22-DOF dexterous hand",
+     "url": "https://www.youtube.com/watch?v=LAT2RIKjhTo",
+     "body": "<a href=\"https://www.unitree.com/\">Unitree</a>'s new hand.",
+     "byline": "Unitree Robotics on YouTube · 2026-09-21 · 0:44",
+     "tags": [
+      "Hands",
+      "YouTube"
+     ],
+     "img": "",
+     "img_alt": "Unitree Dex5-S: a 22-DOF dexterous hand",
+     "refs": [],
+     "badges": [
+      [
+       "3.07M views",
+       "https://www.youtube.com/watch?v=LAT2RIKjhTo",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "The newest ESP32 can run Linux",
+     "url": "https://www.xda-developers.com/newest-esp32-run-linux-close-to-raspberry-pi/",
+     "body": "<a href=\"https://www.xda-developers.com/newest-esp32-run-linux-close-to-raspberry-pi/\">XDA</a> on the ESP32-S31; see also <a href=\"https://github.com/GrieferPig/esp32-s31-linux\">Linux on ESP32</a> (<a href=\"https://news.ycombinator.com/item?id=49828969\">HN thread</a>, 124 comments)",
+     "byline": "Hacker News · 2026-09-24",
+     "tags": [
+      "Chips",
+      "Makers",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "The newest ESP32 can run Linux",
+     "refs": [],
+     "badges": [
+      [
+       "237 HN points",
+       "https://news.ycombinator.com/item?id=49828969",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "AMD and Arduino target robot compute",
+     "url": "https://www.therobotreport.com/top-10-robotics-stories-july-2026/",
+     "body": "AMD launched Ryzen AI Embedded X100 and a Kria robotics platform (<a href=\"https://www.therobotreport.com/top-10-robotics-stories-july-2026/\">The Robot Report, July</a>); Qualcomm's Arduino opened pre-orders for VENTUNO Q on Dragonwing IQ8 (<a href=\"https://www.therobotreport.com/top-10-robotics-stories-of-september-2026/\">The Robot Report, September</a>).",
+     "byline": "July – September",
+     "tags": [
+      "Compute"
+     ],
+     "img": "",
+     "img_alt": "AMD and Arduino target robot compute",
+     "refs": [],
+     "badges": []
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Dec 4, 2026 for Latent Worlds DevRel from Hugging Face Daily Papers (every day Jul 1 – Sep 30 pulled via the HF API), arXiv, GitHub, Hacker News (Algolia API), X (X API), YouTube and lab pages. HF upvotes, GitHub stars, X counts, YouTube views and HN points are lifetime counts read Dec 4, 2026. Benchmark figures are the labs' own claims."
+}

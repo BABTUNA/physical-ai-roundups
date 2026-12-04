@@ -1,0 +1,1083 @@
+{
+ "kind": "viral",
+ "period": "2026-Q3",
+ "period_label": "July 1 – September 30, 2026",
+ "title": "Physical AI Viral & Project Ideas · Q3 2026 (Jul–Sep)",
+ "description": "Q3 2026: robot fights everywhere (Musk's 122K-like clip, Unitree's combat league, Vlad's 12.5M-view video), Hyundai's 18M-view robot film, World Labs Atlas, a $1,600 ESP32 bowling-center rebuild and five project ideas.",
+ "og_image": "https://img.youtube.com/vi/jmBRjeLVkZQ/hqdefault.jpg",
+ "lede": "<strong>Robot fights became the format of the summer:</strong> <a href=\"https://x.com/elonmusk/status/2078521506007560474\">Musk</a>, <a href=\"https://x.com/UnitreeRobotics/status/2075157558889984076\">Unitree</a> and <a href=\"https://www.youtube.com/watch?v=y-LX2ORr6JQ\">Vlad</a> all scored with them, while makers rebuilt a <a href=\"https://news.ycombinator.com/item?id=48968606\">bowling center with ESP32s</a>.",
+ "top10_heading": "Top 10 viral of the quarter",
+ "top10": [
+  {
+   "title": "Musk: 'Robot fights are fun'",
+   "url": "https://x.com/elonmusk/status/2078521506007560474",
+   "body": "A robot-fight clip.",
+   "refs": [],
+   "badges": [
+    [
+     "122.6K likes",
+     "https://x.com/elonmusk/status/2078521506007560474",
+     "x"
+    ],
+    [
+     "12.33M views",
+     "https://x.com/elonmusk/status/2078521506007560474",
+     "x"
+    ]
+   ],
+   "meta": "Jul 18"
+  },
+  {
+   "title": "World Labs Atlas",
+   "url": "https://x.com/theworldlabs/status/2094839756329041984",
+   "body": "A world-model launch that went viral.",
+   "refs": [],
+   "badges": [
+    [
+     "32.3K likes",
+     "https://x.com/theworldlabs/status/2094839756329041984",
+     "x"
+    ],
+    [
+     "10.93M views",
+     "https://x.com/theworldlabs/status/2094839756329041984",
+     "x"
+    ]
+   ],
+   "meta": "Sep 1"
+  },
+  {
+   "title": "Hyundai x BBC: The Training Ground",
+   "url": "https://www.youtube.com/watch?v=jmBRjeLVkZQ",
+   "body": "A robot film.",
+   "refs": [],
+   "badges": [
+    [
+     "18.05M views",
+     "https://www.youtube.com/watch?v=jmBRjeLVkZQ",
+     "yt"
+    ]
+   ],
+   "meta": "Jul 7"
+  },
+  {
+   "title": "Unitree's combat competition",
+   "url": "https://x.com/UnitreeRobotics/status/2075157558889984076",
+   "body": "Robot fights go pro.",
+   "refs": [],
+   "badges": [
+    [
+     "1.9K likes",
+     "https://x.com/UnitreeRobotics/status/2075157558889984076",
+     "x"
+    ],
+    [
+     "13.47M views",
+     "https://x.com/UnitreeRobotics/status/2075157558889984076",
+     "x"
+    ]
+   ],
+   "meta": "Jul 9"
+  },
+  {
+   "title": "Vlad: $60,000 robot fights",
+   "url": "https://www.youtube.com/watch?v=y-LX2ORr6JQ",
+   "body": "A YouTube robot-fight format.",
+   "refs": [],
+   "badges": [
+    [
+     "12.51M views",
+     "https://www.youtube.com/watch?v=y-LX2ORr6JQ",
+     "yt"
+    ]
+   ],
+   "meta": "Jul 4"
+  },
+  {
+   "title": "Unitree AS2-W",
+   "url": "https://www.youtube.com/watch?v=Xha2TJ_1C6Q",
+   "body": "A wheeled quadruped.",
+   "refs": [],
+   "badges": [
+    [
+     "11.57M views",
+     "https://www.youtube.com/watch?v=Xha2TJ_1C6Q",
+     "yt"
+    ]
+   ],
+   "meta": "Jul 24"
+  },
+  {
+   "title": "Figure retires F.02",
+   "url": "https://x.com/Figure_robot/status/2105316680251650555",
+   "body": "Robots jump into a Finnish lake.",
+   "refs": [],
+   "badges": [
+    [
+     "11.5K likes",
+     "https://x.com/Figure_robot/status/2105316680251650555",
+     "x"
+    ],
+    [
+     "3.40M views",
+     "https://x.com/Figure_robot/status/2105316680251650555",
+     "x"
+    ]
+   ],
+   "meta": "Sep 30"
+  },
+  {
+   "title": "ESP32s replace a $120K bowling system",
+   "url": "https://news.ycombinator.com/item?id=48968606",
+   "body": "The top maker story.",
+   "refs": [],
+   "badges": [
+    [
+     "2935 HN points",
+     "https://news.ycombinator.com/item?id=48968606",
+     "hn"
+    ]
+   ],
+   "meta": "Jul 19"
+  },
+  {
+   "title": "Galbot AstraTennis",
+   "url": "https://www.youtube.com/watch?v=bcVNBn5R_rY",
+   "body": "A humanoid tennis player.",
+   "refs": [],
+   "badges": [
+    [
+     "7.02M views",
+     "https://www.youtube.com/watch?v=bcVNBn5R_rY",
+     "yt"
+    ]
+   ],
+   "meta": "Aug 22"
+  },
+  {
+   "title": "Keio's flying helium robots",
+   "url": "https://www.reddit.com/r/singularity/comments/1uwc0oi/",
+   "body": "Soft indoor robots.",
+   "refs": [],
+   "badges": [
+    [
+     "1716 upvotes (archived)",
+     "https://www.reddit.com/r/singularity/comments/1uwc0oi/",
+     "rd"
+    ]
+   ],
+   "meta": "Jul 14"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Maker / Arduino / ESP32",
+   "intro": "Builds worth copying, with the original post linked.",
+   "items": [
+    {
+     "title": "Show HN: replacing a $120K bowling-center system with $1,600 of ESP32s",
+     "url": "https://news.ycombinator.com/item?id=48968606",
+     "body": "The quarter's top maker thread on HN by a wide margin (<a href=\"https://news.ycombinator.com/item?id=48968606\">HN thread</a>, 359 comments)",
+     "byline": "Hacker News · 2026-07-19",
+     "tags": [
+      "Maker",
+      "ESP32",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "Show HN: replacing a $120K bowling-center system with $1,600 of ESP32s",
+     "refs": [],
+     "badges": [
+      [
+       "2935 HN points",
+       "https://news.ycombinator.com/item?id=48968606",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "QuadRF spots drones and sees Wi-Fi through a wall",
+     "url": "https://www.jeffgeerling.com/blog/2026/quadrf-can-spot-drones-and-see-wifi-through-my-wall/",
+     "body": "<a href=\"https://www.jeffgeerling.com/blog/2026/quadrf-can-spot-drones-and-see-wifi-through-my-wall/\">Jeff Geerling</a> (<a href=\"https://news.ycombinator.com/item?id=48861717\">HN thread</a>, 236 comments)",
+     "byline": "Hacker News · 2026-07-10",
+     "tags": [
+      "Maker",
+      "RF",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "QuadRF spots drones and sees Wi-Fi through a wall",
+     "refs": [],
+     "badges": [
+      [
+       "754 HN points",
+       "https://news.ycombinator.com/item?id=48861717",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "ElectroPup: a 3D-printed robot dog on a Raspberry Pi 5",
+     "url": "https://x.com/Alacritic_Super/status/2096980347250757907",
+     "body": "12 BLDC motors, CAN bus control and custom PCBs, all open source.",
+     "byline": "@Alacritic_Super on X · 2026-09-07",
+     "tags": [
+      "Maker",
+      "Raspberry Pi",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2096980314732306432/img/93irHK-zziblzykZ.jpg",
+     "img_alt": "ElectroPup: a 3D-printed robot dog on a Raspberry Pi 5",
+     "refs": [],
+     "badges": [
+      [
+       "1.3K likes",
+       "https://x.com/Alacritic_Super/status/2096980347250757907",
+       "x"
+      ],
+      [
+       "53.6K views",
+       "https://x.com/Alacritic_Super/status/2096980347250757907",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "A Nixie-inspired LCD clock",
+     "url": "https://www.reddit.com/r/arduino/comments/1wlaw4h/my_nixie_inspired_lcd_clock/",
+     "body": "The top <a href=\"https://www.reddit.com/r/arduino/\">r/arduino</a> post of the quarter.",
+     "byline": "r/arduino · 2026-09-20",
+     "tags": [
+      "Maker",
+      "Arduino",
+      "Reddit"
+     ],
+     "img": "https://external-preview.redd.it/eG82aWY2Z2ZzbXFoMTd1Py6ow9_E0QOWnWNVJB_GzhvNEAeGNZtS0a_nvc9m.png?format=pjpg&auto=webp&s=d9d684b61b2b19511e5e3f4878e69c86c672cc92",
+     "img_alt": "A Nixie-inspired LCD clock",
+     "refs": [],
+     "badges": [
+      [
+       "1701 upvotes (archived)",
+       "https://www.reddit.com/r/arduino/comments/1wlaw4h/my_nixie_inspired_lcd_clock/",
+       "rd"
+      ]
+     ]
+    },
+    {
+     "title": "An ESP32 plane radar for the desk",
+     "url": "https://blog.ktz.me/esp32-plane-radar/",
+     "body": "<a href=\"https://blog.ktz.me/esp32-plane-radar/\">Write-up</a> (<a href=\"https://news.ycombinator.com/item?id=49054107\">HN thread</a>, 55 comments)",
+     "byline": "Hacker News · 2026-07-26",
+     "tags": [
+      "Maker",
+      "ESP32",
+      "HN"
+     ],
+     "img": "https://pub-430e0c9ecb66464fa6999cd23a749d13.r2.dev/content/images/2026/07/esp32-plane-radar/img-3936.webp",
+     "img_alt": "An ESP32 plane radar for the desk",
+     "refs": [],
+     "badges": [
+      [
+       "273 HN points",
+       "https://news.ycombinator.com/item?id=49054107",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "A mini 6-DOF arm with 3D-printed planetary gearboxes",
+     "url": "https://x.com/IlirAliu_/status/2075851609767051545",
+     "body": "Stepper-driven, with split-ring gearboxes; GitHub linked in the post.",
+     "byline": "@IlirAliu_ on X · 2026-07-11",
+     "tags": [
+      "Maker",
+      "Robot arm",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/ext_tw_video_thumb/2075851588913004545/pu/img/ULGP-xInwsqfYnFt.jpg",
+     "img_alt": "A mini 6-DOF arm with 3D-printed planetary gearboxes",
+     "refs": [],
+     "badges": [
+      [
+       "640 likes",
+       "https://x.com/IlirAliu_/status/2075851609767051545",
+       "x"
+      ],
+      [
+       "32.8K views",
+       "https://x.com/IlirAliu_/status/2075851609767051545",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "text-to-cad lets coding agents design real CAD parts",
+     "url": "https://x.com/thesupermannx/status/2078892919038287950",
+     "body": "<a href=\"https://github.com/earthtojake/text-to-cad\">text-to-cad</a> turns Claude Code or Codex into a CAD engineer.",
+     "byline": "@thesupermannx on X · 2026-07-19",
+     "tags": [
+      "Maker",
+      "CAD",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2078892720425504768/img/LNCeWpbGcbVQGLif.jpg",
+     "img_alt": "text-to-cad lets coding agents design real CAD parts",
+     "refs": [],
+     "badges": [
+      [
+       "1.4K likes",
+       "https://x.com/thesupermannx/status/2078892919038287950",
+       "x"
+      ],
+      [
+       "132.1K views",
+       "https://x.com/thesupermannx/status/2078892919038287950",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Offline maps on a $40 ESP32-S3 AMOLED bike navigator",
+     "url": "https://www.reddit.com/r/esp32/comments/1v8psl6/i_got_selfhosted_offline_maps_rendering_on_a_40/",
+     "body": "Shared on <a href=\"https://www.reddit.com/r/esp32/\">r/esp32</a>.",
+     "byline": "r/esp32 · 2026-07-28",
+     "tags": [
+      "Maker",
+      "ESP32",
+      "Reddit"
+     ],
+     "img": "",
+     "img_alt": "Offline maps on a $40 ESP32-S3 AMOLED bike navigator",
+     "refs": [],
+     "badges": [
+      [
+       "907 upvotes (archived)",
+       "https://www.reddit.com/r/esp32/comments/1v8psl6/i_got_selfhosted_offline_maps_rendering_on_a_40/",
+       "rd"
+      ]
+     ]
+    },
+    {
+     "title": "An acoustic drone detector on an ESP32-S3",
+     "url": "https://www.reddit.com/r/esp32/comments/1wanqqw/i_built_an_acoustic_drone_detector_on_an_esp32s3/",
+     "body": "Four MEMS mics and an FFT every 32 ms, on <a href=\"https://www.reddit.com/r/esp32/\">r/esp32</a>.",
+     "byline": "r/esp32 · 2026-09-08",
+     "tags": [
+      "Maker",
+      "Drones",
+      "Reddit"
+     ],
+     "img": "https://external-preview.redd.it/dZ1zahErB6f_pwHHp2ZcqQsa7P_a6VvSWT7VQN9dMmw.jpeg?auto=webp&s=27abad0aefc02bc14663f0bfede9213ad1c9383f",
+     "img_alt": "An acoustic drone detector on an ESP32-S3",
+     "refs": [],
+     "badges": [
+      [
+       "209 upvotes (archived)",
+       "https://www.reddit.com/r/esp32/comments/1wanqqw/i_built_an_acoustic_drone_detector_on_an_esp32s3/",
+       "rd"
+      ]
+     ]
+    },
+    {
+     "title": "JBR-001: an open-source 3D-printable desktop robot",
+     "url": "https://projecthub.arduino.cc/syntheticaidata/jbr-001-a-desktop-companion-robot-powered-by-arduino-uno-q-b11c96",
+     "body": "<a href=\"https://projecthub.arduino.cc/syntheticaidata/jbr-001-a-desktop-companion-robot-powered-by-arduino-uno-q-b11c96\">Arduino Project Hub</a> (<a href=\"https://news.ycombinator.com/item?id=49890707\">HN thread</a>, 32 comments)",
+     "byline": "Hacker News · 2026-09-29",
+     "tags": [
+      "Maker",
+      "Desk robot",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "JBR-001: an open-source 3D-printable desktop robot",
+     "refs": [],
+     "badges": [
+      [
+       "133 HN points",
+       "https://news.ycombinator.com/item?id=49890707",
+       "hn"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Viral in Physical AI",
+   "intro": "By platform, with lifetime engagement counts read Dec 4, 2026.",
+   "groups": [
+    {
+     "subhead": "X",
+     "items": [
+      {
+       "title": "Musk: 'Robot fights are fun'",
+       "url": "https://x.com/elonmusk/status/2078521506007560474",
+       "body": "A robot-fight clip; the quarter's most-liked robotics post we found.",
+       "byline": "@elonmusk on X · 2026-07-18",
+       "tags": [
+        "Humanoids",
+        "X"
+       ],
+       "img": "https://pbs.twimg.com/amplify_video_thumb/2077931160538329088/img/r_NBEWycIo6qWIpJ.jpg",
+       "img_alt": "Musk: 'Robot fights are fun'",
+       "refs": [],
+       "badges": [
+        [
+         "122.6K likes",
+         "https://x.com/elonmusk/status/2078521506007560474",
+         "x"
+        ],
+        [
+         "12.33M views",
+         "https://x.com/elonmusk/status/2078521506007560474",
+         "x"
+        ]
+       ]
+      },
+      {
+       "title": "Musk: Cybercab is 'a lounge on wheels'",
+       "url": "https://x.com/elonmusk/status/2095584908852805643",
+       "body": "One of a burst of Cybercab posts around the first public rides.",
+       "byline": "@elonmusk on X · 2026-09-03",
+       "tags": [
+        "AV",
+        "X"
+       ],
+       "img": "",
+       "img_alt": "Musk: Cybercab is 'a lounge on wheels'",
+       "refs": [],
+       "badges": [
+        [
+         "44.9K likes",
+         "https://x.com/elonmusk/status/2095584908852805643",
+         "x"
+        ],
+        [
+         "7.98M views",
+         "https://x.com/elonmusk/status/2095584908852805643",
+         "x"
+        ]
+       ]
+      },
+      {
+       "title": "Unitree's 2026 humanoid combat competition",
+       "url": "https://x.com/UnitreeRobotics/status/2075157558889984076",
+       "body": "The CMG robot-combat league announcement.",
+       "byline": "@UnitreeRobotics on X · 2026-07-09",
+       "tags": [
+        "Humanoids",
+        "X"
+       ],
+       "img": "https://pbs.twimg.com/amplify_video_thumb/2075155706051952640/img/WCumT-PpopPudbmf.jpg",
+       "img_alt": "Unitree's 2026 humanoid combat competition",
+       "refs": [],
+       "badges": [
+        [
+         "1.9K likes",
+         "https://x.com/UnitreeRobotics/status/2075157558889984076",
+         "x"
+        ],
+        [
+         "13.47M views",
+         "https://x.com/UnitreeRobotics/status/2075157558889984076",
+         "x"
+        ]
+       ]
+      },
+      {
+       "title": "Unitree: world-model-driven autonomous robot combat",
+       "url": "https://x.com/UnitreeRobotics/status/2096932273602048258",
+       "body": "Powered by Unitree's UnifoLM-X2-1.0 world-action model (company claim).",
+       "byline": "@UnitreeRobotics on X · 2026-09-07",
+       "tags": [
+        "Humanoids",
+        "World models",
+        "X"
+       ],
+       "img": "https://pbs.twimg.com/amplify_video_thumb/2096921277940543488/img/gfqT-kgxVfhzKLZt.jpg",
+       "img_alt": "Unitree: world-model-driven autonomous robot combat",
+       "refs": [],
+       "badges": [
+        [
+         "4.2K likes",
+         "https://x.com/UnitreeRobotics/status/2096932273602048258",
+         "x"
+        ],
+        [
+         "5.94M views",
+         "https://x.com/UnitreeRobotics/status/2096932273602048258",
+         "x"
+        ]
+       ]
+      },
+      {
+       "title": "19 Unitree humanoids perform live at WorldSkills Shanghai",
+       "url": "https://x.com/UnitreeRobotics/status/2103025066212819390",
+       "body": "Billed as the largest live full-size humanoid show.",
+       "byline": "@UnitreeRobotics on X · 2026-09-24",
+       "tags": [
+        "Humanoids",
+        "X"
+       ],
+       "img": "https://pbs.twimg.com/amplify_video_thumb/2103008644816310272/img/nevJdGmk4JWwoULk.jpg",
+       "img_alt": "19 Unitree humanoids perform live at WorldSkills Shanghai",
+       "refs": [],
+       "badges": [
+        [
+         "4.6K likes",
+         "https://x.com/UnitreeRobotics/status/2103025066212819390",
+         "x"
+        ],
+        [
+         "3.87M views",
+         "https://x.com/UnitreeRobotics/status/2103025066212819390",
+         "x"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "subhead": "YouTube",
+     "items": [
+      {
+       "title": "Hyundai x BBC: The Training Ground",
+       "url": "https://www.youtube.com/watch?v=jmBRjeLVkZQ",
+       "body": "<a href=\"https://www.youtube.com/@HyundaiWorldwide\">Hyundai</a>'s robot film was the quarter's most-viewed robotics video we found.",
+       "byline": "HyundaiWorldwide on YouTube · 2026-07-07 · 3:40",
+       "tags": [
+        "YouTube",
+        "Video"
+       ],
+       "img": "https://img.youtube.com/vi/jmBRjeLVkZQ/hqdefault.jpg",
+       "img_alt": "Hyundai x BBC: The Training Ground",
+       "refs": [],
+       "badges": [
+        [
+         "18.05M views",
+         "https://www.youtube.com/watch?v=jmBRjeLVkZQ",
+         "yt"
+        ]
+       ]
+      },
+      {
+       "title": "Vlad: $60,000 robots fight for $1,000",
+       "url": "https://www.youtube.com/watch?v=y-LX2ORr6JQ",
+       "body": "Robot fights as a YouTube format.",
+       "byline": "Vlad on YouTube · 2026-07-04 · 23:08",
+       "tags": [
+        "YouTube",
+        "Video"
+       ],
+       "img": "https://img.youtube.com/vi/y-LX2ORr6JQ/hqdefault.jpg",
+       "img_alt": "Vlad: $60,000 robots fight for $1,000",
+       "refs": [],
+       "badges": [
+        [
+         "12.51M views",
+         "https://www.youtube.com/watch?v=y-LX2ORr6JQ",
+         "yt"
+        ]
+       ]
+      },
+      {
+       "title": "Unitree Super Athlete AS2-W",
+       "url": "https://www.youtube.com/watch?v=Xha2TJ_1C6Q",
+       "body": "<a href=\"https://www.unitree.com/As2-W/\">Unitree</a>'s wheeled quadruped.",
+       "byline": "Unitree Robotics on YouTube · 2026-07-24 · 1:04",
+       "tags": [
+        "YouTube",
+        "Video"
+       ],
+       "img": "https://img.youtube.com/vi/Xha2TJ_1C6Q/hqdefault.jpg",
+       "img_alt": "Unitree Super Athlete AS2-W",
+       "refs": [],
+       "badges": [
+        [
+         "11.57M views",
+         "https://www.youtube.com/watch?v=Xha2TJ_1C6Q",
+         "yt"
+        ]
+       ]
+      },
+      {
+       "title": "Galbot: from AlphaGo to AstraTennis",
+       "url": "https://www.youtube.com/watch?v=bcVNBn5R_rY",
+       "body": "Billed as the first autonomous humanoid tennis player.",
+       "byline": "Galbot on YouTube · 2026-08-22 · 0:44",
+       "tags": [
+        "YouTube",
+        "Video"
+       ],
+       "img": "https://img.youtube.com/vi/bcVNBn5R_rY/hqdefault.jpg",
+       "img_alt": "Galbot: from AlphaGo to AstraTennis",
+       "refs": [],
+       "badges": [
+        [
+         "7.02M views",
+         "https://www.youtube.com/watch?v=bcVNBn5R_rY",
+         "yt"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "subhead": "Hacker News",
+     "items": [
+      {
+       "title": "London Gatwick launches robotic airport parking",
+       "url": "https://aerospaceglobalnews.com/news/gatwick-airport-robotic-parking-stanley-robotics/",
+       "body": "<a href=\"https://aerospaceglobalnews.com/news/gatwick-airport-robotic-parking-stanley-robotics/\">Aerospace Global News</a> (<a href=\"https://news.ycombinator.com/item?id=49058669\">HN thread</a>, 263 comments)",
+       "byline": "Hacker News · 2026-07-26",
+       "tags": [
+        "HN",
+        "Robots"
+       ],
+       "img": "https://aerospaceglobalnews.com/wp-content/uploads/2026/07/6a61de120354b41c5c00cf08.jpeg",
+       "img_alt": "London Gatwick launches robotic airport parking",
+       "refs": [],
+       "badges": [
+        [
+         "291 HN points",
+         "https://news.ycombinator.com/item?id=49058669",
+         "hn"
+        ]
+       ]
+      },
+      {
+       "title": "'I'm being cyberattacked by Tesla, Inc'",
+       "url": "https://dreamstation.systems/personal/tesla.html",
+       "body": "<a href=\"https://dreamstation.systems/personal/tesla.html\">Blog post</a> (<a href=\"https://news.ycombinator.com/item?id=49686766\">HN thread</a>, 119 comments)",
+       "byline": "Hacker News · 2026-09-13",
+       "tags": [
+        "HN",
+        "Tesla"
+       ],
+       "img": "",
+       "img_alt": "'I'm being cyberattacked by Tesla, Inc'",
+       "refs": [],
+       "badges": [
+        [
+         "458 HN points",
+         "https://news.ycombinator.com/item?id=49686766",
+         "hn"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "subhead": "Reddit",
+     "intro": "Scores come from the Arctic Shift archive and may be lower than live Reddit counts.",
+     "items": [
+      {
+       "title": "Keio University's helium-filled flying robots",
+       "url": "https://www.reddit.com/r/singularity/comments/1uwc0oi/keio_university_made_these_soft_heliumfilled/",
+       "body": "Soft robots that follow you around; the top robot post on <a href=\"https://www.reddit.com/r/singularity/\">r/singularity</a>.",
+       "byline": "r/singularity · 2026-07-14",
+       "tags": [
+        "Reddit"
+       ],
+       "img": "https://external-preview.redd.it/ajVhY3ZmNjNzN2RoMR6QccDEy8sTDBD88IWlKZO9678uQCNKkvFGczYWd60j.png?format=pjpg&auto=webp&s=e949e456f5339e6519085b359b3591272d9c2746",
+       "img_alt": "Keio University's helium-filled flying robots",
+       "refs": [],
+       "badges": [
+        [
+         "1716 upvotes (archived)",
+         "https://www.reddit.com/r/singularity/comments/1uwc0oi/keio_university_made_these_soft_heliumfilled/",
+         "rd"
+        ]
+       ]
+      },
+      {
+       "title": "A roboticist argues LLMs may be the wrong foundation for robots",
+       "url": "https://www.reddit.com/r/robotics/comments/1uvcoey/robotics_researcher_argues_llms_may_be_the_wrong/",
+       "body": "Debate on <a href=\"https://www.reddit.com/r/robotics/\">r/robotics</a>.",
+       "byline": "r/robotics · 2026-07-13",
+       "tags": [
+        "Reddit"
+       ],
+       "img": "https://external-preview.redd.it/ZzNxcWV5eHk1MGRoMXWO-s475EOf4c42XEFd_QsDKY9Xy7M_6oGu-3yjzOsx.png?format=pjpg&auto=webp&s=f7f8fc4adde2d05717a3d35c1223bfc3918dae4b",
+       "img_alt": "A roboticist argues LLMs may be the wrong foundation for robots",
+       "refs": [],
+       "badges": [
+        [
+         "1167 upvotes (archived)",
+         "https://www.reddit.com/r/robotics/comments/1uvcoey/robotics_researcher_argues_llms_may_be_the_wrong/",
+         "rd"
+        ]
+       ]
+      },
+      {
+       "title": "Real-time 4K underwater image processing",
+       "url": "https://www.reddit.com/r/robotics/comments/1vj4oym/built_a_realtime_underwater_image_processing/",
+       "body": "A builder's rig on <a href=\"https://www.reddit.com/r/robotics/\">r/robotics</a>.",
+       "byline": "r/robotics · 2026-08-08",
+       "tags": [
+        "Reddit",
+        "Maker"
+       ],
+       "img": "https://external-preview.redd.it/dmlxZDV6NnBiN2loMRcPWsdClAPKTS8q6Z4kVFrtHhxxunSYitv60GTZFXBQ.png?format=pjpg&auto=webp&s=b0c2bf8618673bedb8868ad6b94b10e01be1f9dc",
+       "img_alt": "Real-time 4K underwater image processing",
+       "refs": [],
+       "badges": [
+        [
+         "988 upvotes (archived)",
+         "https://www.reddit.com/r/robotics/comments/1vj4oym/built_a_realtime_underwater_image_processing/",
+         "rd"
+        ]
+       ]
+      },
+      {
+       "title": "Proception launches ProHand 1.0 with 22 DoF",
+       "url": "https://www.reddit.com/r/robotics/comments/1ukhxe9/proception_has_launched_its_first_products/",
+       "body": "Shared on <a href=\"https://www.reddit.com/r/robotics/\">r/robotics</a>.",
+       "byline": "r/robotics · 2026-07-01",
+       "tags": [
+        "Reddit"
+       ],
+       "img": "https://external-preview.redd.it/YWZ4bDh2b2JpbGFoMbrxG4o1IKV5YkXfOd4MF_XmmNrxi6seDv82X_z7P_th.png?format=pjpg&auto=webp&s=b4ec15851b8fdf7f6472e0871650f900e633dd80",
+       "img_alt": "Proception launches ProHand 1.0 with 22 DoF",
+       "refs": [],
+       "badges": [
+        [
+         "558 upvotes (archived)",
+         "https://www.reddit.com/r/robotics/comments/1ukhxe9/proception_has_launched_its_first_products/",
+         "rd"
+        ]
+       ]
+      },
+      {
+       "title": "'Trump is banning Chinese robots and AI models'",
+       "url": "https://www.reddit.com/r/singularity/comments/1v97isn/trump_is_banning_chinese_robotsai_models/",
+       "body": "Reaction to the FCC import limits on <a href=\"https://www.reddit.com/r/singularity/\">r/singularity</a>.",
+       "byline": "r/singularity · 2026-07-28",
+       "tags": [
+        "Reddit"
+       ],
+       "img": "https://preview.redd.it/2mpxywl9o0gh1.png?auto=webp&s=0faeaecc5ce755934a4b9bbca8a755f8bda32517",
+       "img_alt": "'Trump is banning Chinese robots and AI models'",
+       "refs": [],
+       "badges": [
+        [
+         "630 upvotes (archived)",
+         "https://www.reddit.com/r/singularity/comments/1v97isn/trump_is_banning_chinese_robotsai_models/",
+         "rd"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Cool Ideas & Concepts for Latent Worlds",
+   "intro": "Content ideas drawn from what worked this quarter.",
+   "items": [
+    {
+     "title": "Idea: replace an expensive system with $X of ESP32s",
+     "url": "https://news.ycombinator.com/item?id=48968606",
+     "body": "The <a href=\"https://news.ycombinator.com/item?id=48968606\">bowling-center rebuild</a> hit 2,935 HN points. A \"we rebuilt a $10K robot cell controller for $300\" video uses the same hook.",
+     "byline": "",
+     "tags": [
+      "Idea",
+      "Maker"
+     ],
+     "img": "",
+     "img_alt": "Idea: replace an expensive system with $X of ESP32s",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Idea: walk through a real home in a world model",
+     "url": "https://x.com/theworldlabs/status/2098111591032279439",
+     "body": "Ben Mildenhall showed <a href=\"https://x.com/theworldlabs/status/2098111591032279439\">Atlas walking through a Zillow listing</a>. Reconstruct the office from a few photos and let viewers explore it.",
+     "byline": "",
+     "tags": [
+      "Idea",
+      "World models"
+     ],
+     "img": "",
+     "img_alt": "Idea: walk through a real home in a world model",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Idea: a coding agent drives a real arm",
+     "url": "https://x.com/LeRobotHF/status/2093074808141385788",
+     "body": "<a href=\"https://x.com/LeRobotHF/status/2093074808141385788\">Claude Code on an SO-ARM101</a> is an easy demo to copy live on stream.",
+     "byline": "",
+     "tags": [
+      "Idea",
+      "Agents"
+     ],
+     "img": "",
+     "img_alt": "Idea: a coding agent drives a real arm",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Idea: a robot sports explainer",
+     "url": "https://www.youtube.com/watch?v=bcVNBn5R_rY",
+     "body": "<a href=\"https://www.youtube.com/watch?v=bcVNBn5R_rY\">AstraTennis</a>, the <a href=\"https://www.youtube.com/watch?v=pnz79EmT-V8\">World Humanoid Robot Games</a> and <a href=\"https://www.youtube.com/watch?v=y-LX2ORr6JQ\">robot fights</a> all drew millions of views. Explain how one move works.",
+     "byline": "",
+     "tags": [
+      "Idea",
+      "Video"
+     ],
+     "img": "",
+     "img_alt": "Idea: a robot sports explainer",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Idea: an indoor blimp robot",
+     "url": "https://www.reddit.com/r/singularity/comments/1uwc0oi/",
+     "body": "<a href=\"https://www.reddit.com/r/singularity/comments/1uwc0oi/\">Keio's helium robots</a> are safe around people and cheap to build with an ESP32 and small fans.",
+     "byline": "",
+     "tags": [
+      "Idea",
+      "Maker"
+     ],
+     "img": "",
+     "img_alt": "Idea: an indoor blimp robot",
+     "refs": [],
+     "badges": []
+    }
+   ]
+  },
+  {
+   "heading": "Viral in Tech",
+   "intro": "Non-robotics tech that dominated the quarter.",
+   "items": [
+    {
+     "title": "OpenAI introduces GPT-6 Astra",
+     "url": "https://www.youtube.com/watch?v=1QNsdr-Qx_I",
+     "body": "<a href=\"https://openai.com/\">OpenAI</a>'s launch video.",
+     "byline": "OpenAI on YouTube · 2026-09-03 · 2:43",
+     "tags": [
+      "Tech",
+      "YouTube"
+     ],
+     "img": "https://img.youtube.com/vi/1QNsdr-Qx_I/hqdefault.jpg",
+     "img_alt": "OpenAI introduces GPT-6 Astra",
+     "refs": [],
+     "badges": [
+      [
+       "3.87M views",
+       "https://www.youtube.com/watch?v=1QNsdr-Qx_I",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "Pion: an agent designed to run a company autonomously",
+     "url": "https://andonlabs.com/blog/why-we-built-pion",
+     "body": "<a href=\"https://andonlabs.com/blog/why-we-built-pion\">Andon Labs</a> (<a href=\"https://news.ycombinator.com/item?id=49700477\">HN thread</a>, 618 comments)",
+     "byline": "Hacker News · 2026-09-14",
+     "tags": [
+      "Tech",
+      "Agents",
+      "HN"
+     ],
+     "img": "https://andonlabs.com/pion.og.webp",
+     "img_alt": "Pion: an agent designed to run a company autonomously",
+     "refs": [],
+     "badges": [
+      [
+       "497 HN points",
+       "https://news.ycombinator.com/item?id=49700477",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "$220 of Google app ads, and 60% of installs were bots",
+     "url": "https://dayzlegame.com/blog/google-ads-bot-farm/",
+     "body": "<a href=\"https://dayzlegame.com/blog/google-ads-bot-farm/\">Write-up</a> (<a href=\"https://news.ycombinator.com/item?id=49662990\">HN thread</a>, 434 comments)",
+     "byline": "Hacker News · 2026-09-11",
+     "tags": [
+      "Tech",
+      "HN"
+     ],
+     "img": "https://dayzlegame.com/og.png",
+     "img_alt": "$220 of Google app ads, and 60% of installs were bots",
+     "refs": [],
+     "badges": [
+      [
+       "764 HN points",
+       "https://news.ycombinator.com/item?id=49662990",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "NVIDIA scales back how much OpenAI infrastructure financing it may guarantee",
+     "url": "https://www.reuters.com/business/nvidia-scales-back-250-billion-openai-data-center-guarantee-wsj-reports-2026-08-14/",
+     "body": "<a href=\"https://www.reuters.com/business/nvidia-scales-back-250-billion-openai-data-center-guarantee-wsj-reports-2026-08-14/\">Reuters</a> (<a href=\"https://news.ycombinator.com/item?id=49323686\">HN thread</a>, 152 comments)",
+     "byline": "Hacker News · 2026-08-16",
+     "tags": [
+      "Tech",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "NVIDIA scales back how much OpenAI infrastructure financing it may guarantee",
+     "refs": [],
+     "badges": [
+      [
+       "254 HN points",
+       "https://news.ycombinator.com/item?id=49323686",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Mrwhosetheboss: the Honor Robot Phone",
+     "url": "https://www.youtube.com/watch?v=n3F996g8wjg",
+     "body": "A phone with a motorized camera arm.",
+     "byline": "Mrwhosetheboss on YouTube · 2026-08-14 · 14:03",
+     "tags": [
+      "Tech",
+      "YouTube"
+     ],
+     "img": "https://img.youtube.com/vi/n3F996g8wjg/hqdefault.jpg",
+     "img_alt": "Mrwhosetheboss: the Honor Robot Phone",
+     "refs": [],
+     "badges": [
+      [
+       "5.36M views",
+       "https://www.youtube.com/watch?v=n3F996g8wjg",
+       "yt"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Videos",
+   "items": [
+    {
+     "title": "HMG x Bloomberg: Inside the Robotics Race",
+     "url": "https://www.youtube.com/watch?v=Be_sEY9c12E",
+     "body": "Hyundai's look at Boston Dynamics and its robotics strategy.",
+     "byline": "Hyundai Motor Group on YouTube · 2026-09-30 · 5:49",
+     "tags": [
+      "YouTube",
+      "Video"
+     ],
+     "img": "https://img.youtube.com/vi/Be_sEY9c12E/hqdefault.jpg",
+     "img_alt": "HMG x Bloomberg: Inside the Robotics Race",
+     "refs": [],
+     "badges": [
+      [
+       "10.03M views",
+       "https://www.youtube.com/watch?v=Be_sEY9c12E",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "XPENG LIVE: Physical AI for All",
+     "url": "https://www.youtube.com/watch?v=uQ6g36dDKyw",
+     "body": "<a href=\"https://www.xpeng.com/\">XPENG</a>'s robotics event.",
+     "byline": "XPENG on YouTube · 2026-07-16 · 1:34:10",
+     "tags": [
+      "YouTube",
+      "Video"
+     ],
+     "img": "",
+     "img_alt": "XPENG LIVE: Physical AI for All",
+     "refs": [],
+     "badges": [
+      [
+       "7.69M views",
+       "https://www.youtube.com/watch?v=uQ6g36dDKyw",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "Luisito Comunica tries robotaxis",
+     "url": "https://www.youtube.com/watch?v=w5DG398oSdQ",
+     "body": "A Spanish-language robotaxi review.",
+     "byline": "Luisito Comunica on YouTube · 2026-07-03 · 26:55",
+     "tags": [
+      "YouTube",
+      "Video"
+     ],
+     "img": "",
+     "img_alt": "Luisito Comunica tries robotaxis",
+     "refs": [],
+     "badges": [
+      [
+       "6.06M views",
+       "https://www.youtube.com/watch?v=w5DG398oSdQ",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "Marques Brownlee: I made a bet with Tesla",
+     "url": "https://www.youtube.com/watch?v=fo-uubnajWM",
+     "body": "<a href=\"https://www.youtube.com/@mkbhd\">MKBHD</a> on Tesla's autonomy.",
+     "byline": "Marques Brownlee on YouTube · 2026-09-03 · 11:06",
+     "tags": [
+      "YouTube",
+      "Video"
+     ],
+     "img": "",
+     "img_alt": "Marques Brownlee: I made a bet with Tesla",
+     "refs": [],
+     "badges": [
+      [
+       "5.56M views",
+       "https://www.youtube.com/watch?v=fo-uubnajWM",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "InsideAI: we let AI buy a robot and a tank",
+     "url": "https://www.youtube.com/watch?v=sQysEweaLjA",
+     "body": "The third episode of the format.",
+     "byline": "InsideAI on YouTube · 2026-08-15 · 15:53",
+     "tags": [
+      "YouTube",
+      "Video"
+     ],
+     "img": "",
+     "img_alt": "InsideAI: we let AI buy a robot and a tank",
+     "refs": [],
+     "badges": [
+      [
+       "5.02M views",
+       "https://www.youtube.com/watch?v=sQysEweaLjA",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "Unitree: 'Superman' new robot preview",
+     "url": "https://www.youtube.com/watch?v=O7OkiZfIlS4",
+     "body": "<a href=\"https://www.unitree.com/\">Unitree</a> teaser.",
+     "byline": "Unitree Robotics on YouTube · 2026-08-17 · 0:31",
+     "tags": [
+      "YouTube",
+      "Video"
+     ],
+     "img": "",
+     "img_alt": "Unitree: 'Superman' new robot preview",
+     "refs": [],
+     "badges": [
+      [
+       "3.72M views",
+       "https://www.youtube.com/watch?v=O7OkiZfIlS4",
+       "yt"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Dec 4, 2026 for Latent Worlds DevRel, covering Jul 1 – Sep 30, 2026. X, YouTube and HN counts are lifetime counts read Dec 4, 2026. Reddit scores come from the Arctic Shift archive. YouTube results come from view-sorted searches, so smaller channels may be missing. LinkedIn has no searchable archive for past quarters and is not covered."
+}

@@ -1,0 +1,761 @@
+{
+ "kind": "news",
+ "period": "2026-Q3",
+ "period_label": "July 1 – September 30, 2026",
+ "title": "Physical AI News · Q3 2026 (Jul–Sep)",
+ "description": "Q3 2026 in Physical AI business: Atoms' $1.7B, Unitree's IPO, XPENG Robotics' $900M+, Cybercab's first public rides, Waymo's expansion, FCC limits on foreign robots and a wave of acquisitions. $3.57B in 7 closed USD rounds.",
+ "og_image": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/07/Travis-is-Back-LI-Yoast.png",
+ "top10_heading": "Top 10 of the quarter",
+ "top10": [
+  {
+   "title": "Atoms raises $1.7B",
+   "url": "https://a16z.com/travis-is-back/",
+   "body": "a16z backs Kalanick's industrial robots.",
+   "refs": [],
+   "badges": [],
+   "meta": "Jul 22"
+  },
+  {
+   "title": "Unitree's IPO",
+   "url": "https://apnews.com/article/china-robots-unitree-ipo-shanghai-f33facc61122faf0c0b08af5020bd170",
+   "body": "~$904M raised, +460% on day one.",
+   "refs": [],
+   "badges": [],
+   "meta": "Aug 19"
+  },
+  {
+   "title": "XPENG Robotics raises $900M+",
+   "url": "https://www.xpeng.com/pressroom/news/01a03797fccda01e0de68a02a256006a",
+   "body": "China's largest embodied-AI private round.",
+   "refs": [],
+   "badges": [],
+   "meta": "Aug 24"
+  },
+  {
+   "title": "Cybercab's first public rides",
+   "url": "https://www.youtube.com/watch?v=T1Id2aas5wI",
+   "body": "No steering wheel, no pedals.",
+   "refs": [],
+   "badges": [
+    [
+     "2.40M views",
+     "https://www.youtube.com/watch?v=T1Id2aas5wI",
+     "yt"
+    ]
+   ],
+   "meta": "Sep 3"
+  },
+  {
+   "title": "FCC limits foreign robot imports",
+   "url": "https://www.fcc.gov/sites/default/files/robots-nsd.pdf",
+   "body": "Humanoids and mobile robots named a security risk.",
+   "refs": [],
+   "badges": [],
+   "meta": "Late July"
+  },
+  {
+   "title": "Figure retires F.02 in Finland",
+   "url": "https://x.com/Figure_robot/status/2105316680251650555",
+   "body": "A viral send-off.",
+   "refs": [],
+   "badges": [
+    [
+     "11.5K likes",
+     "https://x.com/Figure_robot/status/2105316680251650555",
+     "x"
+    ]
+   ],
+   "meta": "Sep 30"
+  },
+  {
+   "title": "Waymo's expansion summer",
+   "url": "https://techcrunch.com/2026/09/14/waymo-opens-robotaxi-service-in-las-vegas/",
+   "body": "Freeways, Dallas, Las Vegas and more.",
+   "refs": [],
+   "badges": [
+    [
+     "332 HN points",
+     "https://news.ycombinator.com/item?id=49172836",
+     "hn"
+    ]
+   ],
+   "meta": "Jul 29 – Sep 18"
+  },
+  {
+   "title": "Tesla Robotaxi in Florida",
+   "url": "https://techcrunch.com/2026/07/21/tesla-spins-up-robotaxi-pilots-in-orlando-and-tampa-ahead-of-q2-earnings/",
+   "body": "Miami, Orlando, Tampa.",
+   "refs": [],
+   "badges": [],
+   "meta": "Jul 21"
+  },
+  {
+   "title": "Cognex to buy RealSense",
+   "url": "https://www.cognex.com/en/company/press-releases/cognex-to-acquire-realsense",
+   "body": "About $500M in cash.",
+   "refs": [],
+   "badges": [],
+   "meta": "Sep 22"
+  },
+  {
+   "title": "Walden Robotics launches with $300M",
+   "url": "https://www.waldenrobotics.com/news/walden-robotics-launches-from-stealth",
+   "body": "Toyota co-leads.",
+   "refs": [],
+   "badges": [],
+   "meta": "Jul 15"
+  }
+ ],
+ "timeline": [
+  {
+   "month": "July",
+   "events": [
+    "<b>Jul 1</b> <a href=\"https://x.com/elonmusk/status/2072214077372518657\">Optimus line in Fremont</a>; <a href=\"https://www.weaverobotics.com/isaac-1\">Weave Isaac 1</a>",
+    "<b>Jul 15</b> <a href=\"https://www.waldenrobotics.com/news/walden-robotics-launches-from-stealth\">Walden $300M</a>",
+    "<b>Jul 21–22</b> <a href=\"https://thehumanoid.ai/humanoid-raises-152-million-at-1-35-billion-post-money-valuation-becoming-europes-first-pure-play-humanoid-robotics-unicorn/\">Humanoid $152M</a>; <a href=\"https://a16z.com/travis-is-back/\">Atoms $1.7B</a>; <a href=\"https://techcrunch.com/2026/07/21/tesla-spins-up-robotaxi-pilots-in-orlando-and-tampa-ahead-of-q2-earnings/\">Tesla Robotaxi Florida</a>",
+    "<b>Jul 29</b> <a href=\"https://techcrunch.com/2026/07/29/waymo-robotaxis-are-starting-to-return-to-freeways/\">Waymo back on freeways</a>; <a href=\"https://www.fcc.gov/sites/default/files/robots-nsd.pdf\">FCC robot import determination</a>"
+   ]
+  },
+  {
+   "month": "August",
+   "events": [
+    "<b>Aug 4</b> <a href=\"https://waymo.com/blog/shorts/dallas-open-to-all/\">Waymo Dallas</a>",
+    "<b>Aug 12</b> <a href=\"https://x.com/UnitreeRobotics/status/2087475885658210719\">Unitree: ~18,000 humanoids</a>",
+    "<b>Aug 17</b> <a href=\"https://www.gravisrobotics.com/series-a\">Gravis $200M</a>",
+    "<b>Aug 19</b> <a href=\"https://apnews.com/article/china-robots-unitree-ipo-shanghai-f33facc61122faf0c0b08af5020bd170\">Unitree IPO</a>",
+    "<b>Aug 22</b> <a href=\"https://www.theguardian.com/sport/2026/aug/22/chinese-robot-runs-100m-sprint-quicker-usain-bolt-world-record\">Robot beats Bolt's 100 m time</a>",
+    "<b>Aug 24–25</b> <a href=\"https://www.xpeng.com/pressroom/news/01a03797fccda01e0de68a02a256006a\">XPENG Robotics $900M+</a>; <a href=\"https://x.com/Figure_robot/status/2092303621392376314\">Figure Index</a>"
+   ]
+  },
+  {
+   "month": "September",
+   "events": [
+    "<b>Sep 2–3</b> <a href=\"https://siliconangle.com/2026/09/02/lyte-raises-165m-at-1-6b-valuation-to-bring-accurate-perception-to-robots/\">Lyte $165M</a>; <a href=\"https://www.youtube.com/watch?v=T1Id2aas5wI\">Cybercab public rides</a>",
+    "<b>Sep 14–18</b> <a href=\"https://techcrunch.com/2026/09/14/waymo-opens-robotaxi-service-in-las-vegas/\">Waymo Las Vegas</a>; <a href=\"https://waymo.com/waymo-in-singapore/\">Waymo Singapore</a>",
+    "<b>Sep 22</b> <a href=\"https://www.cognex.com/en/company/press-releases/cognex-to-acquire-realsense\">Cognex to buy RealSense</a>",
+    "<b>Sep 28</b> <a href=\"https://sima.ai/press-release/sima-ai-reaches-1-45b-valuation-with-500-million-in-total-funding-to-scale-physical-ai-in-humanoids-automotive-and-drones/\">SiMa.ai $150M</a>",
+    "<b>Sep 30</b> <a href=\"https://x.com/Figure_robot/status/2105316680251650555\">Figure F.02 decommission</a>"
+   ]
+  }
+ ],
+ "lede": "<strong>Robots went public and got political:</strong> <a href=\"https://apnews.com/article/china-robots-unitree-ipo-shanghai-f33facc61122faf0c0b08af5020bd170\">Unitree</a> listed, <a href=\"https://www.youtube.com/watch?v=T1Id2aas5wI\">Cybercab</a> took public riders, and the <a href=\"https://www.fcc.gov/sites/default/files/robots-nsd.pdf\">FCC</a> restricted foreign robot imports. Our ledger counts $3.57B across 7 closed, USD-disclosed rounds, led by <a href=\"https://a16z.com/travis-is-back/\">Atoms</a>.",
+ "sections": [
+  {
+   "heading": "Funding",
+   "intro": "Image cards for the biggest rounds, then the full ledger. Only closed rounds with a disclosed USD amount count toward the total.",
+   "items": [
+    {
+     "title": "Travis Kalanick's Atoms raises $1.7B from a16z",
+     "url": "https://a16z.com/travis-is-back/",
+     "body": "<a href=\"https://a16z.com/travis-is-back/\">Andreessen Horowitz</a> led the equity investment in <a href=\"https://atoms.co/unfinished-business\">Atoms</a>, which automates food production, mining and transport (<a href=\"https://techcrunch.com/2026/07/22/travis-kalanicks-robotics-company-raises-1-7b-led-by-a16z/\">TechCrunch</a>).",
+     "stat": "$1.7B",
+     "byline": "Jul 22",
+     "tags": [
+      "Funding",
+      "Industrial"
+     ],
+     "img": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/07/Travis-is-Back-LI-Yoast.png",
+     "img_alt": "Travis Kalanick's Atoms raises $1.7B from a16z",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "XPENG's robotics unit raises over $900M",
+     "url": "https://www.xpeng.com/pressroom/news/01a03797fccda01e0de68a02a256006a",
+     "body": "<a href=\"https://www.xpeng.com/pressroom/news/01a03797fccda01e0de68a02a256006a\">XPENG</a> called it the largest private round in China's embodied-AI industry, at over $6.3B post-money; IDG led (<a href=\"https://www.reuters.com/business/retail-consumer/xpeng-says-its-robotics-business-raised-over-900-million-first-funding-round-2026-08-24/\">Reuters</a>).",
+     "stat": "$900M+ Series A",
+     "byline": "Aug 24",
+     "tags": [
+      "Funding",
+      "Humanoids",
+      "China"
+     ],
+     "img": "https://s-cdn.xpeng.com/commoncms/prod/2026-08-25/7580ae7ef0f64e7a94db4fea2d4f44a5.jpg?name=Robotics+Fund",
+     "img_alt": "XPENG's robotics unit raises over $900M",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Unitree lists in Shanghai and jumps 460% on day one",
+     "url": "https://apnews.com/article/china-robots-unitree-ipo-shanghai-f33facc61122faf0c0b08af5020bd170",
+     "body": "<a href=\"https://www.unitree.com/\">Unitree</a> raised about RMB 6.1B ($904M) on the STAR Market (<a href=\"https://apnews.com/article/china-robots-unitree-ipo-shanghai-f33facc61122faf0c0b08af5020bd170\">AP</a>, <a href=\"https://www.theguardian.com/technology/2026/aug/19/unitree-shares-surge-humanoid-robot-firm-chinese-stock-market-debut\">Guardian</a>). By late September shares had fallen sharply from the debut close (<a href=\"https://www.therobotreport.com/top-10-robotics-stories-of-september-2026/\">The Robot Report</a>).",
+     "stat": "~$904M IPO (not counted)",
+     "byline": "Aug 19",
+     "tags": [
+      "IPO",
+      "Humanoids",
+      "China"
+     ],
+     "img": "",
+     "img_alt": "Unitree lists in Shanghai and jumps 460% on day one",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Walden Robotics launches with $300M",
+     "url": "https://www.waldenrobotics.com/news/walden-robotics-launches-from-stealth",
+     "body": "Toyota and Deviation Capital co-led the seed at a $1.1B valuation; Walden is already deployed at a Toyota plant (<a href=\"https://techstartups.com/2026/07/15/walden-robotics-emerges-from-stealth-with-300m-in-funding-at-1-1b-valuation-deploys-general-purpose-ai-robots-at-toyota-factory/\">Tech Startups</a>).",
+     "stat": "$300M seed",
+     "byline": "Jul 15",
+     "tags": [
+      "Funding",
+      "Manufacturing"
+     ],
+     "img": "https://images.prismic.io/walden-robotics/F3PLEsm4J5f2K64f_walden_news_hero.png?auto=format,compress&rect=171,0,2057,1200&w=2400&h=1400",
+     "img_alt": "Walden Robotics launches with $300M",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Gravis raises $200M from SoftBank to automate excavators",
+     "url": "https://www.gravisrobotics.com/series-a",
+     "body": "The <a href=\"https://ethz.ch/en/news-and-events/eth-news/news/2026/08/200-million-for-autonomous-excavators.html\">ETH Zurich</a> spinout says it is the largest Series A in construction robotics (<a href=\"https://sifted.eu/articles/gravis-robotics-1bn-valuation-200m-softbank\">Sifted</a>).",
+     "stat": "$200M Series A · $1B valuation",
+     "byline": "Aug 17",
+     "tags": [
+      "Funding",
+      "Construction"
+     ],
+     "img": "https://cdn.prod.website-files.com/69016a2658231cb1d2ca58c5/6a7cc1f8a5135499fb694c2d_pr2-hero.png",
+     "img_alt": "Gravis raises $200M from SoftBank to automate excavators",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Humanoid becomes Europe's first pure-play humanoid unicorn",
+     "url": "https://thehumanoid.ai/humanoid-raises-152-million-at-1-35-billion-post-money-valuation-becoming-europes-first-pure-play-humanoid-robotics-unicorn/",
+     "body": "London's <a href=\"https://thehumanoid.ai/\">Humanoid</a> raised at $1.35B post-money, led by Prime Movers Lab, and introduced its KinetIQ Ascend RL approach (<a href=\"https://www.therobotreport.com/top-10-robotics-stories-july-2026/\">The Robot Report</a>).",
+     "stat": "$152M Series A",
+     "byline": "Jul 21",
+     "tags": [
+      "Funding",
+      "Europe"
+     ],
+     "img": "https://thehumanoid.ai/wp-content/uploads/2026/07/HMND-Series-A-25-scaled.png",
+     "img_alt": "Humanoid becomes Europe's first pure-play humanoid unicorn",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Lyte raises $165M at $1.6B for robot perception",
+     "url": "https://siliconangle.com/2026/09/02/lyte-raises-165m-at-1-6b-valuation-to-bring-accurate-perception-to-robots/",
+     "body": "<a href=\"https://www.lyte.ai/\">Lyte</a> builds combined sensing hardware and software for robots; Maverick Silicon led.",
+     "stat": "$165M Series C",
+     "byline": "Sep 2",
+     "tags": [
+      "Funding",
+      "Sensors"
+     ],
+     "img": "https://images.siliconangle.com/blogs.dir/1/files/2026/09/21ddc83bd_LyteVision_Render.png",
+     "img_alt": "Lyte raises $165M at $1.6B for robot perception",
+     "refs": [],
+     "badges": []
+    }
+   ],
+   "ledger": {
+    "heading": "Q3 2026 funding ledger",
+    "rows": [
+     {
+      "company": "Walden Robotics",
+      "company_url": "https://www.waldenrobotics.com/",
+      "location": "US",
+      "location_url": "https://www.waldenrobotics.com/news/walden-robotics-launches-from-stealth",
+      "what": "Full-stack general-purpose robots that learn on the job; first deployment at Toyota",
+      "amount": "$300M",
+      "stage": "Seed",
+      "status": "Closed · Jul 15",
+      "counted": "Yes",
+      "investors": "Toyota, Deviation Capital (co-leads)",
+      "source": "Walden Robotics",
+      "source_url": "https://www.waldenrobotics.com/news/walden-robotics-launches-from-stealth"
+     },
+     {
+      "company": "Humanoid",
+      "company_url": "https://thehumanoid.ai/",
+      "location": "London, UK",
+      "location_url": "https://thehumanoid.ai/humanoid-raises-152-million-at-1-35-billion-post-money-valuation-becoming-europes-first-pure-play-humanoid-robotics-unicorn/",
+      "what": "Industrial wheeled humanoids and the KinetIQ software stack",
+      "amount": "$152M",
+      "stage": "Series A",
+      "status": "Closed · Jul 21",
+      "counted": "Yes",
+      "investors": "Prime Movers Lab (lead)",
+      "source": "Humanoid",
+      "source_url": "https://thehumanoid.ai/humanoid-raises-152-million-at-1-35-billion-post-money-valuation-becoming-europes-first-pure-play-humanoid-robotics-unicorn/"
+     },
+     {
+      "company": "Atoms",
+      "company_url": "https://atoms.co/unfinished-business",
+      "location": "US",
+      "location_url": "https://a16z.com/travis-is-back/",
+      "what": "Travis Kalanick's industrial automation company: food production, mining, transport",
+      "amount": "$1.7B",
+      "stage": "Equity investment",
+      "status": "Closed · Jul 22",
+      "counted": "Yes",
+      "investors": "Andreessen Horowitz (lead)",
+      "source": "a16z",
+      "source_url": "https://a16z.com/travis-is-back/"
+     },
+     {
+      "company": "Gravis Robotics",
+      "company_url": "https://www.gravisrobotics.com/",
+      "location": "Zurich, Switzerland",
+      "location_url": "https://www.gravisrobotics.com/series-a",
+      "what": "Autonomy retrofit kits for excavators and heavy machinery",
+      "amount": "$200M",
+      "stage": "Series A",
+      "status": "Closed · Aug 17",
+      "counted": "Yes",
+      "investors": "SoftBank",
+      "source": "Gravis Robotics",
+      "source_url": "https://www.gravisrobotics.com/series-a"
+     },
+     {
+      "company": "Generalist AI",
+      "company_url": "https://generalistai.com/",
+      "location": "San Mateo, California, US",
+      "location_url": "https://traded.co/vc/deal/generalist-ai-raises-200-million-led-by-8vc-bringing-total-funding-to-over-750-million/",
+      "what": "GEN-1/GEN-1.5 robot foundation models",
+      "amount": "$200M (reported)",
+      "stage": "Series B extension",
+      "status": "Reported · August",
+      "counted": "No (reported by trade press; not confirmed by the company)",
+      "investors": "8VC (reported lead)",
+      "source": "TradedVC",
+      "source_url": "https://traded.co/vc/deal/generalist-ai-raises-200-million-led-by-8vc-bringing-total-funding-to-over-750-million/"
+     },
+     {
+      "company": "Sharpa",
+      "company_url": "https://kr-asia.com/sharpa-raises-over-rmb-4-5-billion-as-it-puts-robots-to-work-at-dairy-queen",
+      "location": "Singapore / China",
+      "location_url": "https://kr-asia.com/sharpa-raises-over-rmb-4-5-billion-as-it-puts-robots-to-work-at-dairy-queen",
+      "what": "Dexterous robot hands and service robots",
+      "amount": "RMB 4.5B+",
+      "stage": "First disclosed round",
+      "status": "Closed · August",
+      "counted": "No (RMB-denominated)",
+      "investors": "Alibaba, Meituan, Tencent, JD.com, HongShan and others",
+      "source": "KrASIA",
+      "source_url": "https://kr-asia.com/sharpa-raises-over-rmb-4-5-billion-as-it-puts-robots-to-work-at-dairy-queen"
+     },
+     {
+      "company": "Unitree Robotics",
+      "company_url": "https://www.unitree.com/",
+      "location": "Hangzhou, China",
+      "location_url": "https://apnews.com/article/china-robots-unitree-ipo-shanghai-f33facc61122faf0c0b08af5020bd170",
+      "what": "Quadrupeds and humanoids",
+      "amount": "~RMB 6.1B (~$904M)",
+      "stage": "IPO (STAR Market)",
+      "status": "Closed · Aug 19",
+      "counted": "No (IPO, RMB)",
+      "investors": "Public offering",
+      "source": "AP",
+      "source_url": "https://apnews.com/article/china-robots-unitree-ipo-shanghai-f33facc61122faf0c0b08af5020bd170"
+     },
+     {
+      "company": "XPENG Robotics (Dogotix)",
+      "company_url": "https://www.xpeng.com/",
+      "location": "Guangzhou, China",
+      "location_url": "https://www.xpeng.com/pressroom/news/01a03797fccda01e0de68a02a256006a",
+      "what": "IRON humanoid robots",
+      "amount": "$900M+",
+      "stage": "Series A",
+      "status": "Closed · Aug 24",
+      "counted": "Yes",
+      "investors": "IDG Capital (lead), Gaorong; Tencent and Alibaba strategic; XPENG and executives",
+      "source": "XPENG",
+      "source_url": "https://www.xpeng.com/pressroom/news/01a03797fccda01e0de68a02a256006a"
+     },
+     {
+      "company": "Lyte",
+      "company_url": "https://www.lyte.ai/",
+      "location": "Mountain View, California, US",
+      "location_url": "https://siliconangle.com/2026/09/02/lyte-raises-165m-at-1-6b-valuation-to-bring-accurate-perception-to-robots/",
+      "what": "Unified perception sensors and software for robots",
+      "amount": "$165M",
+      "stage": "Series C",
+      "status": "Closed · Sep 2",
+      "counted": "Yes",
+      "investors": "Maverick Silicon (lead)",
+      "source": "SiliconANGLE",
+      "source_url": "https://siliconangle.com/2026/09/02/lyte-raises-165m-at-1-6b-valuation-to-bring-accurate-perception-to-robots/"
+     },
+     {
+      "company": "SiMa.ai",
+      "company_url": "https://sima.ai/",
+      "location": "San Jose, California, US",
+      "location_url": "https://sima.ai/press-release/sima-ai-reaches-1-45b-valuation-with-500-million-in-total-funding-to-scale-physical-ai-in-humanoids-automotive-and-drones/",
+      "what": "Edge AI chips for humanoids, cars and drones",
+      "amount": "$150M",
+      "stage": "Series C",
+      "status": "Closed · Sep 28",
+      "counted": "Yes",
+      "investors": "Fidelity, Amplify (co-leads)",
+      "source": "SiMa.ai",
+      "source_url": "https://sima.ai/press-release/sima-ai-reaches-1-45b-valuation-with-500-million-in-total-funding-to-scale-physical-ai-in-humanoids-automotive-and-drones/"
+     }
+    ],
+    "total": "Quarter total: $3.57B across 7 closed rounds with a disclosed USD amount (Jul 1 – Sep 30, 2026). Not counted: Sharpa (RMB), Unitree's IPO (a listing, RMB) and Generalist's reported extension. XPENG's figure is the stated floor ('over $900M'). For context, The Robot Report tracked $4.87B in disclosed robotics funding across 162 deals in August alone."
+   }
+  },
+  {
+   "heading": "Autonomous Vehicles",
+   "items": [
+    {
+     "title": "Cybercab gives its first public rides",
+     "url": "https://www.youtube.com/watch?v=T1Id2aas5wI",
+     "body": "<a href=\"https://www.youtube.com/watch?v=T1Id2aas5wI\">Sawyer Merritt</a> filmed the first public ride in a car with no steering wheel (2.40M views), and Tesla posted <a href=\"https://www.youtube.com/watch?v=grdt05okn3Q\">The Future Has Arrived</a>. Musk followed with a burst of posts, including that production runs <a href=\"https://x.com/elonmusk/status/2097433956627210505\">over 5x faster</a> than conventional car lines (52.7K likes; company claim).",
+     "byline": "Sep 3 – Sep 8",
+     "tags": [
+      "AV",
+      "YouTube",
+      "X"
+     ],
+     "img": "https://img.youtube.com/vi/T1Id2aas5wI/hqdefault.jpg",
+     "img_alt": "Cybercab gives its first public rides",
+     "refs": [],
+     "badges": [
+      [
+       "52.7K likes",
+       "https://x.com/elonmusk/status/2097433956627210505",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Tesla Robotaxi reaches Miami, Orlando and Tampa",
+     "url": "https://techcrunch.com/2026/07/21/tesla-spins-up-robotaxi-pilots-in-orlando-and-tampa-ahead-of-q2-earnings/",
+     "body": "<a href=\"https://techcrunch.com/2026/07/21/tesla-spins-up-robotaxi-pilots-in-orlando-and-tampa-ahead-of-q2-earnings/\">TechCrunch</a> and <a href=\"https://www.floridatoday.com/story/news/2026/07/22/tesla-robotaxis-orlando-tampa-florida/91005817007/\">Florida Today</a> on the geofenced Florida launches. FSD (Supervised) also won approval in <a href=\"https://x.com/elonmusk/status/2097066172780831194\">Slovenia</a>.",
+     "byline": "Jul 21 – 22",
+     "tags": [
+      "AV"
+     ],
+     "img": "https://techcrunch.com/wp-content/uploads/2026/04/tesla-getty.jpg?resize=1200,801",
+     "img_alt": "Tesla Robotaxi reaches Miami, Orlando and Tampa",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Waymo returns to freeways and opens Dallas, Las Vegas, Denver, San Diego and Tampa",
+     "url": "https://techcrunch.com/2026/09/14/waymo-opens-robotaxi-service-in-las-vegas/",
+     "body": "<a href=\"https://waymo.com/\">Waymo</a> resumed <a href=\"https://techcrunch.com/2026/07/29/waymo-robotaxis-are-starting-to-return-to-freeways/\">freeway rides</a>, opened <a href=\"https://waymo.com/blog/shorts/dallas-open-to-all/\">Dallas</a> (332 HN points) and <a href=\"https://techcrunch.com/2026/09/14/waymo-opens-robotaxi-service-in-las-vegas/\">Las Vegas</a>, and announced <a href=\"https://waymo.com/blog/2026/08/waymo-in-munich/\">Munich</a> and <a href=\"https://waymo.com/waymo-in-singapore/\">Singapore</a>; CNBC covered the Denver, San Diego and Tampa launches and Zoox's paid Las Vegas rides (<a href=\"https://www.cnbc.com/2026/09/01/waymo-and-zoox-expand-into-more-us-markets-as-robotaxi-race-heats-up.html\">CNBC</a>).",
+     "byline": "Jul 29 – Sep 18",
+     "tags": [
+      "AV",
+      "HN"
+     ],
+     "img": "https://techcrunch.com/wp-content/uploads/2026/09/waymo-ojai-street.jpg?resize=1200,801",
+     "img_alt": "Waymo returns to freeways and opens Dallas, Las Vegas, Denver, San Diego and Tampa",
+     "refs": [],
+     "badges": [
+      [
+       "332 HN points",
+       "https://news.ycombinator.com/item?id=49172836",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "IEEE Spectrum: growing proof that autonomous cars save lives",
+     "url": "https://spectrum.ieee.org/are-self-driving-cars-safe",
+     "body": "<a href=\"https://spectrum.ieee.org/are-self-driving-cars-safe\">IEEE Spectrum</a> reviews the safety data (<a href=\"https://news.ycombinator.com/item?id=49629886\">HN thread</a>, 861 comments)",
+     "byline": "Hacker News · 2026-09-09",
+     "tags": [
+      "AV",
+      "Safety",
+      "HN"
+     ],
+     "img": "https://spectrum.ieee.org/media-library/image.png?id=67724498&width=1200&height=600&coordinates=0%2C91%2C0%2C92",
+     "img_alt": "IEEE Spectrum: growing proof that autonomous cars save lives",
+     "refs": [],
+     "badges": [
+      [
+       "448 HN points",
+       "https://news.ycombinator.com/item?id=49629886",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "A Tesla on FSD/Autopilot ran a stop sign and killed a man",
+     "url": "https://electrek.co/2026/09/07/tesla-driver-assist-stop-sign-buena-vista/",
+     "body": "<a href=\"https://electrek.co/2026/09/07/tesla-driver-assist-stop-sign-buena-vista/\">Electrek</a>'s report (<a href=\"https://news.ycombinator.com/item?id=49602582\">HN thread</a>, 123 comments)",
+     "byline": "Hacker News · 2026-09-07",
+     "tags": [
+      "AV",
+      "Safety",
+      "HN"
+     ],
+     "img": "https://electrek.co/wp-content/uploads/sites/3/2022/09/Tesla-Full-Self-Driving-Beta-10.69-barrier.jpg?quality=82&strip=all&resize=1200,628",
+     "img_alt": "A Tesla on FSD/Autopilot ran a stop sign and killed a man",
+     "refs": [],
+     "badges": [
+      [
+       "169 HN points",
+       "https://news.ycombinator.com/item?id=49602582",
+       "hn"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Robotics Labs",
+   "items": [
+    {
+     "title": "Figure ships its 1,000th F.03, launches the Index dataset and retires F.02",
+     "url": "https://x.com/Figure_robot/status/2092303621392376314",
+     "body": "<a href=\"https://www.figure.ai/\">Figure</a> built its <a href=\"https://x.com/adcock_brett/status/2080319785402052619\">1,000th F.03</a> at BotQ (Jul 23), came out of stealth with <a href=\"https://x.com/Figure_robot/status/2092303621392376314\">Index</a>, a large human-video dataset now fed by <a href=\"https://x.com/adcock_brett/status/2098431861257322679\">86,000 weekly active users</a> (company figure), and retired F.02 with a stunt video of robots <a href=\"https://x.com/Figure_robot/status/2105316680251650555\">jumping into a lake in Finland</a> (11.5K likes).",
+     "byline": "Jul 23 – Sep 30",
+     "tags": [
+      "Labs",
+      "Humanoids",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2092301113483780097/img/OLe4xX5z4W5Omblb.jpg",
+     "img_alt": "Figure ships its 1,000th F.03, launches the Index dataset and retires F.02",
+     "refs": [],
+     "badges": [
+      [
+       "11.5K likes",
+       "https://x.com/Figure_robot/status/2105316680251650555",
+       "x"
+      ],
+      [
+       "3.40M views",
+       "https://x.com/Figure_robot/status/2105316680251650555",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Musk walks the Optimus production line in Fremont",
+     "url": "https://x.com/elonmusk/status/2072214077372518657",
+     "body": "Tesla's first look at Optimus manufacturing.",
+     "byline": "@elonmusk on X · 2026-07-01",
+     "tags": [
+      "Labs",
+      "Humanoids",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/media/HMH7t8_aAAAGrNY.jpg",
+     "img_alt": "Musk walks the Optimus production line in Fremont",
+     "refs": [],
+     "badges": [
+      [
+       "57.5K likes",
+       "https://x.com/elonmusk/status/2072214077372518657",
+       "x"
+      ],
+      [
+       "6.78M views",
+       "https://x.com/elonmusk/status/2072214077372518657",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Robot consolidation: SoftBank to buy RAI, Qualcomm to buy PickNik, Cognex to buy RealSense",
+     "url": "https://www.cognex.com/en/company/press-releases/cognex-to-acquire-realsense",
+     "body": "<a href=\"https://www.cognex.com/en/company/press-releases/cognex-to-acquire-realsense\">Cognex</a> agreed to pay about $500M in cash for RealSense (Sep 22; closed Dec 1). SoftBank agreed to acquire Hyundai's Robotics and AI Institute, under CFIUS review, and Qualcomm will buy MoveIt maker PickNik and keep MoveIt open source (<a href=\"https://www.therobotreport.com/top-10-robotics-stories-of-september-2026/\">The Robot Report</a>).",
+     "byline": "September",
+     "tags": [
+      "Labs",
+      "M&A"
+     ],
+     "img": "",
+     "img_alt": "Robot consolidation: SoftBank to buy RAI, Qualcomm to buy PickNik, Cognex to buy RealSense",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Agility unveils Digit 5 and reports $1.8M in revenue",
+     "url": "https://www.therobotreport.com/top-10-robotics-stories-of-september-2026/",
+     "body": "<a href=\"https://www.agilityrobotics.com/\">Agility</a>'s S-4 for its SPAC showed $1.8M revenue and 9 customer sites (<a href=\"https://www.therobotreport.com/top-10-robotics-stories-of-september-2026/\">The Robot Report</a>).",
+     "byline": "September",
+     "tags": [
+      "Labs",
+      "Humanoids"
+     ],
+     "img": "https://www.therobotreport.com/wp-content/uploads/2026/10/trrtop10-sept26-featured.jpg",
+     "img_alt": "Agility unveils Digit 5 and reports $1.8M in revenue",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Unitree says it has built about 18,000 humanoids",
+     "url": "https://x.com/UnitreeRobotics/status/2087475885658210719",
+     "body": "<a href=\"https://www.unitree.com/\">Unitree</a>'s production count (company figure), a week before its IPO.",
+     "byline": "Aug 12",
+     "tags": [
+      "Labs",
+      "China",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/media/HPgw8hVbAAElX-K.jpg",
+     "img_alt": "Unitree says it has built about 18,000 humanoids",
+     "refs": [],
+     "badges": [
+      [
+       "893 likes",
+       "https://x.com/UnitreeRobotics/status/2087475885658210719",
+       "x"
+      ],
+      [
+       "6.07M views",
+       "https://x.com/UnitreeRobotics/status/2087475885658210719",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Beijing's World Humanoid Robot Games",
+     "url": "https://www.theguardian.com/sport/2026/aug/22/chinese-robot-runs-100m-sprint-quicker-usain-bolt-world-record",
+     "body": "A Chinese robot ran 100 m faster than Usain Bolt's record, per the <a href=\"https://www.theguardian.com/sport/2026/aug/22/chinese-robot-runs-100m-sprint-quicker-usain-bolt-world-record\">Guardian</a> and <a href=\"https://www.youtube.com/watch?v=FGBLzMESBAo\">BBC</a>; <a href=\"https://www.youtube.com/watch?v=pnz79EmT-V8\">CNA</a>'s funny-moments reel drew 5.66M views.",
+     "byline": "Aug 22",
+     "tags": [
+      "Labs",
+      "Humanoids",
+      "China"
+     ],
+     "img": "https://img.youtube.com/vi/FGBLzMESBAo/hqdefault.jpg",
+     "img_alt": "Beijing's World Humanoid Robot Games",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Boston Dynamics opens an Atlas training center and starts Atlas production",
+     "url": "https://x.com/BostonDynamics/status/2102036458714337622",
+     "body": "The <a href=\"https://x.com/BostonDynamics/status/2102036458714337622\">Robotics Metaplant Application Center</a> at Hyundai's Georgia plant trains Atlas for factory work; Boston Dynamics also showed <a href=\"https://x.com/BostonDynamics/status/2105001090072609148\">Atlas production</a>.",
+     "byline": "Sep 21 – 29",
+     "tags": [
+      "Labs",
+      "Humanoids",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/media/HSvu9tTX0AAgPOZ.jpg",
+     "img_alt": "Boston Dynamics opens an Atlas training center and starts Atlas production",
+     "refs": [],
+     "badges": [
+      [
+       "747 likes",
+       "https://x.com/BostonDynamics/status/2102036458714337622",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Weave launches Isaac 1, a $7,999 home robot",
+     "url": "https://www.weaverobotics.com/isaac-1",
+     "body": "<a href=\"https://www.weaverobotics.com/isaac-1\">Weave Robotics</a>; also $449/month (<a href=\"https://news.ycombinator.com/item?id=48750989\">HN thread</a>, 383 comments)",
+     "byline": "Hacker News · 2026-07-01",
+     "tags": [
+      "Labs",
+      "Home robots",
+      "HN"
+     ],
+     "img": "https://weaverobotics.com/og-isaac-1.jpg",
+     "img_alt": "Weave launches Isaac 1, a $7,999 home robot",
+     "refs": [],
+     "badges": [
+      [
+       "234 HN points",
+       "https://news.ycombinator.com/item?id=48750989",
+       "hn"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Policy, Defense & Security",
+   "items": [
+    {
+     "title": "FCC restricts imports of new foreign humanoid and mobile robots",
+     "url": "https://www.fcc.gov/sites/default/files/robots-nsd.pdf",
+     "body": "An interagency body found such robots pose \"unacceptable risks\" to US national security (<a href=\"https://www.fcc.gov/sites/default/files/robots-nsd.pdf\">FCC determination</a>; <a href=\"https://www.therobotreport.com/top-10-robotics-stories-july-2026/\">The Robot Report</a>). Weeks later the FCC moved to <a href=\"https://www.tomshardware.com/tech-industry/drones/fcc-moves-to-ban-lidar-equipped-foreign-drones-from-us-classifies-the-technology-as-military-grade-in-a-proposal-that-could-also-hit-thermal-models-and-the-swarms-used-drone-light-shows\">ban lidar-equipped foreign drones</a>.",
+     "byline": "Late July – Aug 9",
+     "tags": [
+      "Policy",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "FCC restricts imports of new foreign humanoid and mobile robots",
+     "refs": [],
+     "badges": [
+      [
+       "76 HN points",
+       "https://news.ycombinator.com/item?id=49095714",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "US seeks cheaper hunter-killer drones after losing $1B of Reapers to Iran",
+     "url": "https://arstechnica.com/gadgets/2026/07/us-seeks-cheaper-hunter-killer-drones-after-iran-destroys-1b-worth-of-reapers/",
+     "body": "<a href=\"https://arstechnica.com/gadgets/2026/07/us-seeks-cheaper-hunter-killer-drones-after-iran-destroys-1b-worth-of-reapers/\">Ars Technica</a> (<a href=\"https://news.ycombinator.com/item?id=48845514\">HN thread</a>, 340 comments)",
+     "byline": "Hacker News · 2026-07-09",
+     "tags": [
+      "Defense",
+      "Drones",
+      "HN"
+     ],
+     "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/Reaper-drone-1152x648.jpg",
+     "img_alt": "US seeks cheaper hunter-killer drones after losing $1B of Reapers to Iran",
+     "refs": [],
+     "badges": [
+      [
+       "278 HN points",
+       "https://news.ycombinator.com/item?id=48845514",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Romania reports a third drone shot down in three days",
+     "url": "https://english.mapn.ro/",
+     "body": "<a href=\"https://english.mapn.ro/\">Romanian Ministry of Defence</a> (<a href=\"https://news.ycombinator.com/item?id=49057248\">HN thread</a>, 302 comments)",
+     "byline": "Hacker News · 2026-07-26",
+     "tags": [
+      "Defense",
+      "Drones",
+      "HN"
+     ],
+     "img": "https://www.mapn.ro/images/ministerul_apararii_nationale_coroana.jpg",
+     "img_alt": "Romania reports a third drone shot down in three days",
+     "refs": [],
+     "badges": [
+      [
+       "231 HN points",
+       "https://news.ycombinator.com/item?id=49057248",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "EFF asks the DC Circuit to vacate the drone restriction on filming immigration agents",
+     "url": "https://www.eff.org/deeplinks/2026/09/dc-circuit-must-vacate-drone-flight-restriction-criminalized-recording-immigration",
+     "body": "<a href=\"https://www.eff.org/deeplinks/2026/09/dc-circuit-must-vacate-drone-flight-restriction-criminalized-recording-immigration\">EFF</a> (<a href=\"https://news.ycombinator.com/item?id=49802581\">HN thread</a>, 17 comments)",
+     "byline": "Hacker News · 2026-09-22",
+     "tags": [
+      "Policy",
+      "Drones",
+      "HN"
+     ],
+     "img": "https://www.eff.org/files/banner_library/protest-recording-bigboot.jpg",
+     "img_alt": "EFF asks the DC Circuit to vacate the drone restriction on filming immigration agents",
+     "refs": [],
+     "badges": [
+      [
+       "96 HN points",
+       "https://news.ycombinator.com/item?id=49802581",
+       "hn"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Dec 4, 2026 for Latent Worlds DevRel, covering Jul 1 – Sep 30, 2026. Figures are as reported by the linked sources; company claims are labeled. X, YouTube and HN counts are lifetime counts read Dec 4, 2026. The Robot Report's August total is its own count, not ours."
+}
