@@ -1,0 +1,1097 @@
+{
+ "kind": "research",
+ "date": "2026-11-30",
+ "date_label": "Monday, November 30, 2026",
+ "title": "Physical AI Research Daily — Nov 30, 2026",
+ "description": "EponaX tops Hugging Face with 100 upvotes, SenseTime opens a 27B manipulation model, LingBot-Map 2.0 gains 494 stars in four days, plus world models, VLAs, sim and open hardware from Nov 27–30.",
+ "og_image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35081.png",
+ "lede": "<strong>Papers and launches only:</strong> 25 papers and technical launches from Fri Nov 27 – Mon Nov 30, 2026 (with a few late-November catches), ranked by <a href=\"https://huggingface.co/papers\">HF Daily Papers</a> upvotes, GitHub stars and X engagement. Specs and self-run evals are the company's own claims.",
+ "top3_heading": "Top 3 today",
+ "top3": [
+  {
+   "title": "EponaX",
+   "url": "https://arxiv.org/abs/2611.35081",
+   "body": "Hugging Face's #1 daily paper on Nov 30 (100 upvotes). Horizon Robotics' world-action model scores 92.5 PDMS on NAVSIM and plans at 10 Hz on real cars over about 240 km, with 3–5 safety-related interventions per 100 km.",
+   "badges": [
+    [
+     "▲ 100 HF upvotes",
+     "https://huggingface.co/papers/2611.35081",
+     "hf"
+    ],
+    [
+     "★ 8 GitHub stars",
+     "https://github.com/GarlicBa/EponaX",
+     "gh"
+    ]
+   ],
+   "refs": [
+    [
+     "Paper",
+     "https://arxiv.org/abs/2611.35081"
+    ],
+    [
+     "Project",
+     "https://garlicba.github.io/EponaX/"
+    ],
+    [
+     "GitHub",
+     "https://github.com/GarlicBa/EponaX"
+    ]
+   ],
+   "meta": "Paper · Horizon Robotics"
+  },
+  {
+   "title": "SenseNova-RoboRSI-27B",
+   "url": "https://huggingface.co/sensenova/SenseNova-RoboRSI-27B",
+   "body": "The hottest launch: an Apache-2.0 27B manipulation model that combines VLA calls and Code-as-Policy. RoboDojo average 34.7, up from 10.0 for the Preview. SenseTime says the same weights ran on two physical arms with no real-robot data in post-training.",
+   "badges": [
+    [
+     "♥ 410 likes · 603K impressions on X",
+     "https://x.com/SenseTime_AI/status/2125586674830959069",
+     "x"
+    ],
+    [
+     "✓ Weights released",
+     "https://huggingface.co/sensenova/SenseNova-RoboRSI-27B",
+     "code"
+    ]
+   ],
+   "refs": [
+    [
+     "Model",
+     "https://huggingface.co/sensenova/SenseNova-RoboRSI-27B"
+    ],
+    [
+     "Technical blog",
+     "https://huggingface.co/blog/sensenova/roborsi"
+    ],
+    [
+     "GitHub",
+     "https://github.com/OpenSenseNova/SenseNova-RoboRSI"
+    ]
+   ],
+   "meta": "Open weights · SenseTime"
+  },
+  {
+   "title": "LingBot-Map 2.0",
+   "url": "https://github.com/Robbyant/lingbot-map-v2",
+   "body": "The most-starred new release: 494 GitHub stars in four days. Streaming 3D reconstruction that corrects its own drift without a SLAM back-end; reported error on a 5.2 km route fell from 31.12 m to 4.72 m. A third-party review notes the release is narrower than the launch post suggests.",
+   "badges": [
+    [
+     "★ 494 GitHub stars",
+     "https://github.com/Robbyant/lingbot-map-v2",
+     "gh"
+    ],
+    [
+     "▲ 8 HF upvotes",
+     "https://huggingface.co/papers/2611.36099",
+     "hf"
+    ]
+   ],
+   "refs": [
+    [
+     "Paper",
+     "https://arxiv.org/abs/2611.36099"
+    ],
+    [
+     "Launch release",
+     "https://www.businesswire.com/news/home/20261126690702/en/Robbyant-Open-Sources-LingBot-Map-2.0-and-LingBot-Navi-Enabling-Long-Term-Spatial-Memory-and-Autonomous-Navigation-for-Robots"
+    ],
+    [
+     "What was released (review)",
+     "https://roboticaguide.com/lingbot-map-2-navi-robot-memory-open-release/"
+    ]
+   ],
+   "meta": "Paper + code · Robbyant (Ant Group)"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "World Models / 3D / SLAM",
+   "items": [
+    {
+     "title": "LingBot-Map 2.0: streaming 3D reconstruction that fixes its own drift",
+     "url": "https://github.com/Robbyant/lingbot-map-v2",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.36099.png",
+     "img_alt": "LingBot-Map 2.0: streaming 3D reconstruction that fixes its own drift",
+     "caption": "Hugging Face paper thumbnail",
+     "body": "Robbyant (Ant Group) adds Geometric Context Reconsolidation: the upper layers can switch from causal streaming to bidirectional attention, re-process chosen keyframes and rewrite the KV cache, so drift correction happens inside the model with no offline back-end. Robbyant also open-sourced LingBot-Navi for navigation with persistent spatial memory. Caveat: a third-party review reports that the released weights are the causal streaming base, and the checkpoint behind the 4.72 m headline result has not been released.",
+     "stat": "Beats existing streaming reconstruction methods across nine settings on seven datasets. Reported trajectory error on a 5.2 km urban route fell from 31.12 m (v1.0) to 4.72 m.",
+     "byline": "Robbyant (Ant Group) · Nov 26, 2026",
+     "refs": [
+      [
+       "arXiv:2611.36099",
+       "https://arxiv.org/abs/2611.36099"
+      ],
+      [
+       "GitHub: Robbyant/lingbot-map-v2",
+       "https://github.com/Robbyant/lingbot-map-v2"
+      ],
+      [
+       "Launch release (Map 2.0 + LingBot-Navi) (Nov 26, 2026)",
+       "https://www.businesswire.com/news/home/20261126690702/en/Robbyant-Open-Sources-LingBot-Map-2.0-and-LingBot-Navi-Enabling-Long-Term-Spatial-Memory-and-Autonomous-Navigation-for-Robots"
+      ],
+      [
+       "What was actually released (review)",
+       "https://roboticaguide.com/lingbot-map-2-navi-robot-memory-open-release/"
+      ],
+      [
+       "5.2 km drift stat on X (Nov 30, 2026)",
+       "https://x.com/st518518/status/2127387186719027684"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "GitHub",
+      "HF Papers"
+     ],
+     "badges": [
+      [
+       "▲ 8 HF upvotes",
+       "https://huggingface.co/papers/2611.36099",
+       "hf"
+      ],
+      [
+       "★ 494 GitHub stars",
+       "https://github.com/Robbyant/lingbot-map-v2",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/Robbyant/lingbot-map-v2",
+       "code"
+      ]
+     ]
+    },
+    {
+     "title": "LongWM-Bench: do interactive world models stay controllable over long rollouts?",
+     "url": "https://arxiv.org/abs/2611.36088",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.36088.png",
+     "img_alt": "LongWM-Bench: do interactive world models stay controllable over long rollouts?",
+     "caption": "Hugging Face paper thumbnail",
+     "body": "A benchmark for interactive world models over long sessions. It checks whether a world stays controllable, remembers places you come back to, and changes in a physically coherent way, not just whether it looks good for ten seconds.",
+     "stat": "300 tasks with 60–180 s rollouts across 12 interactive world models. Models that look equally consistent differ a lot on revisit memory, and coherent scene evolution is a common weakness.",
+     "byline": "NJU-LINK Lab · Nov 26, 2026",
+     "refs": [
+      [
+       "arXiv:2611.36088",
+       "https://arxiv.org/abs/2611.36088"
+      ],
+      [
+       "GitHub: NJU-LINK/LongWM-Bench",
+       "https://github.com/NJU-LINK/LongWM-Bench"
+      ],
+      [
+       "Hugging Papers demo video (Nov 30, 2026)",
+       "https://x.com/HuggingPapers/status/2127374715199324346"
+      ]
+     ],
+     "tags": [
+      "Benchmark",
+      "HF Papers",
+      "GitHub"
+     ],
+     "badges": [
+      [
+       "▲ 56 HF upvotes",
+       "https://huggingface.co/papers/2611.36088",
+       "hf"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/NJU-LINK/LongWM-Bench",
+       "code"
+      ]
+     ]
+    },
+    {
+     "title": "ShowNow: speculative streaming for responsive world models",
+     "url": "https://arxiv.org/abs/2611.34693",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34693.png",
+     "img_alt": "ShowNow: speculative streaming for responsive world models",
+     "caption": "Hugging Face paper thumbnail",
+     "body": "Speculative streaming for interactive world models: while a frame plays, the model prepares action-conditioned futures, so the response is ready when the input arrives. This matters for anyone shipping playable or teleoperable generated worlds.",
+     "stat": "The 5B model sustains 480p at 16 fps on one H100 with eight prepared futures. Median input-to-display latency in ViZDoom drops from 620 ms to 208 ms.",
+     "byline": "Show Lab · Nov 25, 2026",
+     "refs": [
+      [
+       "arXiv:2611.34693",
+       "https://arxiv.org/abs/2611.34693"
+      ],
+      [
+       "GitHub: showlab/ShowNow",
+       "https://github.com/showlab/ShowNow"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "GitHub",
+      "latency"
+     ],
+     "badges": [
+      [
+       "▲ 25 HF upvotes",
+       "https://huggingface.co/papers/2611.34693",
+       "hf"
+      ],
+      [
+       "★ 12 GitHub stars",
+       "https://github.com/showlab/ShowNow",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/showlab/ShowNow",
+       "code"
+      ]
+     ]
+    },
+    {
+     "title": "MeshAxiom: an agent-native 3D stack for programmable worlds",
+     "url": "https://arxiv.org/abs/2611.36484",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "An agent-native 3D stack that generates clean low-poly meshes at a target face count, so coding agents can inspect, rig and assemble programmable worlds. It is directly relevant to building sim environments.",
+     "stat": "Trained on 600K Unreal Engine assets. A 4K-face asset takes a median 6.7 s on one H200, and agents used 2–32% fewer LM tokens with low-poly inputs than with dense ones.",
+     "byline": "Alaya Lab · Nov 26, 2026",
+     "refs": [
+      [
+       "arXiv:2611.36484",
+       "https://arxiv.org/abs/2611.36484"
+      ],
+      [
+       "GitHub: AlayaLab/MeshAxiom",
+       "https://github.com/AlayaLab/MeshAxiom"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "GitHub",
+      "sim assets"
+     ],
+     "badges": [
+      [
+       "▲ 13 HF upvotes",
+       "https://huggingface.co/papers/2611.36484",
+       "hf"
+      ],
+      [
+       "★ 43 GitHub stars",
+       "https://github.com/AlayaLab/MeshAxiom",
+       "gh"
+      ]
+     ]
+    },
+    {
+     "title": "HABI-12K: 12,081 synthetic indoor scenes for 3D learning",
+     "url": "https://arxiv.org/abs/2611.37118",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "A large synthetic indoor-world dataset for scene-level 3D learning and benchmarks covering geometry, camera estimation, depth and novel view synthesis.",
+     "stat": "12,081 indoor scenes · 2.16M path-traced panoramas",
+     "byline": "Westlake University · Nov 27, 2026",
+     "refs": [
+      [
+       "arXiv:2611.37118",
+       "https://arxiv.org/abs/2611.37118"
+      ],
+      [
+       "GitHub: Inception3D/HABI-12K",
+       "https://github.com/Inception3D/HABI-12K"
+      ]
+     ],
+     "tags": [
+      "Dataset",
+      "GitHub"
+     ],
+     "badges": [
+      [
+       "▲ 3 HF upvotes",
+       "https://huggingface.co/papers/2611.37118",
+       "hf"
+      ],
+      [
+       "★ 27 GitHub stars",
+       "https://github.com/Inception3D/HABI-12K",
+       "gh"
+      ]
+     ]
+    },
+    {
+     "title": "WorldOlympiad 2.0: Evaluating Embodied World Models",
+     "url": "https://huggingface.co/papers/2611.41757",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41757.png",
+     "img_alt": "WorldOlympiad 2.0 paper preview",
+     "caption": "WorldOlympiad 2.0 paper preview (Hugging Face)",
+     "body": "A self-evolving evaluation harness plus Continuous Action Evaluation. It shows that good visual ratings can hide trajectory errors in embodied world models.",
+     "stat": "67 GitHub stars — 11 HF upvotes",
+     "byline": "ZIP Lab / Alibaba DAMO Academy · Nov 30, 2026",
+     "refs": [
+      [
+       "Stat source: 67 GitHub stars",
+       "https://github.com/alibaba-damo-academy/WorldOlympiad"
+      ],
+      [
+       "HF Papers",
+       "https://huggingface.co/papers/2611.41757"
+      ],
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2611.41757"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers",
+      "GitHub"
+     ],
+     "badges": [
+      [
+       "▲ 11 HF upvotes",
+       "https://huggingface.co/papers/2611.41757",
+       "hf"
+      ],
+      [
+       "★ 67 GitHub stars",
+       "https://github.com/alibaba-damo-academy/WorldOlympiad",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/alibaba-damo-academy/WorldOlympiad",
+       "code"
+      ]
+     ]
+    },
+    {
+     "title": "Stable3R: Streaming 3D Reconstruction with Stable Geometric References",
+     "url": "https://huggingface.co/papers/2611.41722",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41722.png",
+     "img_alt": "Stable3R paper preview",
+     "caption": "Stable3R paper preview (Hugging Face)",
+     "body": "Lookahead-augmented attention and prefix-anchored poses fix the early-frame bias that destabilizes KV-cache streaming reconstructors.",
+     "stat": "NeurIPS 2026 — code released, 15 GitHub stars",
+     "byline": "Alibaba AMAP CV Lab · Nov 30, 2026",
+     "refs": [
+      [
+       "Stat source: NeurIPS 2026",
+       "https://github.com/venite-xjc/Stable3R"
+      ],
+      [
+       "HF Papers",
+       "https://huggingface.co/papers/2611.41722"
+      ],
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2611.41722"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers",
+      "GitHub"
+     ],
+     "badges": [
+      [
+       "★ 15 GitHub stars",
+       "https://github.com/venite-xjc/Stable3R",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/venite-xjc/Stable3R",
+       "code"
+      ]
+     ]
+    },
+    {
+     "title": "Splat-to-Model: from Gaussian splats to collision-free Blender scenes",
+     "url": "https://github.com/hinderling/splat-to-model",
+     "img": "https://opengraph.githubassets.com/29fadf4c373d8f1d7ecba9420069ab7ad4f4068bbdac74325ddc984e77327270/hinderling/splat-to-model",
+     "img_alt": "splat-to-model repository card",
+     "caption": "splat-to-model (GitHub)",
+     "body": "An open workflow where builder and reviewer agents turn a room walkthrough into a drift-free 3DGS and then into a clean, editable Cycles model. That is the missing step between capture and sim-ready assets.",
+     "stat": "188 GitHub stars — in 3 days (repo created Nov 29)",
+     "byline": "hinderling (open-source) · Nov 29, 2026",
+     "refs": [
+      [
+       "Stat source: 188 GitHub stars",
+       "https://github.com/hinderling/splat-to-model"
+      ]
+     ],
+     "tags": [
+      "GitHub"
+     ],
+     "badges": [
+      [
+       "★ 188 GitHub stars",
+       "https://github.com/hinderling/splat-to-model",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/hinderling/splat-to-model",
+       "code"
+      ]
+     ]
+    },
+    {
+     "title": "Semantic Forcing: streaming interactive video you can redirect mid-shot",
+     "url": "https://huggingface.co/papers/2611.41909",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41909.png",
+     "img_alt": "Semantic Forcing preview",
+     "caption": "HF Papers preview",
+     "body": "Kling's framework puts a language planner in front of a causal streaming video model so new text instructions change the story without implausible jumps or loops, a building block for promptable interactive worlds.",
+     "stat": "55 upvotes on HF Daily Papers",
+     "byline": "KlingAI Research · Nov 30, 2026",
+     "refs": [
+      [
+       "Stat source: 55 upvotes",
+       "https://huggingface.co/papers/2611.41909"
+      ],
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2611.41909"
+      ],
+      [
+       "GitHub",
+       "https://github.com/KlingAIResearch/Semantic-Forcing"
+      ],
+      [
+       "Project",
+       "https://hjrphoebus.github.io/Semantic-Forcing/"
+      ],
+      [
+       "X · @Machinedelusion",
+       "https://x.com/Machinedelusion/status/2127932510495707184"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers",
+      "X"
+     ],
+     "badges": [
+      [
+       "▲ 55 HF upvotes",
+       "https://huggingface.co/papers/2611.41909",
+       "hf"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/KlingAIResearch/Semantic-Forcing",
+       "code"
+      ]
+     ]
+    },
+    {
+     "title": "CleanJepa: readable JEPAs and latent world models in plain PyTorch",
+     "url": "https://github.com/HappyFox001/CleanJepa",
+     "body": "A minimal, hackable MIT-licensed library of JEPA-style latent world models (I-JEPA, V-JEPA, DINO-WM and more), handy for learning or prototyping world models.",
+     "stat": "122 GitHub stars since Nov 30",
+     "byline": "GitHub · Nov 30, 2026",
+     "refs": [
+      [
+       "Stat source: GitHub",
+       "https://github.com/HappyFox001/CleanJepa"
+      ]
+     ],
+     "tags": [
+      "GitHub"
+     ],
+     "badges": [
+      [
+       "★ 122 GitHub stars",
+       "https://github.com/HappyFox001/CleanJepa",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/HappyFox001/CleanJepa",
+       "code"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "VLAs & Robot Policies",
+   "items": [
+    {
+     "title": "EponaX: world-action models that ship on real cars (Horizon Robotics)",
+     "url": "https://arxiv.org/abs/2611.35081",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35081.png",
+     "img_alt": "EponaX: world-action models that ship on real cars (Horizon Robotics)",
+     "caption": "Hugging Face paper thumbnail",
+     "body": "Horizon Robotics' recipe for world-action models that actually ship on cars. During training the model predicts future RGB, depth and semantics. At deployment it keeps only the trajectory pathway, so it fits the onboard compute budget.",
+     "stat": "#1 on Hugging Face Daily Papers on Nov 30",
+     "byline": "Horizon Robotics · Nov 25, 2026",
+     "refs": [
+      [
+       "arXiv:2611.35081",
+       "https://arxiv.org/abs/2611.35081"
+      ],
+      [
+       "Project page",
+       "https://garlicba.github.io/EponaX/"
+      ],
+      [
+       "GitHub: GarlicBa/EponaX",
+       "https://github.com/GarlicBa/EponaX"
+      ],
+      [
+       "Hugging Face paper page",
+       "https://huggingface.co/papers/2611.35081"
+      ],
+      [
+       "Hugging Papers on X (Nov 30, 2026)",
+       "https://x.com/HuggingPapers/status/2127314420745531546"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers",
+      "Project"
+     ],
+     "badges": [
+      [
+       "▲ 100 HF upvotes",
+       "https://huggingface.co/papers/2611.35081",
+       "hf"
+      ],
+      [
+       "★ 8 GitHub stars",
+       "https://github.com/GarlicBa/EponaX",
+       "gh"
+      ]
+     ]
+    },
+    {
+     "title": "SenseNova-RoboRSI-27B: Apache-2.0 manipulation VLM trained without real-robot data",
+     "url": "https://huggingface.co/sensenova/SenseNova-RoboRSI-27B",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/sensenova/SenseNova-RoboRSI-27B.png",
+     "img_alt": "SenseNova-RoboRSI-27B: Apache-2.0 manipulation VLM trained without real-robot data",
+     "caption": "Hugging Face model card thumbnail",
+     "body": "SenseTime's open-weights (Apache 2.0) 27B VLM for manipulation. It can call a VLA policy, review a proposed trajectory, or write Code-as-Policy to compute a precise gripper pose, and it replans from fresh observations. Per SenseTime, the same weights ran on two physical arms with no real-robot data in embodied post-training.",
+     "stat": "RoboDojo average 34.7, up from 10.0 for the Preview. Company figures on real arms: Piper X block stacking 9/10 and Piper pick-and-place 6/10.",
+     "byline": "SenseTime (SenseNova) · Nov 25, 2026",
+     "refs": [
+      [
+       "Model: sensenova/SenseNova-RoboRSI-27B",
+       "https://huggingface.co/sensenova/SenseNova-RoboRSI-27B"
+      ],
+      [
+       "Technical blog",
+       "https://huggingface.co/blog/sensenova/roborsi"
+      ],
+      [
+       "GitHub: OpenSenseNova/SenseNova-RoboRSI",
+       "https://github.com/OpenSenseNova/SenseNova-RoboRSI"
+      ],
+      [
+       "Official release post (Nov 25, 2026)",
+       "https://x.com/SenseTime_AI/status/2125586674830959069"
+      ],
+      [
+       "SenseTime on LinkedIn",
+       "https://www.linkedin.com/posts/sensetime-group-limited_we-release-the-most-comprehensive-%F0%9D%97%B2%F0%9D%97%BA%F0%9D%97%BD%F0%9D%97%B6%F0%9D%97%BF%F0%9D%97%B6%F0%9D%97%B0%F0%9D%97%AE%F0%9D%97%B9-activity-7517932973686489088-igmx"
+      ]
+     ],
+     "tags": [
+      "Open weights",
+      "HF",
+      "X"
+     ],
+     "badges": [
+      [
+       "♥ 410 likes · 603K impressions on X",
+       "https://x.com/SenseTime_AI/status/2125586674830959069",
+       "x"
+      ],
+      [
+       "✓ Weights released (Apache-2.0)",
+       "https://huggingface.co/sensenova/SenseNova-RoboRSI-27B",
+       "code"
+      ]
+     ]
+    },
+    {
+     "title": "Entangle: in-context world-action models from one human video",
+     "url": "https://arxiv.org/abs/2611.28732",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.28732.png",
+     "img_alt": "Entangle: in-context world-action models from one human video",
+     "caption": "Hugging Face paper thumbnail",
+     "body": "An in-context world-action model: show it one human video and it predicts future states and executable robot actions for an unseen task, with no task-specific fine-tuning. Paired training data is scaled by turning robot videos into matching human videos.",
+     "stat": "Average 83.5/100 on six unseen tasks on an Astribot S1, and 69.5% success on seven unseen RoboTwin tasks, 22.6 points above Zero-WAM.",
+     "byline": "Nov 21, 2026 (HF Nov 26)",
+     "refs": [
+      [
+       "arXiv:2611.28732",
+       "https://arxiv.org/abs/2611.28732"
+      ],
+      [
+       "Project page",
+       "https://entangle-robotics.github.io/"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "Project"
+     ],
+     "badges": [
+      [
+       "▲ 35 HF upvotes",
+       "https://huggingface.co/papers/2611.28732",
+       "hf"
+      ]
+     ]
+    },
+    {
+     "title": "LEAP: Lean as Policy for verifiable robot control",
+     "url": "https://arxiv.org/abs/2611.36564",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.36564.png",
+     "img_alt": "LEAP: Lean as Policy for verifiable robot control",
+     "caption": "Hugging Face paper thumbnail",
+     "body": "Flips the usual VLA order: a language-model agent first writes the full set of feasible actions as a Lean 4 action family over a shared library of physics, then picks one and verifies it before the robot moves.",
+     "stat": "LEAP-Harness is validated on RoboDojo, RoboCasa365 and LIBERO-Pro, using exact interval arithmetic and optional Lean-kernel checks.",
+     "byline": "MMLab@NTU · Nov 26, 2026",
+     "refs": [
+      [
+       "arXiv:2611.36564",
+       "https://arxiv.org/abs/2611.36564"
+      ],
+      [
+       "Project page",
+       "https://lean-as-policy.github.io/"
+      ],
+      [
+       "GitHub: WeichenFan/LEAP",
+       "https://github.com/WeichenFan/LEAP"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "GitHub",
+      "verification"
+     ],
+     "badges": [
+      [
+       "▲ 22 HF upvotes",
+       "https://huggingface.co/papers/2611.36564",
+       "hf"
+      ],
+      [
+       "★ 12 GitHub stars",
+       "https://github.com/WeichenFan/LEAP",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/WeichenFan/LEAP",
+       "code"
+      ]
+     ]
+    },
+    {
+     "title": "ALV: humanoid whole-body control from action to language to vision",
+     "url": "https://arxiv.org/abs/2611.37854",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.37854.png",
+     "img_alt": "ALV: humanoid whole-body control from action to language to vision",
+     "caption": "Hugging Face paper thumbnail",
+     "body": "Builds humanoid whole-body intelligence from the body up. It learns a tracker-verified action space first, then a language-conditioned flow policy, then visual post-training on teleop demos. The resulting motion prior also improves later VLA training.",
+     "stat": "Robust motion across trackers, perturbations and long horizons, with much better online instruction switching (qualitative claim in the abstract).",
+     "byline": "Tsinghua, Peking University & Galbot · Nov 27, 2026",
+     "refs": [
+      [
+       "arXiv:2611.37854",
+       "https://arxiv.org/abs/2611.37854"
+      ],
+      [
+       "Project page",
+       "https://galaxygeneralrobotics.github.io/alv"
+      ],
+      [
+       "GitHub: GalaxyGeneralRobotics/ALV",
+       "https://github.com/GalaxyGeneralRobotics/ALV"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "GitHub",
+      "humanoid"
+     ],
+     "badges": [
+      [
+       "▲ 16 HF upvotes",
+       "https://huggingface.co/papers/2611.37854",
+       "hf"
+      ],
+      [
+       "★ 11 GitHub stars",
+       "https://github.com/GalaxyGeneralRobotics/ALV",
+       "gh"
+      ]
+     ]
+    },
+    {
+     "title": "Mem-TTT: Plug-in Memory for Pretrained VLAs",
+     "url": "https://huggingface.co/papers/2611.35793",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35793.png",
+     "img_alt": "Mem-TTT paper preview",
+     "caption": "Mem-TTT paper preview (Hugging Face)",
+     "body": "A self-supervised, recall-trained memory bank that bolts onto existing VLAs. It separates episodic memory from the action loss, and policy optimization steps run 7.1× faster.",
+     "stat": "23.4% → 79.9% — GR00T N1.7 on RMBench with Mem-TTT",
+     "byline": "Sharpa · Nov 30, 2026",
+     "refs": [
+      [
+       "Stat source: 23.4% → 79.9%",
+       "https://arxiv.org/abs/2611.35793"
+      ],
+      [
+       "HF Papers",
+       "https://huggingface.co/papers/2611.35793"
+      ],
+      [
+       "Project",
+       "https://mem-ttt.github.io/"
+      ],
+      [
+       "X · @OWW",
+       "https://x.com/OWW/status/2127912025250472383"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers",
+      "X"
+     ],
+     "badges": []
+    },
+    {
+     "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+     "url": "https://huggingface.co/papers/2611.41797",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41797.png",
+     "img_alt": "RoMA paper preview",
+     "caption": "RoMA paper preview (Hugging Face)",
+     "body": "A VLM coding agent synthesizes executable sim environments with automatic success checks, then post-trains a 27B VLM in them. It uses no external robot data or human demos and transfers zero-shot to real hardware.",
+     "stat": "5,000 environments — RoMA-27B, zero robot data in post-training",
+     "byline": "MMLab@NTU · Nov 30, 2026",
+     "refs": [
+      [
+       "Stat source: 5,000 environments",
+       "https://arxiv.org/abs/2611.41797"
+      ],
+      [
+       "HF Papers",
+       "https://huggingface.co/papers/2611.41797"
+      ],
+      [
+       "Code",
+       "https://github.com/vlm-as-policy/RoMA"
+      ],
+      [
+       "Project",
+       "https://vlm-as-policy.github.io/RoMA/"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers",
+      "GitHub"
+     ],
+     "badges": [
+      [
+       "✓ Code released",
+       "https://github.com/vlm-as-policy/RoMA",
+       "code"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Sim & Robot Learning / Data",
+   "items": [
+    {
+     "title": "WISER-RL: wake-sleep RL from a single human demonstration",
+     "url": "https://arxiv.org/abs/2611.34043",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34043.png",
+     "img_alt": "WISER-RL: wake-sleep RL from a single human demonstration",
+     "caption": "Hugging Face paper thumbnail",
+     "body": "Turns a single human demo into autonomous control. While awake, a frozen GPT controller takes over whenever the diffusion policy's sampled actions disagree. While asleep, conflict-aware reweighting and offline RL consolidate what it learned, and online PPO finishes the job.",
+     "stat": "100% success on each of six LIBERO tasks and on every trial of two real-robot tasks, from one demonstration.",
+     "byline": "University of Hong Kong · Nov 25, 2026",
+     "refs": [
+      [
+       "arXiv:2611.34043",
+       "https://arxiv.org/abs/2611.34043"
+      ],
+      [
+       "Project page",
+       "https://baaiy0610.github.io/WISER-RL/"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "Project"
+     ],
+     "badges": [
+      [
+       "▲ 26 HF upvotes",
+       "https://huggingface.co/papers/2611.34043",
+       "hf"
+      ]
+     ]
+    },
+    {
+     "title": "RoboHarness-RL: agentic RL for small VLMs that manipulate through tool calls",
+     "url": "https://arxiv.org/abs/2611.32016",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.32016.png",
+     "img_alt": "RoboHarness-RL: agentic RL for small VLMs that manipulate through tool calls",
+     "caption": "Hugging Face paper thumbnail",
+     "body": "Agentic RL that teaches a compact open-weight VLM to manipulate robots through tool calls, without a VLA or world-action model. Its LiteHarness keeps multi-turn context compact with hierarchical memory.",
+     "stat": "With Qwen3.5-9B: RoboTwin 2.0 rises from 31.2% to 44.0%, LIBERO-Pro from 57.8% to 73.3%, and repetitive tool calls fall by up to 4×.",
+     "byline": "aim-uofa · Nov 2026",
+     "refs": [
+      [
+       "arXiv:2611.32016",
+       "https://arxiv.org/abs/2611.32016"
+      ],
+      [
+       "Project page",
+       "https://aim-uofa.github.io/RoboHarness-RL/"
+      ],
+      [
+       "GitHub: aim-uofa/RoboHarness-RL",
+       "https://github.com/aim-uofa/RoboHarness-RL"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "GitHub"
+     ],
+     "badges": [
+      [
+       "▲ 11 HF upvotes",
+       "https://huggingface.co/papers/2611.32016",
+       "hf"
+      ],
+      [
+       "★ 15 GitHub stars",
+       "https://github.com/aim-uofa/RoboHarness-RL",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/aim-uofa/RoboHarness-RL",
+       "code"
+      ]
+     ]
+    },
+    {
+     "title": "Real2SimLab: one platform to evaluate real-to-sim methods",
+     "url": "https://arxiv.org/abs/2611.34849",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34849.png",
+     "img_alt": "Real2SimLab: one platform to evaluate real-to-sim methods",
+     "caption": "Hugging Face paper thumbnail",
+     "body": "A single platform for evaluating real-to-sim methods: coding agents write a simulation program from a video, and Real2SimLab scores it with each benchmark's original scorer. It also has a contamination-filtered pipeline for building training data and rewards.",
+     "stat": "Supports 47 coding agents and 5 non-agent methods on 6 benchmarks, plus Awesome-Real2Sim, a map of nearly 300 papers.",
+     "byline": "PKU VaLuE Lab · Nov 25, 2026",
+     "refs": [
+      [
+       "arXiv:2611.34849",
+       "https://arxiv.org/abs/2611.34849"
+      ],
+      [
+       "GitHub: Real2SimHub/Real2SimLab",
+       "https://github.com/Real2SimHub/Real2SimLab"
+      ],
+      [
+       "Real2SimHub",
+       "https://real2simhub.github.io"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "GitHub",
+      "real2sim"
+     ],
+     "badges": [
+      [
+       "▲ 19 HF upvotes",
+       "https://huggingface.co/papers/2611.34849",
+       "hf"
+      ],
+      [
+       "★ 36 GitHub stars",
+       "https://github.com/Real2SimHub/Real2SimLab",
+       "gh"
+      ]
+     ]
+    },
+    {
+     "title": "ROBOTIS CYCLO Studio opens: describe a humanoid move, train it, test it, deploy to hardware",
+     "url": "https://docs.robotis.com/docs/software/cyclo/cyclo_studio/",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "A browser-based motion pipeline for humanoids: describe a move or upload a video, train imitation or locomotion policies, test them in 3D, then deploy to the AI Sapiens K1 through Sim2Real. No humanoid is needed to start.",
+     "stat": "Public opening of CYCLO Studio (create → train → test → deploy)",
+     "byline": "Nov 30, 2026",
+     "refs": [
+      [
+       "ROBOTIS launch post (Nov 30, 2026)",
+       "https://x.com/ROBOTIS/status/2127342047455842703"
+      ],
+      [
+       "CYCLO Studio docs",
+       "https://docs.robotis.com/docs/software/cyclo/cyclo_studio/"
+      ],
+      [
+       "Cyclo Studio channel",
+       "https://www.youtube.com/@Cyclo_Studio"
+      ]
+     ],
+     "tags": [
+      "Tool",
+      "Sim2Real",
+      "X"
+     ],
+     "badges": [
+      [
+       "♥ 3 likes · 310 impressions on X (early, Nov 30 AM)",
+       "https://x.com/ROBOTIS/status/2127342047455842703",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
+     "url": "https://huggingface.co/papers/2611.40699",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40699.png",
+     "img_alt": "EZCAM paper preview",
+     "caption": "EZCAM paper preview (Hugging Face)",
+     "body": "Frames camera placement as a 6-DoF embodied policy problem, with a 49-scene interactive 3DGS benchmark and a flow-matching policy.",
+     "stat": "443,811 records — Internet, game-engine and 3DGS trajectories pairing RGB with 6-DoF motion",
+     "byline": "IPEC, Shanghai AI Laboratory · Nov 30, 2026",
+     "refs": [
+      [
+       "Stat source: 443,811 records",
+       "https://arxiv.org/abs/2611.40699"
+      ],
+      [
+       "HF Papers",
+       "https://huggingface.co/papers/2611.40699"
+      ],
+      [
+       "Code",
+       "https://github.com/SHAILAB-IPEC/EZCAM"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers",
+      "GitHub"
+     ],
+     "badges": [
+      [
+       "✓ Code released",
+       "https://github.com/SHAILAB-IPEC/EZCAM",
+       "code"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Hardware & Sensors",
+   "items": [
+    {
+     "title": "Banana Pi × Fortior BPI-JC10: a fully open robot joint driver",
+     "url": "https://github.com/BPI-SINOVOIP/BPI-JC10",
+     "img": "https://opengraph.githubassets.com/55ede4246a7bbb9445809a026ba764a627cf72c9eac5b145c98831a2d2405d42/BPI-SINOVOIP/BPI-JC10",
+     "img_alt": "Banana Pi × Fortior BPI-JC10: a fully open robot joint driver",
+     "caption": "GitHub repo card",
+     "body": "An open-source robotic joint module driver built entirely on Fortior chips (FU7512L motor-control MCU and FD6288Q gate driver). You can use it as a production-ready module or fork the published schematics, firmware and mechanical files.",
+     "stat": "ø60 mm board, 5 μs hardware FOC, 48 V, 6/18 Nm rated/peak, 7.75:1 reduction, dual encoders, CAN FD and MIT mode",
+     "byline": "Banana Pi · Nov 30, 2026",
+     "refs": [
+      [
+       "Official announcement (Nov 30, 2026)",
+       "https://banana-pi.org/en/community-news/607.html"
+      ],
+      [
+       "GitHub: BPI-SINOVOIP/BPI-JC10",
+       "https://github.com/BPI-SINOVOIP/BPI-JC10"
+      ],
+      [
+       "Spec summary on X",
+       "https://x.com/RobotJoints/status/2127314368979521664"
+      ],
+      [
+       "Banana Pi on X",
+       "https://x.com/sinovoip/status/2127301297023926674"
+      ]
+     ],
+     "tags": [
+      "Open hardware",
+      "FOC",
+      "CAN FD"
+     ],
+     "badges": [
+      [
+       "✓ Schematics, firmware, CAD public",
+       "https://github.com/BPI-SINOVOIP/BPI-JC10",
+       "code"
+      ]
+     ]
+    },
+    {
+     "title": "UBTech Walker S3: 2,070 TOPS claimed, no chip named",
+     "url": "https://www.techtimes.com/articles/331807/20261130/ubtech-walker-s3-humanoid-lists-2070-tops-ai-compute-nvidia-thors-peak-rating-no-chip-named.htm",
+     "img": "https://d.techtimes.com/en/full/479436/walker-s3.png",
+     "img_alt": "UBTech Walker S3: 2,070 TOPS claimed, no chip named",
+     "caption": "Walker S3 (Tech Times)",
+     "body": "UBTech unveiled its Walker S3 industrial humanoid on Nov 29 with 2,070 TOPS of onboard compute and camera-only sensing. Tech Times notes that the figure matches NVIDIA's sparse-FP4 peak for Jetson Thor T5000, but UBTech names no chip, precision, payload or price. Treat the specs as company claims.",
+     "stat": "Company claim: 2,070 TOPS onboard compute, plus a '500%' gain with no stated baseline",
+     "byline": "UBTech · Nov 29, 2026",
+     "refs": [
+      [
+       "Tech Times analysis (Nov 30, 2026)",
+       "https://www.techtimes.com/articles/331807/20261130/ubtech-walker-s3-humanoid-lists-2070-tops-ai-compute-nvidia-thors-peak-rating-no-chip-named.htm"
+      ]
+     ],
+     "tags": [
+      "Humanoid",
+      "Company claim"
+     ],
+     "badges": []
+    },
+    {
+     "title": "Prensilia NH1 Era: a factory-grade dexterous hand (company specs)",
+     "url": "https://www.deployedtoday.com/p/deployed-daily-samsung-s-first-humanoid-gets-a-ces-date-nov-29",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "A dexterous hand for industrial humanoids and cobots, shown at SPS in Nuremberg. Factory-grade hands are still a bottleneck for useful humanoids.",
+     "stat": "Underactuated fingers, up to 70 N thumb force, tri-axis fingertip force sensing (company specs)",
+     "byline": "Prensilia · Nov 27, 2026",
+     "refs": [
+      [
+       "Deployed Daily (Nov 29)",
+       "https://www.deployedtoday.com/p/deployed-daily-samsung-s-first-humanoid-gets-a-ces-date-nov-29"
+      ]
+     ],
+     "tags": [
+      "Hand",
+      "Company claim"
+     ],
+     "badges": []
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Nov 30, 2026 (about 8:30 AM ET) for Latent Worlds DevRel from <a href=\"https://huggingface.co/papers\">Hugging Face Daily Papers</a> (Nov 26, 27 and 30), arXiv, GitHub, official X posts, <a href=\"https://banana-pi.org/en/community-news/607.html\">Banana Pi</a>, <a href=\"https://www.businesswire.com/news/home/20261126690702/en/Robbyant-Open-Sources-LingBot-Map-2.0-and-LingBot-Navi-Enabling-Long-Term-Spatial-Memory-and-Autonomous-Navigation-for-Robots\">Business Wire</a>, <a href=\"https://www.techtimes.com/articles/331807/20261130/ubtech-walker-s3-humanoid-lists-2070-tops-ai-compute-nvidia-thors-peak-rating-no-chip-named.htm\">Tech Times</a> and <a href=\"https://www.deployedtoday.com/p/deployed-daily-samsung-s-first-humanoid-gets-a-ces-date-nov-29\">Deployed Today</a>. HF upvotes and GitHub stars were read Nov 30 around 8:25 AM ET; WorldOlympiad 2.0, Stable3R, Splat-to-Model, Mem-TTT, RoMA and EZCAM were added later and carry counts read Dec 2 around 8:30 AM ET; Semantic Forcing and CleanJepa carry counts read Dec 3 morning. Hacker News and Reddit were checked: no qualifying technical stories in this window."
+}

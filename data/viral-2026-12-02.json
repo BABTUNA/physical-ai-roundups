@@ -1,0 +1,986 @@
+{
+ "kind": "viral",
+ "date": "2026-12-02",
+ "date_label": "Wednesday, December 2, 2026",
+ "title": "Physical AI Viral & Project Ideas — Dec 2, 2026",
+ "description": "Tesla's Austin and Miami Robotaxi news, NSA's post-quantum push, Stretch's 50 million boxes, ESP32 and SO-101 builds, and project ideas for Latent Worlds. Nov 30 – Dec 2, 2026.",
+ "og_image": "https://pbs.twimg.com/media/HYj-G97WIAEegHW.jpg",
+ "top3_heading": "Top 3 viral",
+ "top3": [
+  {
+   "title": "Tesla: Robotaxi Austin grows 56%, Musk says “Highway operations coming soon,” and Cybercab rides start in Miami Dec 10",
+   "url": "https://x.com/SawyerMerritt/status/2128230550578053521",
+   "body": "<a href=\"https://x.com/SawyerMerritt/status/2128230550578053521\">Sawyer Merritt</a> reported 248 more square miles for 690 total in Austin (as posted, not confirmed by Tesla). <a href=\"https://x.com/elonmusk/status/2128358917470318873\">Musk quoted it</a>. Merritt also posted that <a href=\"https://x.com/SawyerMerritt/status/2127950410954494118\">Cybercab public rides launch in Miami on Dec 10</a>.",
+   "badges": [
+    [
+     "♥ 17,252 likes · 2.65M views (Musk)",
+     "https://x.com/elonmusk/status/2128358917470318873",
+     "x"
+    ],
+    [
+     "♥ 5,236 likes · 2.01M views (Austin)",
+     "https://x.com/SawyerMerritt/status/2128230550578053521",
+     "x"
+    ],
+    [
+     "♥ 5,850 likes · 541,660 views (Miami)",
+     "https://x.com/SawyerMerritt/status/2127950410954494118",
+     "x"
+    ],
+    [
+     "read Dec 4, 11:15 AM ET",
+     "",
+     "read"
+    ]
+   ],
+   "refs": [
+    [
+     "Musk on X",
+     "https://x.com/elonmusk/status/2128358917470318873"
+    ],
+    [
+     "Merritt: Austin",
+     "https://x.com/SawyerMerritt/status/2128230550578053521"
+    ],
+    [
+     "Merritt: Miami",
+     "https://x.com/SawyerMerritt/status/2127950410954494118"
+    ]
+   ],
+   "meta": "Dec 1–2"
+  },
+  {
+   "title": "NSA advises an immediate move to post-quantum cryptography, and eight tech giants back it",
+   "url": "https://news.ycombinator.com/item?id=50730738",
+   "body": "The <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">NSA advisory</a> was the #1 story on Hacker News. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle then issued a <a href=\"https://x.com/AnthropicAI/status/2128328091781226844\">joint statement</a> supporting the guidance.",
+   "badges": [
+    [
+     "▲ 2,744 points · 1,291 comments",
+     "https://news.ycombinator.com/item?id=50730738",
+     "hn"
+    ],
+    [
+     "♥ 87,054 likes · 48.45M views (joint statement)",
+     "https://x.com/AnthropicAI/status/2128328091781226844",
+     "x"
+    ],
+    [
+     "▲ 469 points (statement on HN)",
+     "https://news.ycombinator.com/item?id=50740554",
+     "hn"
+    ],
+    [
+     "read Dec 4, 11:15 AM ET",
+     "",
+     "read"
+    ]
+   ],
+   "refs": [
+    [
+     "HN thread",
+     "https://news.ycombinator.com/item?id=50730738"
+    ],
+    [
+     "NSA",
+     "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    ],
+    [
+     "Joint statement on X",
+     "https://x.com/AnthropicAI/status/2128328091781226844"
+    ]
+   ],
+   "meta": "Dec 2"
+  },
+  {
+   "title": "Boston Dynamics marks 50 million Stretch boxes with “non-standard freight”",
+   "url": "https://www.youtube.com/watch?v=N91GvDYCJqo",
+   "body": "Stretch has unloaded 50 million boxes and moved 485 kilotons across 100,000+ hours in commercial service, per <a href=\"https://x.com/BostonDynamics/status/2128143554799161616\">Boston Dynamics</a>. The celebration video is the most-watched robot upload of Dec 2.",
+   "badges": [
+    [
+     "▶ 134,940 views · 2,226 likes",
+     "https://www.youtube.com/watch?v=N91GvDYCJqo",
+     "yt"
+    ],
+    [
+     "♥ 375 likes · 37,251 views on X",
+     "https://x.com/BostonDynamics/status/2128143554799161616",
+     "x"
+    ],
+    [
+     "read Dec 4, 11:15 AM ET",
+     "",
+     "read"
+    ]
+   ],
+   "refs": [
+    [
+     "YouTube",
+     "https://www.youtube.com/watch?v=N91GvDYCJqo"
+    ],
+    [
+     "Boston Dynamics on X",
+     "https://x.com/BostonDynamics/status/2128143554799161616"
+    ]
+   ],
+   "meta": "Dec 2"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Maker / Arduino / ESP32",
+   "intro": "The best hobby builds from r/robotics, r/esp32, r/arduino, r/raspberry_pi and HN, Dec 1–2.",
+   "items": [
+    {
+     "title": "How one robot runs its arm at 500 Hz while an AI planner thinks at 1 Hz",
+     "url": "https://www.reddit.com/r/robotics/comments/1ya7zsl/how_i_structured_a_robot_so_the_arm_runs_at_500/",
+     "body": "u/pkfoo describes the architecture of Solarian, an open-source robotics framework: camera (30 Hz), gripper (100 Hz) and arm (500 Hz) run in separate processes sharing memory, while a VLM such as Claude or GPT plans and calls learned policies (diffusion, ACT, VLAs) or coded heuristics as tools (<a href=\"https://www.reddit.com/r/robotics/comments/1ya7zsl/how_i_structured_a_robot_so_the_arm_runs_at_500/\">r/robotics</a>).",
+     "badges": [
+      [
+       "▲ 67 upvotes · 28 comments",
+       "https://www.reddit.com/r/robotics/comments/1ya7zsl/how_i_structured_a_robot_so_the_arm_runs_at_500/",
+       "rd"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "r/robotics · Dec 1",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "r/robotics thread",
+       "https://www.reddit.com/r/robotics/comments/1ya7zsl/how_i_structured_a_robot_so_the_arm_runs_at_500/"
+      ]
+     ],
+     "img": "https://external-preview.redd.it/MWJkNWt6ZzU3ejRpMWWpxe6JVV6Wi_at9viyyIHPLIIEKTrWbwsR1zOfZBIN.png?format=pjpg&auto=webp&s=9981ba875d8e5003aa70fd7979057366b85bf43b",
+     "img_alt": "Solarian multi-rate robot architecture",
+     "caption": "u/pkfoo (r/robotics)"
+    },
+    {
+     "title": "ParaFlex: a parallel gripper with soft Fin Ray fingers for the SO-101, open source",
+     "url": "https://www.reddit.com/r/robotics/comments/1ya4uix/i_built_a_parallel_gripper_with_soft_fin_ray/",
+     "body": "u/a_slow_old_man's 3D-printed gripper runs on the arm's stock STS3215 servo and the standard LeRobot so101_follower driver. The poster recorded a 57-episode LeRobot dataset, trained an ACT policy, and built a MuJoCo/URDF model with bending fins. Everything is Apache-2.0 (<a href=\"https://www.reddit.com/r/robotics/comments/1ya4uix/i_built_a_parallel_gripper_with_soft_fin_ray/\">r/robotics</a>).",
+     "badges": [
+      [
+       "▲ 8 upvotes · 9 comments",
+       "https://www.reddit.com/r/robotics/comments/1ya4uix/i_built_a_parallel_gripper_with_soft_fin_ray/",
+       "rd"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "r/robotics · Dec 1",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "r/robotics thread",
+       "https://www.reddit.com/r/robotics/comments/1ya4uix/i_built_a_parallel_gripper_with_soft_fin_ray/"
+      ]
+     ],
+     "img": "https://external-preview.redd.it/YW1sd2R6eDJreTRpMckyqCvRMDHQCYarinDM4zT9SvFzRkOkVGoDNIk6x6At.png?auto=webp&s=8c555af201333ac2f272844d12b7f7b6caae7317",
+     "img_alt": "ParaFlex gripper on an SO-101",
+     "caption": "u/a_slow_old_man (r/robotics)"
+    },
+    {
+     "title": "A 30M-parameter language model running offline on a XIAO ESP32-S3",
+     "url": "https://www.reddit.com/r/esp32/comments/1yb7okm/i_ran_my_30m_parameter_model_locally_on_an_esp32/",
+     "body": "After months of work and a build that people called impossible, the builder runs the model from 8 MB flash plus 8 MB PSRAM, using a 6,144-token SentencePiece vocabulary (<a href=\"https://www.reddit.com/r/esp32/comments/1yb7okm/i_ran_my_30m_parameter_model_locally_on_an_esp32/\">r/esp32</a>).",
+     "stat": "1.12 tokens/s on 8 MB flash + 8 MB PSRAM",
+     "byline": "r/esp32 · Dec 2",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "r/esp32 thread",
+       "https://www.reddit.com/r/esp32/comments/1yb7okm/i_ran_my_30m_parameter_model_locally_on_an_esp32/"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 206 upvotes · 19 comments",
+       "https://www.reddit.com/r/esp32/comments/1yb7okm/i_ran_my_30m_parameter_model_locally_on_an_esp32/",
+       "rd"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "img": "https://preview.redd.it/2r3vjq3z175i1.jpeg?auto=webp&s=4671ddfa64533e66618a6f00a0133d33c0aa0eb5",
+     "img_alt": "30M-parameter model running on an ESP32",
+     "caption": "u/Responsible_Bid2834 (r/esp32)"
+    },
+    {
+     "title": "A custom ESP32-S3 portable MP3 player, the maker's first PCB",
+     "url": "https://www.reddit.com/r/esp32/comments/1ybazks/i_built_a_custom_esp32s3_portable_dap_mp3_player/",
+     "body": "u/RioTheD3V designed a credit-card-sized 2-layer board around an ESP32-S3-WROOM-1 with a PCM5102A DAC, MAX97220A amplifier, 2.0\" SPI TFT and a 1,500 mAh battery (<a href=\"https://www.reddit.com/r/esp32/comments/1ybazks/i_built_a_custom_esp32s3_portable_dap_mp3_player/\">r/esp32</a>).",
+     "badges": [
+      [
+       "▲ 304 upvotes · 26 comments",
+       "https://www.reddit.com/r/esp32/comments/1ybazks/i_built_a_custom_esp32s3_portable_dap_mp3_player/",
+       "rd"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "r/esp32 · Dec 2",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "r/esp32 thread",
+       "https://www.reddit.com/r/esp32/comments/1ybazks/i_built_a_custom_esp32s3_portable_dap_mp3_player/"
+      ]
+     ],
+     "img": "https://external-preview.redd.it/ZmN4c3FuYWhxNzVpMRklC7CTzGOoB-BwQWZwKBeBJ4fAJbZ1boYEwt9X96_s.png?auto=webp&s=8c4219717e6876952e4be1c9aba01076fc2d4ba2",
+     "img_alt": "ESP32-S3 MP3 player PCB",
+     "caption": "u/RioTheD3V (r/esp32)"
+    },
+    {
+     "title": "I²C Doctor: a pocket ESP32 tool that tells you why your sensor won't show up",
+     "url": "https://www.reddit.com/r/arduino/comments/1yb031b/i_made_a_pocketsized_opensource_i²c_diagnostic/",
+     "body": "Maker u/HaldemannEngineering built an open-source tester with a 1.3\" TFT that checks bus quality, gives a health score and suggests fixes in plain English, such as “Fix SCL-GND short” (<a href=\"https://www.reddit.com/r/arduino/comments/1yb031b/i_made_a_pocketsized_opensource_i²c_diagnostic/\">r/arduino</a>).",
+     "stat": "",
+     "byline": "r/arduino · Dec 2",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "r/arduino thread",
+       "https://www.reddit.com/r/arduino/comments/1yb031b/i_made_a_pocketsized_opensource_i²c_diagnostic/"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 268 upvotes · 38 comments",
+       "https://www.reddit.com/r/arduino/comments/1yb031b/i_made_a_pocketsized_opensource_i²c_diagnostic/",
+       "rd"
+      ],
+      [
+       "Reddit score via Arctic Shift, read Dec 4, 12:20 AM ET",
+       "",
+       "read"
+      ]
+     ]
+    },
+    {
+     "title": "TNY-360 V2: an open-source ESP32-S3 robot dog with a 200 Hz control loop",
+     "url": "https://www.cnx-software.com/2026/12/02/tny-360-an-esp32-s3-quadruped-robot-with-200hz-closed-loop-control-and-modified-mg996r-servos/",
+     "body": "TNY Robotics adds an op-amp feedback buffer to each of 12 MG996R hobby servos so the firmware can read real joint angles. One core runs Wi-Fi and the UI, and the other runs inverse kinematics at 200 Hz (<a href=\"https://www.cnx-software.com/2026/12/02/tny-360-an-esp32-s3-quadruped-robot-with-200hz-closed-loop-control-and-modified-mg996r-servos/\">CNX Software</a>, <a href=\"https://x.com/cnxsoft/status/2128135744942485511\">on X</a>).",
+     "stat": "12 modified servos · 200 Hz loop",
+     "byline": "CNX Software · Dec 2",
+     "tags": [
+      "News",
+      "X"
+     ],
+     "refs": [
+      [
+       "Read: CNX Software",
+       "https://www.cnx-software.com/2026/12/02/tny-360-an-esp32-s3-quadruped-robot-with-200hz-closed-loop-control-and-modified-mg996r-servos/"
+      ]
+     ],
+     "badges": []
+    },
+    {
+     "title": "Microcontrôland: a fictional country run by 7 ESP32-S3 boards",
+     "url": "https://www.microcontroland.org/en/projet.html",
+     "body": "120 tiny neural-net “brains” stand in for 1.2M citizens who vote, riot and react to real markets. It runs on 6.4 W and writes its own newspaper every night. (<a href=\"https://news.ycombinator.com/item?id=50721509\">HN thread</a>; <a href=\"https://www.microcontroland.org/en/projet.html\">project</a>).",
+     "byline": "Hacker News · Dec 1",
+     "tags": [
+      "HN"
+     ],
+     "refs": [
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=50721509"
+      ],
+      [
+       "Project",
+       "https://www.microcontroland.org/en/projet.html"
+      ]
+     ],
+     "img": "https://branbriere.github.io/microcontroland/apercu.png",
+     "img_alt": "Microcontrôland: a fictional country run by 7 ESP32-S3 boards",
+     "caption": "Microcontrôland (project page)",
+     "badges": [
+      [
+       "▲ 144 points · 31 comments",
+       "https://news.ycombinator.com/item?id=50721509",
+       "hn"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ]
+    },
+    {
+     "title": "A Pi 3B that prints recipes on a receipt printer",
+     "url": "https://www.reddit.com/r/raspberry_pi/comments/1yagd01/receipt_recipe_printer_w_pi_3b/",
+     "body": "u/herbislife built a Flask app that takes recipe text or a URL and prints a clean layout on a receipt printer, using Codex, Python and a hosted model (<a href=\"https://www.reddit.com/r/raspberry_pi/comments/1yagd01/receipt_recipe_printer_w_pi_3b/\">r/raspberry_pi</a>).",
+     "badges": [
+      [
+       "▲ 323 upvotes · 39 comments",
+       "https://www.reddit.com/r/raspberry_pi/comments/1yagd01/receipt_recipe_printer_w_pi_3b/",
+       "rd"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "r/raspberry_pi · Dec 1",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "r/raspberry_pi thread",
+       "https://www.reddit.com/r/raspberry_pi/comments/1yagd01/receipt_recipe_printer_w_pi_3b/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Viral in Physical AI",
+   "intro": "Grouped by platform: X, YouTube, Reddit, Hacker News, LinkedIn. Engagement counts are real reads with the read time shown, never estimates.",
+   "items": [
+    {
+     "title": "Tesla grows its Austin Robotaxi area 56%, and Musk says “Highway operations coming soon”",
+     "url": "https://x.com/SawyerMerritt/status/2128230550578053521",
+     "body": "<a href=\"https://x.com/SawyerMerritt/status/2128230550578053521\">Merritt</a>: Tesla added 248 sq mi for 690 total, up from 442. <a href=\"https://x.com/elonmusk/status/2128358917470318873\">Musk</a> quote-posted “Highway operations coming soon.” Area figures are as posted, not confirmed by Tesla.",
+     "badges": [
+      [
+       "♥ 17,252 likes · 2.65M views (Musk)",
+       "https://x.com/elonmusk/status/2128358917470318873",
+       "x"
+      ],
+      [
+       "♥ 5,236 likes · 2.01M views (Merritt)",
+       "https://x.com/SawyerMerritt/status/2128230550578053521",
+       "x"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "X · Dec 2",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Musk on X",
+       "https://x.com/elonmusk/status/2128358917470318873"
+      ],
+      [
+       "Merritt on X",
+       "https://x.com/SawyerMerritt/status/2128230550578053521"
+      ]
+     ],
+     "img": "https://pbs.twimg.com/media/HYj-G97WIAEegHW.jpg",
+     "img_alt": "Tesla Robotaxi Austin service area map",
+     "caption": "Sawyer Merritt (X)"
+    },
+    {
+     "title": "Tesla names Dec 10 for public Cybercab rides in Miami",
+     "url": "https://x.com/SawyerMerritt/status/2127950410954494118",
+     "body": "<a href=\"https://x.com/SawyerMerritt/status/2127950410954494118\">Merritt</a> posted the announcement, which would make Florida the second state with public Cybercab rides. A separate post says <a href=\"https://x.com/SawyerMerritt/status/2128146788813062267\">first Cybercabs for personal use ship later this month at $29,990 plus a $299/month autonomy subscription</a> (as posted by Merritt; check Tesla's own channels before relying on it).",
+     "badges": [
+      [
+       "♥ 5,850 likes · 541,660 views (Miami)",
+       "https://x.com/SawyerMerritt/status/2127950410954494118",
+       "x"
+      ],
+      [
+       "♥ 10,370 likes · 801,104 views (personal delivery)",
+       "https://x.com/SawyerMerritt/status/2128146788813062267",
+       "x"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "X · Dec 1–2",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Merritt: Miami",
+       "https://x.com/SawyerMerritt/status/2127950410954494118"
+      ],
+      [
+       "Merritt: personal delivery",
+       "https://x.com/SawyerMerritt/status/2128146788813062267"
+      ]
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2127949706018136064/img/1ZI7mq8PRtbkEiYW.jpg",
+     "img_alt": "Tesla Cybercab Miami announcement",
+     "caption": "Sawyer Merritt (X)"
+    },
+    {
+     "title": "Figure robots walk the NVIDIA GTC D.C. floor",
+     "url": "https://x.com/adcock_brett/status/2127905524897481145",
+     "body": "Brett Adcock's <a href=\"https://x.com/adcock_brett/status/2127905524897481145\">post</a> shows Figure robots at the show with NVIDIA (the News Daily has the GTC D.C. announcements).",
+     "badges": [
+      [
+       "♥ 794 likes · 63,051 views",
+       "https://x.com/adcock_brett/status/2127905524897481145",
+       "x"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "X · Dec 1",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Adcock on X",
+       "https://x.com/adcock_brett/status/2127905524897481145"
+      ]
+     ]
+    },
+    {
+     "title": "Robotics is now Hugging Face's #2 dataset category",
+     "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+     "body": "According to Hugging Face's State of Open Source report, robotics datasets beat every category except text generation in 2026. Thousands of people are uploading telemetry from their own robots (TechCrunch).",
+     "stat": "#2 dataset category on HF",
+     "byline": "TechCrunch · Dec 1",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Read: TechCrunch",
+       "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+      ]
+     ]
+    },
+    {
+     "title": "Hacker News: “The bitter lesson ate your AI factory”",
+     "url": "https://news.ycombinator.com/item?id=50727922",
+     "body": "An <a href=\"https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/\">essay</a> that landed on the HN front page the morning of Dec 2.",
+     "badges": [
+      [
+       "▲ 441 points · 300 comments",
+       "https://news.ycombinator.com/item?id=50727922",
+       "hn"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "Hacker News · Dec 2",
+     "tags": [
+      "HN"
+     ],
+     "refs": [
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=50727922"
+      ],
+      [
+       "Essay",
+       "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/"
+      ]
+     ]
+    },
+    {
+     "title": "LinkedIn: no in-window post surfaced",
+     "url": "https://www.linkedin.com/feed/",
+     "body": "LinkedIn can't be searched directly from here, so nothing is reported for it rather than guessing.",
+     "byline": "LinkedIn",
+     "tags": [
+      "LinkedIn"
+     ],
+     "refs": []
+    }
+   ]
+  },
+  {
+   "heading": "Cool Ideas & Concepts",
+   "intro": "Project and video ideas for Latent Worlds DevRel, each tied to a real item.",
+   "items": [
+    {
+     "title": "Idea: “an agent builds its own sim” demo, after Cléo",
+     "url": "https://x.com/IlirAliu_/status/2128066798297718920",
+     "body": "Cléo is a robot-dev agent: a frontier model builds the simulation, generates data, trains a real-time policy and iterates, with zero task-specific demos (<a href=\"https://x.com/IlirAliu_/status/2128066798297718920\">Ilir Aliu</a>, authors <a href=\"https://x.com/junyi42\">@junyi42</a>, <a href=\"https://x.com/_wenlixiao\">@_wenlixiao</a>). <strong>DevRel angle:</strong> recreate one task (pin insertion) where the agent writes the scene into a Latent Worlds environment, and livestream the iterations.",
+     "badges": [
+      [
+       "♥ 21 likes · 2,208 views",
+       "https://x.com/IlirAliu_/status/2128066798297718920",
+       "x"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "Research demo · Dec 2",
+     "tags": [
+      "Project idea",
+      "X"
+     ],
+     "refs": [
+      [
+       "X post",
+       "https://x.com/IlirAliu_/status/2128066798297718920"
+      ]
+     ],
+     "img": "https://pbs.twimg.com/ext_tw_video_thumb/2128066759945031681/pu/img/Jj4In7pWKYxaPMzY.jpg",
+     "img_alt": "Cléo robot-dev agent",
+     "caption": "Video via <a href=\"https://x.com/IlirAliu_/status/2128066798297718920\">@IlirAliu_</a>"
+    },
+    {
+     "title": "Concept: a drone that throws a rope-slung payload within 8 cm (UZH)",
+     "url": "https://x.com/IlirAliu_/status/2128127140197445997",
+     "body": "<a href=\"https://x.com/davsca1\">Davide Scaramuzza</a>'s group trained an RL policy in a sim that models quadrotor, rope and payload together, then ran it zero-shot (<a href=\"https://x.com/IlirAliu_/status/2128127140197445997\">X</a>). They report up to 75% lower landing error than trajectory optimization. <strong>DevRel angle:</strong> deformable, swinging objects are a strong showcase for a learned world model.",
+     "badges": [
+      [
+       "♥ 99 likes · 5,772 views",
+       "https://x.com/IlirAliu_/status/2128127140197445997",
+       "x"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "Research · Dec 2",
+     "tags": [
+      "Concept",
+      "X"
+     ],
+     "refs": [
+      [
+       "X post",
+       "https://x.com/IlirAliu_/status/2128127140197445997"
+      ]
+     ],
+     "img": "https://pbs.twimg.com/ext_tw_video_thumb/2128127127924940800/pu/img/cNM2vFa6zRyxmJuJ.jpg",
+     "img_alt": "Drone throwing a payload",
+     "caption": "Video via <a href=\"https://x.com/IlirAliu_/status/2128127140197445997\">@IlirAliu_</a>"
+    },
+    {
+     "title": "Idea: draw Solarian's multi-rate architecture as one diagram, then run it in a sim",
+     "url": "https://www.reddit.com/r/robotics/comments/1ya7zsl/how_i_structured_a_robot_so_the_arm_runs_at_500/",
+     "body": "The <a href=\"https://www.reddit.com/r/robotics/comments/1ya7zsl/how_i_structured_a_robot_so_the_arm_runs_at_500/\">500 Hz / 100 Hz / 30 Hz / 1 Hz split</a> makes a clean explainer: show an agent planning slowly while a fast controller keeps the arm stable, in a world model that can inject delays to see where it breaks.",
+     "byline": "Diagram idea · Dec 1",
+     "tags": [
+      "Idea"
+     ],
+     "refs": [
+      [
+       "r/robotics thread",
+       "https://www.reddit.com/r/robotics/comments/1ya7zsl/how_i_structured_a_robot_so_the_arm_runs_at_500/"
+      ]
+     ]
+    },
+    {
+     "title": "Idea: a weekend LeRobot walkthrough with ParaFlex, from print to ACT policy",
+     "url": "https://www.reddit.com/r/robotics/comments/1ya4uix/i_built_a_parallel_gripper_with_soft_fin_ray/",
+     "body": "<a href=\"https://www.reddit.com/r/robotics/comments/1ya4uix/i_built_a_parallel_gripper_with_soft_fin_ray/\">ParaFlex</a> documents STLs, BOM, a 57-episode dataset and an ACT policy with no code changes. Retracing it on camera is a ready-made SO-101 tutorial that ends with a sim-versus-real comparison in MuJoCo.",
+     "byline": "Tutorial idea · Dec 1",
+     "tags": [
+      "Idea"
+     ],
+     "refs": [
+      [
+       "r/robotics thread",
+       "https://www.reddit.com/r/robotics/comments/1ya4uix/i_built_a_parallel_gripper_with_soft_fin_ray/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Viral in Tech",
+   "intro": "The biggest tech threads outside robotics, Dec 1–2.",
+   "items": [
+    {
+     "title": "NSA advises an immediate move to post-quantum cryptography",
+     "url": "https://news.ycombinator.com/item?id=50730738",
+     "body": "The <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">NSA advisory</a> led <a href=\"https://news.ycombinator.com/item?id=50730738\">Hacker News</a>; the <a href=\"https://x.com/AnthropicAI/status/2128328091781226844\">joint statement from eight companies</a> followed that evening, and Cloudflare, OpenSSH and WireGuard threads trailed it (<a href=\"https://news.ycombinator.com/item?id=50736464\">WireGuard</a>, <a href=\"https://www.openssh.org/pq.html\">OpenSSH</a>).",
+     "badges": [
+      [
+       "▲ 2,744 points · 1,291 comments",
+       "https://news.ycombinator.com/item?id=50730738",
+       "hn"
+      ],
+      [
+       "▲ 990 points (WireGuard)",
+       "https://news.ycombinator.com/item?id=50736464",
+       "hn"
+      ],
+      [
+       "♥ 87,054 likes · 48.45M views",
+       "https://x.com/AnthropicAI/status/2128328091781226844",
+       "x"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "Hacker News / X · Dec 2",
+     "tags": [
+      "HN",
+      "X"
+     ],
+     "refs": [
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=50730738"
+      ],
+      [
+       "NSA",
+       "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+      ],
+      [
+       "Joint statement",
+       "https://x.com/AnthropicAI/status/2128328091781226844"
+      ]
+     ]
+    },
+    {
+     "title": "OpenAI brings “Dots” to all paid ChatGPT plans, EU included",
+     "url": "https://x.com/OpenAI/status/2128136924430991456",
+     "body": "<a href=\"https://x.com/OpenAI/status/2128136924430991456\">OpenAI</a> says Dots are now in Plus, Pro, Business and Enterprise worldwide, including the EU, UK, Iceland, Norway, Switzerland and Liechtenstein.",
+     "badges": [
+      [
+       "♥ 16,183 likes · 4.00M views",
+       "https://x.com/OpenAI/status/2128136924430991456",
+       "x"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "X · Dec 2",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "OpenAI on X",
+       "https://x.com/OpenAI/status/2128136924430991456"
+      ]
+     ]
+    },
+    {
+     "title": "Nvidia partners with SpaceX to launch datacenters into space",
+     "url": "https://news.ycombinator.com/item?id=50730556",
+     "body": "The <a href=\"https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880\">Next Platform report</a> drew a long thread.",
+     "badges": [
+      [
+       "▲ 562 points · 1,705 comments",
+       "https://news.ycombinator.com/item?id=50730556",
+       "hn"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "Hacker News · Dec 2",
+     "tags": [
+      "HN"
+     ],
+     "refs": [
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=50730556"
+      ]
+     ]
+    },
+    {
+     "title": "Iran threatens to attack AI data centers, per Tom's Hardware",
+     "url": "https://www.reddit.com/r/technology/comments/1yb5h1o/iran_threatens_to_attack_ai_data_centers/",
+     "body": "A top <a href=\"https://www.reddit.com/r/technology/comments/1yb5h1o/iran_threatens_to_attack_ai_data_centers/\">r/technology</a> thread of Dec 2 on Tom's Hardware's report (<a href=\"https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana\">source</a>).",
+     "badges": [
+      [
+       "▲ 20,700 upvotes · 897 comments",
+       "https://www.reddit.com/r/technology/comments/1yb5h1o/iran_threatens_to_attack_ai_data_centers/",
+       "rd"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "Reddit · Dec 2",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "r/technology thread",
+       "https://www.reddit.com/r/technology/comments/1yb5h1o/iran_threatens_to_attack_ai_data_centers/"
+      ],
+      [
+       "Source article",
+       "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana"
+      ]
+     ]
+    },
+    {
+     "title": "A top Microsoft exec says reading and writing code “is going away”",
+     "url": "https://www.reddit.com/r/technology/comments/1y9zj1m/that_era_is_behind_us_a_top_microsoft_exec_admits/",
+     "body": "Windows Latest's report drew one of the most-commented <a href=\"https://www.reddit.com/r/technology/comments/1y9zj1m/that_era_is_behind_us_a_top_microsoft_exec_admits/\">r/technology</a> threads of Dec 1 (<a href=\"https://www.windowslatest.com/2026/12/01/that-era-is-behind-us-a-top-microsoft-exec-admits-reading-and-writing-code-is-going-the-way-of-assembly-youll-just-describe-apps-in-plain-english-and-he-even-recommends-claude-code/\">source</a>).",
+     "badges": [
+      [
+       "▲ 6,365 upvotes · 2,224 comments",
+       "https://www.reddit.com/r/technology/comments/1y9zj1m/that_era_is_behind_us_a_top_microsoft_exec_admits/",
+       "rd"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "Reddit · Dec 1",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "r/technology thread",
+       "https://www.reddit.com/r/technology/comments/1y9zj1m/that_era_is_behind_us_a_top_microsoft_exec_admits/"
+      ],
+      [
+       "Source article",
+       "https://www.windowslatest.com/2026/12/01/that-era-is-behind-us-a-top-microsoft-exec-admits-reading-and-writing-code-is-going-the-way-of-assembly-youll-just-describe-apps-in-plain-english-and-he-even-recommends-claude-code/"
+      ]
+     ]
+    },
+    {
+     "title": "Valve cancels February's Steam Next Fest, citing a flood of AI-generated game submissions",
+     "url": "https://www.reddit.com/r/technology/comments/1ya2ed5/valve_cancels_februarys_steam_next_fest_citing_a/",
+     "body": "Ars Technica's report led <a href=\"https://www.reddit.com/r/technology/comments/1ya2ed5/valve_cancels_februarys_steam_next_fest_citing_a/\">r/technology</a> on Dec 1 (<a href=\"https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/\">source</a>).",
+     "badges": [
+      [
+       "▲ 6,632 upvotes · 613 comments",
+       "https://www.reddit.com/r/technology/comments/1ya2ed5/valve_cancels_februarys_steam_next_fest_citing_a/",
+       "rd"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "Reddit · Dec 1",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "r/technology thread",
+       "https://www.reddit.com/r/technology/comments/1ya2ed5/valve_cancels_februarys_steam_next_fest_citing_a/"
+      ],
+      [
+       "Source article",
+       "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Videos",
+   "intro": "The most-watched robot and maker videos uploaded Dec 1–2.",
+   "items": [
+    {
+     "title": "Stretch celebrates 50 million with some “non-standard freight”",
+     "url": "https://www.youtube.com/watch?v=N91GvDYCJqo",
+     "body": "Boston Dynamics' 50-million-box celebration.",
+     "badges": [
+      [
+       "▶ 134,940 views · 2,226 likes",
+       "https://www.youtube.com/watch?v=N91GvDYCJqo",
+       "yt"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "YouTube · Dec 2 · 1:01",
+     "tags": [
+      "YouTube"
+     ],
+     "refs": [
+      [
+       "Watch",
+       "https://www.youtube.com/watch?v=N91GvDYCJqo"
+      ]
+     ],
+     "img": "https://i.ytimg.com/vi/N91GvDYCJqo/hqdefault.jpg",
+     "img_alt": "Stretch 50 million",
+     "caption": "Boston Dynamics (YouTube)"
+    },
+    {
+     "title": "Building a realistic walking velociraptor robot",
+     "url": "https://www.youtube.com/watch?v=6V68H_vwJ_4",
+     "body": "Tazer's long build video.",
+     "badges": [
+      [
+       "▶ 111,670 views · 3,468 likes",
+       "https://www.youtube.com/watch?v=6V68H_vwJ_4",
+       "yt"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "YouTube · Dec 1 · 28:48",
+     "tags": [
+      "YouTube"
+     ],
+     "refs": [
+      [
+       "Watch",
+       "https://www.youtube.com/watch?v=6V68H_vwJ_4"
+      ]
+     ],
+     "img": "https://i.ytimg.com/vi/6V68H_vwJ_4/hqdefault.jpg",
+     "img_alt": "Walking velociraptor robot",
+     "caption": "Tazer (YouTube)"
+    },
+    {
+     "title": "XPENG AI Day 2026: the next era of physical AI",
+     "url": "https://www.youtube.com/watch?v=faUB9UTlupY",
+     "body": "XPENG's AI Day highlight reel.",
+     "badges": [
+      [
+       "▶ 96,459 views · 96 likes",
+       "https://www.youtube.com/watch?v=faUB9UTlupY",
+       "yt"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "YouTube · Dec 2 · 2:37",
+     "tags": [
+      "YouTube"
+     ],
+     "refs": [
+      [
+       "Watch",
+       "https://www.youtube.com/watch?v=faUB9UTlupY"
+      ]
+     ],
+     "img": "https://i.ytimg.com/vi/faUB9UTlupY/hqdefault.jpg",
+     "img_alt": "XPENG AI Day",
+     "caption": "XPENG (YouTube)"
+    },
+    {
+     "title": "How Amazon got to a million robots: Jon Battles on the systems engineering behind it",
+     "url": "https://www.youtube.com/watch?v=E5IqYcx4Tig",
+     "body": "A Cobot podcast conversation on Amazon's fleet.",
+     "badges": [
+      [
+       "▶ 95,949 views · 136 likes",
+       "https://www.youtube.com/watch?v=E5IqYcx4Tig",
+       "yt"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "YouTube · Dec 1 · 54:09",
+     "tags": [
+      "YouTube"
+     ],
+     "refs": [
+      [
+       "Watch",
+       "https://www.youtube.com/watch?v=E5IqYcx4Tig"
+      ]
+     ],
+     "img": "https://i.ytimg.com/vi/E5IqYcx4Tig/hqdefault.jpg",
+     "img_alt": "Amazon robotics interview",
+     "caption": "Cobot (YouTube)"
+    },
+    {
+     "title": "Serve's delivery robots roll into Chicago's South Side",
+     "url": "https://www.youtube.com/watch?v=PgSNRLwRgz4",
+     "body": "Serve's sidewalk robots now cover Greater Grand Crossing, Chatham and West Chesterfield, reaching more than 48,000 residents and 35 restaurants (<a href=\"https://www.cbsnews.com/chicago/news/serve-robotics-expands-south-side/\">CBS Chicago</a>).",
+     "stat": "48,000+ residents · 35 restaurants",
+     "byline": "Dec 2 · 2:07",
+     "tags": [
+      "YouTube"
+     ],
+     "refs": [
+      [
+       "Watch on YouTube",
+       "https://www.youtube.com/watch?v=PgSNRLwRgz4"
+      ],
+      [
+       "Read: CBS Chicago",
+       "https://www.cbsnews.com/chicago/news/serve-robotics-expands-south-side/"
+      ]
+     ],
+     "img": "https://img.youtube.com/vi/PgSNRLwRgz4/hqdefault.jpg",
+     "img_alt": "CBS Chicago Serve Robotics video thumbnail",
+     "caption": "CBS Chicago (YouTube)",
+     "badges": [
+      [
+       "▶ 7,380 views",
+       "https://www.youtube.com/watch?v=PgSNRLwRgz4",
+       "yt"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Dec 4, 2026 for Latent Worlds DevRel as the Wednesday edition of the Mon/Wed/Fri schedule, covering Mon Nov 30 – Wed Dec 2 (Nov 27–30 items are in the Monday edition). Counts were read Dec 4 around 11 AM ET, after the window closed. X counts come from the X API (likes, reposts, views); Reddit scores come from the Arctic Shift archive; HN points come from the Algolia API; YouTube views come from the watch pages. LinkedIn couldn't be searched directly."
+}

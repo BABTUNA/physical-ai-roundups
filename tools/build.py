@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Physical AI Roundups static site builder (stdlib only). Run from the repo root:  python3 tools/build.py
 
-Input : data/<kind>-<YYYY-MM-DD>.json   kinds: research, news, viral, research-recap, chronicle
+Input : data/<kind>-<YYYY-MM-DD>.json   kinds: research, news, viral (daily: Mon/Wed/Fri); research-recap, chronicle, viral-recap (weekly, Fridays)
 Output: <YYYY-MM-DD>/<kind>.html         one page ("paper") per kind and date
         <YYYY-MM-DD>/index.html          date landing page with a card per paper that exists
         index.html                       home: dates newest first
@@ -19,8 +19,12 @@ KINDS = {  # file kind -> (paper name, kicker, landing blurb)
     "viral": ("Viral & Project Ideas", "Maker builds · Viral posts · Ideas · Videos", "Maker builds, what went viral by platform (with real engagement counts), project ideas and videos."),
     "research-recap": ("Research Weekly Recap", "The week's papers, ranked", "Friday recap of the week's most important papers and launches."),
     "chronicle": ("Weekly Chronicle", "The week in Physical AI", "Friday chronicle of the week's biggest Physical AI stories."),
+    "viral-recap": ("Viral & Project Ideas Weekly Recap", "Top 5 viral · Best builds · Ideas · Top videos", "Friday recap of the week's most viral posts, best maker builds, ideas for Latent Worlds DevRel and top videos."),
 }
 ORDER = list(KINDS)
+DAILY = ("research", "news", "viral")
+WEEKLY = ("research-recap", "chronicle", "viral-recap")   # Friday weekly recaps: shown below a tear-off line on the date landing page
+REDIRECT_DATES = {"2026-12-03": "2026-12-04"}   # retired dates: /<old>/..., research/<old>.html and news/<old>.html redirect to the new date
 LEGACY_DATES = {"2026-12-02", "2026-12-03"}   # old /research/<date>.html and /news/<date>.html URLs
 SANS = "-apple-system,Segoe UI,Helvetica,Arial,sans-serif"
 e = lambda s: html.escape(s or "", quote=True)
@@ -170,17 +174,28 @@ def render_ideas(ed):
 
 def count_items(ed): return sum(len(s["items"]) for s in ed["sections"])
 
+def paper_card(x, weekly=False):
+    n, _, blurb = KINDS[x["kind"]]
+    badge = '<span class="wkbadge">Weekly</span>' if weekly else ""
+    return f'<a class="paper{" weekly" if weekly else ""}" href="{x["kind"]}.html">{img(x.get("og_image"), n, "")}<div class="pk">{badge}{e(n)}</div><h3>{e(x["title"])}</h3><p>{e(x["description"])}</p><div class="pm">{count_items(x)} items · {e(blurb)}</div></a>'
+
 def landing(date, eds):
     eds = sorted(eds, key=lambda x: ORDER.index(x["kind"]))
     label = eds[0]["date_label"]
     lead = next((x for x in eds if x.get("og_image")), eds[0])
     desc = f"Physical AI Roundups for {label}: " + ", ".join(KINDS[x["kind"]][0] for x in eds) + "."
+    daily = [x for x in eds if x["kind"] not in WEEKLY]
+    weekly = [x for x in eds if x["kind"] in WEEKLY]
     o = [head(f"Physical AI Roundups · {label}", desc, lead.get("og_image"), f"{SITE}/{date}/", "../", "website"), topbar("../")]
-    o.append(f'<header class="masthead"><div class="kicker">{len(eds)} papers</div><h1><a href="index.html">{e(label)}</a></h1><div class="dateline">Physical AI Roundups for Latent Worlds DevRel</div></header><div class="papers">')
-    for x in eds:
-        n, _, blurb = KINDS[x["kind"]]
-        o.append(f'<a class="paper" href="{x["kind"]}.html">{img(x.get("og_image"), n, "")}<div class="pk">{e(n)}</div><h3>{e(x["title"])}</h3><p>{e(x["description"])}</p><div class="pm">{count_items(x)} items · {e(blurb)}</div></a>')
-    o.append('</div><footer><a href="../index.html">← All dates</a></footer></div></body></html>')
+    o.append(f'<header class="masthead"><div class="kicker">{len(eds)} papers</div><h1><a href="index.html">{e(label)}</a></h1><div class="dateline">Physical AI Roundups for Latent Worlds DevRel</div></header>')
+    if weekly:
+        o.append('<h2 class="tier">Daily papers</h2>')
+    o.append('<div class="papers">' + "".join(paper_card(x) for x in daily) + "</div>")
+    if weekly:   # Fridays: tear-off line, then the weekly recaps
+        o.append('<div class="tearoff" role="separator"><span>✂ Weekly recaps</span></div>')
+        o.append('<p class="tiernote">The week in review: Monday to Friday, ranked and condensed. Not today\'s news.</p>')
+        o.append('<div class="papers weeklygrid">' + "".join(paper_card(x, True) for x in weekly) + "</div>")
+    o.append('<footer><a href="../index.html">← All dates</a></footer></div></body></html>')
     open(f"{date}/index.html", "w", encoding="utf-8").write("\n".join(o))
 
 def home(by_date, vaults=()):
@@ -192,7 +207,10 @@ def home(by_date, vaults=()):
     o.append('<header class="masthead"><div class="kicker">Papers · Launches · News · Funding · Viral</div><h1><a href="index.html">Physical AI Roundups</a></h1><div class="dateline">One folder per day, newest first</div></header><ul class="editions">')
     for d in dates:
         eds = sorted(by_date[d], key=lambda x: ORDER.index(x["kind"]))
-        links = " · ".join(f'<a href="{d}/{x["kind"]}.html">{e(KINDS[x["kind"]][0])}</a>' for x in eds)
+        lk = lambda xs: " · ".join(f'<a href="{d}/{x["kind"]}.html">{e(KINDS[x["kind"]][0])}</a>' for x in xs)
+        links = lk([x for x in eds if x["kind"] not in WEEKLY])
+        wk = [x for x in eds if x["kind"] in WEEKLY]
+        if wk: links += f' <span class="wkbadge">Weekly</span> {lk(wk)}'
         o.append(f'<li><div class="d">{e(eds[0]["date_label"])}</div><a class="t" href="{d}/index.html">{e(eds[0]["date_label"])} edition</a><div class="pl">{links}</div></li>')
     o.append("</ul>")
     if vaults:  # one-off idea vaults, listed under the dates
@@ -212,6 +230,26 @@ def stub(ed):
     os.makedirs(kind, exist_ok=True)
     open(f"{kind}/{date}.html", "w", encoding="utf-8").write("\n".join(o))
 
+def stub_to(path, target, title, new_url):
+    """Write a meta-refresh redirect page at `path` pointing (relative) at `target`."""
+    root = "../" * path.count("/")
+    o = [head(title, "This page moved.", None, new_url, root, extra=f'<meta http-equiv="refresh" content="0; url={target}"><meta name="robots" content="noindex">')]
+    o.append(f'<p style="padding:40px 0">This page moved to <a href="{target}">{e(new_url)}</a>.</p></div></body></html>')
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    open(path, "w", encoding="utf-8").write("\n".join(o))
+
+def redirects(by_date):
+    """Retired dates (REDIRECT_DATES): keep every old URL alive by redirecting it to the same paper on the new date."""
+    for old, new in REDIRECT_DATES.items():
+        if new not in by_date or old in by_date: continue
+        have = {x["kind"] for x in by_date[new]}
+        stub_to(f"{old}/index.html", f"../{new}/index.html", "Physical AI Roundups", f"{SITE}/{new}/")
+        for k in KINDS:
+            if k in have:
+                stub_to(f"{old}/{k}.html", f"../{new}/{k}.html", KINDS[k][0], f"{SITE}/{new}/{k}.html")
+        for k in ("research", "news"):   # legacy v1 URLs
+            if k in have: stub_to(f"{k}/{old}.html", f"../{new}/{k}.html", KINDS[k][0], f"{SITE}/{new}/{k}.html")
+
 if __name__ == "__main__":
     eds = [json.load(open(p, encoding="utf-8")) for p in sorted(glob.glob("data/*.json"))]
     by_date = {}
@@ -220,6 +258,7 @@ if __name__ == "__main__":
         render(ed); by_date.setdefault(ed["date"], []).append(ed)
         if ed["kind"] in ("research", "news") and ed["date"] in LEGACY_DATES: stub(ed)
     for d, x in by_date.items(): landing(d, x)
+    redirects(by_date)
     vaults = [json.load(open(p, encoding="utf-8")) for p in sorted(glob.glob("data/ideas/*.json"))]
     for v in vaults: render_ideas(v)
     home(by_date, vaults)

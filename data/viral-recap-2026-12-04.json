@@ -1,0 +1,1178 @@
+{
+ "kind": "viral-recap",
+ "date": "2026-12-04",
+ "date_label": "Friday, December 4, 2026",
+ "title": "Physical AI Viral & Project Ideas Weekly Recap — Nov 27–Dec 4, 2026",
+ "description": "The week's viral Physical AI: Unitree's teleoperation reel (5.65M views on X), a humanoid ballet (2.76M views), Tesla's Austin and Miami Robotaxi news, the best maker builds, project ideas and top videos.",
+ "og_image": "https://pbs.twimg.com/amplify_video_thumb/2126261118285082624/img/hXp4J_G1zues3W1A.jpg",
+ "lede": "<strong>The week in viral Physical AI and project ideas (Fri Nov 27 – Fri Dec 4):</strong> the biggest robot clips, the best maker builds and the ideas worth turning into Latent Worlds content. Daily editions this week: <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-11-30/viral.html\">Mon Nov 30</a>, <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-02/viral.html\">Wed Dec 2</a> and <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-04/viral.html\">Fri Dec 4</a>.",
+ "top3_heading": "Top 5 viral of the week",
+ "top3": [
+  {
+   "title": "Unitree's full-body teleoperation reel spreads across X, YouTube and r/robotics",
+   "url": "https://x.com/UnitreeRobotics/status/2126265784045584442",
+   "body": "<a href=\"https://x.com/UnitreeRobotics/status/2126265784045584442\">Unitree</a> posted the 58-second Guardian demo on Nov 27. <a href=\"https://www.reddit.com/r/robotics/comments/1y6qolr/last_demo_by_unitree_realtime_fullbody/\">r/robotics</a> reposted it and <a href=\"https://www.youtube.com/watch?v=QfGNLCojRvM\">YouTube</a> carries the full video.",
+   "badges": [
+    [
+     "♥ 4,676 likes · 561 reposts · 5.65M views",
+     "https://x.com/UnitreeRobotics/status/2126265784045584442",
+     "x"
+    ],
+    [
+     "▶ 3,052,865 views",
+     "https://www.youtube.com/watch?v=QfGNLCojRvM",
+     "yt"
+    ],
+    [
+     "▲ 594 upvotes",
+     "https://www.reddit.com/r/robotics/comments/1y6qolr/last_demo_by_unitree_realtime_fullbody/",
+     "rd"
+    ],
+    [
+     "read Dec 4, 11:05 AM ET",
+     "",
+     "read"
+    ]
+   ],
+   "byline": "X / YouTube / Reddit · Nov 27",
+   "tags": [
+    "X",
+    "YouTube",
+    "Reddit"
+   ],
+   "refs": [
+    [
+     "Unitree on X",
+     "https://x.com/UnitreeRobotics/status/2126265784045584442"
+    ],
+    [
+     "YouTube",
+     "https://www.youtube.com/watch?v=QfGNLCojRvM"
+    ],
+    [
+     "r/robotics",
+     "https://www.reddit.com/r/robotics/comments/1y6qolr/last_demo_by_unitree_realtime_fullbody/"
+    ]
+   ],
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2126261118285082624/img/hXp4J_G1zues3W1A.jpg",
+   "img_alt": "Unitree Embodied Avatar V3.0 Guardian",
+   "caption": "Unitree (X)"
+  },
+  {
+   "title": "World's first ballet show with humanoid robots, from Sber's AI Journey, passes 2.7M views",
+   "url": "https://www.youtube.com/watch?v=qeZLcIjMShM",
+   "body": "A 30-second clip from the AI Journey 2026 conference; the channel also posted a talk, “Humanoid Robots in Everyday Life,” that has 1.39M views.",
+   "badges": [
+    [
+     "▶ 2,760,973 views",
+     "https://www.youtube.com/watch?v=qeZLcIjMShM",
+     "yt"
+    ],
+    [
+     "▶ 1,386,716 views (talk)",
+     "https://www.youtube.com/watch?v=8pRiP1RAlnE",
+     "yt"
+    ],
+    [
+     "read Dec 4, 11:05 AM ET",
+     "",
+     "read"
+    ]
+   ],
+   "refs": [
+    [
+     "Ballet clip",
+     "https://www.youtube.com/watch?v=qeZLcIjMShM"
+    ],
+    [
+     "Talk",
+     "https://www.youtube.com/watch?v=8pRiP1RAlnE"
+    ]
+   ],
+   "meta": "Nov 27–28",
+   "img": "https://i.ytimg.com/vi/qeZLcIjMShM/hqdefault.jpg",
+   "img_alt": "Humanoid robot ballet",
+   "caption": "AI Journey 2026 (YouTube)"
+  },
+  {
+   "title": "Tesla grows its Austin Robotaxi area 56%, and Musk says “Highway operations coming soon”",
+   "url": "https://x.com/SawyerMerritt/status/2128230550578053521",
+   "body": "<a href=\"https://x.com/SawyerMerritt/status/2128230550578053521\">Merritt</a>: Tesla added 248 sq mi for 690 total, up from 442. <a href=\"https://x.com/elonmusk/status/2128358917470318873\">Musk</a> quote-posted “Highway operations coming soon.” Area figures are as posted, not confirmed by Tesla.",
+   "badges": [
+    [
+     "♥ 17,252 likes · 2.65M views (Musk)",
+     "https://x.com/elonmusk/status/2128358917470318873",
+     "x"
+    ],
+    [
+     "♥ 5,236 likes · 2.01M views (Merritt)",
+     "https://x.com/SawyerMerritt/status/2128230550578053521",
+     "x"
+    ],
+    [
+     "read Dec 4, 11:15 AM ET",
+     "",
+     "read"
+    ]
+   ],
+   "byline": "X · Dec 2",
+   "tags": [
+    "X"
+   ],
+   "refs": [
+    [
+     "Musk on X",
+     "https://x.com/elonmusk/status/2128358917470318873"
+    ],
+    [
+     "Merritt on X",
+     "https://x.com/SawyerMerritt/status/2128230550578053521"
+    ]
+   ],
+   "img": "https://pbs.twimg.com/media/HYj-G97WIAEegHW.jpg",
+   "img_alt": "Tesla Robotaxi Austin service area map",
+   "caption": "Sawyer Merritt (X)"
+  },
+  {
+   "title": "Tesla names Dec 10 for public Cybercab rides in Miami",
+   "url": "https://x.com/SawyerMerritt/status/2127950410954494118",
+   "body": "<a href=\"https://x.com/SawyerMerritt/status/2127950410954494118\">Merritt</a> posted the announcement, which would make Florida the second state with public Cybercab rides. A separate post says <a href=\"https://x.com/SawyerMerritt/status/2128146788813062267\">first Cybercabs for personal use ship later this month at $29,990 plus a $299/month autonomy subscription</a> (as posted by Merritt; check Tesla's own channels before relying on it).",
+   "badges": [
+    [
+     "♥ 5,850 likes · 541,660 views (Miami)",
+     "https://x.com/SawyerMerritt/status/2127950410954494118",
+     "x"
+    ],
+    [
+     "♥ 10,370 likes · 801,104 views (personal delivery)",
+     "https://x.com/SawyerMerritt/status/2128146788813062267",
+     "x"
+    ],
+    [
+     "read Dec 4, 11:15 AM ET",
+     "",
+     "read"
+    ]
+   ],
+   "byline": "X · Dec 1–2",
+   "tags": [
+    "X"
+   ],
+   "refs": [
+    [
+     "Merritt: Miami",
+     "https://x.com/SawyerMerritt/status/2127950410954494118"
+    ],
+    [
+     "Merritt: personal delivery",
+     "https://x.com/SawyerMerritt/status/2128146788813062267"
+    ]
+   ],
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2127949706018136064/img/1ZI7mq8PRtbkEiYW.jpg",
+   "img_alt": "Tesla Cybercab Miami announcement",
+   "caption": "Sawyer Merritt (X)"
+  },
+  {
+   "title": "Unitree robots do water-sleeve flips with Sichuan dancers on a talent show",
+   "url": "https://www.youtube.com/watch?v=vAVuXaZVw6M",
+   "body": "CTI News reports that the robots reached the talent show's finals (Traditional Chinese).",
+   "badges": [
+    [
+     "▶ 443,431 views · 1,977 likes",
+     "https://www.youtube.com/watch?v=vAVuXaZVw6M",
+     "yt"
+    ],
+    [
+     "read Dec 4, 11:05 AM ET",
+     "",
+     "read"
+    ]
+   ],
+   "byline": "YouTube · Nov 29 · 8:14",
+   "tags": [
+    "YouTube"
+   ],
+   "refs": [
+    [
+     "Watch",
+     "https://www.youtube.com/watch?v=vAVuXaZVw6M"
+    ]
+   ],
+   "img": "https://i.ytimg.com/vi/vAVuXaZVw6M/hqdefault.jpg",
+   "img_alt": "Unitree robots on a talent show",
+   "caption": "CTI News (YouTube)"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Best maker builds",
+   "intro": "The week's best hobby builds from r/robotics, r/esp32, r/arduino and YouTube, drawn from all three daily editions.",
+   "items": [
+    {
+     "title": "My robot learned to stand up through reinforcement learning",
+     "url": "https://www.reddit.com/r/robotics/comments/1y97i3r/my_robot_learned_to_stand_up_through/",
+     "body": "u/Fuchio's 10-DoF small bot, “Chip,” learned to stand up in simulation using only synthetic data, and it can also walk. The build uses ten Unitree J288 servos (about $60 each), a 4S LiPo and a custom power-distribution PCB, and the poster says the setup is fully open (<a href=\"https://www.reddit.com/r/robotics/comments/1y97i3r/my_robot_learned_to_stand_up_through/\">r/robotics</a>). The sim-to-real recipe is exactly what Latent Worlds users want to see.",
+     "badges": [
+      [
+       "▲ 809 upvotes · 54 comments",
+       "https://www.reddit.com/r/robotics/comments/1y97i3r/my_robot_learned_to_stand_up_through/",
+       "rd"
+      ],
+      [
+       "read Dec 4, 11:05 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "r/robotics · Nov 30",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "r/robotics thread",
+       "https://www.reddit.com/r/robotics/comments/1y97i3r/my_robot_learned_to_stand_up_through/"
+      ]
+     ],
+     "img": "https://external-preview.redd.it/YnRhZWg0ZmZ1cTRpMeu4ikfbrG65MGWPetdvZTb8ac_YrupEgeB2_vAQQj51.png?format=pjpg&auto=webp&s=ba88f86699f9e6297d45ef2f6b67fbec816eaf7c",
+     "img_alt": "Chip, a 10-DoF servo biped",
+     "caption": "u/Fuchio (r/robotics)"
+    },
+    {
+     "title": "Can 32 neurons balance a real robot? A tiny neural network on an ESP32",
+     "url": "https://www.youtube.com/watch?v=D9u_bkpbzOM",
+     "body": "Build Mode's 5:42 video trains a 32-neuron network to balance a physical robot on an ESP32 (<a href=\"https://www.youtube.com/watch?v=D9u_bkpbzOM\">YouTube</a>).",
+     "badges": [
+      [
+       "▶ 316,905 views · 4,566 likes",
+       "https://www.youtube.com/watch?v=D9u_bkpbzOM",
+       "yt"
+      ],
+      [
+       "read Dec 4, 11:05 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "YouTube · Nov 29 · 5:42",
+     "tags": [
+      "YouTube"
+     ],
+     "refs": [
+      [
+       "Video",
+       "https://www.youtube.com/watch?v=D9u_bkpbzOM"
+      ]
+     ],
+     "img": "https://i.ytimg.com/vi/D9u_bkpbzOM/hqdefault.jpg",
+     "img_alt": "Build Mode: 32 neurons balance a robot",
+     "caption": "Build Mode (YouTube)"
+    },
+    {
+     "title": "A 30M-parameter language model running offline on a XIAO ESP32-S3",
+     "url": "https://www.reddit.com/r/esp32/comments/1yb7okm/i_ran_my_30m_parameter_model_locally_on_an_esp32/",
+     "body": "After months of work and a build that people called impossible, the builder runs the model from 8 MB flash plus 8 MB PSRAM, using a 6,144-token SentencePiece vocabulary (<a href=\"https://www.reddit.com/r/esp32/comments/1yb7okm/i_ran_my_30m_parameter_model_locally_on_an_esp32/\">r/esp32</a>).",
+     "stat": "1.12 tokens/s on 8 MB flash + 8 MB PSRAM",
+     "byline": "r/esp32 · Dec 2",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "r/esp32 thread",
+       "https://www.reddit.com/r/esp32/comments/1yb7okm/i_ran_my_30m_parameter_model_locally_on_an_esp32/"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 206 upvotes · 19 comments",
+       "https://www.reddit.com/r/esp32/comments/1yb7okm/i_ran_my_30m_parameter_model_locally_on_an_esp32/",
+       "rd"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "img": "https://preview.redd.it/2r3vjq3z175i1.jpeg?auto=webp&s=4671ddfa64533e66618a6f00a0133d33c0aa0eb5",
+     "img_alt": "30M-parameter model running on an ESP32",
+     "caption": "u/Responsible_Bid2834 (r/esp32)"
+    },
+    {
+     "title": "I²C Doctor: a pocket ESP32 tool that tells you why your sensor won't show up",
+     "url": "https://www.reddit.com/r/arduino/comments/1yb031b/i_made_a_pocketsized_opensource_i²c_diagnostic/",
+     "body": "Maker u/HaldemannEngineering built an open-source tester with a 1.3\" TFT that checks bus quality, gives a health score and suggests fixes in plain English, such as “Fix SCL-GND short” (<a href=\"https://www.reddit.com/r/arduino/comments/1yb031b/i_made_a_pocketsized_opensource_i²c_diagnostic/\">r/arduino</a>).",
+     "stat": "",
+     "byline": "r/arduino · Dec 2",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "r/arduino thread",
+       "https://www.reddit.com/r/arduino/comments/1yb031b/i_made_a_pocketsized_opensource_i²c_diagnostic/"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 268 upvotes · 38 comments",
+       "https://www.reddit.com/r/arduino/comments/1yb031b/i_made_a_pocketsized_opensource_i²c_diagnostic/",
+       "rd"
+      ],
+      [
+       "Reddit score via Arctic Shift, read Dec 4, 12:20 AM ET",
+       "",
+       "read"
+      ]
+     ]
+    },
+    {
+     "title": "Two $4 ESP32 boards, two round screens, perfectly synced robot eyes with no wire between them",
+     "url": "https://x.com/fusehacks/status/2128536899983712330",
+     "body": "Unplug one board and it re-finds the other within a second. <a href=\"https://x.com/fusehacks/status/2128536899983712330\">@fusehacks</a> says you can build your own version with Claude.",
+     "badges": [
+      [
+       "♥ 521 likes · 91,327 views",
+       "https://x.com/fusehacks/status/2128536899983712330",
+       "x"
+      ]
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/fusehacks/status/2128536899983712330"
+      ]
+     ],
+     "meta": "Dec 3"
+    },
+    {
+     "title": "Domino: an ESP32 quadruped that tilts without moving its feet",
+     "url": "https://www.reddit.com/r/arduino/comments/1ybq90h/my_esp32_robot_dog_can_tilt_without_moving_its/",
+     "body": "It runs the Arduino framework with a PCA9685 driving 12 servos through four-bar-linkage legs, and the project files are on <a href=\"https://github.com/Blacksheep909/Domino-ESP32-Quadruped\">GitHub</a> (<a href=\"https://www.reddit.com/r/arduino/comments/1ybq90h/my_esp32_robot_dog_can_tilt_without_moving_its/\">r/arduino</a>).",
+     "stat": "",
+     "byline": "r/arduino · Dec 3",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "r/arduino thread",
+       "https://www.reddit.com/r/arduino/comments/1ybq90h/my_esp32_robot_dog_can_tilt_without_moving_its/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/Blacksheep909/Domino-ESP32-Quadruped"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 194 upvotes · 10 comments",
+       "https://www.reddit.com/r/arduino/comments/1ybq90h/my_esp32_robot_dog_can_tilt_without_moving_its/",
+       "rd"
+      ],
+      [
+       "✓ Code on GitHub",
+       "https://github.com/Blacksheep909/Domino-ESP32-Quadruped",
+       "code"
+      ]
+     ]
+    },
+    {
+     "title": "A 40 cm “xlduck” whose walking policy runs on an ESP32-S3",
+     "url": "https://www.reddit.com/r/robotics/comments/1y6uswu/yet_another_duck_clone_i_built_for_my_oneyearold/",
+     "body": "u/Who_Rammy scaled up the MicroDuck design with leftover Dynamixel RX-28 servos: about 40 cm, 2.1 kg, 15 joints and PLA prints. The policy was trained in MuJoCo, shrunk to about 30 KB with int8 math, and takes 2.4 ms per step in a 50 Hz loop on the microcontroller, with a separate get-up network for falls (<a href=\"https://www.reddit.com/r/robotics/comments/1y6uswu/yet_another_duck_clone_i_built_for_my_oneyearold/\">r/robotics</a>).",
+     "badges": [
+      [
+       "▲ 177 upvotes · 18 comments",
+       "https://www.reddit.com/r/robotics/comments/1y6uswu/yet_another_duck_clone_i_built_for_my_oneyearold/",
+       "rd"
+      ],
+      [
+       "read Dec 4, 11:05 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "r/robotics · Nov 27",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "r/robotics thread",
+       "https://www.reddit.com/r/robotics/comments/1y6uswu/yet_another_duck_clone_i_built_for_my_oneyearold/"
+      ]
+     ]
+    },
+    {
+     "title": "ParaFlex: a parallel gripper with soft Fin Ray fingers for the SO-101, open source",
+     "url": "https://www.reddit.com/r/robotics/comments/1ya4uix/i_built_a_parallel_gripper_with_soft_fin_ray/",
+     "body": "u/a_slow_old_man's 3D-printed gripper runs on the arm's stock STS3215 servo and the standard LeRobot so101_follower driver. The poster recorded a 57-episode LeRobot dataset, trained an ACT policy, and built a MuJoCo/URDF model with bending fins. Everything is Apache-2.0 (<a href=\"https://www.reddit.com/r/robotics/comments/1ya4uix/i_built_a_parallel_gripper_with_soft_fin_ray/\">r/robotics</a>).",
+     "badges": [
+      [
+       "▲ 8 upvotes · 9 comments",
+       "https://www.reddit.com/r/robotics/comments/1ya4uix/i_built_a_parallel_gripper_with_soft_fin_ray/",
+       "rd"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "r/robotics · Dec 1",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "r/robotics thread",
+       "https://www.reddit.com/r/robotics/comments/1ya4uix/i_built_a_parallel_gripper_with_soft_fin_ray/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Best ideas for Latent Worlds DevRel",
+   "intro": "Project and video ideas, each tied to a real item from the week.",
+   "items": [
+    {
+     "title": "Idea: show teleop latency as a live HUD, then use the recording as a dataset",
+     "url": "https://x.com/UnitreeRobotics/status/2126265784045584442",
+     "body": "After <a href=\"https://x.com/UnitreeRobotics/status/2126265784045584442\">Unitree’s Guardian demo</a> (80 ms claimed), a DevRel clip could stream operator-to-robot latency on screen and then replay the saved trajectories as training data in a world model, showing why latency and data quality decide whether teleop scales.",
+     "byline": "Video idea · Nov 27",
+     "tags": [
+      "Idea"
+     ],
+     "refs": [
+      [
+       "Unitree",
+       "https://x.com/UnitreeRobotics/status/2126265784045584442"
+      ]
+     ]
+    },
+    {
+     "title": "Idea: “an agent builds its own sim” demo, after Cléo",
+     "url": "https://x.com/IlirAliu_/status/2128066798297718920",
+     "body": "Cléo is a robot-dev agent: a frontier model builds the simulation, generates data, trains a real-time policy and iterates, with zero task-specific demos (<a href=\"https://x.com/IlirAliu_/status/2128066798297718920\">Ilir Aliu</a>, authors <a href=\"https://x.com/junyi42\">@junyi42</a>, <a href=\"https://x.com/_wenlixiao\">@_wenlixiao</a>). <strong>DevRel angle:</strong> recreate one task (pin insertion) where the agent writes the scene into a Latent Worlds environment, and livestream the iterations.",
+     "badges": [
+      [
+       "♥ 21 likes · 2,208 views",
+       "https://x.com/IlirAliu_/status/2128066798297718920",
+       "x"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "Research demo · Dec 2",
+     "tags": [
+      "Project idea",
+      "X"
+     ],
+     "refs": [
+      [
+       "X post",
+       "https://x.com/IlirAliu_/status/2128066798297718920"
+      ]
+     ]
+    },
+    {
+     "title": "Idea: a “where policies fail” gallery built from LeRobot's 25,000 open eval runs",
+     "url": "https://x.com/LeRobotHF/status/2128495604515172517",
+     "body": "<a href=\"https://x.com/LeRobotHF/status/2128495604515172517\">LeRobot</a> published 25,000+ real-world eval runs (~800 h on Franka, YAM, SO-101 and Unitree G1) with synced video, joint states and commands. <strong>DevRel angle:</strong> a short series that scrubs failure frames on the SO-101 runs and asks a world model to predict the failure before it happens.",
+     "badges": [
+      [
+       "♥ 30 likes · 2,229 views",
+       "https://x.com/LeRobotHF/status/2128495604515172517",
+       "x"
+      ]
+     ],
+     "byline": "Dataset · Dec 3",
+     "tags": [
+      "Project idea",
+      "X"
+     ],
+     "refs": [
+      [
+       "LeRobot on X",
+       "https://x.com/LeRobotHF/status/2128495604515172517"
+      ]
+     ]
+    },
+    {
+     "title": "Idea: explain Flexion's FUSE “skill factory” (sim RL → real) in one diagram",
+     "url": "https://www.youtube.com/watch?v=uWEvAeAvPbQ",
+     "body": "<a href=\"https://x.com/FlexionAI\">Flexion</a> launched Reflect v1.5 on FUSE, which trains skills with RL in simulation and runs them on the real robot (<a href=\"https://www.youtube.com/watch?v=uWEvAeAvPbQ\">video</a>, <a href=\"https://x.com/lukas_m_ziegler/status/2128538504556646469\">Lukas Ziegler</a>, <a href=\"https://x.com/IlirAliu_/status/2128541224831221882\">Ilir Aliu</a>). The company claims new skills now take days instead of months. <strong>DevRel angle:</strong> a side-by-side of teleop-hours vs sim-batches for one pick task, using their own 100,000-combination example.",
+     "badges": [
+      [
+       "▶ 2,665 views",
+       "https://www.youtube.com/watch?v=uWEvAeAvPbQ",
+       "yt"
+      ],
+      [
+       "♥ 48 likes",
+       "https://x.com/lukas_m_ziegler/status/2128538504556646469",
+       "x"
+      ],
+      [
+       "♥ 18 likes",
+       "https://x.com/IlirAliu_/status/2128541224831221882",
+       "x"
+      ]
+     ],
+     "byline": "Launch · Dec 3",
+     "tags": [
+      "Project idea",
+      "YouTube",
+      "X"
+     ],
+     "refs": [
+      [
+       "Video",
+       "https://www.youtube.com/watch?v=uWEvAeAvPbQ"
+      ],
+      [
+       "Lukas Ziegler",
+       "https://x.com/lukas_m_ziegler/status/2128538504556646469"
+      ],
+      [
+       "Ilir Aliu",
+       "https://x.com/IlirAliu_/status/2128541224831221882"
+      ]
+     ]
+    },
+    {
+     "title": "Sim data vs $30/hr teleop data, in numbers",
+     "url": "https://x.com/0x_meden/status/2128503829985456195",
+     "body": "<a href=\"https://x.com/0x_meden/status/2128503829985456195\">Figure and 1X job posts</a> put a price on human teleop hours. <b>Idea:</b> a cost explainer comparing hours of teleop with hours of simulated episodes in Latent Worlds.",
+     "badges": [
+      [
+       "♥ 31 likes · 2,138 views",
+       "https://x.com/0x_meden/status/2128503829985456195",
+       "x"
+      ]
+     ],
+     "byline": "X · Dec 3",
+     "tags": [
+      "Idea",
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/0x_meden/status/2128503829985456195"
+      ]
+     ]
+    },
+    {
+     "title": "Train a tiny world-action model in a Latent Worlds sim",
+     "url": "https://www.reddit.com/r/robotics/comments/1ybwr7z/i_built_a_small_opensource_worldaction_model_that/",
+     "body": "u/Primordial_Gamers's <a href=\"https://www.reddit.com/r/robotics/comments/1ybwr7z/i_built_a_small_opensource_worldaction_model_that/\">Cosmo</a> is a small world-action model trained from scratch on one RTX 3090 that controls an SO-101 arm. <b>Idea:</b> a \"one GPU, one weekend\" tutorial that trains the same kind of model on a simulated SO-101 world in Latent Worlds.",
+     "badges": [
+      [
+       "▲ 30 upvotes · 6 comments (Arctic Shift)",
+       "https://www.reddit.com/r/robotics/comments/1ybwr7z/i_built_a_small_opensource_worldaction_model_that/",
+       "rd"
+      ]
+     ],
+     "byline": "r/robotics · Dec 3",
+     "tags": [
+      "Idea",
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/robotics/comments/1ybwr7z/i_built_a_small_opensource_worldaction_model_that/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "More viral in Physical AI",
+   "intro": "Other robot posts that traveled this week, including Thursday-dated items that were folded into this recap.",
+   "items": [
+    {
+     "title": "China's NORINCO “robot soldier” is the robot clip of the day",
+     "url": "https://x.com/CyberRobooo/status/2128414158135644463",
+     "body": "It crawls, signals robot wolves and places charges in CCTV footage ahead of Airshow China.",
+     "badges": [
+      [
+       "♥ 1,394 likes · 157,755 views",
+       "https://x.com/CyberRobooo/status/2128414158135644463",
+       "x"
+      ],
+      [
+       "▶ 18,235 views",
+       "https://www.youtube.com/watch?v=rX9ygTVoa2w",
+       "yt"
+      ]
+     ],
+     "refs": [
+      [
+       "ShanghaiEye video",
+       "https://www.youtube.com/watch?v=rX9ygTVoa2w"
+      ]
+     ],
+     "meta": "Dec 3"
+    },
+    {
+     "title": "Tesla shareholder meeting: Musk on Optimus actuators, and “Optimus is probably 80% of Tesla revenue”",
+     "url": "https://x.com/TheHumanoidHub/status/2128613603117076863",
+     "body": "Roboticist Scott Walter (<a href=\"https://x.com/GoingBallistic5\">@GoingBallistic5</a>) asked how harmonic drives and roller screws scale to millions of robots. Musk agreed it is hard and said Tesla must design its own machines to build Optimus (<a href=\"https://x.com/TheHumanoidHub/status/2128613603117076863\">clip + transcript</a>). In <a href=\"https://x.com/TheHumanoidHub/status/2128606385642627114\">another clip</a> he said Optimus will be “probably 80%” of Tesla revenue long term. Full stream: <a href=\"https://www.youtube.com/watch?v=jx2kUDhxWMI\">Benzinga</a>.",
+     "badges": [
+      [
+       "♥ 649 likes · 120,949 views",
+       "https://x.com/TheHumanoidHub/status/2128613603117076863",
+       "x"
+      ],
+      [
+       "♥ 238 likes · 33,764 views",
+       "https://x.com/TheHumanoidHub/status/2128606385642627114",
+       "x"
+      ],
+      [
+       "▶ 28,882 views (stream)",
+       "https://www.youtube.com/watch?v=jx2kUDhxWMI",
+       "yt"
+      ],
+      [
+       "read Dec 4, 12:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "X / YouTube · Dec 3",
+     "tags": [
+      "X",
+      "YouTube"
+     ],
+     "refs": [
+      [
+       "Actuator clip",
+       "https://x.com/TheHumanoidHub/status/2128613603117076863"
+      ],
+      [
+       "80% clip",
+       "https://x.com/TheHumanoidHub/status/2128606385642627114"
+      ],
+      [
+       "Benzinga stream",
+       "https://www.youtube.com/watch?v=jx2kUDhxWMI"
+      ]
+     ]
+    },
+    {
+     "title": "X: \"Optimus needs a brain trained on a massive dataset\"",
+     "url": "https://x.com/JoeTegtmeyer/status/2128512082740215959",
+     "body": "<a href=\"https://x.com/JoeTegtmeyer/status/2128512082740215959\">@JoeTegtmeyer</a>'s clip on Optimus training data was the most-liked new Optimus post after Tesla's shareholder meeting.",
+     "badges": [
+      [
+       "♥ 509 likes · 13,592 views",
+       "https://x.com/JoeTegtmeyer/status/2128512082740215959",
+       "x"
+      ]
+     ],
+     "byline": "X · Dec 3",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/JoeTegtmeyer/status/2128512082740215959"
+      ]
+     ]
+    },
+    {
+     "title": "A close-up of the 1X NEO hand gets passed around",
+     "url": "https://x.com/CyberRobooo/status/2128320829616435339",
+     "body": "A short macro clip of <a href=\"https://www.1x.tech/\">1X</a>'s NEO hand flexing (<a href=\"https://x.com/CyberRobooo/status/2128320829616435339\">X</a>).",
+     "badges": [
+      [
+       "♥ 293 likes · 46 reposts · 16,093 views",
+       "https://x.com/CyberRobooo/status/2128320829616435339",
+       "x"
+      ]
+     ],
+     "byline": "X · Dec 3",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "X post",
+       "https://x.com/CyberRobooo/status/2128320829616435339"
+      ]
+     ]
+    },
+    {
+     "title": "A Mitsubishi Electric robot solves a Rubik's Cube in 0.081 seconds, a new world record",
+     "url": "https://www.youtube.com/watch?v=YkmGEhigodg",
+     "body": "Footage of the record run spread on YouTube through <a href=\"https://www.youtube.com/watch?v=YkmGEhigodg\">No Comment TV</a> and <a href=\"https://www.youtube.com/watch?v=FESL6XdBLgg\">euronews (Spanish)</a>. The record claim is from the video titles.",
+     "badges": [
+      [
+       "▶ 31,273 views (No Comment TV)",
+       "https://www.youtube.com/watch?v=YkmGEhigodg",
+       "yt"
+      ],
+      [
+       "▶ 40,106 views (euronews es)",
+       "https://www.youtube.com/watch?v=FESL6XdBLgg",
+       "yt"
+      ],
+      [
+       "read Dec 4, 12:21 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "YouTube · Dec 3",
+     "tags": [
+      "YouTube"
+     ],
+     "refs": [
+      [
+       "No Comment TV",
+       "https://www.youtube.com/watch?v=YkmGEhigodg"
+      ],
+      [
+       "euronews",
+       "https://www.youtube.com/watch?v=FESL6XdBLgg"
+      ]
+     ]
+    },
+    {
+     "title": "Tesla files to buy assets of EMAG, a German machine-tool maker, to scale Optimus parts",
+     "url": "https://x.com/TheHumanoidHub/status/2126392796982722677",
+     "body": "<a href=\"https://x.com/TheHumanoidHub/status/2126392796982722677\">The Humanoid Hub</a> flagged the Bundeskartellamt filing. EMAG builds machines for humanoid-actuator parts. Details are in the <a href=\"news.html#robotics-labs\">News Daily</a>.",
+     "badges": [
+      [
+       "♥ 745 likes · 52 reposts · 51,162 views",
+       "https://x.com/TheHumanoidHub/status/2126392796982722677",
+       "x"
+      ],
+      [
+       "read Dec 4, 11:05 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "X · Nov 27",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Humanoid Hub on X",
+       "https://x.com/TheHumanoidHub/status/2126392796982722677"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Viral in tech",
+   "intro": "The biggest tech threads outside robotics this week.",
+   "items": [
+    {
+     "title": "NSA advises an immediate move to post-quantum cryptography",
+     "url": "https://news.ycombinator.com/item?id=50730738",
+     "body": "The <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">NSA advisory</a> led <a href=\"https://news.ycombinator.com/item?id=50730738\">Hacker News</a>; the <a href=\"https://x.com/AnthropicAI/status/2128328091781226844\">joint statement from eight companies</a> followed that evening, and Cloudflare, OpenSSH and WireGuard threads trailed it (<a href=\"https://news.ycombinator.com/item?id=50736464\">WireGuard</a>, <a href=\"https://www.openssh.org/pq.html\">OpenSSH</a>).",
+     "badges": [
+      [
+       "▲ 2,744 points · 1,291 comments",
+       "https://news.ycombinator.com/item?id=50730738",
+       "hn"
+      ],
+      [
+       "▲ 990 points (WireGuard)",
+       "https://news.ycombinator.com/item?id=50736464",
+       "hn"
+      ],
+      [
+       "♥ 87,054 likes · 48.45M views",
+       "https://x.com/AnthropicAI/status/2128328091781226844",
+       "x"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "Hacker News / X · Dec 2",
+     "tags": [
+      "HN",
+      "X"
+     ],
+     "refs": [
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=50730738"
+      ],
+      [
+       "NSA",
+       "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+      ],
+      [
+       "Joint statement",
+       "https://x.com/AnthropicAI/status/2128328091781226844"
+      ]
+     ]
+    },
+    {
+     "title": "Neuralink's “This is Neuralink 2026” reel, and Musk: first Blindsight implant “coming soon”",
+     "url": "https://x.com/neuralink/status/2128202254297497908",
+     "body": "<a href=\"https://x.com/neuralink/status/2128202254297497908\">Neuralink's 45-second reel</a> and <a href=\"https://x.com/elonmusk/status/2128377390011191429\">Musk's Blindsight post</a> were among the most-viewed tech posts of the window. On the robotics side, <a href=\"https://x.com/CyberRobooo/status/2128514278106046808\">posts</a> are already imagining controlling Optimus through a Link implant (speculative).",
+     "badges": [
+      [
+       "♥ 29,330 likes · 8.47M views",
+       "https://x.com/neuralink/status/2128202254297497908",
+       "x"
+      ],
+      [
+       "♥ 50,330 likes · 4.07M views",
+       "https://x.com/elonmusk/status/2128377390011191429",
+       "x"
+      ]
+     ],
+     "byline": "X · Dec 2–3",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Neuralink on X",
+       "https://x.com/neuralink/status/2128202254297497908"
+      ],
+      [
+       "Musk on X",
+       "https://x.com/elonmusk/status/2128377390011191429"
+      ]
+     ]
+    },
+    {
+     "title": "OpenAI brings “Dots” to all paid ChatGPT plans, EU included",
+     "url": "https://x.com/OpenAI/status/2128136924430991456",
+     "body": "<a href=\"https://x.com/OpenAI/status/2128136924430991456\">OpenAI</a> says Dots are now in Plus, Pro, Business and Enterprise worldwide, including the EU, UK, Iceland, Norway, Switzerland and Liechtenstein.",
+     "badges": [
+      [
+       "♥ 16,183 likes · 4.00M views",
+       "https://x.com/OpenAI/status/2128136924430991456",
+       "x"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "X · Dec 2",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "OpenAI on X",
+       "https://x.com/OpenAI/status/2128136924430991456"
+      ]
+     ]
+    },
+    {
+     "title": "Nvidia reportedly cuts gaming GPU supply another 20–30% for Q4",
+     "url": "https://www.reddit.com/r/technology/comments/1y8trti/nvidia_reportedly_cuts_gaming_gpu_supply_by/",
+     "body": "VideoCardz's report topped <a href=\"https://www.reddit.com/r/technology/comments/1y8trti/nvidia_reportedly_cuts_gaming_gpu_supply_by/\">r/technology</a> and ran on <a href=\"https://news.ycombinator.com/item?id=50694304\">Hacker News</a>.",
+     "badges": [
+      [
+       "▲ 17,437 upvotes · 2,039 comments",
+       "https://www.reddit.com/r/technology/comments/1y8trti/nvidia_reportedly_cuts_gaming_gpu_supply_by/",
+       "rd"
+      ],
+      [
+       "▲ 290 points · 250 comments",
+       "https://news.ycombinator.com/item?id=50694304",
+       "hn"
+      ],
+      [
+       "read Dec 4, 11:05 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "Reddit / HN · Nov 29",
+     "tags": [
+      "Reddit",
+      "HN"
+     ],
+     "refs": [
+      [
+       "r/technology",
+       "https://www.reddit.com/r/technology/comments/1y8trti/nvidia_reportedly_cuts_gaming_gpu_supply_by/"
+      ],
+      [
+       "HN",
+       "https://news.ycombinator.com/item?id=50694304"
+      ]
+     ]
+    },
+    {
+     "title": "Nvdriver: a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+     "url": "https://news.ycombinator.com/item?id=50698903",
+     "body": "The <a href=\"https://github.com/QuixiAI/nvdriver\">GitHub project</a> was the top story on Hacker News for the window.",
+     "badges": [
+      [
+       "▲ 950 points · 474 comments",
+       "https://news.ycombinator.com/item?id=50698903",
+       "hn"
+      ],
+      [
+       "read Dec 4, 11:05 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "Hacker News · Nov 30",
+     "tags": [
+      "HN"
+     ],
+     "refs": [
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=50698903"
+      ],
+      [
+       "GitHub",
+       "https://github.com/QuixiAI/nvdriver"
+      ]
+     ]
+    },
+    {
+     "title": "Open weights night: Qwen4-35B-A3B drops, after MiniMax-M4",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "body": "<a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">Qwen4-35B-A3B</a> landed on Hugging Face late Dec 3 and immediately topped <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1ycc36w/qwenqwen435ba3b_hugging_face/\">r/LocalLLaMA</a>, and <a href=\"https://github.com/ggml-org/llama.cpp/pull/33626\">llama.cpp support</a> was already merged. Earlier the same day, <a href=\"https://github.com/MiniMax-AI/MiniMax-M4\">MiniMax-M4</a>, an open-weight multimodal MoE, hit the HN front page. Small active-parameter models are what robot onboard compute can actually run.",
+     "badges": [
+      [
+       "▲ 1,573 upvotes · 397 comments",
+       "https://www.reddit.com/r/LocalLLaMA/comments/1ycc36w/qwenqwen435ba3b_hugging_face/",
+       "rd"
+      ],
+      [
+       "Y 370 points (Qwen4)",
+       "https://news.ycombinator.com/item?id=50755448",
+       "hn"
+      ],
+      [
+       "Y 452 points (MiniMax-M4)",
+       "https://news.ycombinator.com/item?id=50747624",
+       "hn"
+      ]
+     ],
+     "byline": "Dec 3",
+     "tags": [
+      "Reddit",
+      "HN"
+     ],
+     "refs": [
+      [
+       "Qwen4 on HF",
+       "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      ],
+      [
+       "MiniMax-M4",
+       "https://github.com/MiniMax-AI/MiniMax-M4"
+      ],
+      [
+       "r/LocalLLaMA",
+       "https://www.reddit.com/r/LocalLLaMA/comments/1ycc36w/qwenqwen435ba3b_hugging_face/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Top videos of the week",
+   "intro": "The most-watched robot and maker videos of the week (Fri Nov 27 – Fri Dec 4).",
+   "items": [
+    {
+     "title": "Unitree Embodied Avatar V3.0 Guardian",
+     "url": "https://www.youtube.com/watch?v=QfGNLCojRvM",
+     "body": "Unitree's own 58-second reel of full-body teleoperation of a G1.",
+     "badges": [
+      [
+       "▶ 3,052,865 views · 2,609 likes",
+       "https://www.youtube.com/watch?v=QfGNLCojRvM",
+       "yt"
+      ],
+      [
+       "read Dec 4, 11:05 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "YouTube · Nov 27 · 0:58",
+     "tags": [
+      "YouTube"
+     ],
+     "refs": [
+      [
+       "Watch",
+       "https://www.youtube.com/watch?v=QfGNLCojRvM"
+      ]
+     ]
+    },
+    {
+     "title": "World's first ballet show featuring humanoid robots",
+     "url": "https://www.youtube.com/watch?v=qeZLcIjMShM",
+     "body": "From the AI Journey 2026 conference (Sber).",
+     "badges": [
+      [
+       "▶ 2,760,973 views",
+       "https://www.youtube.com/watch?v=qeZLcIjMShM",
+       "yt"
+      ],
+      [
+       "read Dec 4, 11:05 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "YouTube · Nov 27 · 0:30",
+     "tags": [
+      "YouTube"
+     ],
+     "refs": [
+      [
+       "Watch",
+       "https://www.youtube.com/watch?v=qeZLcIjMShM"
+      ]
+     ]
+    },
+    {
+     "title": "Unitree robots do water-sleeve flips with Sichuan dancers on a talent show",
+     "url": "https://www.youtube.com/watch?v=vAVuXaZVw6M",
+     "body": "CTI News reports that the robots reached the talent show's finals (Traditional Chinese).",
+     "badges": [
+      [
+       "▶ 443,431 views · 1,977 likes",
+       "https://www.youtube.com/watch?v=vAVuXaZVw6M",
+       "yt"
+      ],
+      [
+       "read Dec 4, 11:05 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "YouTube · Nov 29 · 8:14",
+     "tags": [
+      "YouTube"
+     ],
+     "refs": [
+      [
+       "Watch",
+       "https://www.youtube.com/watch?v=vAVuXaZVw6M"
+      ]
+     ]
+    },
+    {
+     "title": "Can 32 neurons balance a real robot? A tiny neural network on an ESP32",
+     "url": "https://www.youtube.com/watch?v=D9u_bkpbzOM",
+     "body": "Build Mode's 5:42 video trains a 32-neuron network to balance a physical robot on an ESP32 (<a href=\"https://www.youtube.com/watch?v=D9u_bkpbzOM\">YouTube</a>).",
+     "badges": [
+      [
+       "▶ 316,905 views · 4,566 likes",
+       "https://www.youtube.com/watch?v=D9u_bkpbzOM",
+       "yt"
+      ],
+      [
+       "read Dec 4, 11:05 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "YouTube · Nov 29 · 5:42",
+     "tags": [
+      "YouTube"
+     ],
+     "refs": [
+      [
+       "Video",
+       "https://www.youtube.com/watch?v=D9u_bkpbzOM"
+      ]
+     ],
+     "img": "https://i.ytimg.com/vi/D9u_bkpbzOM/hqdefault.jpg",
+     "img_alt": "Build Mode: 32 neurons balance a robot",
+     "caption": "Build Mode (YouTube)"
+    },
+    {
+     "title": "IRON's first day on the job at Auto Guangzhou 2026",
+     "url": "https://www.youtube.com/watch?v=fjjI9lYj26Q",
+     "body": "XPENG's humanoid works the show floor with He Xiaopeng.",
+     "badges": [
+      [
+       "▶ 281,290 views · 279 likes",
+       "https://www.youtube.com/watch?v=fjjI9lYj26Q",
+       "yt"
+      ],
+      [
+       "read Dec 4, 11:05 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "YouTube · Nov 29 · 3:25",
+     "tags": [
+      "YouTube"
+     ],
+     "refs": [
+      [
+       "Watch",
+       "https://www.youtube.com/watch?v=fjjI9lYj26Q"
+      ]
+     ],
+     "img": "https://i.ytimg.com/vi/fjjI9lYj26Q/hqdefault.jpg",
+     "img_alt": "XPENG IRON at Auto Guangzhou",
+     "caption": "XPENG (YouTube)"
+    },
+    {
+     "title": "Stretch celebrates 50 million with some “non-standard freight”",
+     "url": "https://www.youtube.com/watch?v=N91GvDYCJqo",
+     "body": "Boston Dynamics' 50-million-box celebration.",
+     "badges": [
+      [
+       "▶ 134,940 views · 2,226 likes",
+       "https://www.youtube.com/watch?v=N91GvDYCJqo",
+       "yt"
+      ],
+      [
+       "read Dec 4, 11:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "YouTube · Dec 2 · 1:01",
+     "tags": [
+      "YouTube"
+     ],
+     "refs": [
+      [
+       "Watch",
+       "https://www.youtube.com/watch?v=N91GvDYCJqo"
+      ]
+     ],
+     "img": "https://i.ytimg.com/vi/N91GvDYCJqo/hqdefault.jpg",
+     "img_alt": "Stretch 50 million",
+     "caption": "Boston Dynamics (YouTube)"
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Dec 4, 2026 for Latent Worlds DevRel from this week's three viral editions (Mon Nov 30, Wed Dec 2, Fri Dec 4) plus items from the retired Thu Dec 3 edition. The Top 5 is ranked by the single biggest public count (views) per story; counts are the real reads taken when each daily edition was compiled, so they may have grown since."
+}

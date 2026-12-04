@@ -2,10 +2,10 @@
  "kind": "research-recap",
  "date": "2026-12-04",
  "date_label": "Friday, December 4, 2026",
- "title": "Physical AI Research Weekly Recap — Nov 30–Dec 4, 2026",
- "description": "Top 5 of the week: Jumper (3.3k GitHub stars), ABot-World 0.5 (2.6k stars), LingBot-Map 2.0 (671 stars), Cléo (769 likes on X), Mundo (402 stars). The week's papers and launches by field, plus trend notes.",
+ "title": "Physical AI Research Weekly Recap — Nov 27–Dec 4, 2026",
+ "description": "Top 5 of the week (Nov 27 – Dec 4): Jumper (3.3k GitHub stars), ABot-World 0.5 (2.6k stars), LingBot-Map 2.0 (671 stars), Cléo (769 likes on X), Mundo (402 stars). The week's papers and launches by field, plus trend notes.",
  "og_image": "https://kingkong.tech/assets/products/robot/jumper-og-20261009.png",
- "lede": "<strong>The week in papers and launches (Mon Nov 30 – Fri Dec 4):</strong> world models keep moving toward editable, long-horizon, open-weight systems, and open hardware is getting real training stacks. Daily editions: <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-02/research.html\">Dec 2</a>, <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-03/research.html\">Dec 3</a> and <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-04/research.html\">Dec 4</a>.",
+ "lede": "<strong>The week in papers and launches (Fri Nov 27 – Fri Dec 4):</strong> world models keep moving toward editable, long-horizon, open-weight systems, and open hardware is getting real training stacks. Daily editions this week: <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-11-30/research.html\">Mon Nov 30</a>, <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-02/research.html\">Wed Dec 2</a> and <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-04/research.html\">Fri Dec 4</a>.",
  "top3": [
   {
    "title": "Jumper: open-source 22-DoF crab robot with a MuJoCo training toolkit",
@@ -468,6 +468,95 @@
        "gh"
       ]
      ]
+    },
+    {
+     "title": "WorldOlympiad 2.0: Evaluating Embodied World Models",
+     "url": "https://huggingface.co/papers/2611.41757",
+     "body": "A self-evolving evaluation harness plus Continuous Action Evaluation. It shows that good visual ratings can hide trajectory errors in embodied world models.",
+     "stat": "67 GitHub stars — 11 HF upvotes",
+     "byline": "ZIP Lab / Alibaba DAMO Academy · Nov 30, 2026",
+     "refs": [
+      [
+       "Stat source: 67 GitHub stars",
+       "https://github.com/alibaba-damo-academy/WorldOlympiad"
+      ],
+      [
+       "HF Papers",
+       "https://huggingface.co/papers/2611.41757"
+      ],
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2611.41757"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers",
+      "GitHub"
+     ],
+     "badges": [
+      [
+       "▲ 11 HF upvotes",
+       "https://huggingface.co/papers/2611.41757",
+       "hf"
+      ],
+      [
+       "★ 67 GitHub stars",
+       "https://github.com/alibaba-damo-academy/WorldOlympiad",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/alibaba-damo-academy/WorldOlympiad",
+       "code"
+      ]
+     ]
+    },
+    {
+     "title": "Semantic Forcing: streaming interactive video you can redirect mid-shot",
+     "url": "https://huggingface.co/papers/2611.41909",
+     "body": "Kling's framework puts a language planner in front of a causal streaming video model so new text instructions change the story without implausible jumps or loops, a building block for promptable interactive worlds.",
+     "stat": "55 upvotes on HF Daily Papers",
+     "byline": "KlingAI Research · Nov 30, 2026",
+     "refs": [
+      [
+       "Stat source: 55 upvotes",
+       "https://huggingface.co/papers/2611.41909"
+      ],
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2611.41909"
+      ],
+      [
+       "GitHub",
+       "https://github.com/KlingAIResearch/Semantic-Forcing"
+      ],
+      [
+       "Project",
+       "https://hjrphoebus.github.io/Semantic-Forcing/"
+      ],
+      [
+       "X · @Machinedelusion",
+       "https://x.com/Machinedelusion/status/2127932510495707184"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers",
+      "X"
+     ],
+     "badges": [
+      [
+       "▲ 55 HF upvotes",
+       "https://huggingface.co/papers/2611.41909",
+       "hf"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/KlingAIResearch/Semantic-Forcing",
+       "code"
+      ]
+     ]
     }
    ]
   },
@@ -925,6 +1014,39 @@
        "code"
       ]
      ]
+    },
+    {
+     "title": "ROBOTIS CYCLO Studio opens: describe a humanoid move, train it, test it, deploy to hardware",
+     "url": "https://docs.robotis.com/docs/software/cyclo/cyclo_studio/",
+     "body": "A browser-based motion pipeline for humanoids: describe a move or upload a video, train imitation or locomotion policies, test them in 3D, then deploy to the AI Sapiens K1 through Sim2Real. No humanoid is needed to start.",
+     "stat": "Public opening of CYCLO Studio (create → train → test → deploy)",
+     "byline": "Nov 30, 2026",
+     "refs": [
+      [
+       "ROBOTIS launch post (Nov 30, 2026)",
+       "https://x.com/ROBOTIS/status/2127342047455842703"
+      ],
+      [
+       "CYCLO Studio docs",
+       "https://docs.robotis.com/docs/software/cyclo/cyclo_studio/"
+      ],
+      [
+       "Cyclo Studio channel",
+       "https://www.youtube.com/@Cyclo_Studio"
+      ]
+     ],
+     "tags": [
+      "Tool",
+      "Sim2Real",
+      "X"
+     ],
+     "badges": [
+      [
+       "♥ 3 likes · 310 impressions on X (early, Nov 30 AM)",
+       "https://x.com/ROBOTIS/status/2127342047455842703",
+       "x"
+      ]
+     ]
     }
    ]
   },
@@ -1056,6 +1178,64 @@
       "Hardware",
       "Sensor"
      ]
+    },
+    {
+     "title": "Banana Pi × Fortior BPI-JC10: a fully open robot joint driver",
+     "url": "https://github.com/BPI-SINOVOIP/BPI-JC10",
+     "body": "An open-source robotic joint module driver built entirely on Fortior chips (FU7512L motor-control MCU and FD6288Q gate driver). You can use it as a production-ready module or fork the published schematics, firmware and mechanical files.",
+     "stat": "ø60 mm board, 5 μs hardware FOC, 48 V, 6/18 Nm rated/peak, 7.75:1 reduction, dual encoders, CAN FD and MIT mode",
+     "byline": "Banana Pi · Nov 30, 2026",
+     "refs": [
+      [
+       "Official announcement (Nov 30, 2026)",
+       "https://banana-pi.org/en/community-news/607.html"
+      ],
+      [
+       "GitHub: BPI-SINOVOIP/BPI-JC10",
+       "https://github.com/BPI-SINOVOIP/BPI-JC10"
+      ],
+      [
+       "Spec summary on X",
+       "https://x.com/RobotJoints/status/2127314368979521664"
+      ],
+      [
+       "Banana Pi on X",
+       "https://x.com/sinovoip/status/2127301297023926674"
+      ]
+     ],
+     "tags": [
+      "Open hardware",
+      "FOC",
+      "CAN FD"
+     ],
+     "badges": [
+      [
+       "✓ Schematics, firmware, CAD public",
+       "https://github.com/BPI-SINOVOIP/BPI-JC10",
+       "code"
+      ]
+     ]
+    },
+    {
+     "title": "Contactile 3D Force Button Sensor expands to an 18-variant range",
+     "url": "https://contactile.com/3dfbs/",
+     "body": "Contactile's optical 3D-force fingertip sensor now comes in 3 sensing areas × 3 force ranges × 2 mounting options, for grippers, hands, prosthetics and exoskeletons; SDK with C/Python libraries and ROS/ROS 2 support (<a href=\"http://www.yfxerp.com/news/361397\">reported Dec 3</a>).",
+     "stat": "3D force at up to 1 kHz · I2C/SPI · 18 configurations",
+     "byline": "Contactile · reported Dec 3, 2026",
+     "refs": [
+      [
+       "Stat source: Contactile",
+       "https://contactile.com/3dfbs/"
+      ],
+      [
+       "Report (Chinese)",
+       "http://www.yfxerp.com/news/361397"
+      ]
+     ],
+     "tags": [
+      "Product"
+     ],
+     "badges": []
     }
    ]
   },
@@ -1067,9 +1247,10 @@
     "<strong>Long-horizon evaluation is the new bottleneck.</strong> <a href=\"https://meituan-longcat.github.io/WBench/long/\">WBench-Long</a> found the best model passes 82.52% of revisits within 2 minutes but only 19.39% beyond 10 minutes, and <a href=\"https://github.com/NJU-LINK/LongWM-Bench\">LongWM-Bench</a> reports similar revisit-memory gaps.",
     "<strong>Agents now build the sim and the data.</strong> <a href=\"https://cleo.blog/\">Cléo</a>, <a href=\"https://real2worlds2real.github.io\">Real2Worlds2Real</a> and <a href=\"https://nvlabs.github.io/USDCraft/v2/\">USDCraft v2</a> all use coding agents to construct simulation worlds or assets and then train policies, with real-robot transfer reported.",
     "<strong>World-action models spread from robots to cars.</strong> <a href=\"https://arxiv.org/abs/2612.04352\">Praxis-1</a> and <a href=\"https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries\">GR00T 2</a> target manipulation, while <a href=\"https://huggingface.co/papers/2611.35081\">EponaX</a> reports 10 Hz onboard planning over about 240 km of real roads.",
-    "<strong>Open hardware is arriving with training stacks.</strong> <a href=\"https://github.com/KingKongRobotics/jumper\">Jumper</a> and the <a href=\"https://craft-hand.github.io/\">CRAFT hand</a> ship MuJoCo/sim assets and APIs next to the designs, while sensors like the <a href=\"https://www.electronicsforu.com/news/openmv-n6-gets-dual-sensor-lidar-camera-module\">OpenMV N6 LiDAR module</a> and <a href=\"https://www.businesswire.com/news/home/20261203659693/en/Luxonis-OAK-4-Lite-Puts-On-Camera-AI-Neural-Stereo-and-Time-of-Flight-in-the-Form-Factor-to-Fit-Any-System\">Luxonis OAK 4 Lite</a> push depth and AI onto the camera."
+    "<strong>Open hardware is arriving with training stacks.</strong> <a href=\"https://github.com/KingKongRobotics/jumper\">Jumper</a> and the <a href=\"https://craft-hand.github.io/\">CRAFT hand</a> ship MuJoCo/sim assets and APIs next to the designs, while sensors like the <a href=\"https://www.electronicsforu.com/news/openmv-n6-gets-dual-sensor-lidar-camera-module\">OpenMV N6 LiDAR module</a> and <a href=\"https://www.businesswire.com/news/home/20261203659693/en/Luxonis-OAK-4-Lite-Puts-On-Camera-AI-Neural-Stereo-and-Time-of-Flight-in-the-Form-Factor-to-Fit-Any-System\">Luxonis OAK 4 Lite</a> push depth and AI onto the camera.",
+    "<strong>Evaluation and hardware are getting more honest and more open.</strong> <a href=\"https://huggingface.co/papers/2611.41757\">WorldOlympiad 2.0</a> shows good-looking video can hide trajectory errors, while the Banana Pi × Fortior <a href=\"https://github.com/BPI-SINOVOIP/BPI-JC10\">BPI-JC10</a> joint driver publishes its schematics and the <a href=\"https://contactile.com/3dfbs/\">Contactile 3D force sensor</a> now ships in 18 configurations."
    ]
   }
  ],
- "footer": "Compiled Dec 4, 2026 (about 1:10 AM ET) for Latent Worlds DevRel from this week's research editions (Dec 2 and Dec 3 are the only earlier ones in the repo; no Nov 30 or Dec 1 research edition exists) plus new items from Hugging Face, GitHub, X and vendor pages; counts as fetched then."
+ "footer": "Compiled Dec 4, 2026 for Latent Worlds DevRel from this week's three research editions (Mon Nov 30, Wed Dec 2, Fri Dec 4; there are no Tue/Thu editions) plus new items from Hugging Face, GitHub, X and vendor pages; counts as fetched then. Items from the retired Thu Dec 3 edition were folded into the Wed/Fri editions and this recap."
 }

@@ -219,120 +219,212 @@
      ]
     },
     {
-     "title": "WorldOlympiad 2.0: Evaluating Embodied World Models",
-     "url": "https://huggingface.co/papers/2611.41757",
-     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41757.png",
-     "img_alt": "WorldOlympiad 2.0 paper preview",
-     "caption": "WorldOlympiad 2.0 paper preview (Hugging Face)",
-     "body": "A self-evolving evaluation harness plus Continuous Action Evaluation. It shows that good visual ratings can hide trajectory errors in embodied world models.",
-     "stat": "67 GitHub stars — 11 HF upvotes",
-     "byline": "ZIP Lab / Alibaba DAMO Academy · Nov 30, 2026",
+     "title": "Quartet4D: question-aligned relative trajectories for 4D understanding",
+     "url": "https://huggingface.co/papers/2612.04349",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04349.png",
+     "img_alt": "Quartet4D preview",
+     "caption": "HF Papers preview",
+     "body": "Improves 4D question answering in multimodal LLMs by building trajectories relative to the question's frame of reference instead of world coordinates, a step toward spatial reasoning that robots can use.",
+     "stat": "55 upvotes on HF Daily Papers",
+     "byline": "KAIST AI · Dec 2, 2026",
      "refs": [
       [
-       "Stat source: 67 GitHub stars",
-       "https://github.com/alibaba-damo-academy/WorldOlympiad"
-      ],
-      [
-       "HF Papers",
-       "https://huggingface.co/papers/2611.41757"
+       "Stat source: 55 upvotes",
+       "https://huggingface.co/papers/2612.04349"
       ],
       [
        "arXiv",
-       "https://arxiv.org/abs/2611.41757"
+       "https://arxiv.org/abs/2612.04349"
+      ],
+      [
+       "GitHub",
+       "https://github.com/cvlab-kaist/Quartet4D"
+      ],
+      [
+       "Project",
+       "https://cvlab-kaist.github.io/Quartet4D/"
       ]
      ],
      "tags": [
       "arXiv",
-      "HF Papers",
-      "GitHub"
+      "HF Papers"
+     ],
+     "badges": [
+      [
+       "▲ 55 HF upvotes",
+       "https://huggingface.co/papers/2612.04349",
+       "hf"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/cvlab-kaist/Quartet4D",
+       "code"
+      ]
+     ]
+    },
+    {
+     "title": "WAMderer: spatially grounded world-action model for coherent traversals",
+     "url": "https://huggingface.co/papers/2612.04359",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04359.png",
+     "img_alt": "WAMderer preview",
+     "caption": "HF Papers preview",
+     "body": "Jointly generates camera motion and video from sparse egocentric views and a goal image, using image-aligned camera-ray tokens so the predicted path agrees with what the video shows.",
+     "stat": "39 upvotes on HF Daily Papers",
+     "byline": "KAIST AI · Dec 2, 2026",
+     "refs": [
+      [
+       "Stat source: 39 upvotes",
+       "https://huggingface.co/papers/2612.04359"
+      ],
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2612.04359"
+      ],
+      [
+       "GitHub",
+       "https://github.com/cvlab-kaist/WAMderer"
+      ],
+      [
+       "Project",
+       "https://cvlab-kaist.github.io/WAMderer/"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers"
+     ],
+     "badges": [
+      [
+       "▲ 39 HF upvotes",
+       "https://huggingface.co/papers/2612.04359",
+       "hf"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/cvlab-kaist/WAMderer",
+       "code"
+      ]
+     ]
+    },
+    {
+     "title": "DriveBlox: driving video from a code-defined blocks world",
+     "url": "https://huggingface.co/papers/2612.04169",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04169.png",
+     "img_alt": "DriveBlox preview",
+     "caption": "HF Papers preview",
+     "body": "A driving video diffusion model conditioned on a blocks world written in code, giving per-instance and ego-motion control, with instance-level KV caching for long, consistent rollouts.",
+     "stat": "38 upvotes on HF Daily Papers · 14 GitHub stars",
+     "byline": "University of Michigan · Dec 2, 2026",
+     "refs": [
+      [
+       "Stat source: 38 upvotes",
+       "https://huggingface.co/papers/2612.04169"
+      ],
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2612.04169"
+      ],
+      [
+       "GitHub",
+       "https://github.com/minseop-kwak/DriveBlox"
+      ],
+      [
+       "Project",
+       "https://minseop-kwak.github.io/DriveBlox/"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers"
+     ],
+     "badges": [
+      [
+       "▲ 38 HF upvotes",
+       "https://huggingface.co/papers/2612.04169",
+       "hf"
+      ],
+      [
+       "★ 14 GitHub stars",
+       "https://github.com/minseop-kwak/DriveBlox",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/minseop-kwak/DriveBlox",
+       "code"
+      ]
+     ]
+    },
+    {
+     "title": "Rover: interaction-preserving video reshooting (NVIDIA)",
+     "url": "https://huggingface.co/papers/2612.04354",
+     "body": "Re-renders videos of object interactions from new camera paths while keeping contact, motion and object state intact, distilling dynamics priors to cover the multi-view interaction data that doesn't exist.",
+     "stat": "11 upvotes on HF Daily Papers · code on GitHub",
+     "byline": "NVIDIA · Dec 2, 2026",
+     "refs": [
+      [
+       "Stat source: 11 upvotes",
+       "https://huggingface.co/papers/2612.04354"
+      ],
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2612.04354"
+      ],
+      [
+       "GitHub",
+       "https://github.com/nv-tlabs/Rover"
+      ],
+      [
+       "Project",
+       "https://research.nvidia.com/labs/sil/projects/rover/"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers"
      ],
      "badges": [
       [
        "▲ 11 HF upvotes",
-       "https://huggingface.co/papers/2611.41757",
+       "https://huggingface.co/papers/2612.04354",
        "hf"
       ],
       [
-       "★ 67 GitHub stars",
-       "https://github.com/alibaba-damo-academy/WorldOlympiad",
-       "gh"
-      ],
-      [
        "✓ Code released",
-       "https://github.com/alibaba-damo-academy/WorldOlympiad",
+       "https://github.com/nv-tlabs/Rover",
        "code"
       ]
      ]
     },
     {
-     "title": "Stable3R: Streaming 3D Reconstruction with Stable Geometric References",
-     "url": "https://huggingface.co/papers/2611.41722",
-     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41722.png",
-     "img_alt": "Stable3R paper preview",
-     "caption": "Stable3R paper preview (Hugging Face)",
-     "body": "Lookahead-augmented attention and prefix-anchored poses fix the early-frame bias that destabilizes KV-cache streaming reconstructors.",
-     "stat": "NeurIPS 2026 — code released, 15 GitHub stars",
-     "byline": "Alibaba AMAP CV Lab · Nov 30, 2026",
+     "title": "Synchro: unified video world model with view-time autoregression (Adobe)",
+     "url": "https://huggingface.co/papers/2612.04228",
+     "body": "Generates one chunk of any view at a time from a shared memory of all observations, covering single-player, multi-player and video-based world exploration in one model.",
+     "stat": "7 upvotes on HF Daily Papers",
+     "byline": "Adobe Research · Dec 2, 2026",
      "refs": [
       [
-       "Stat source: NeurIPS 2026",
-       "https://github.com/venite-xjc/Stable3R"
-      ],
-      [
-       "HF Papers",
-       "https://huggingface.co/papers/2611.41722"
+       "Stat source: 7 upvotes",
+       "https://huggingface.co/papers/2612.04228"
       ],
       [
        "arXiv",
-       "https://arxiv.org/abs/2611.41722"
+       "https://arxiv.org/abs/2612.04228"
+      ],
+      [
+       "Project",
+       "https://synchro-world-model.github.io/"
       ]
      ],
      "tags": [
       "arXiv",
-      "HF Papers",
-      "GitHub"
+      "HF Papers"
      ],
      "badges": [
       [
-       "★ 15 GitHub stars",
-       "https://github.com/venite-xjc/Stable3R",
-       "gh"
-      ],
-      [
-       "✓ Code released",
-       "https://github.com/venite-xjc/Stable3R",
-       "code"
-      ]
-     ]
-    },
-    {
-     "title": "Splat-to-Model: from Gaussian splats to collision-free Blender scenes",
-     "url": "https://github.com/hinderling/splat-to-model",
-     "img": "https://opengraph.githubassets.com/29fadf4c373d8f1d7ecba9420069ab7ad4f4068bbdac74325ddc984e77327270/hinderling/splat-to-model",
-     "img_alt": "splat-to-model repository card",
-     "caption": "splat-to-model (GitHub)",
-     "body": "An open workflow where builder and reviewer agents turn a room walkthrough into a drift-free 3DGS and then into a clean, editable Cycles model. That is the missing step between capture and sim-ready assets.",
-     "stat": "188 GitHub stars — in 3 days (repo created Nov 29)",
-     "byline": "hinderling (open-source) · Nov 29, 2026",
-     "refs": [
-      [
-       "Stat source: 188 GitHub stars",
-       "https://github.com/hinderling/splat-to-model"
-      ]
-     ],
-     "tags": [
-      "GitHub"
-     ],
-     "badges": [
-      [
-       "★ 188 GitHub stars",
-       "https://github.com/hinderling/splat-to-model",
-       "gh"
-      ],
-      [
-       "✓ Code released",
-       "https://github.com/hinderling/splat-to-model",
-       "code"
+       "▲ 7 HF upvotes",
+       "https://huggingface.co/papers/2612.04228",
+       "hf"
       ]
      ]
     }
@@ -484,80 +576,6 @@
      "badges": []
     },
     {
-     "title": "Mem-TTT: Plug-in Memory for Pretrained VLAs",
-     "url": "https://huggingface.co/papers/2611.35793",
-     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35793.png",
-     "img_alt": "Mem-TTT paper preview",
-     "caption": "Mem-TTT paper preview (Hugging Face)",
-     "body": "A self-supervised, recall-trained memory bank that bolts onto existing VLAs. It separates episodic memory from the action loss, and policy optimization steps run 7.1× faster.",
-     "stat": "23.4% → 79.9% — GR00T N1.7 on RMBench with Mem-TTT",
-     "byline": "Sharpa · Nov 30, 2026",
-     "refs": [
-      [
-       "Stat source: 23.4% → 79.9%",
-       "https://arxiv.org/abs/2611.35793"
-      ],
-      [
-       "HF Papers",
-       "https://huggingface.co/papers/2611.35793"
-      ],
-      [
-       "Project",
-       "https://mem-ttt.github.io/"
-      ],
-      [
-       "X · @OWW",
-       "https://x.com/OWW/status/2127912025250472383"
-      ]
-     ],
-     "tags": [
-      "arXiv",
-      "HF Papers",
-      "X"
-     ],
-     "badges": []
-    },
-    {
-     "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
-     "url": "https://huggingface.co/papers/2611.41797",
-     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41797.png",
-     "img_alt": "RoMA paper preview",
-     "caption": "RoMA paper preview (Hugging Face)",
-     "body": "A VLM coding agent synthesizes executable sim environments with automatic success checks, then post-trains a 27B VLM in them. It uses no external robot data or human demos and transfers zero-shot to real hardware.",
-     "stat": "5,000 environments — RoMA-27B, zero robot data in post-training",
-     "byline": "MMLab@NTU · Nov 30, 2026",
-     "refs": [
-      [
-       "Stat source: 5,000 environments",
-       "https://arxiv.org/abs/2611.41797"
-      ],
-      [
-       "HF Papers",
-       "https://huggingface.co/papers/2611.41797"
-      ],
-      [
-       "Code",
-       "https://github.com/vlm-as-policy/RoMA"
-      ],
-      [
-       "Project",
-       "https://vlm-as-policy.github.io/RoMA/"
-      ]
-     ],
-     "tags": [
-      "arXiv",
-      "HF Papers",
-      "GitHub"
-     ],
-     "badges": [
-      [
-       "✓ Code released",
-       "https://github.com/vlm-as-policy/RoMA",
-       "code"
-      ]
-     ]
-    },
-    {
      "title": "Perceptive whole-body loco-manipulation in the wild",
      "url": "https://arxiv.org/abs/2612.00607",
      "body": "One perceptive whole-body policy combines rough-terrain locomotion with precise end-effector twist tracking, on both quadruped-with-arm and humanoid robots. Planners and foundation models get a single interface that works anywhere.",
@@ -615,6 +633,188 @@
       [
        "✓ Code released",
        "https://github.com/jhq1234/MemJev",
+       "code"
+      ]
+     ]
+    },
+    {
+     "title": "Praxis-1: From Video Pretraining to Robot Control (Runway)",
+     "url": "https://arxiv.org/abs/2612.04352",
+     "img": "https://img.youtube.com/vi/sXiLq_3TaAI/hqdefault.jpg",
+     "img_alt": "Introducing Praxis-1 video",
+     "caption": "<a href=\"https://www.youtube.com/watch?v=sXiLq_3TaAI\">Introducing Praxis-1</a> (YouTube)",
+     "body": "The technical report behind Runway's open world-action model: a small action expert reads a 27B MoE video backbone and both denoise future video and actions together. Error analysis on DROID shows the imagined future is ~5× more error-prone than the true one, so better video prediction is the next lever. Two joint denoising steps give real-time control on one GPU; weights were already on <a href=\"https://www.therobotreport.com/runways-praxis-1-world-action-model-for-robotics-is-now-available/\">GitHub and Hugging Face with LeRobot support</a>.",
+     "stat": "RoboLab-120: 555 / 1,200 episodes — top open model at release; real Franka 88/100 vs 80/100 for FLUX 3 Action",
+     "byline": "Runway · Dec 2, 2026",
+     "refs": [
+      [
+       "Stat source: arXiv",
+       "https://arxiv.org/abs/2612.04352"
+      ],
+      [
+       "The Robot Report",
+       "https://www.therobotreport.com/runways-praxis-1-world-action-model-for-robotics-is-now-available/"
+      ],
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=sXiLq_3TaAI"
+      ],
+      [
+       "X · @asierarranz sim demo, 74 likes",
+       "https://x.com/asierarranz/status/2127637464257065330"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "YouTube",
+      "X"
+     ],
+     "badges": [
+      [
+       "♥ 74 likes on X · @asierarranz",
+       "https://x.com/asierarranz/status/2127637464257065330",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "NVIDIA GR00T 2 listed as an open world-action model",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+     "img": "https://therobotdaily.com/og-nvidia-gtc-dc-groot-2-alpamayo-igx-thor.jpg",
+     "img_alt": "NVIDIA GTC DC robotics",
+     "caption": "GTC Washington D.C. (image: <a href=\"https://therobotdaily.com/nvidia-gtc-dc-groot-2-alpamayo-igx-thor\">The Robot Daily</a>)",
+     "body": "Built on Cosmos, GR00T 2 learns from human video and handheld-device demos and transfers skills to robots that never practiced the task; a reasoning agent can drive it through an API and call recovery skills. Early access is \"coming soon\", with code due in December per <a href=\"https://therobotdaily.com/nvidia-gtc-dc-groot-2-alpamayo-igx-thor\">The Robot Daily</a>.",
+     "stat": "≥97% success assembling each of 3 toys with the reasoning agent, up from 71–84% without (NVIDIA's own eval)",
+     "byline": "NVIDIA · Dec 1, 2026",
+     "refs": [
+      [
+       "Stat source: NVIDIA Newsroom",
+       "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+      ],
+      [
+       "X · @NVIDIARobotics, 263 likes",
+       "https://x.com/NVIDIARobotics/status/2127877176745709824"
+      ]
+     ],
+     "tags": [
+      "Press",
+      "X"
+     ],
+     "badges": [
+      [
+       "♥ 263 likes on X · @NVIDIARobotics",
+       "https://x.com/NVIDIARobotics/status/2127877176745709824",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Neso: open robot-use LLM agents trained with RL (4B & 27B)",
+     "url": "https://huggingface.co/papers/2612.02557",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02557.png",
+     "img_alt": "Neso preview",
+     "caption": "HF Papers preview",
+     "body": "MolinX's open-weight models issue end-effector commands directly from instructions, images and robot state, trained purely through simulated RL on LIBERO-Spatial (no demos), then distilled to 4B. Real-robot demos on OpenArm on the <a href=\"https://molinx.com/research/neso/\">project page</a>.",
+     "stat": "LIBERO-Spatial 0.2% → 70.6% (27B), 71.6% for the 4B · 42 upvotes · 83 GitHub stars",
+     "byline": "MolinX · Dec 1, 2026",
+     "refs": [
+      [
+       "Stat source: project page",
+       "https://molinx.com/research/neso/"
+      ],
+      [
+       "HF Papers · 42 upvotes",
+       "https://huggingface.co/papers/2612.02557"
+      ],
+      [
+       "GitHub",
+       "https://github.com/molinx-ai/Neso"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers",
+      "GitHub"
+     ],
+     "badges": [
+      [
+       "▲ 42 HF upvotes",
+       "https://huggingface.co/papers/2612.02557",
+       "hf"
+      ],
+      [
+       "★ 83 GitHub stars",
+       "https://github.com/molinx-ai/Neso",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/molinx-ai/Neso",
+       "code"
+      ]
+     ]
+    },
+    {
+     "title": "NVIDIA Alpamayo 2 Edge: 2B navigation model for robots",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+     "body": "Takes Alpamayo's autonomy stack beyond passenger cars to industrial vehicles, humanoids, mobile robots and quadrupeds as a 2-billion-parameter edge model.",
+     "stat": "2B parameters",
+     "byline": "NVIDIA · Dec 1, 2026",
+     "refs": [
+      [
+       "Stat source: NVIDIA Newsroom",
+       "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+      ],
+      [
+       "The Robot Daily",
+       "https://therobotdaily.com/nvidia-gtc-dc-groot-2-alpamayo-igx-thor"
+      ]
+     ],
+     "tags": [
+      "Press"
+     ],
+     "badges": []
+    },
+    {
+     "title": "PoolBot: a humanoid that plays complete racks of pool",
+     "url": "https://huggingface.co/papers/2612.01696",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.01696.png",
+     "img_alt": "PoolBot preview",
+     "caption": "HF Papers preview",
+     "body": "A hierarchical system pairs a shot planner with RL policies for walking and striking so a simulated humanoid can move between shots and make precise cue-ball launches across whole games.",
+     "stat": "9 upvotes on HF Daily Papers · code released",
+     "byline": "Peking University · Dec 1, 2026",
+     "refs": [
+      [
+       "Stat source: 9 upvotes",
+       "https://huggingface.co/papers/2612.01696"
+      ],
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2612.01696"
+      ],
+      [
+       "GitHub",
+       "https://github.com/Alice-in-oven/PoolBot"
+      ],
+      [
+       "Project",
+       "https://alice-in-oven.github.io/PoolBot/"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "HF Papers"
+     ],
+     "badges": [
+      [
+       "▲ 9 HF upvotes",
+       "https://huggingface.co/papers/2612.01696",
+       "hf"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/Alice-in-oven/PoolBot",
        "code"
       ]
      ]
@@ -815,26 +1015,30 @@
      "badges": []
     },
     {
-     "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
-     "url": "https://huggingface.co/papers/2611.40699",
-     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40699.png",
-     "img_alt": "EZCAM paper preview",
-     "caption": "EZCAM paper preview (Hugging Face)",
-     "body": "Frames camera placement as a 6-DoF embodied policy problem, with a 49-scene interactive 3DGS benchmark and a flow-matching policy.",
-     "stat": "443,811 records — Internet, game-engine and 3DGS trajectories pairing RGB with 6-DoF motion",
-     "byline": "IPEC, Shanghai AI Laboratory · Nov 30, 2026",
+     "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+     "url": "https://huggingface.co/papers/2612.04362",
+     "img": "https://embodiverse.github.io/media/images/social.jpg",
+     "img_alt": "EmbodiVerse",
+     "caption": "EmbodiVerse (project page)",
+     "body": "A large open benchmark that tests foundation models on unfamiliar bodies and messy deployment conditions, not just one arm in a clean lab. Contributors include NVIDIA, Ai2, MIT, Berkeley, ETH, Stanford and CMU.",
+     "stat": "1,000 tasks · 143 embodiments · 108 upvotes (top embodied paper on HF today) · 56 GitHub stars",
+     "byline": "MirroS Lab et al. · Dec 2, 2026",
      "refs": [
       [
-       "Stat source: 443,811 records",
-       "https://arxiv.org/abs/2611.40699"
+       "Stat source: 108 upvotes",
+       "https://huggingface.co/papers/2612.04362"
       ],
       [
-       "HF Papers",
-       "https://huggingface.co/papers/2611.40699"
+       "arXiv",
+       "https://arxiv.org/abs/2612.04362"
       ],
       [
-       "Code",
-       "https://github.com/SHAILAB-IPEC/EZCAM"
+       "GitHub",
+       "https://github.com/MirroS-Lab/EmbodiVerse"
+      ],
+      [
+       "Project",
+       "https://embodiverse.github.io"
       ]
      ],
      "tags": [
@@ -844,8 +1048,94 @@
      ],
      "badges": [
       [
+       "▲ 108 HF upvotes",
+       "https://huggingface.co/papers/2612.04362",
+       "hf"
+      ],
+      [
+       "★ 56 GitHub stars",
+       "https://github.com/MirroS-Lab/EmbodiVerse",
+       "gh"
+      ],
+      [
        "✓ Code released",
-       "https://github.com/SHAILAB-IPEC/EZCAM",
+       "https://github.com/MirroS-Lab/EmbodiVerse",
+       "code"
+      ]
+     ]
+    },
+    {
+     "title": "fauna-lab: open locomotion training for the Sprout humanoid",
+     "url": "https://faunarobotics.com/news/introducing-fauna-lab",
+     "img": "https://cdn.prod.website-files.com/693933367980a29f6ff36b6d/69775f291f66f1bbf54f4ab1_demo-poster-p-500.webp",
+     "img_alt": "Fauna Sprout",
+     "caption": "Sprout (Fauna Robotics)",
+     "body": "Fauna Robotics released its RL recipe, Isaac Lab 3.0 environments and Sprout models (USD, URDF, MJCF). The standout is a compliant-walk task that teaches the robot to yield when pushed or led by the arm. <a href=\"https://github.com/Fauna-Robotics/fauna-lab\">Code</a> is Apache 2.0; models and policies are CC BY 4.0.",
+     "stat": "2 training tasks + example policies · 34 GitHub stars",
+     "byline": "Fauna Robotics · Dec 2, 2026",
+     "refs": [
+      [
+       "Stat source: blog",
+       "https://faunarobotics.com/news/introducing-fauna-lab"
+      ],
+      [
+       "GitHub",
+       "https://github.com/Fauna-Robotics/fauna-lab"
+      ]
+     ],
+     "tags": [
+      "GitHub",
+      "Blog"
+     ],
+     "badges": [
+      [
+       "★ 34 GitHub stars",
+       "https://github.com/Fauna-Robotics/fauna-lab",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/Fauna-Robotics/fauna-lab",
+       "code"
+      ]
+     ]
+    },
+    {
+     "title": "EMR: fast, high-fidelity motion retargeting for humanoids and dexterous hands",
+     "url": "https://arxiv.org/abs/2612.03948",
+     "img": "https://arxiv.org/html/2612.03948v1/x1.png",
+     "img_alt": "EMR figure",
+     "caption": "EMR figure 1 (arXiv)",
+     "body": "One kinematic retargeter for locomotion, dexterous manipulation and whole-body human-object interaction that runs on a CPU, using precomputed geometric proxies instead of online mesh collision checks.",
+     "stat": "8–600× faster than contact-aware baselines on one CPU thread · 31 GitHub stars",
+     "byline": "Southeast University & MBZUAI · Dec 2, 2026",
+     "refs": [
+      [
+       "Stat source: arXiv",
+       "https://arxiv.org/abs/2612.03948"
+      ],
+      [
+       "GitHub",
+       "https://github.com/Beat-in-our-hearts/EMR"
+      ],
+      [
+       "Project",
+       "https://rcl-robotics.github.io/emr-project/"
+      ]
+     ],
+     "tags": [
+      "arXiv",
+      "GitHub"
+     ],
+     "badges": [
+      [
+       "★ 31 GitHub stars",
+       "https://github.com/Beat-in-our-hearts/EMR",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/Beat-in-our-hearts/EMR",
        "code"
       ]
      ]
@@ -858,9 +1148,9 @@
     {
      "title": "Proception Pro-1: two-armed dexterous research robot built around ProHand Gen 2",
      "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
-     "img": "https://www.therobotreport.com/wp-content/uploads/2026/12/Proception-Pro-1-Press-Hero-4096x6144-1.png",
-     "img_alt": "Proception Pro-1",
-     "caption": "Proception Pro-1 (The Robot Report)",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
      "body": "A shipping, hands-first bimanual platform with tendon-driven tactile hands and a matching data glove. Proception reports 81.7% average success on three short tasks using human-demo-only policies.",
      "stat": "59 DoF · $65,000 — 20 DoF per hand, 5 kg per arm, 1 kHz EtherCAT, Jetson Orin joint control",
      "byline": "Proception · Dec 1, 2026",
@@ -970,10 +1260,34 @@
       "arXiv"
      ],
      "badges": []
+    },
+    {
+     "title": "Alps Alpine × Yaskawa: five-in-one capacitive tactile sensor for robot hands",
+     "url": "https://www.ctrltechdaily.com/alps-alpine-yaskawa-robot-hand-tactile-sensor/",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "Joint development of one capacitive sensor that combines proximity, contact, pressure, shear and object recognition, aimed at grips that don't crush or drop. Demoed on a fingertip at RoboNext 2026 in Osaka (Dec 2–4). Not yet a product: no model number, price or datasheet (<a href=\"https://www.nikkei.com/article/DGXZRSP716021_R01C26A2000000/\">Nikkei release</a>).",
+     "stat": "5 sensing modes in one device",
+     "byline": "Alps Alpine & Yaskawa · Dec 1, 2026",
+     "refs": [
+      [
+       "Stat source: CtrlTech Daily",
+       "https://www.ctrltechdaily.com/alps-alpine-yaskawa-robot-hand-tactile-sensor/"
+      ],
+      [
+       "Nikkei",
+       "https://www.nikkei.com/article/DGXZRSP716021_R01C26A2000000/"
+      ]
+     ],
+     "tags": [
+      "Press"
+     ],
+     "badges": []
     }
    ]
   }
  ],
- "footer": "Compiled Dec 2, 2026 for Latent Worlds DevRel. Sources: <a href=\"https://huggingface.co/papers\">Hugging Face Daily Papers</a>, arXiv cs.RO, <a href=\"https://github.com\">GitHub</a>, public posts on X, <a href=\"https://www.therobotreport.com/\">The Robot Report</a>, <a href=\"https://blogs.nvidia.com/\">NVIDIA blog</a>, <a href=\"https://www.roboticstomorrow.com/\">RoboticsTomorrow</a>, <a href=\"https://thenextweb.com/\">TNW</a>, lab project pages. GitHub stars and X engagement as checked on the morning of Dec 2, 2026 (ET). Reddit r/robotics and Hacker News were checked; YouTube and LinkedIn had no qualifying new items in this window.",
- "lede": "<strong>Papers and launches only:</strong> 25 papers and technical launches from Nov 29 – Dec 2, 2026, ranked by <a href=\"https://huggingface.co/papers\">HF Daily Papers</a> upvotes, GitHub stars, X engagement and released code. Company specs and self-run evals are the company's own claims."
+ "footer": "Compiled Dec 2, 2026 for Latent Worlds DevRel. Sources: <a href=\"https://huggingface.co/papers\">Hugging Face Daily Papers</a>, arXiv cs.RO, <a href=\"https://github.com\">GitHub</a>, public posts on X, <a href=\"https://www.therobotreport.com/\">The Robot Report</a>, <a href=\"https://blogs.nvidia.com/\">NVIDIA blog</a>, <a href=\"https://www.roboticstomorrow.com/\">RoboticsTomorrow</a>, <a href=\"https://thenextweb.com/\">TNW</a>, lab project pages. GitHub stars and X engagement as checked on the morning of Dec 2, 2026 (ET). Reddit r/robotics and Hacker News were checked; YouTube and LinkedIn had no qualifying new items in this window. Items added after publication (Praxis-1, EmbodiVerse, GR00T 2, Neso, Quartet4D, WAMderer, DriveBlox, Alpamayo 2 Edge, PoolBot, fauna-lab, EMR, Alps Alpine × Yaskawa) carry counts read on the morning of Dec 3, 2026 (ET).",
+ "lede": "<strong>Papers and launches only:</strong> 31 papers and technical launches from Tue Dec 1 – Wed Dec 2, 2026 (plus two late-November catches), ranked by <a href=\"https://huggingface.co/papers\">HF Daily Papers</a> upvotes, GitHub stars, X engagement and released code. Items from Nov 27–30 are in the <a href=\"../2026-11-30/research.html\">Nov 30 edition</a>. Company specs and self-run evals are the company's own claims."
 }

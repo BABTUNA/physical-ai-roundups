@@ -93,3 +93,13 @@ ul.editions .pl{font:14px/1.6 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
 @media(max-width:760px){.papers{grid-template-columns:1fr}details.sources ul{columns:1}}
 
 ul.notes{font:15.5px/1.55 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#2b271f;margin:6px 0 20px;padding-left:20px}ul.notes li{margin:0 0 10px}
+
+/* Friday landing: daily papers, tear-off line, weekly recaps */
+h2.tier{font:700 12px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:22px 0 -10px}
+.tearoff{position:relative;margin:34px 0 14px;border-top:3px dashed #16130e;text-align:center;height:0}
+.tearoff span{position:relative;top:-15px;display:inline-block;background:#fff;padding:0 14px;font:800 13px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#16130e}
+p.tiernote{text-align:center;font:italic 14px/1.4 Georgia,serif;color:var(--muted);margin:6px 0 0}
+.papers.weeklygrid{margin-top:14px}
+a.paper.weekly{background:#ffffff;border:1px dashed #16130e;border-top:4px solid #a3281d}
+a.paper.weekly:hover{border-style:solid;border-top-color:#a3281d}
+.wkbadge{display:inline-block;font:800 10.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;background:#a3281d;color:#fff;padding:4px 7px;border-radius:3px;margin-right:8px;vertical-align:1px}

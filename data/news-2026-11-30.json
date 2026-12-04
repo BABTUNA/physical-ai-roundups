@@ -1,0 +1,574 @@
+{
+ "kind": "news",
+ "date": "2026-11-30",
+ "date_label": "Monday, November 30, 2026",
+ "title": "Physical AI News Daily — Nov 30, 2026",
+ "description": "China puts export licenses on large legged robots, Samsung readies its first humanoid for CES, Guangxiang raises about $45M, and Pony.ai heads to Changsha. Nov 27–30, 2026. Every item links to its source.",
+ "og_image": "https://img3.yna.co.kr/etc/inner/EN/2026/11/29/AEN20261129001300320_01_i_P4.jpg",
+ "top3": [
+  {
+   "title": "China puts export licenses on large legged and wheel-legged robots",
+   "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+   "body": "A joint <a href=\"https://www.mofcom.gov.cn/zfxxgk/fdzdgknr/ztfl/blgg/art/2026/art_a8622cfc2b124b97b60c31f6ff0b3cc1.html\">Commerce Ministry and Customs announcement</a> late Monday says exporters need a license from Dec 29 for robots with legs or wheels that weigh at least 80 kg with battery (65 kg without), plus related joints, software, data-acquisition and model-training systems. Unitree's R1 weighs under 30 kg (<a href=\"https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html\">CNBC</a>).",
+   "refs": [
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+    ],
+    [
+     "MOFCOM notice",
+     "https://www.mofcom.gov.cn/zfxxgk/fdzdgknr/ztfl/blgg/art/2026/art_a8622cfc2b124b97b60c31f6ff0b3cc1.html"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/5f374b32b07b/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/"
+    ]
+   ],
+   "meta": "Nov 30"
+  },
+  {
+   "title": "Samsung will unveil its first humanoid, “HR,” at CES 2027",
+   "url": "https://en.yna.co.kr/view/AEN20261129001300320",
+   "body": "The board saw a prototype demo on Nov 26. HR stands 176 cm and weighs 75 kg with 30 degrees of freedom, runs on one NVIDIA Jetson Thor, and Samsung plans factory proof-of-concept tests in H2 2027 and a pilot line by end of 2027 (<a href=\"https://en.yna.co.kr/view/AEN20261129001300320\">Yonhap</a>, <a href=\"https://english.hani.co.kr/arti/english_edition/e_business/1289770.html\">Hankyoreh</a>).",
+   "refs": [
+    [
+     "Yonhap",
+     "https://en.yna.co.kr/view/AEN20261129001300320"
+    ],
+    [
+     "Hankyoreh",
+     "https://english.hani.co.kr/arti/english_edition/e_business/1289770.html"
+    ]
+   ],
+   "meta": "Nov 29–30"
+  },
+  {
+   "title": "Guangxiang raises about $45.1M to put robots on car lines",
+   "url": "https://dealroom.co/news/177146-china-s-guangxiang-raises-45-1m-to-put-robots-on-car-lines/",
+   "body": "The Chinese startup's roughly RMB 300M Pre-A was led by Primavera Capital, and its robot is due on a leading automaker's production line by year-end (<a href=\"https://dealroom.co/news/177146-china-s-guangxiang-raises-45-1m-to-put-robots-on-car-lines/\">Dealroom</a>, <a href=\"https://robrief.com/en/articles/guangxiang-pre-a-primavera-car-line-by-year-end\">Robrief</a>).",
+   "refs": [
+    [
+     "Dealroom",
+     "https://dealroom.co/news/177146-china-s-guangxiang-raises-45-1m-to-put-robots-on-car-lines/"
+    ],
+    [
+     "Robrief",
+     "https://robrief.com/en/articles/guangxiang-pre-a-primavera-car-line-by-year-end"
+    ]
+   ],
+   "meta": "Nov 30"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Funding",
+   "items": [
+    {
+     "title": "Guangxiang raises about $45.1M to put robots on car lines",
+     "url": "https://dealroom.co/news/177146-china-s-guangxiang-raises-45-1m-to-put-robots-on-car-lines/",
+     "body": "<a href=\"https://robrief.com/en/articles/guangxiang-pre-a-primavera-car-line-by-year-end\">Guangxiang</a> raised roughly RMB 300M in a Pre-A led by Primavera Capital, with Songhe, Yichen, Guoding Shichuang and Jiuchuang joining. It says its car-plant robot will reach a leading automaker's production line by year-end (<a href=\"https://dealroom.co/news/177146-china-s-guangxiang-raises-45-1m-to-put-robots-on-car-lines/\">Dealroom</a>, <a href=\"https://robrief.com/en/articles/guangxiang-pre-a-primavera-car-line-by-year-end\">Robrief</a>).",
+     "stat": "~$45.1M Pre-A (RMB 300M)",
+     "byline": "Nov 30",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Dealroom",
+       "https://dealroom.co/news/177146-china-s-guangxiang-raises-45-1m-to-put-robots-on-car-lines/"
+      ],
+      [
+       "Robrief",
+       "https://robrief.com/en/articles/guangxiang-pre-a-primavera-car-line-by-year-end"
+      ]
+     ],
+     "img": "https://sg-imgs.dealroom.co/ce2ce259e33eac6d2ec53a2f11518ab1.jpeg?cs=origin&w=1200&h=630&fit=crop&crop=faces%2Ccenter&q=85",
+     "img_alt": "Guangxiang funding story",
+     "caption": "Guangxiang (Dealroom)"
+    },
+    {
+     "title": "Qianshu raises RMB 208M ($31.2M) for driverless trucks on China's freight routes",
+     "url": "https://driverlessdaily.com/news/2026-11-27/qianshu-raises-312m-to-build-driverless-trucks-for-chinas-freight-routes-2163",
+     "body": "The L4 autonomous-logistics company closed a Series A funded by Qianfang Technology (RMB 160M, of which RMB 60M is a debt-to-equity conversion) and Zhejiang Pangu Power (RMB 48M cash). The money goes to unmanned-logistics R&D and industrialization (<a href=\"https://driverlessdaily.com/news/2026-11-27/qianshu-raises-312m-to-build-driverless-trucks-for-chinas-freight-routes-2163\">Driverless Daily</a>, <a href=\"https://dealroom.co/news/176742-qianshu-raises-31-2m-to-build-driverless-trucks-for-china-s-freight-rout/\">Dealroom</a>).",
+     "stat": "$31.2M Series A (RMB 208M)",
+     "byline": "Nov 27",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Driverless Daily",
+       "https://driverlessdaily.com/news/2026-11-27/qianshu-raises-312m-to-build-driverless-trucks-for-chinas-freight-routes-2163"
+      ],
+      [
+       "Dealroom",
+       "https://dealroom.co/news/176742-qianshu-raises-31-2m-to-build-driverless-trucks-for-china-s-freight-rout/"
+      ]
+     ],
+     "img": "https://us-ord-1.linodeobjects.com/driverlessdaily-staging/news-shows/2026-11-28/story-2163-6779bd5d.jpg",
+     "img_alt": "Qianshu driverless trucks",
+     "caption": "Qianshu (Driverless Daily)"
+    },
+    {
+     "title": "Qualia lands €8.3M for a robot-learning data platform",
+     "url": "https://eustartups.news/copenhagen-robotics-startup-qualia-lands-e8-3-million-series-a-to-advance-robot-learning-platform/",
+     "body": "Qualia's platform analyzes robot training and deployment data so robots learn from higher-quality recordings. Partech led the Series A, with Heartcore, Perplexity and Florent (<a href=\"https://eustartups.news/copenhagen-robotics-startup-qualia-lands-e8-3-million-series-a-to-advance-robot-learning-platform/\">EU-Startups</a>, <a href=\"https://oresundstartups.com/robot-startup-qualia-raises-over-e8m-from-partech-perplexity-and-heartcore/\">Øresund Startup News</a>).",
+     "stat": "€8.3M Series A",
+     "byline": "Nov 30",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "EU-Startups",
+       "https://eustartups.news/copenhagen-robotics-startup-qualia-lands-e8-3-million-series-a-to-advance-robot-learning-platform/"
+      ],
+      [
+       "Øresund Startup News",
+       "https://oresundstartups.com/robot-startup-qualia-raises-over-e8m-from-partech-perplexity-and-heartcore/"
+      ]
+     ],
+     "img": "https://eustartups.news/wp-content/uploads/sites/2/2026/11/article-1796076111062-0.jpg",
+     "img_alt": "Qualia Series A",
+     "caption": "Qualia (EU-Startups)"
+    },
+    {
+     "title": "Puralink: A$6.4M seed to take its pipe-crawling Ferret beyond sewers",
+     "url": "https://www.investmets.com/picks-shovels-and-robots-oz-start-up-ferrets-out-more-funding/",
+     "body": "The Sydney startup's modular Ferret maps and inspects pipes; the round, led by Crane Venture Partners, funds more manufacturing and a push into energy, mining and data-centre cooling pipes (<a href=\"https://www.investmets.com/picks-shovels-and-robots-oz-start-up-ferrets-out-more-funding/\">InvestMETS</a>, <a href=\"https://puralink.com/news/\">Puralink</a>).",
+     "stat": "A$6.4M seed (~$4.2M)",
+     "byline": "Nov 30",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "InvestMETS",
+       "https://www.investmets.com/picks-shovels-and-robots-oz-start-up-ferrets-out-more-funding/"
+      ],
+      [
+       "Puralink",
+       "https://puralink.com/news/"
+      ]
+     ]
+    },
+    {
+     "title": "Swan Robotics raises ₩2.5B seed for industrial humanoids",
+     "url": "https://www.ajupress.com/view/20261130104837368",
+     "body": "The Kookmin University lab spinoff raised from Shinsung Delta Tech and a KMU Holdings consortium (<a href=\"https://www.ajupress.com/view/20261130104837368\">Aju Press</a>).",
+     "stat": "₩2.5B seed (~$1.9M)",
+     "byline": "Nov 30",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Aju Press",
+       "https://www.ajupress.com/view/20261130104837368"
+      ]
+     ],
+     "img": "https://image.ajunews.com/content/image/2026/11/30/20261130105210517935.png",
+     "img_alt": "Swan Robotics",
+     "caption": "Swan Robotics (Aju Press)"
+    },
+    {
+     "title": "China roundup: RhOS and JTIBOT close rounds",
+     "url": "https://eu.36kr.com/en/p/4091817594960259",
+     "body": "<a href=\"https://eu.36kr.com/en/p/4091817594960259\">RhOS</a> (physical-AI data, a Shanghai Jiao Tong University spinout) closed angel and Pre-A rounds worth hundreds of millions of yuan, with Ant Group leading the Pre-A. <a href=\"https://robotics.world/news/jtibot-series-a-outdoor-cleaning-robots\">JTIBOT</a> raised nearly RMB 100M for outdoor sweeper robots.",
+     "stat": "Amounts in RMB or undisclosed, not summed",
+     "byline": "Nov 30",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "36Kr",
+       "https://eu.36kr.com/en/p/4091817594960259"
+      ],
+      [
+       "Robotics.world",
+       "https://robotics.world/news/jtibot-series-a-outdoor-cleaning-robots"
+      ]
+     ]
+    }
+   ],
+   "ledger": {
+    "heading": "Funding ledger, Nov 27–30",
+    "rows": [
+     {
+      "company": "Guangxiang",
+      "company_url": "https://robrief.com/en/articles/guangxiang-pre-a-primavera-car-line-by-year-end",
+      "location": "China",
+      "location_url": "https://dealroom.co/news/177146-china-s-guangxiang-raises-45-1m-to-put-robots-on-car-lines/",
+      "what": "Robots for automotive production lines",
+      "amount": "~RMB 300M (~$45.1M)",
+      "stage": "Pre-A",
+      "status": "Closed · Nov 30",
+      "counted": "Yes (USD per Dealroom)",
+      "investors": "Primavera Capital (lead); Songhe, Yichen, Guoding Shichuang, Jiuchuang",
+      "source": "Dealroom",
+      "source_url": "https://dealroom.co/news/177146-china-s-guangxiang-raises-45-1m-to-put-robots-on-car-lines/"
+     },
+     {
+      "company": "Qianshu Technology",
+      "company_url": "https://dealroom.co/news/176742-qianshu-raises-31-2m-to-build-driverless-trucks-for-china-s-freight-rout/",
+      "location": "China",
+      "location_url": "https://driverlessdaily.com/news/2026-11-27/qianshu-raises-312m-to-build-driverless-trucks-for-chinas-freight-routes-2163",
+      "what": "L4 driverless trucks for freight routes",
+      "amount": "RMB 208M (~$31.2M)",
+      "stage": "Series A",
+      "status": "Closed · Nov 27",
+      "counted": "Yes (USD per Dealroom)",
+      "investors": "Qianfang Technology (RMB 160M, incl. RMB 60M debt-to-equity); Zhejiang Pangu Power (RMB 48M)",
+      "source": "Driverless Daily",
+      "source_url": "https://driverlessdaily.com/news/2026-11-27/qianshu-raises-312m-to-build-driverless-trucks-for-chinas-freight-routes-2163"
+     },
+     {
+      "company": "Qualia",
+      "company_url": "https://eustartups.news/copenhagen-robotics-startup-qualia-lands-e8-3-million-series-a-to-advance-robot-learning-platform/",
+      "location": "Copenhagen, Denmark",
+      "location_url": "https://eustartups.news/copenhagen-robotics-startup-qualia-lands-e8-3-million-series-a-to-advance-robot-learning-platform/",
+      "what": "Platform that analyzes robot training and deployment data so robots learn from better recordings",
+      "amount": "€8.3M",
+      "stage": "Series A",
+      "status": "Closed · Nov 30",
+      "counted": "No (EUR)",
+      "investors": "Partech (lead); Heartcore, Perplexity, Florent, angels",
+      "source": "EU-Startups",
+      "source_url": "https://eustartups.news/copenhagen-robotics-startup-qualia-lands-e8-3-million-series-a-to-advance-robot-learning-platform/"
+     },
+     {
+      "company": "Puralink",
+      "company_url": "https://puralink.com/news/",
+      "location": "Sydney, Australia",
+      "location_url": "https://www.investmets.com/picks-shovels-and-robots-oz-start-up-ferrets-out-more-funding/",
+      "what": "Ferret: modular robot that crawls and maps underground pipes",
+      "amount": "A$6.4M (~$4.2M)",
+      "stage": "Seed",
+      "status": "Closed · reported Nov 30",
+      "counted": "Yes (USD per InvestMETS)",
+      "investors": "Crane Venture Partners (lead); Side Stage, Peak XV, Ten13, Startmate, Nextgen, TreeArc, NZVC",
+      "source": "InvestMETS",
+      "source_url": "https://www.investmets.com/picks-shovels-and-robots-oz-start-up-ferrets-out-more-funding/"
+     },
+     {
+      "company": "Swan Robotics",
+      "company_url": "https://english.kookmin.ac.kr/kookmin/newsplus/860",
+      "location": "Seoul, South Korea (Kookmin Univ. spinoff)",
+      "location_url": "https://www.ajupress.com/view/20261130104837368",
+      "what": "Industrial humanoid robots",
+      "amount": "₩2.5B (~$1.9M)",
+      "stage": "Seed",
+      "status": "Closed · Nov 30",
+      "counted": "Yes (approx. USD)",
+      "investors": "Shinsung Delta Tech; KMU Holdings consortium",
+      "source": "Aju Press",
+      "source_url": "https://www.ajupress.com/view/20261130104837368"
+     },
+     {
+      "company": "RhOS",
+      "company_url": "https://eu.36kr.com/en/p/4091817594960259",
+      "location": "China (Shanghai Jiao Tong Univ. spinout)",
+      "location_url": "https://eu.36kr.com/en/p/4091817594960259",
+      "what": "Physical-AI data for robot training",
+      "amount": "Hundreds of millions of yuan",
+      "stage": "Angel + Pre-A",
+      "status": "Closed · Nov 30",
+      "counted": "No (RMB, undisclosed)",
+      "investors": "Vision Plus (angel); Ant Group (Pre-A)",
+      "source": "36Kr",
+      "source_url": "https://eu.36kr.com/en/p/4091817594960259"
+     },
+     {
+      "company": "JTIBOT",
+      "company_url": "https://robotics.world/news/jtibot-series-a-outdoor-cleaning-robots",
+      "location": "China",
+      "location_url": "https://robotics.world/news/jtibot-series-a-outdoor-cleaning-robots",
+      "what": "Outdoor sweeper and cleaning robots",
+      "amount": "~RMB 100M",
+      "stage": "Series A",
+      "status": "Closed · Nov 30",
+      "counted": "No (RMB)",
+      "investors": "Qingke Capital (lead)",
+      "source": "Robotics.world",
+      "source_url": "https://robotics.world/news/jtibot-series-a-outdoor-cleaning-robots"
+     }
+    ],
+    "total": "Period total: $82.4M = Guangxiang ~$45.1M + Qianshu ~$31.2M + Puralink ~$4.2M + Swan ~$1.9M (4 closed rounds with a source-stated USD figure; conversions come from the linked sources)"
+   }
+  },
+  {
+   "heading": "Autonomous Vehicles",
+   "items": [
+    {
+     "title": "Pony.ai gets approval to test Gen-7 robotaxis in Changsha",
+     "url": "https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-secures-regulatory-approval-begin-robotaxi-road",
+     "body": "<a href=\"https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-secures-regulatory-approval-begin-robotaxi-road\">Pony.ai</a> will start on-road testing of its seventh-generation robotaxis in the Hunan capital, which has more than 10 million people. This is a testing approval, not a paid service launch. The company reports 2,768 robotaxis as of Sept 30 and says it is on track for 3,500 across 20 cities by year-end.",
+     "stat": "2,768 robotaxis at Sept 30 · 3,500 target by year-end",
+     "byline": "Nov 30",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Pony.ai release",
+       "https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-secures-regulatory-approval-begin-robotaxi-road"
+      ]
+     ]
+    },
+    {
+     "title": "Uber and Nuro begin testing driverless Lucid Gravity SUVs in San Francisco",
+     "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+     "body": "The initial fleet is a couple dozen vehicles and should scale to hundreds once commercial service launches next year. The same newsletter notes Uber added Zoox, and soon Motional, to its Las Vegas app, and that XPENG started driverless passenger tests of its robotaxis in Guangzhou (<a href=\"https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/\">TechCrunch Mobility</a>).",
+     "stat": "~24 driverless Lucid Gravity SUVs; hundreds planned",
+     "byline": "Nov 29",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "TechCrunch Mobility",
+       "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/"
+      ]
+     ]
+    },
+    {
+     "title": "Volvo and Aurora open a 200-mile Dallas–Oklahoma City autonomous truck route",
+     "url": "https://truckandbusbuilder.com/article/2026/11/28/volvo-and-aurora-expand-autonomous-truck-operations-with-new-oklahoma-city-route",
+     "body": "Volvo VNL Autonomous trucks running Aurora's Driver will haul freight five days a week with a human safety operator on board, and will deliver directly to customer facilities in Oklahoma City instead of only between hubs (<a href=\"https://truckandbusbuilder.com/article/2026/11/28/volvo-and-aurora-expand-autonomous-truck-operations-with-new-oklahoma-city-route\">Truck & Bus Builder</a>).",
+     "stat": "200-mile route · supervised autonomy · 5 days a week",
+     "byline": "Nov 28",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Truck & Bus Builder",
+       "https://truckandbusbuilder.com/article/2026/11/28/volvo-and-aurora-expand-autonomous-truck-operations-with-new-oklahoma-city-route"
+      ]
+     ],
+     "img": "https://truckandbusbuilder.com/media/9321/46.26.15-Volvo-and-Aurora-partnership.jpeg?w=1200&h=630&fit=crop",
+     "img_alt": "Volvo and Aurora partnership",
+     "caption": "Volvo and Aurora (Truck & Bus Builder)"
+    }
+   ]
+  },
+  {
+   "heading": "Robotics Labs",
+   "items": [
+    {
+     "title": "Samsung readies its first humanoid, “HR,” for CES 2027",
+     "url": "https://en.yna.co.kr/view/AEN20261129001300320",
+     "body": "After a 90-minute board demo on Nov 26, Samsung said it will show HR at CES (Jan 6–9). HR is 176 cm and 75 kg with 30 degrees of freedom, five-finger hands with fingertip tactile sensors, third-generation lidar and cameras, and one Jetson Thor for both AI and joint control. A smaller handless research model, HE, is 138 cm and 45 kg with 28 degrees of freedom. Factory proof-of-concept tests are planned for H2 2027 (<a href=\"https://en.yna.co.kr/view/AEN20261129001300320\">Yonhap</a>, <a href=\"https://english.hani.co.kr/arti/english_edition/e_business/1289770.html\">Hankyoreh</a>).",
+     "stat": "HR: 176 cm · 75 kg · 30 DoF",
+     "byline": "Nov 29–30",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Yonhap",
+       "https://en.yna.co.kr/view/AEN20261129001300320"
+      ],
+      [
+       "Hankyoreh",
+       "https://english.hani.co.kr/arti/english_edition/e_business/1289770.html"
+      ]
+     ],
+     "img": "https://img3.yna.co.kr/etc/inner/EN/2026/11/29/AEN20261129001300320_01_i_P4.jpg",
+     "img_alt": "Samsung's robotics research hub in Seoul",
+     "caption": "Samsung robotics hub (Yonhap)"
+    },
+    {
+     "title": "Hyundai and Kia deliver the first mass-produced MobED to a radioactive-waste site",
+     "url": "https://www.koreatimes.co.kr/business/companies/20261130/hyundai-kia-deliver-1st-mass-produced-mobed-robot-for-radioactive-waste-site-safety",
+     "body": "The Korea Radioactive Waste Agency in Gyeongju received the robot Monday. MobED's four eccentric wheels keep it level on uneven ground, and its Roas-built module carries a thermal camera and air-analysis sensors. It checks walls for cracks and measures hazardous gas, and its data feeds a control system that alerts operators and tasks other robots (<a href=\"https://www.koreatimes.co.kr/business/companies/20261130/hyundai-kia-deliver-1st-mass-produced-mobed-robot-for-radioactive-waste-site-safety\">Korea Times</a>, <a href=\"https://www.hyundaimotorgroup.com/en/news/hyundai-motor-company-and-kias-robotics-lab-deploys-mobed-at-radioactive-waste-facility-for-first-industrial-application\">Hyundai Motor Group</a>).",
+     "stat": "First mass-produced MobED delivery",
+     "byline": "Nov 30",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Korea Times",
+       "https://www.koreatimes.co.kr/business/companies/20261130/hyundai-kia-deliver-1st-mass-produced-mobed-robot-for-radioactive-waste-site-safety"
+      ],
+      [
+       "Hyundai Motor Group",
+       "https://www.hyundaimotorgroup.com/en/news/hyundai-motor-company-and-kias-robotics-lab-deploys-mobed-at-radioactive-waste-facility-for-first-industrial-application"
+      ]
+     ],
+     "img": "https://newsimg.koreatimes.co.kr/2026/11/30/f8f7178d-15af-47a5-98b9-76a2522ffada.jpg",
+     "img_alt": "Hyundai Motor Group's MobED robot",
+     "caption": "MobED (Korea Times)"
+    },
+    {
+     "title": "An AgiBot humanoid feeds a relay line at Siemens' Amberg plant",
+     "url": "https://www.globenewswire.com/news-release/2026/11/30/3411898/0/en/pia-automation-tests-ai-powered-humanoid-robotics-in-real-world-manufacturing-with-siemens.html",
+     "body": "PIA Automation is testing AgiBot's I-Bot 2.0 on plain material handling: carrying bins of connector contacts and housings to a feeder and back in a six-minute loop. It favors stable operation over speed, and PIA targets deployment readiness in early 2027 (<a href=\"https://www.globenewswire.com/news-release/2026/11/30/3411898/0/en/pia-automation-tests-ai-powered-humanoid-robotics-in-real-world-manufacturing-with-siemens.html\">GlobeNewswire</a>, <a href=\"https://www.piagroup.com/en/news/2026-11-26-humanoid-robots-make-their-way-onto-the-factory-floor/\">PIA Group</a>).",
+     "stat": "Six-minute cycle · readiness targeted early 2027",
+     "byline": "Nov 26–30",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "GlobeNewswire",
+       "https://www.globenewswire.com/news-release/2026/11/30/3411898/0/en/pia-automation-tests-ai-powered-humanoid-robotics-in-real-world-manufacturing-with-siemens.html"
+      ],
+      [
+       "PIA Group",
+       "https://www.piagroup.com/en/news/2026-11-26-humanoid-robots-make-their-way-onto-the-factory-floor/"
+      ]
+     ]
+    },
+    {
+     "title": "Tesla files to buy assets of German machine-tool maker EMAG",
+     "url": "https://machinerydispatch.com/news/tesla-files-to-buy-emag-machine-tool-assets-germany/",
+     "body": "The Bundeskartellamt filing (case B5-132/26, dated Nov 23) covers precision metal-production, electrochemical-machining and laser-processing systems. No price or specific EMAG units were disclosed. EMAG's machines make gear and roller-screw components used in humanoid joints, which ties the move to Optimus scale-up (<a href=\"https://machinerydispatch.com/news/tesla-files-to-buy-emag-machine-tool-assets-germany/\">Machinery Dispatch</a>, <a href=\"https://www.humanoidsdaily.com/news/tesla-files-to-acquire-emag-assets-optimus-gear-machines\">Humanoids Daily</a>).",
+     "stat": "Asset purchase · terms not disclosed",
+     "byline": "Nov 27",
+     "tags": [
+      "News",
+      "X"
+     ],
+     "refs": [
+      [
+       "Machinery Dispatch",
+       "https://machinerydispatch.com/news/tesla-files-to-buy-emag-machine-tool-assets-germany/"
+      ],
+      [
+       "Humanoids Daily",
+       "https://www.humanoidsdaily.com/news/tesla-files-to-acquire-emag-assets-optimus-gear-machines"
+      ]
+     ]
+    },
+    {
+     "title": "Unitree shows Embodied Avatar V3.0 “Guardian” full-body teleoperation for the G1",
+     "url": "https://x.com/UnitreeRobotics/status/2126265784045584442",
+     "body": "Unitree claims up to 99.8% synchronization and a minimum 80 ms end-to-end latency, and says the system also collects data for training. The figures are company claims with no published method (<a href=\"https://x.com/UnitreeRobotics/status/2126265784045584442\">Unitree on X</a>, <a href=\"https://www.youtube.com/watch?v=QfGNLCojRvM\">video</a>).",
+     "stat": "99.8% sync · 80 ms (company claims)",
+     "byline": "Nov 27",
+     "tags": [
+      "News",
+      "X",
+      "YouTube"
+     ],
+     "refs": [
+      [
+       "Unitree on X",
+       "https://x.com/UnitreeRobotics/status/2126265784045584442"
+      ],
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=QfGNLCojRvM"
+      ]
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2126261118285082624/img/hXp4J_G1zues3W1A.jpg",
+     "img_alt": "Unitree Embodied Avatar V3.0",
+     "caption": "Unitree (X)"
+    },
+    {
+     "title": "Intuitive Surgical plans its first India plant, in Tamil Nadu",
+     "url": "https://www.business-standard.com/companies/news/intuitive-surgical-to-invest-820-crore-in-tamil-nadu-robotics-unit-126113000468_1.html",
+     "body": "Intuitive signed an MoU with Tamil Nadu for a plant at the SIPCOT medical-devices park in Oragadam, investing more than ₹820 crore over five years. It will first make da Vinci 5 surgical systems and aims to be operational by 2028 (<a href=\"https://www.business-standard.com/companies/news/intuitive-surgical-to-invest-820-crore-in-tamil-nadu-robotics-unit-126113000468_1.html\">Business Standard</a>, <a href=\"https://www.thehindu.com/news/national/tamil-nadu/us-medtech-major-intuitive-to-set-up-first-india-manufacturing-unit-in-tamil-nadu/article71760441.ece\">The Hindu</a>, <a href=\"https://dipr.tn.gov.in/dipr_api/v1/uploads/tn_govt_press_release/DIPR-PR_No.1144-Hon_ble_CM_Press_Release_-_Industries_Dept_-_Intuitive_Company_MoU_-English__Date_30.11.2026.pdf\">state press release</a>).",
+     "stat": "₹820 crore · operational by 2028",
+     "byline": "Nov 30",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Business Standard",
+       "https://www.business-standard.com/companies/news/intuitive-surgical-to-invest-820-crore-in-tamil-nadu-robotics-unit-126113000468_1.html"
+      ],
+      [
+       "The Hindu",
+       "https://www.thehindu.com/news/national/tamil-nadu/us-medtech-major-intuitive-to-set-up-first-india-manufacturing-unit-in-tamil-nadu/article71760441.ece"
+      ],
+      [
+       "Tamil Nadu press release",
+       "https://dipr.tn.gov.in/dipr_api/v1/uploads/tn_govt_press_release/DIPR-PR_No.1144-Hon_ble_CM_Press_Release_-_Industries_Dept_-_Intuitive_Company_MoU_-English__Date_30.11.2026.pdf"
+      ]
+     ],
+     "img": "https://th-i.thgim.com/public/news/national/tamil-nadu/as223t/article71760443.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-11-30%20at%2014.34.04.jpeg",
+     "img_alt": "Intuitive MoU signing in Tamil Nadu",
+     "caption": "Tamil Nadu MoU (The Hindu)"
+    }
+   ]
+  },
+  {
+   "heading": "Policy, Defense & Security",
+   "items": [
+    {
+     "title": "China licenses exports of large legged robots, their joints and training software",
+     "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+     "body": "<a href=\"https://www.mofcom.gov.cn/zfxxgk/fdzdgknr/ztfl/blgg/art/2026/art_a8622cfc2b124b97b60c31f6ff0b3cc1.html\">MOFCOM and Customs Announcement No. 63</a> takes effect Dec 29. Controlled items include robots with legs or wheels weighing at least 80 kg with battery, those that work in extreme heat or cold or exceed set speeds, specific joints, and software for data collection, model training and robot operating systems. Analysts quoted by <a href=\"https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html\">CNBC</a> call it a license regime, not a blanket ban; markets reacted on Dec 1 (see the Dec 2 News Daily). <a href=\"https://www.reuters.com/5f374b32b07b/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/\">Reuters</a> has the wire report.",
+     "stat": "Effective Dec 29 · license required",
+     "byline": "Nov 30",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "CNBC",
+       "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+      ],
+      [
+       "MOFCOM notice",
+       "https://www.mofcom.gov.cn/zfxxgk/fdzdgknr/ztfl/blgg/art/2026/art_a8622cfc2b124b97b60c31f6ff0b3cc1.html"
+      ],
+      [
+       "Reuters",
+       "https://www.reuters.com/5f374b32b07b/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/"
+      ]
+     ]
+    },
+    {
+     "title": "China's science ministry issues ethics guidelines for intelligent-robot R&D",
+     "url": "https://english.news.cn/20261201/7cb7015dd05a489f81f73aa21e49f860/c.html",
+     "body": "Issued Monday, the <a href=\"https://english.news.cn/20261201/7cb7015dd05a489f81f73aa21e49f860/c.html\">guidelines</a> call for human oversight and manual-intervention mechanisms, easily identifiable markers so robots do not pass as human, privacy protection, and safeguards against emotional manipulation of children, the elderly and people with disabilities. <a href=\"https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html\">CNBC</a> notes they landed the same evening as the export notice.",
+     "stat": "Human oversight · robots must be identifiable",
+     "byline": "Nov 30",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Xinhua",
+       "https://english.news.cn/20261201/7cb7015dd05a489f81f73aa21e49f860/c.html"
+      ],
+      [
+       "CNBC",
+       "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+      ]
+     ]
+    },
+    {
+     "title": "Thailand's NBTC drafts its first humanoid-robot guidelines",
+     "url": "https://aseannow.com/thailand-news/nbtc-tightens-drone-rules-drafts-first-humanoid-robot-guidelines-r5240/",
+     "body": "The regulator is drafting rules for humanoids that use radio frequencies for control or communication. Importers, buyers and operators would register each unit for traceability, and NBTC will work with standards and customs agencies on import controls, targeting completion in 2027. It is also tightening drone rules (<a href=\"https://aseannow.com/thailand-news/nbtc-tightens-drone-rules-drafts-first-humanoid-robot-guidelines-r5240/\">ASEAN NOW</a>, <a href=\"https://thai.news/news/thailand/nbtc-tightens-controls-drones-humanoid-robots\">Thai.news</a>).",
+     "stat": "Per-unit registration · target 2027",
+     "byline": "Nov 30",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "ASEAN NOW",
+       "https://aseannow.com/thailand-news/nbtc-tightens-drone-rules-drafts-first-humanoid-robot-guidelines-r5240/"
+      ],
+      [
+       "Thai.news",
+       "https://thai.news/news/thailand/nbtc-tightens-controls-drones-humanoid-robots"
+      ]
+     ],
+     "img": "https://assets.aseannow.com/forum/uploads/monthly_2026_11/5-tn30-drone-cover.jpg.2a520f0cf7be3a711207654bbb2e4638.jpg",
+     "img_alt": "Thailand NBTC drone and humanoid rules",
+     "caption": "NBTC (ASEAN NOW)"
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Dec 4, 2026 for Latent Worlds DevRel as the Monday edition of the Mon/Wed/Fri schedule, covering Fri Nov 27 – Mon Nov 30 including the weekend. Figures are as reported by the linked sources; company claims are labeled. Research papers live in the Research paper; maker builds, viral posts and videos live in the Viral & Project Ideas paper."
+}
