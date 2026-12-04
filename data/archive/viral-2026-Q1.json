@@ -390,6 +390,48 @@
        "x"
       ]
      ]
+    },
+    {
+     "title": "My homemade 6-axis arm project",
+     "url": "https://www.reddit.com/r/robotics/comments/1rwtm75/my_homemade_6_axis_arm_project/",
+     "body": "A from-scratch arm on <a href=\"https://www.reddit.com/r/robotics/\">r/robotics</a>.",
+     "byline": "r/robotics · 2026-03-18",
+     "tags": [
+      "Maker",
+      "Robot arm",
+      "Reddit"
+     ],
+     "img": "https://external-preview.redd.it/NjQ4cmQyaHA4cXBnMcMSTkVUG7p_UWyRcMGe6RTGIfYM6EMCp_W5FrT_i86U.png?format=pjpg&auto=webp&s=55d1bc260d857cd8bf2cc4bc16eb669644d32f72",
+     "img_alt": "My homemade 6-axis arm project",
+     "refs": [],
+     "badges": [
+      [
+       "1472 upvotes (archived)",
+       "https://www.reddit.com/r/robotics/comments/1rwtm75/my_homemade_6_axis_arm_project/",
+       "rd"
+      ]
+     ]
+    },
+    {
+     "title": "A persistence-of-vision display a friend made",
+     "url": "https://www.reddit.com/r/arduino/comments/1s4ewgq/persistence_of_vision_display_that_my_friend_made/",
+     "body": "The top <a href=\"https://www.reddit.com/r/arduino/\">r/arduino</a> post of the quarter.",
+     "byline": "r/arduino · 2026-03-26",
+     "tags": [
+      "Maker",
+      "Arduino",
+      "Reddit"
+     ],
+     "img": "https://external-preview.redd.it/MWR1cWZxazhoZnJnMRTFX1aypj02m280cIOIgTzaqu1Zi3WOzvVheg80g3lG.png?format=pjpg&auto=webp&s=96e20b4591de120a9bd68e65b8353c3d46ad3b2b",
+     "img_alt": "A persistence-of-vision display a friend made",
+     "refs": [],
+     "badges": [
+      [
+       "4491 upvotes (archived)",
+       "https://www.reddit.com/r/arduino/comments/1s4ewgq/persistence_of_vision_display_that_my_friend_made/",
+       "rd"
+      ]
+     ]
     }
    ]
   },
@@ -759,6 +801,126 @@
        ]
       }
      ]
+    },
+    {
+     "subhead": "Reddit",
+     "intro": "Scores come from the Arctic Shift archive and may be lower than live Reddit counts.",
+     "items": [
+      {
+       "title": "\"Waymo admits that its autopilot is often just guys from the Philippines\"",
+       "url": "https://www.reddit.com/r/technology/comments/1qz9hry/waymo_admits_that_its_autopilot_is_often_just/",
+       "body": "The quarter's top robotaxi thread on <a href=\"https://www.reddit.com/r/technology/\">r/technology</a>, about Waymo's remote-assistance staff. The headline is the poster's framing of reporting on Waymo's remote-assistance staff.",
+       "byline": "r/technology · 2026-02-08",
+       "tags": [
+        "Reddit"
+       ],
+       "img": "",
+       "img_alt": "\"Waymo admits that its autopilot is often just guys from the Philippines\"",
+       "refs": [],
+       "badges": [
+        [
+         "33793 upvotes (archived)",
+         "https://www.reddit.com/r/technology/comments/1qz9hry/waymo_admits_that_its_autopilot_is_often_just/",
+         "rd"
+        ]
+       ]
+      },
+      {
+       "title": "Tesla Robotaxis reportedly crashing at 4x the human rate",
+       "url": "https://www.reddit.com/r/technology/comments/1r7hmq5/tesla_robotaxis_reportedly_crashing_at_a_rate/",
+       "body": "Reddit's take on <a href=\"https://electrek.co/2026/02/17/tesla-robotaxi-adds-5-more-crashes-austin-month-4x-worse-than-humans/\">Electrek's analysis</a>.",
+       "byline": "r/technology · 2026-02-17",
+       "tags": [
+        "Reddit"
+       ],
+       "img": "",
+       "img_alt": "Tesla Robotaxis reportedly crashing at 4x the human rate",
+       "refs": [],
+       "badges": [
+        [
+         "23116 upvotes (archived)",
+         "https://www.reddit.com/r/technology/comments/1r7hmq5/tesla_robotaxis_reportedly_crashing_at_a_rate/",
+         "rd"
+        ]
+       ]
+      },
+      {
+       "title": "Pokémon Go players spent ten years building a robot navigation system",
+       "url": "https://www.reddit.com/r/Futurology/comments/1s2ippo/pokémon_go_players_spent_ten_years_building_a/",
+       "body": "Player scans became training data for robot navigation (a separate thread put it at 30 billion images), a <a href=\"https://www.reddit.com/r/Futurology/\">r/Futurology</a> hit.",
+       "byline": "r/Futurology · 2026-03-24",
+       "tags": [
+        "Reddit"
+       ],
+       "img": "",
+       "img_alt": "Pokémon Go players spent ten years building a robot navigation system",
+       "refs": [],
+       "badges": [
+        [
+         "9223 upvotes (archived)",
+         "https://www.reddit.com/r/Futurology/comments/1s2ippo/pokémon_go_players_spent_ten_years_building_a/",
+         "rd"
+        ]
+       ]
+      },
+      {
+       "title": "OpenAI's robotics head resigns after a Pentagon deal",
+       "url": "https://www.reddit.com/r/technology/comments/1rnmaej/openai_robotics_head_resigns_after_deal_with/",
+       "body": "A big <a href=\"https://www.reddit.com/r/technology/\">r/technology</a> thread on the resignation.",
+       "byline": "r/technology · 2026-03-07",
+       "tags": [
+        "Reddit"
+       ],
+       "img": "",
+       "img_alt": "OpenAI's robotics head resigns after a Pentagon deal",
+       "refs": [],
+       "badges": [
+        [
+         "5027 upvotes (archived)",
+         "https://www.reddit.com/r/technology/comments/1rnmaej/openai_robotics_head_resigns_after_deal_with/",
+         "rd"
+        ]
+       ]
+      },
+      {
+       "title": "Humanoids play tennis with ~90% hit rate after 5 hours of motion data",
+       "url": "https://www.reddit.com/r/singularity/comments/1rubh6s/humanoid_robots_can_now_play_tennis_with_a_hit/",
+       "body": "Galbot's <a href=\"https://github.com/GalaxyGeneralRobotics/LATENT\">LATENT</a> tennis work, shared on <a href=\"https://www.reddit.com/r/singularity/\">r/singularity</a>.",
+       "byline": "r/singularity · 2026-03-15",
+       "tags": [
+        "Reddit"
+       ],
+       "img": "",
+       "img_alt": "Humanoids play tennis with ~90% hit rate after 5 hours of motion data",
+       "refs": [],
+       "badges": [
+        [
+         "2872 upvotes (archived)",
+         "https://www.reddit.com/r/singularity/comments/1rubh6s/humanoid_robots_can_now_play_tennis_with_a_hit/",
+         "rd"
+        ]
+       ]
+      },
+      {
+       "title": "Driverless delivery vans in China plow through crumbling roads",
+       "url": "https://www.reddit.com/r/robotics/comments/1qaqycu/driverless_delivery_vans_in_china_plow_through/",
+       "body": "The quarter's top <a href=\"https://www.reddit.com/r/robotics/\">r/robotics</a> post.",
+       "byline": "r/robotics · 2026-01-12",
+       "tags": [
+        "Reddit"
+       ],
+       "img": "",
+       "img_alt": "Driverless delivery vans in China plow through crumbling roads",
+       "refs": [],
+       "badges": [
+        [
+         "1868 upvotes (archived)",
+         "https://www.reddit.com/r/robotics/comments/1qaqycu/driverless_delivery_vans_in_china_plow_through/",
+         "rd"
+        ]
+       ]
+      }
+     ]
     }
    ]
   },
@@ -775,7 +937,7 @@
       "Idea",
       "World model"
      ],
-     "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/genie-3__project-genie__hero-film_social-shar.width-1300.jpg",
+     "img": "",
      "img_alt": "Idea: a 'Genie-style' prompt-to-world playground",
      "refs": [],
      "badges": []
@@ -865,7 +1027,7 @@
       "Tech",
       "X"
      ],
-     "img": "https://pbs.twimg.com/tweet_video_thumb/HCGHbQnaYAEbEM-.jpg",
+     "img": "",
      "img_alt": "Google launches Nano Banana 2",
      "refs": [],
      "badges": [

@@ -1,0 +1,1111 @@
+{
+ "kind": "viral",
+ "period": "2026-Q2",
+ "period_label": "April 1 – June 30, 2026",
+ "title": "Physical AI Viral & Project Ideas · Q2 2026 (Apr–Jun)",
+ "description": "Q2 2026: Cybercab rolls out of Giga Texas (331K likes), Unitree's 22.8M-view GD01 mecha, a 33M-view 3D-print challenge, a Pi ceiling flight projector and five project ideas for Latent Worlds.",
+ "og_image": "https://img.youtube.com/vi/oWOyUMJWptc/hqdefault.jpg",
+ "lede": "<strong>Robots you can buy or ride:</strong> <a href=\"https://x.com/elonmusk/status/2060092313150611851\">Cybercab</a> rolled off the line, Unitree sold a $4,900 <a href=\"https://x.com/UnitreeRobotics/status/2069751801096909214\">R1</a> and teased a <a href=\"https://www.youtube.com/watch?v=oWOyUMJWptc\">$650K mecha</a>, and makers projected live air traffic onto their <a href=\"https://www.reddit.com/r/raspberry_pi/comments/1tvm9z0/\">ceilings</a>.",
+ "top10_heading": "Top 10 viral of the quarter",
+ "top10": [
+  {
+   "title": "Cybercab drives out of Giga Texas",
+   "url": "https://x.com/elonmusk/status/2060092313150611851",
+   "body": "Self-driving off the line.",
+   "refs": [],
+   "badges": [
+    [
+     "331.4K likes",
+     "https://x.com/elonmusk/status/2060092313150611851",
+     "x"
+    ],
+    [
+     "67.56M views",
+     "https://x.com/elonmusk/status/2060092313150611851",
+     "x"
+    ]
+   ],
+   "meta": "May 28"
+  },
+  {
+   "title": "Stay Wild: Best 3D Print Wins $1,000",
+   "url": "https://www.youtube.com/watch?v=eY6b3YsD1S0",
+   "body": "A 3D-printing challenge video.",
+   "refs": [],
+   "badges": [
+    [
+     "33.33M views",
+     "https://www.youtube.com/watch?v=eY6b3YsD1S0",
+     "yt"
+    ]
+   ],
+   "meta": "Apr 12"
+  },
+  {
+   "title": "Unitree GD01 mecha",
+   "url": "https://www.youtube.com/watch?v=oWOyUMJWptc",
+   "body": "A rideable transforming robot.",
+   "refs": [],
+   "badges": [
+    [
+     "22.79M views",
+     "https://www.youtube.com/watch?v=oWOyUMJWptc",
+     "yt"
+    ]
+   ],
+   "meta": "May 11"
+  },
+  {
+   "title": "Musk's photon-count camera post",
+   "url": "https://x.com/elonmusk/status/2053181971644416080",
+   "body": "What Tesla's cameras really see.",
+   "refs": [],
+   "badges": [
+    [
+     "203.3K likes",
+     "https://x.com/elonmusk/status/2053181971644416080",
+     "x"
+    ],
+    [
+     "41M views",
+     "https://x.com/elonmusk/status/2053181971644416080",
+     "x"
+    ]
+   ],
+   "meta": "May 9"
+  },
+  {
+   "title": "Unitree: 'Heard some people like wheels'",
+   "url": "https://www.youtube.com/watch?v=srPz8TRpZ_8",
+   "body": "Wheeled legs.",
+   "refs": [],
+   "badges": [
+    [
+     "22.02M views",
+     "https://www.youtube.com/watch?v=srPz8TRpZ_8",
+     "yt"
+    ]
+   ],
+   "meta": "Apr 23"
+  },
+  {
+   "title": "Optimus hand-team hiring post",
+   "url": "https://x.com/Tesla_Optimus/status/2069644517666611410",
+   "body": "A pun that went viral.",
+   "refs": [],
+   "badges": [
+    [
+     "18K likes",
+     "https://x.com/Tesla_Optimus/status/2069644517666611410",
+     "x"
+    ]
+   ],
+   "meta": "Jun 24"
+  },
+  {
+   "title": "Unitree 10 m/s record",
+   "url": "https://www.youtube.com/watch?v=zoMDadPQLKA",
+   "body": "A sprint short.",
+   "refs": [],
+   "badges": [
+    [
+     "15.15M views",
+     "https://www.youtube.com/watch?v=zoMDadPQLKA",
+     "yt"
+    ]
+   ],
+   "meta": "Apr 11"
+  },
+  {
+   "title": "Unitree R1 from $4,900",
+   "url": "https://x.com/UnitreeRobotics/status/2069751801096909214",
+   "body": "A small humanoid in stock.",
+   "refs": [],
+   "badges": [
+    [
+     "5.8K likes",
+     "https://x.com/UnitreeRobotics/status/2069751801096909214",
+     "x"
+    ],
+    [
+     "11.36M views",
+     "https://x.com/UnitreeRobotics/status/2069751801096909214",
+     "x"
+    ]
+   ],
+   "meta": "Jun 24"
+  },
+  {
+   "title": "Pi ADS-B ceiling projection",
+   "url": "https://www.reddit.com/r/raspberry_pi/comments/1tvm9z0/",
+   "body": "The top maker post.",
+   "refs": [],
+   "badges": [
+    [
+     "7381 upvotes (archived)",
+     "https://www.reddit.com/r/raspberry_pi/comments/1tvm9z0/",
+     "rd"
+    ]
+   ],
+   "meta": "Jun 3"
+  },
+  {
+   "title": "Valve's Steam Controller CAD",
+   "url": "https://news.ycombinator.com/item?id=48037555",
+   "body": "Open hardware files.",
+   "refs": [],
+   "badges": [
+    [
+     "1747 HN points",
+     "https://news.ycombinator.com/item?id=48037555",
+     "hn"
+    ]
+   ],
+   "meta": "May 6"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Maker / Arduino / ESP32",
+   "intro": "Builds worth copying, with the original post linked.",
+   "items": [
+    {
+     "title": "Live aircraft projected onto a bedroom ceiling",
+     "url": "https://www.reddit.com/r/raspberry_pi/comments/1tvm9z0/used_a_raspberry_pi_and_adsb_radio_to_build/",
+     "body": "A Raspberry Pi plus an ADS-B radio projection-maps planes overhead; the top <a href=\"https://www.reddit.com/r/raspberry_pi/\">r/raspberry_pi</a> post of the quarter.",
+     "byline": "r/raspberry_pi · 2026-06-03",
+     "tags": [
+      "Maker",
+      "Raspberry Pi",
+      "Reddit"
+     ],
+     "img": "https://external-preview.redd.it/cG13YXFib2R4MTVoMR7bXQne5hvTXgEqqoQZKPiumQfuah6cG_wXkiHEbQPy.png?format=pjpg&auto=webp&s=0473e6ffc43c0ff127999c1c75527e91bc070741",
+     "img_alt": "Live aircraft projected onto a bedroom ceiling",
+     "refs": [],
+     "badges": [
+      [
+       "7381 upvotes (archived)",
+       "https://www.reddit.com/r/raspberry_pi/comments/1tvm9z0/used_a_raspberry_pi_and_adsb_radio_to_build/",
+       "rd"
+      ]
+     ]
+    },
+    {
+     "title": "Valve releases Steam Controller CAD files under Creative Commons",
+     "url": "https://www.digitalfoundry.net/news/2026/05/valve-releases-steam-controller-cad-files-under-creative-commons-license",
+     "body": "<a href=\"https://www.valvesoftware.com/\">Valve</a>'s hardware files, the quarter's top maker thread on HN (<a href=\"https://news.ycombinator.com/item?id=48037555\">HN thread</a>, 593 comments)",
+     "byline": "Hacker News · 2026-05-06",
+     "tags": [
+      "Maker",
+      "CAD",
+      "HN"
+     ],
+     "img": "https://images.digitalfoundry.net/19e3ca4a25c2c/1280x720.jpg",
+     "img_alt": "Valve releases Steam Controller CAD files under Creative Commons",
+     "refs": [],
+     "badges": [
+      [
+       "1747 HN points",
+       "https://news.ycombinator.com/item?id=48037555",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "oomwoo: an open-source robot vacuum",
+     "url": "https://github.com/makerspet/oomwoo",
+     "body": "<a href=\"https://github.com/makerspet\">Makerspet</a>'s open vacuum robot cleaner, created Jun 10, became the quarter's breakout maker robot repo.",
+     "byline": "GitHub · created Jun 10",
+     "tags": [
+      "Maker",
+      "Open hardware"
+     ],
+     "img": "https://opengraph.githubassets.com/9cf4a7f5d0bec5022ffad128c1c2cafc5bd75e32725e9f14d4a2020f282a7027/makerspet/oomwoo",
+     "img_alt": "oomwoo: an open-source robot vacuum",
+     "refs": [],
+     "badges": [
+      [
+       "13.3K GitHub stars",
+       "https://github.com/makerspet/oomwoo",
+       "gh"
+      ]
+     ]
+    },
+    {
+     "title": "MindPaw: an ESP8266 desktop robot dog",
+     "url": "https://github.com/ace-trump-tech/MindPaw",
+     "body": "A tiny open quadruped with voice, gesture and web control plus LLM chat.",
+     "byline": "GitHub · created May 26",
+     "tags": [
+      "Maker",
+      "ESP8266"
+     ],
+     "img": "https://opengraph.githubassets.com/4c57ec66dedf3e995b8e934d8a4fc16b6045c1589cd840df59374dc3aae84ba1/ace-trump-tech/MindPaw",
+     "img_alt": "MindPaw: an ESP8266 desktop robot dog",
+     "refs": [],
+     "badges": [
+      [
+       "2.8K GitHub stars",
+       "https://github.com/ace-trump-tech/MindPaw",
+       "gh"
+      ]
+     ]
+    },
+    {
+     "title": "An Arduino robot that plays any guitar",
+     "url": "https://www.reddit.com/r/arduino/comments/1sj51mi/i_built_a_guitar_robot_with_arduino_turns_any/",
+     "body": "Clamps on in three minutes, on <a href=\"https://www.reddit.com/r/arduino/\">r/arduino</a>.",
+     "byline": "r/arduino · 2026-04-12",
+     "tags": [
+      "Maker",
+      "Arduino",
+      "Reddit"
+     ],
+     "img": "https://external-preview.redd.it/d2M1ZWFmM3V3b3VnMVq0AkEvvUAg_U4zdYjIIEuPH8k9z-7irxDW8mURYowl.png?format=pjpg&auto=webp&s=9891e3a70beb3db4026fd2ea21fdf9e35db2efa5",
+     "img_alt": "An Arduino robot that plays any guitar",
+     "refs": [],
+     "badges": [
+      [
+       "2002 upvotes (archived)",
+       "https://www.reddit.com/r/arduino/comments/1sj51mi/i_built_a_guitar_robot_with_arduino_turns_any/",
+       "rd"
+      ]
+     ]
+    },
+    {
+     "title": "ESP32 desk flight radar",
+     "url": "https://www.reddit.com/r/esp32/comments/1tqa8b8/esp32_desk_flight_radar/",
+     "body": "A desk gadget showing nearby flights, on <a href=\"https://www.reddit.com/r/esp32/\">r/esp32</a>.",
+     "byline": "r/esp32 · 2026-05-28",
+     "tags": [
+      "Maker",
+      "ESP32",
+      "Reddit"
+     ],
+     "img": "https://external-preview.redd.it/ZjZnYTM4bWt4dzNoMc0DcImfIgaEqniZmYGidVtBZTdU6_7kQxBa_LKUprpZ.png?format=pjpg&auto=webp&s=22e9bb2cd4d54d6f03b9898cbdfe2342ff60f928",
+     "img_alt": "ESP32 desk flight radar",
+     "refs": [],
+     "badges": [
+      [
+       "1190 upvotes (archived)",
+       "https://www.reddit.com/r/esp32/comments/1tqa8b8/esp32_desk_flight_radar/",
+       "rd"
+      ]
+     ]
+    },
+    {
+     "title": "A Raspberry Pi drone detector that spots drones 5 miles away",
+     "url": "https://www.reddit.com/r/raspberry_pi/comments/1spdmdy/i_turned_a_raspberry_pi_into_a_drone_detector/",
+     "body": "The builder's range claim, on <a href=\"https://www.reddit.com/r/raspberry_pi/\">r/raspberry_pi</a>.",
+     "byline": "r/raspberry_pi · 2026-04-19",
+     "tags": [
+      "Maker",
+      "Drones",
+      "Reddit"
+     ],
+     "img": "",
+     "img_alt": "A Raspberry Pi drone detector that spots drones 5 miles away",
+     "refs": [],
+     "badges": [
+      [
+       "2115 upvotes (archived)",
+       "https://www.reddit.com/r/raspberry_pi/comments/1spdmdy/i_turned_a_raspberry_pi_into_a_drone_detector/",
+       "rd"
+      ]
+     ]
+    },
+    {
+     "title": "Building an octocopter from scratch with no hardware experience",
+     "url": "https://karolina.mgdubiel.com/drone/",
+     "body": "A first-timer's full build log (<a href=\"https://news.ycombinator.com/item?id=48704289\">HN thread</a>, 91 comments)",
+     "byline": "Hacker News · 2026-06-28",
+     "tags": [
+      "Maker",
+      "Drones",
+      "HN"
+     ],
+     "img": "https://karolina.mgdubiel.com/drone/drone-img/og-preview.png",
+     "img_alt": "Building an octocopter from scratch with no hardware experience",
+     "refs": [],
+     "badges": [
+      [
+       "418 HN points",
+       "https://news.ycombinator.com/item?id=48704289",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Full audio DSP firmware for the Raspberry Pi Pico",
+     "url": "https://github.com/WeebLabs/DSPi",
+     "body": "Open firmware for the $4 board (<a href=\"https://news.ycombinator.com/item?id=47901433\">HN thread</a>, 92 comments)",
+     "byline": "Hacker News · 2026-04-25",
+     "tags": [
+      "Maker",
+      "Pico",
+      "HN"
+     ],
+     "img": "https://opengraph.githubassets.com/f3ddb1ebc10f7a8d6f48a6852c1717812f43e80b43978fa7c89a2719e6715722/WeebLabs/DSPi",
+     "img_alt": "Full audio DSP firmware for the Raspberry Pi Pico",
+     "refs": [],
+     "badges": [
+      [
+       "329 HN points",
+       "https://news.ycombinator.com/item?id=47901433",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "f32: one of the smallest ESP32 dev boards",
+     "url": "https://www.reddit.com/r/esp32/comments/1sdezk0/f32_one_of_the_smallest_esp32_dev_boards/",
+     "body": "A thumbnail-sized board, on <a href=\"https://www.reddit.com/r/esp32/\">r/esp32</a>.",
+     "byline": "r/esp32 · 2026-04-05",
+     "tags": [
+      "Maker",
+      "ESP32",
+      "Reddit"
+     ],
+     "img": "https://preview.redd.it/geuox4hprftg1.jpeg?auto=webp&s=67f7de08b1eb274e6bf501a46ccfbb7f55cb21fe",
+     "img_alt": "f32: one of the smallest ESP32 dev boards",
+     "refs": [],
+     "badges": [
+      [
+       "1402 upvotes (archived)",
+       "https://www.reddit.com/r/esp32/comments/1sdezk0/f32_one_of_the_smallest_esp32_dev_boards/",
+       "rd"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Viral in Physical AI",
+   "intro": "By platform, with lifetime engagement counts read Dec 4, 2026.",
+   "groups": [
+    {
+     "subhead": "X",
+     "items": [
+      {
+       "title": "Cybercab drives itself out of Giga Texas",
+       "url": "https://x.com/elonmusk/status/2060092313150611851",
+       "body": "The quarter's most-liked Physical AI post; the <a href=\"https://x.com/elonmusk/status/2047570667030323375\">Apr 24 'Cybercab' teaser</a> drew 279K likes.",
+       "byline": "@elonmusk on X · 2026-05-28",
+       "tags": [
+        "AV",
+        "X"
+       ],
+       "img": "https://pbs.twimg.com/amplify_video_thumb/2060092257525698560/img/Ja1ieBCSbQFCIs07.jpg",
+       "img_alt": "Cybercab drives itself out of Giga Texas",
+       "refs": [],
+       "badges": [
+        [
+         "331.4K likes",
+         "https://x.com/elonmusk/status/2060092313150611851",
+         "x"
+        ],
+        [
+         "67.56M views",
+         "https://x.com/elonmusk/status/2060092313150611851",
+         "x"
+        ]
+       ]
+      },
+      {
+       "title": "Musk: human-perceived RGB vs Tesla AI's photon-count reconstruction",
+       "url": "https://x.com/elonmusk/status/2053181971644416080",
+       "body": "A side-by-side of what the car's cameras recover from raw sensor counts.",
+       "byline": "@elonmusk on X · 2026-05-09",
+       "tags": [
+        "AV",
+        "Vision",
+        "X"
+       ],
+       "img": "https://pbs.twimg.com/media/HH5eH0kbYAE6TjX.jpg",
+       "img_alt": "Musk: human-perceived RGB vs Tesla AI's photon-count reconstruction",
+       "refs": [],
+       "badges": [
+        [
+         "203.3K likes",
+         "https://x.com/elonmusk/status/2053181971644416080",
+         "x"
+        ],
+        [
+         "41M views",
+         "https://x.com/elonmusk/status/2053181971644416080",
+         "x"
+        ]
+       ]
+      },
+      {
+       "title": "Tesla Optimus is hiring for its hand team",
+       "url": "https://x.com/Tesla_Optimus/status/2069644517666611410",
+       "body": "An <a href=\"https://www.tesla.com/careers/search/?query=Optimus%20Hand&amp;site=US\">Optimus Hand</a> job post with a pun that went viral.",
+       "byline": "@Tesla_Optimus on X · 2026-06-24",
+       "tags": [
+        "Humanoids",
+        "X"
+       ],
+       "img": "",
+       "img_alt": "Tesla Optimus is hiring for its hand team",
+       "refs": [],
+       "badges": [
+        [
+         "18K likes",
+         "https://x.com/Tesla_Optimus/status/2069644517666611410",
+         "x"
+        ],
+        [
+         "2.23M views",
+         "https://x.com/Tesla_Optimus/status/2069644517666611410",
+         "x"
+        ]
+       ]
+      },
+      {
+       "title": "Unitree R1 goes on sale from $4,900",
+       "url": "https://x.com/UnitreeRobotics/status/2069751801096909214",
+       "body": "Unitree's small humanoid, in stock.",
+       "byline": "@UnitreeRobotics on X · 2026-06-24",
+       "tags": [
+        "Humanoids",
+        "X"
+       ],
+       "img": "https://pbs.twimg.com/amplify_video_thumb/2069748518441598976/img/IzY0Y6v-bQMkpc6W.jpg",
+       "img_alt": "Unitree R1 goes on sale from $4,900",
+       "refs": [],
+       "badges": [
+        [
+         "5.8K likes",
+         "https://x.com/UnitreeRobotics/status/2069751801096909214",
+         "x"
+        ],
+        [
+         "11.36M views",
+         "https://x.com/UnitreeRobotics/status/2069751801096909214",
+         "x"
+        ]
+       ]
+      },
+      {
+       "title": "Figure's parking lot of humanoids",
+       "url": "https://x.com/adcock_brett/status/2060498959370735810",
+       "body": "<a href=\"https://x.com/adcock_brett\">Brett Adcock</a> shows rows of F.03s after the 24x ramp.",
+       "byline": "@adcock_brett on X · 2026-05-29",
+       "tags": [
+        "Humanoids",
+        "X"
+       ],
+       "img": "https://pbs.twimg.com/media/HJhc4SkaAAAHu3S.jpg",
+       "img_alt": "Figure's parking lot of humanoids",
+       "refs": [],
+       "badges": [
+        [
+         "2.8K likes",
+         "https://x.com/adcock_brett/status/2060498959370735810",
+         "x"
+        ],
+        [
+         "522.9K views",
+         "https://x.com/adcock_brett/status/2060498959370735810",
+         "x"
+        ]
+       ]
+      },
+      {
+       "title": "1X: Building Your NEO",
+       "url": "https://x.com/1x_tech/status/2049855122612924562",
+       "body": "<a href=\"https://www.1x.tech/\">1X</a> shows NEO units being built for customers.",
+       "byline": "@1x_tech on X · 2026-04-30",
+       "tags": [
+        "Humanoids",
+        "X"
+       ],
+       "img": "https://pbs.twimg.com/amplify_video_thumb/2049854638430760960/img/64zjuGtEuQoDFjGz.jpg",
+       "img_alt": "1X: Building Your NEO",
+       "refs": [],
+       "badges": [
+        [
+         "2.5K likes",
+         "https://x.com/1x_tech/status/2049855122612924562",
+         "x"
+        ],
+        [
+         "751.4K views",
+         "https://x.com/1x_tech/status/2049855122612924562",
+         "x"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "subhead": "YouTube",
+     "items": [
+      {
+       "title": "Unitree GD01: a manned, transformable mecha from $650,000",
+       "url": "https://www.youtube.com/watch?v=oWOyUMJWptc",
+       "body": "<a href=\"https://www.unitree.com/\">Unitree</a>'s most-watched launch of the quarter.",
+       "byline": "Unitree Robotics on YouTube · 2026-05-11 · 1:15",
+       "tags": [
+        "YouTube",
+        "Video"
+       ],
+       "img": "https://img.youtube.com/vi/oWOyUMJWptc/hqdefault.jpg",
+       "img_alt": "Unitree GD01: a manned, transformable mecha from $650,000",
+       "refs": [],
+       "badges": [
+        [
+         "22.79M views",
+         "https://www.youtube.com/watch?v=oWOyUMJWptc",
+         "yt"
+        ]
+       ]
+      },
+      {
+       "title": "Unitree: 'Heard some people like wheels'",
+       "url": "https://www.youtube.com/watch?v=srPz8TRpZ_8",
+       "body": "A wheeled-legged robot short.",
+       "byline": "Unitree Robotics on YouTube · 2026-04-23 · 1:15",
+       "tags": [
+        "YouTube",
+        "Video"
+       ],
+       "img": "https://img.youtube.com/vi/srPz8TRpZ_8/hqdefault.jpg",
+       "img_alt": "Unitree: 'Heard some people like wheels'",
+       "refs": [],
+       "badges": [
+        [
+         "22.02M views",
+         "https://www.youtube.com/watch?v=srPz8TRpZ_8",
+         "yt"
+        ]
+       ]
+      },
+      {
+       "title": "Unitree breaks its own 10 m/s speed record",
+       "url": "https://www.youtube.com/watch?v=zoMDadPQLKA",
+       "body": "A sprint short.",
+       "byline": "Unitree Robotics on YouTube · 2026-04-11 · 0:31",
+       "tags": [
+        "YouTube",
+        "Video"
+       ],
+       "img": "https://img.youtube.com/vi/zoMDadPQLKA/hqdefault.jpg",
+       "img_alt": "Unitree breaks its own 10 m/s speed record",
+       "refs": [],
+       "badges": [
+        [
+         "15.15M views",
+         "https://www.youtube.com/watch?v=zoMDadPQLKA",
+         "yt"
+        ]
+       ]
+      },
+      {
+       "title": "Unitree's robots on America's Got Talent",
+       "url": "https://www.youtube.com/watch?v=y7ojRmPxqNg",
+       "body": "Simon Cowell reacts (<a href=\"https://www.youtube.com/@AGT\">AGT</a>); a <a href=\"https://www.youtube.com/watch?v=Zj2GL3dOQWE\">robot dance crew</a> also auditioned.",
+       "byline": "America's Got Talent on YouTube · 2026-06-02 · 6:01",
+       "tags": [
+        "YouTube",
+        "Video"
+       ],
+       "img": "https://img.youtube.com/vi/y7ojRmPxqNg/hqdefault.jpg",
+       "img_alt": "Unitree's robots on America's Got Talent",
+       "refs": [],
+       "badges": [
+        [
+         "7.24M views",
+         "https://www.youtube.com/watch?v=y7ojRmPxqNg",
+         "yt"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "subhead": "Hacker News",
+     "items": [
+      {
+       "title": "Hyundai buys out SoftBank's Boston Dynamics stake",
+       "url": "https://startupfortune.com/hyundai-takes-full-control-of-boston-dynamics-as-softbank-exits-for-325-million/",
+       "body": "The quarter's top robotics thread (<a href=\"https://news.ycombinator.com/item?id=48600312\">HN thread</a>, 402 comments)",
+       "byline": "Hacker News · 2026-06-19",
+       "tags": [
+        "HN",
+        "M&A"
+       ],
+       "img": "https://startupfortune.com/wp-content/uploads/2026/06/sf-14065-1781845702426.jpg",
+       "img_alt": "Hyundai buys out SoftBank's Boston Dynamics stake",
+       "refs": [],
+       "badges": [
+        [
+         "975 HN points",
+         "https://news.ycombinator.com/item?id=48600312",
+         "hn"
+        ]
+       ]
+      },
+      {
+       "title": "Pokémon Go scans trained military drone navigation",
+       "url": "https://dronexl.co/2026/06/09/pokemon-go-scans-niantic-vantor-military-drone-navigation/",
+       "body": "Niantic Spatial data in defense (<a href=\"https://news.ycombinator.com/item?id=48487029\">HN thread</a>, 317 comments)",
+       "byline": "Hacker News · 2026-06-11",
+       "tags": [
+        "HN",
+        "Drones"
+       ],
+       "img": "https://cdn.dronexl.co/wp-content/uploads/2026/06/Pokemon-Go-Scans-Quietly-Trained-the-Navigation-Tech-Now-Headed-Into-Military-Drones.jpg",
+       "img_alt": "Pokémon Go scans trained military drone navigation",
+       "refs": [],
+       "badges": [
+        [
+         "720 HN points",
+         "https://news.ycombinator.com/item?id=48487029",
+         "hn"
+        ]
+       ]
+      },
+      {
+       "title": "CARA 2.0: 'I built a better robot dog'",
+       "url": "https://www.aaedmusa.com/projects/cara2",
+       "body": "A maker quadruped hits the front page (<a href=\"https://news.ycombinator.com/item?id=48005432\">HN thread</a>, 65 comments)",
+       "byline": "Hacker News · 2026-05-04",
+       "tags": [
+        "HN",
+        "Maker"
+       ],
+       "img": "",
+       "img_alt": "CARA 2.0: 'I built a better robot dog'",
+       "refs": [],
+       "badges": [
+        [
+         "477 HN points",
+         "https://news.ycombinator.com/item?id=48005432",
+         "hn"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "subhead": "Reddit",
+     "intro": "Scores come from the Arctic Shift archive and may be lower than live Reddit counts.",
+     "items": [
+      {
+       "title": "Boston Dynamics' new Atlas trick",
+       "url": "https://www.reddit.com/r/singularity/comments/1t4hqyn/new_boston_dynamics_atlas_trick/",
+       "body": "The top robot clip on <a href=\"https://www.reddit.com/r/singularity/\">r/singularity</a> this quarter.",
+       "byline": "r/singularity · 2026-05-05",
+       "tags": [
+        "Reddit"
+       ],
+       "img": "https://external-preview.redd.it/dHRndmx5aTQxY3pnMXcdggoggPAfsFPkKOCf-LxtKMi5jEIwSWljY_0Z2sEU.png?format=pjpg&auto=webp&s=c44606abbc5ccdb1aa7d3c7272896d76a51c4a01",
+       "img_alt": "Boston Dynamics' new Atlas trick",
+       "refs": [],
+       "badges": [
+        [
+         "4389 upvotes (archived)",
+         "https://www.reddit.com/r/singularity/comments/1t4hqyn/new_boston_dynamics_atlas_trick/",
+         "rd"
+        ]
+       ]
+      },
+      {
+       "title": "A Waymo drove off with a passenger's luggage at San Jose airport",
+       "url": "https://www.reddit.com/r/technology/comments/1t21rtt/san_jose_passenger_claims_a_waymo_drove_off_with/",
+       "body": "A <a href=\"https://www.reddit.com/r/technology/\">r/technology</a> favorite; the claim is the passenger's.",
+       "byline": "r/technology · 2026-05-02",
+       "tags": [
+        "Reddit"
+       ],
+       "img": "https://external-preview.redd.it/_-2WaMwseClF9wqPRB8YtsU9_3FZHbUrCX9RMSrD1bg.jpeg?auto=webp&s=0c7d39bc368c661d9ff0bda0e193f159711fc513",
+       "img_alt": "A Waymo drove off with a passenger's luggage at San Jose airport",
+       "refs": [],
+       "badges": [
+        [
+         "4185 upvotes (archived)",
+         "https://www.reddit.com/r/technology/comments/1t21rtt/san_jose_passenger_claims_a_waymo_drove_off_with/",
+         "rd"
+        ]
+       ]
+      },
+      {
+       "title": "Security robots to patrol AT&T Stadium during the World Cup",
+       "url": "https://www.reddit.com/r/singularity/comments/1tu5wse/security_robots_ready_to_patrol_att_stadium/",
+       "body": "Shared on <a href=\"https://www.reddit.com/r/singularity/\">r/singularity</a>.",
+       "byline": "r/singularity · 2026-06-01",
+       "tags": [
+        "Reddit"
+       ],
+       "img": "https://external-preview.redd.it/Y3p1a3FqNThscTRoMcLwlf0zuDktxi2mkXAG8Q3UImrlxtWFcU0s-JSpfQ_7.png?format=pjpg&auto=webp&s=6c85f64922436578faa1f5abd37a0cf350960e81",
+       "img_alt": "Security robots to patrol AT&T Stadium during the World Cup",
+       "refs": [],
+       "badges": [
+        [
+         "3032 upvotes (archived)",
+         "https://www.reddit.com/r/singularity/comments/1tu5wse/security_robots_ready_to_patrol_att_stadium/",
+         "rd"
+        ]
+       ]
+      },
+      {
+       "title": "Workers in India film chores to train humanoid robots",
+       "url": "https://www.reddit.com/r/singularity/comments/1tlt8ql/more_and_more_workers_in_india_are_collecting/",
+       "body": "The data-collection economy, on <a href=\"https://www.reddit.com/r/singularity/\">r/singularity</a>.",
+       "byline": "r/singularity · 2026-05-23",
+       "tags": [
+        "Reddit"
+       ],
+       "img": "https://external-preview.redd.it/ZndudHJ0Z3dqeTJoMahS4sV0OjQcyRze7yI5H57VwzlBRHF30dYB5krWkewi.png?format=pjpg&auto=webp&s=bc0d202983d8b969a6674f80589ec6ed88b9687c",
+       "img_alt": "Workers in India film chores to train humanoid robots",
+       "refs": [],
+       "badges": [
+        [
+         "1657 upvotes (archived)",
+         "https://www.reddit.com/r/singularity/comments/1tlt8ql/more_and_more_workers_in_india_are_collecting/",
+         "rd"
+        ]
+       ]
+      },
+      {
+       "title": "'Stairs are hard', part 2",
+       "url": "https://www.reddit.com/r/robotics/comments/1tmvczp/stairs_are_hard_part_2/",
+       "body": "A hobby biped on <a href=\"https://www.reddit.com/r/robotics/\">r/robotics</a>.",
+       "byline": "r/robotics · 2026-05-25",
+       "tags": [
+        "Reddit",
+        "Maker"
+       ],
+       "img": "https://external-preview.redd.it/eTM4Y2NvZXZ1MTNoMRHDTonqmDm_mBBd9FHklrhIsEvtQqpLUt-x2cO0cqne.png?format=pjpg&auto=webp&s=246b77e80ec844c33063139bad041e26de765ac8",
+       "img_alt": "'Stairs are hard', part 2",
+       "refs": [],
+       "badges": [
+        [
+         "1087 upvotes (archived)",
+         "https://www.reddit.com/r/robotics/comments/1tmvczp/stairs_are_hard_part_2/",
+         "rd"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Cool Ideas & Concepts for Latent Worlds",
+   "intro": "Content ideas drawn from what worked this quarter.",
+   "items": [
+    {
+     "title": "Idea: let an agent run your robot experiments",
+     "url": "https://x.com/DrJimFan/status/2066921736369766762",
+     "body": "<a href=\"https://x.com/DrJimFan/status/2066921736369766762\">ENPIRE</a> (3.7K likes) shows coding agents running robot research. A small version, an agent tuning a <a href=\"https://github.com/huggingface/lerobot\">LeRobot</a> policy on one SO-101 overnight, is a strong demo.",
+     "byline": "",
+     "tags": [
+      "Idea",
+      "Agents"
+     ],
+     "img": "",
+     "img_alt": "Idea: let an agent run your robot experiments",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Idea: 'AI buys itself a robot'",
+     "url": "https://www.youtube.com/watch?v=woTy4dTiT20",
+     "body": "<a href=\"https://www.youtube.com/watch?v=woTy4dTiT20\">InsideAI</a>'s format drew 6.1M views, and <a href=\"https://www.youtube.com/watch?v=S67z2aekBrI\">I Gave ChatGPT a Body</a> 5.8M. Give a world-model agent a cheap robot and film what it does.",
+     "byline": "",
+     "tags": [
+      "Idea",
+      "Video"
+     ],
+     "img": "",
+     "img_alt": "Idea: 'AI buys itself a robot'",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Idea: world-model 'imagined' evaluations",
+     "url": "https://x.com/physical_int/status/2067678249904493008",
+     "body": "<a href=\"https://x.com/physical_int/status/2067678249904493008\">PI and NVIDIA</a> scored policies inside a world model. A side-by-side of imagined vs real rollouts is a clear explainer.",
+     "byline": "",
+     "tags": [
+      "Idea",
+      "World models"
+     ],
+     "img": "",
+     "img_alt": "Idea: world-model 'imagined' evaluations",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Idea: an ADS-B sky projector or desk radar",
+     "url": "https://www.reddit.com/r/raspberry_pi/comments/1tvm9z0/",
+     "body": "The <a href=\"https://www.reddit.com/r/raspberry_pi/comments/1tvm9z0/\">ceiling projection</a> (7.4K upvotes) and <a href=\"https://www.reddit.com/r/esp32/comments/1tqa8b8/\">ESP32 desk radar</a> show live sensor data on cheap hardware works.",
+     "byline": "",
+     "tags": [
+      "Idea",
+      "Maker"
+     ],
+     "img": "",
+     "img_alt": "Idea: an ADS-B sky projector or desk radar",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Idea: a robot race explainer",
+     "url": "https://english.beijing.gov.cn/latest/news/202604/t20260419_4593508.html",
+     "body": "A humanoid ran a <a href=\"https://english.beijing.gov.cn/latest/news/202604/t20260419_4593508.html\">50:26 half-marathon</a>; <a href=\"https://www.youtube.com/watch?v=1vUnusbzNMQ\">Al Jazeera's video</a> drew 1.4M views. Break down how it navigated and paced itself.",
+     "byline": "",
+     "tags": [
+      "Idea",
+      "Humanoids"
+     ],
+     "img": "",
+     "img_alt": "Idea: a robot race explainer",
+     "refs": [],
+     "badges": []
+    }
+   ]
+  },
+  {
+   "heading": "Viral in Tech",
+   "intro": "Non-robotics tech that dominated the quarter.",
+   "items": [
+    {
+     "title": "Anthropic raises $65B at a $965B post-money valuation",
+     "url": "https://www.anthropic.com/news/series-h",
+     "body": "<a href=\"https://www.anthropic.com/news/series-h\">Anthropic</a> (<a href=\"https://news.ycombinator.com/item?id=48313048\">HN thread</a>, 430 comments)",
+     "byline": "Hacker News · 2026-05-28",
+     "tags": [
+      "Tech",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "Anthropic raises $65B at a $965B post-money valuation",
+     "refs": [],
+     "badges": [
+      [
+       "362 HN points",
+       "https://news.ycombinator.com/item?id=48313048",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Anthropic says Alibaba illicitly extracted Claude's capabilities",
+     "url": "https://www.reuters.com/world/china/anthropic-says-alibaba-illicitly-extracted-claude-ai-model-capabilities-2026-06-24/",
+     "body": "<a href=\"https://www.reuters.com/world/china/anthropic-says-alibaba-illicitly-extracted-claude-ai-model-capabilities-2026-06-24/\">Report</a> (<a href=\"https://news.ycombinator.com/item?id=48664814\">HN thread</a>, 1324 comments)",
+     "byline": "Hacker News · 2026-06-24",
+     "tags": [
+      "Tech",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "Anthropic says Alibaba illicitly extracted Claude's capabilities",
+     "refs": [],
+     "badges": [
+      [
+       "813 HN points",
+       "https://news.ycombinator.com/item?id=48664814",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Gemini 3.5 Flash gets native computer use",
+     "url": "https://x.com/GoogleDeepMind/status/2070180509523546481",
+     "body": "<a href=\"https://deepmind.google/\">Google DeepMind</a>'s agents can now operate browsers and desktops.",
+     "byline": "@GoogleDeepMind on X · 2026-06-25",
+     "tags": [
+      "Tech",
+      "X"
+     ],
+     "img": "",
+     "img_alt": "Gemini 3.5 Flash gets native computer use",
+     "refs": [],
+     "badges": [
+      [
+       "1K likes",
+       "https://x.com/GoogleDeepMind/status/2070180509523546481",
+       "x"
+      ],
+      [
+       "119K views",
+       "https://x.com/GoogleDeepMind/status/2070180509523546481",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "We let AIs run radio stations",
+     "url": "https://andonlabs.com/blog/andon-fm",
+     "body": "<a href=\"https://andonlabs.com/blog/andon-fm\">Experiment write-up</a> (<a href=\"https://news.ycombinator.com/item?id=48183301\">HN thread</a>, 270 comments)",
+     "byline": "Hacker News · 2026-05-18",
+     "tags": [
+      "Tech",
+      "Agents",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "We let AIs run radio stations",
+     "refs": [],
+     "badges": [
+      [
+       "375 HN points",
+       "https://news.ycombinator.com/item?id=48183301",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Docker pulls fail in Spain over a football Cloudflare block",
+     "url": "https://news.ycombinator.com/item?id=47738883",
+     "body": "A football-piracy block on Cloudflare IPs broke developer tooling (<a href=\"https://news.ycombinator.com/item?id=47738883\">HN thread</a>, 421 comments)",
+     "byline": "Hacker News · 2026-04-12",
+     "tags": [
+      "Tech",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "Docker pulls fail in Spain over a football Cloudflare block",
+     "refs": [],
+     "badges": [
+      [
+       "1157 HN points",
+       "https://news.ycombinator.com/item?id=47738883",
+       "hn"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Videos",
+   "items": [
+    {
+     "title": "Stay Wild: Best 3D Print Wins $1,000",
+     "url": "https://www.youtube.com/watch?v=eY6b3YsD1S0",
+     "body": "The quarter's most-viewed 3D-printing video we found.",
+     "byline": "Stay Wild on YouTube · 2026-04-12 · 48:42",
+     "tags": [
+      "YouTube",
+      "Video"
+     ],
+     "img": "",
+     "img_alt": "Stay Wild: Best 3D Print Wins $1,000",
+     "refs": [],
+     "badges": [
+      [
+       "33.33M views",
+       "https://www.youtube.com/watch?v=eY6b3YsD1S0",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "Art of the Problem: I Gave ChatGPT a Body",
+     "url": "https://www.youtube.com/watch?v=S67z2aekBrI",
+     "body": "An LLM driving a robot body, explained.",
+     "byline": "Art of the Problem on YouTube · 2026-05-22 · 27:25",
+     "tags": [
+      "YouTube",
+      "Video"
+     ],
+     "img": "",
+     "img_alt": "Art of the Problem: I Gave ChatGPT a Body",
+     "refs": [],
+     "badges": [
+      [
+       "5.77M views",
+       "https://www.youtube.com/watch?v=S67z2aekBrI",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "LimX Luna: a full-size interactive humanoid",
+     "url": "https://www.youtube.com/watch?v=-lgo5xqgVko",
+     "body": "<a href=\"https://www.limxdynamics.com/\">LimX Dynamics</a>'s launch film.",
+     "byline": "LimX Dynamics on YouTube · 2026-05-25 · 2:32",
+     "tags": [
+      "YouTube",
+      "Video"
+     ],
+     "img": "",
+     "img_alt": "LimX Luna: a full-size interactive humanoid",
+     "refs": [],
+     "badges": [
+      [
+       "4.15M views",
+       "https://www.youtube.com/watch?v=-lgo5xqgVko",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "Galbot's 'cerebellum GPT' motion model",
+     "url": "https://www.youtube.com/watch?v=iNBvCLjOmVw",
+     "body": "The video for <a href=\"https://huggingface.co/papers/2606.03985\">Humanoid-GPT</a>.",
+     "byline": "Galbot on YouTube · 2026-06-22 · 3:06",
+     "tags": [
+      "YouTube",
+      "Video"
+     ],
+     "img": "",
+     "img_alt": "Galbot's 'cerebellum GPT' motion model",
+     "refs": [],
+     "badges": [
+      [
+       "2.78M views",
+       "https://www.youtube.com/watch?v=iNBvCLjOmVw",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "Benn Jordan: Robot dogs are a security nightmare",
+     "url": "https://www.youtube.com/watch?v=lA8WuXDXfcI",
+     "body": "A security look at consumer robot dogs.",
+     "byline": "Benn Jordan on YouTube · 2026-05-10 · 23:53",
+     "tags": [
+      "YouTube",
+      "Video"
+     ],
+     "img": "",
+     "img_alt": "Benn Jordan: Robot dogs are a security nightmare",
+     "refs": [],
+     "badges": [
+      [
+       "1.80M views",
+       "https://www.youtube.com/watch?v=lA8WuXDXfcI",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "Welch Labs: Yann LeCun's $1B bet against LLMs",
+     "url": "https://www.youtube.com/watch?v=kYkIdXwW2AE",
+     "body": "An explainer on LeCun's bet on world models over LLMs.",
+     "byline": "Welch Labs on YouTube · 2026-05-01 · 37:25",
+     "tags": [
+      "YouTube",
+      "Video"
+     ],
+     "img": "",
+     "img_alt": "Welch Labs: Yann LeCun's $1B bet against LLMs",
+     "refs": [],
+     "badges": [
+      [
+       "1.35M views",
+       "https://www.youtube.com/watch?v=kYkIdXwW2AE",
+       "yt"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Dec 4, 2026 for Latent Worlds DevRel, covering Apr 1 – Jun 30, 2026. X, YouTube, GitHub and HN counts are lifetime counts read Dec 4, 2026. Reddit scores come from the Arctic Shift archive. YouTube results come from view-sorted searches, so smaller channels may be missing. LinkedIn has no searchable archive for past quarters and is not covered."
+}

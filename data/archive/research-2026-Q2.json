@@ -1,0 +1,1394 @@
+{
+ "kind": "research",
+ "period": "2026-Q2",
+ "period_label": "April 1 – June 30, 2026",
+ "title": "Physical AI Research · Q2 2026 (Apr–Jun)",
+ "description": "Q2 2026 in Physical AI research: Gemini Robotics-ER 1.6, π0.7, MolmoAct2, Cosmos 3, SANA-WM, LingBot-Map, agent-run robot research and an open $2,500 humanoid.",
+ "og_image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2606.02800.png",
+ "lede": "<strong>Open models and agents moved into robotics this quarter:</strong> <a href=\"https://huggingface.co/papers/2605.02881\">MolmoAct2</a>, <a href=\"https://huggingface.co/papers/2606.02800\">Cosmos 3</a> and <a href=\"https://nvlabs.github.io/Sana/WM/\">SANA-WM</a> shipped open, and coding agents started running robot experiments themselves (<a href=\"https://x.com/DrJimFan/status/2066921736369766762\">ENPIRE</a>).",
+ "top10_heading": "Top 10 of the quarter",
+ "top10": [
+  {
+   "title": "ENPIRE: agents running physical AutoResearch",
+   "url": "https://x.com/DrJimFan/status/2066921736369766762",
+   "body": "Codex agents plus a robot fleet.",
+   "refs": [],
+   "badges": [
+    [
+     "3.7K likes",
+     "https://x.com/DrJimFan/status/2066921736369766762",
+     "x"
+    ]
+   ],
+   "meta": "Jun 16"
+  },
+  {
+   "title": "Gemini Robotics-ER 1.6",
+   "url": "https://deepmind.google/blog/gemini-robotics-er-1-6/",
+   "body": "Better spatial reasoning, and now in Spot.",
+   "refs": [],
+   "badges": [
+    [
+     "2.5K likes",
+     "https://x.com/GoogleDeepMind/status/2044069878781390929",
+     "x"
+    ],
+    [
+     "219 HN points",
+     "https://news.ycombinator.com/item?id=47779094",
+     "hn"
+    ]
+   ],
+   "meta": "Apr 14"
+  },
+  {
+   "title": "MolmoAct2",
+   "url": "https://huggingface.co/papers/2605.02881",
+   "body": "<a href=\"https://allenai.org/\">Ai2</a>'s open action-reasoning model.",
+   "refs": [],
+   "badges": [
+    [
+     "229 HF upvotes",
+     "https://huggingface.co/papers/2605.02881",
+     "hf"
+    ]
+   ],
+   "meta": "May 5"
+  },
+  {
+   "title": "SANA-WM",
+   "url": "https://nvlabs.github.io/Sana/WM/",
+   "body": "Open 2.6B world model, minute-long 720p.",
+   "refs": [],
+   "badges": [
+    [
+     "405 HN points",
+     "https://news.ycombinator.com/item?id=48159445",
+     "hn"
+    ]
+   ],
+   "meta": "May 15"
+  },
+  {
+   "title": "LingBot-Map",
+   "url": "https://github.com/Robbyant/lingbot-map",
+   "body": "Streaming 3D reconstruction.",
+   "refs": [],
+   "badges": [
+    [
+     "19.5K stars",
+     "https://github.com/Robbyant/lingbot-map",
+     "gh"
+    ]
+   ],
+   "meta": "Apr 16"
+  },
+  {
+   "title": "Physical Intelligence π0.7",
+   "url": "https://www.pi.website/blog/pi07",
+   "body": "PI's next generalist policy.",
+   "refs": [
+    [
+     "arXiv",
+     "https://arxiv.org/abs/2604.15483"
+    ]
+   ],
+   "badges": [],
+   "meta": "Apr 16"
+  },
+  {
+   "title": "Cosmos 3",
+   "url": "https://huggingface.co/papers/2606.02800",
+   "body": "NVIDIA's omnimodal world model.",
+   "refs": [],
+   "badges": [
+    [
+     "142 HF upvotes",
+     "https://huggingface.co/papers/2606.02800",
+     "hf"
+    ]
+   ],
+   "meta": "Jun 4"
+  },
+  {
+   "title": "Qwen-VLA",
+   "url": "https://huggingface.co/papers/2605.30280",
+   "body": "One VLA for many tasks and embodiments.",
+   "refs": [],
+   "badges": [
+    [
+     "141 HF upvotes",
+     "https://huggingface.co/papers/2605.30280",
+     "hf"
+    ]
+   ],
+   "meta": "May 29"
+  },
+  {
+   "title": "Hugging Face's open humanoid",
+   "url": "https://huggingface.co/blog/virgilebatto/lerobot-humanoid",
+   "body": "About $2,500 in parts.",
+   "refs": [],
+   "badges": [
+    [
+     "261 likes",
+     "https://x.com/lukas_m_ziegler/status/2057515219946205399",
+     "x"
+    ]
+   ],
+   "meta": "May"
+  },
+  {
+   "title": "text-to-cad",
+   "url": "https://github.com/earthtojake/text-to-cad",
+   "body": "AI for physical product design.",
+   "refs": [],
+   "badges": [
+    [
+     "28.1K stars",
+     "https://github.com/earthtojake/text-to-cad",
+     "gh"
+    ]
+   ],
+   "meta": "Apr 22"
+  }
+ ],
+ "timeline": [
+  {
+   "month": "April",
+   "events": [
+    "<b>Apr 1</b> <a href=\"https://x.com/DrJimFan/status/2039358115318243352\">CaP-X</a>",
+    "<b>Apr 7</b> <a href=\"https://x.com/LeRobotHF/status/2041542790610297259\">LeRobot Unfolding Robotics</a>",
+    "<b>Apr 14</b> <a href=\"https://deepmind.google/blog/gemini-robotics-er-1-6/\">Gemini Robotics-ER 1.6</a>",
+    "<b>Apr 16</b> <a href=\"https://www.pi.website/blog/pi07\">π0.7</a>; <a href=\"https://huggingface.co/papers/2604.14141\">LingBot-Map</a>",
+    "<b>Apr 17</b> <a href=\"https://x.com/NVIDIARobotics/status/2045172389244240209\">GR00T N1.7 early access</a>; <a href=\"https://huggingface.co/papers/2604.14268\">HY-World 2.0</a>"
+   ]
+  },
+  {
+   "month": "May",
+   "events": [
+    "<b>May 5</b> <a href=\"https://huggingface.co/papers/2605.02881\">MolmoAct2</a>",
+    "<b>May 8</b> <a href=\"https://x.com/DrJimFan/status/2052758642781487237\">Robotics: Endgame talk</a>",
+    "<b>May 15</b> <a href=\"https://nvlabs.github.io/Sana/WM/\">SANA-WM</a>",
+    "<b>May 21</b> <a href=\"https://x.com/lukas_m_ziegler/status/2057515219946205399\">HF open humanoid</a>",
+    "<b>May 29</b> <a href=\"https://huggingface.co/papers/2605.30280\">Qwen-VLA</a>"
+   ]
+  },
+  {
+   "month": "June",
+   "events": [
+    "<b>Jun 1</b> <a href=\"https://x.com/TheHumanoidHub/status/2061318102038745315\">GR00T Reference Humanoid</a>",
+    "<b>Jun 4</b> <a href=\"https://huggingface.co/papers/2606.02800\">Cosmos 3 report</a>",
+    "<b>Jun 16</b> <a href=\"https://x.com/DrJimFan/status/2066921736369766762\">ENPIRE</a>",
+    "<b>Jun 18</b> <a href=\"https://x.com/physical_int/status/2067678249904493008\">PI x NVIDIA world-model evals</a>",
+    "<b>Jun 24</b> <a href=\"https://x.com/LeRobotHF/status/2069774822188495017\">BitRobot humanoid dataset</a>"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "heading": "World Models / 3D / SLAM",
+   "items": [
+    {
+     "title": "Cosmos 3: omnimodal world models for Physical AI",
+     "url": "https://research.nvidia.com/labs/cosmos-lab/cosmos3/",
+     "body": "<a href=\"https://huggingface.co/nvidia\">NVIDIA</a>'s Cosmos 3 technical report: one mixture-of-transformers model that both understands and generates video, text and actions. A policy post-trained on Cosmos 3 Nano <a href=\"https://x.com/NVIDIARobotics/status/2069860852963143745\">topped</a> Ai2's MolmoSpaces leaderboard in June. Stars are for the umbrella NVIDIA/cosmos repo.",
+     "badges": [
+      [
+       "142 HF upvotes",
+       "https://huggingface.co/papers/2606.02800",
+       "hf"
+      ],
+      [
+       "12.5K GitHub stars",
+       "https://github.com/NVIDIA/cosmos",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2606.02800"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2606.02800"
+      ],
+      [
+       "Code",
+       "https://github.com/NVIDIA/cosmos"
+      ],
+      [
+       "Project page",
+       "https://research.nvidia.com/labs/cosmos-lab/cosmos3/"
+      ]
+     ],
+     "byline": "NVIDIA · arXiv 2606.02800 · on HF Daily Papers 2026-06-04",
+     "tags": [
+      "World model",
+      "Open weights"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2606.02800.png",
+     "img_alt": "Cosmos 3: Omnimodal World Models for Physical AI"
+    },
+    {
+     "title": "SANA-WM: minute-scale world modeling",
+     "url": "https://nvlabs.github.io/Sana/WM/",
+     "body": "<a href=\"https://huggingface.co/nvidia\">NVIDIA</a>'s 2.6B-parameter open world model generates minute-long 720p video with camera control on modest compute (<a href=\"https://nvlabs.github.io/Sana/WM/\">project page</a>).",
+     "badges": [
+      [
+       "87 HF upvotes",
+       "https://huggingface.co/papers/2605.15178",
+       "hf"
+      ],
+      [
+       "405 HN points",
+       "https://news.ycombinator.com/item?id=48159445",
+       "hn"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2605.15178"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2605.15178"
+      ],
+      [
+       "Project page",
+       "https://nvlabs.github.io/Sana/WM/"
+      ]
+     ],
+     "byline": "NVIDIA · arXiv 2605.15178 · on HF Daily Papers 2026-05-15",
+     "tags": [
+      "World model",
+      "Open source"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2605.15178.png",
+     "img_alt": "SANA-WM: Efficient Minute-Scale World Modeling with Hybrid Linear Diffusion Transformer"
+    },
+    {
+     "title": "LingBot-Map: streaming 3D reconstruction",
+     "url": "https://technology.robbyant.com/lingbot-map",
+     "body": "<a href=\"https://huggingface.co/Robbyant\">Robbyant</a>'s feed-forward streaming 3D reconstruction model became the most-starred spatial-AI repo of the quarter (an ECCV 2026 best-paper candidate, per the repo).",
+     "badges": [
+      [
+       "41 HF upvotes",
+       "https://huggingface.co/papers/2604.14141",
+       "hf"
+      ],
+      [
+       "19.5K GitHub stars",
+       "https://github.com/robbyant/lingbot-map",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2604.14141"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2604.14141"
+      ],
+      [
+       "Code",
+       "https://github.com/robbyant/lingbot-map"
+      ],
+      [
+       "Project page",
+       "https://technology.robbyant.com/lingbot-map"
+      ]
+     ],
+     "byline": "Robbyant · arXiv 2604.14141 · on HF Daily Papers 2026-04-16",
+     "tags": [
+      "3D reconstruction",
+      "SLAM"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2604.14141.png",
+     "img_alt": "Geometric Context Transformer for Streaming 3D Reconstruction"
+    },
+    {
+     "title": "HY-World 2.0",
+     "url": "https://3d-models.hunyuan.tencent.com/world/",
+     "body": "<a href=\"https://huggingface.co/tencent\">Tencent Hunyuan</a> generates navigable 3D Gaussian-splat worlds from text, images or video.",
+     "badges": [
+      [
+       "125 HF upvotes",
+       "https://huggingface.co/papers/2604.14268",
+       "hf"
+      ],
+      [
+       "2.9K GitHub stars",
+       "https://github.com/Tencent-Hunyuan/HY-World-2.0",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2604.14268"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2604.14268"
+      ],
+      [
+       "Code",
+       "https://github.com/Tencent-Hunyuan/HY-World-2.0"
+      ],
+      [
+       "Project page",
+       "https://3d-models.hunyuan.tencent.com/world/"
+      ]
+     ],
+     "byline": "arXiv 2604.14268 · on HF Daily Papers 2026-04-17",
+     "tags": [
+      "World model",
+      "3D"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2604.14268.png",
+     "img_alt": "HY-World 2.0: A Multi-Modal World Model for Reconstructing, Generating, and Simulating 3D Worlds"
+    },
+    {
+     "title": "OpenWorldLib: A Unified Codebase and Definition of Advanced World Models",
+     "url": "https://wcny4qa9krto.feishu.cn/wiki/XtPJwf5XQipP7RkeVv0ckyWlnNd",
+     "body": "<a href=\"https://huggingface.co/papers/2604.04707\">Peking University</a> researchers propose a shared definition and one codebase for world models with perception, interaction and memory.",
+     "badges": [
+      [
+       "176 HF upvotes",
+       "https://huggingface.co/papers/2604.04707",
+       "hf"
+      ],
+      [
+       "898 GitHub stars",
+       "https://github.com/OpenDCAI/OpenWorldLib",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2604.04707"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2604.04707"
+      ],
+      [
+       "Code",
+       "https://github.com/OpenDCAI/OpenWorldLib"
+      ],
+      [
+       "Project page",
+       "https://wcny4qa9krto.feishu.cn/wiki/XtPJwf5XQipP7RkeVv0ckyWlnNd"
+      ]
+     ],
+     "byline": "Peking University · arXiv 2604.04707 · on HF Daily Papers 2026-04-07",
+     "tags": [
+      "World model",
+      "Open source"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2604.04707.png",
+     "img_alt": "OpenWorldLib: A Unified Codebase and Definition of Advanced World Models"
+    },
+    {
+     "title": "World Action Models: The Next Frontier in Embodied AI",
+     "url": "https://openmoss.github.io/Awesome-WAM/",
+     "body": "<a href=\"https://github.com/OpenMOSS\">OpenMOSS</a>'s survey argues \"world action models\" that predict both states and actions are the next step for embodied policies.",
+     "badges": [
+      [
+       "74 HF upvotes",
+       "https://huggingface.co/papers/2605.12090",
+       "hf"
+      ],
+      [
+       "1.5K GitHub stars",
+       "https://github.com/OpenMOSS/Awesome-WAM",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2605.12090"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2605.12090"
+      ],
+      [
+       "Code",
+       "https://github.com/OpenMOSS/Awesome-WAM"
+      ],
+      [
+       "Project page",
+       "https://openmoss.github.io/Awesome-WAM/"
+      ]
+     ],
+     "byline": "OpenMOSS · arXiv 2605.12090 · on HF Daily Papers 2026-05-13",
+     "tags": [
+      "World model",
+      "Survey"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2605.12090.png",
+     "img_alt": "World Action Models: The Next Frontier in Embodied AI"
+    },
+    {
+     "title": "Matrix-Game 3.0: Real-Time and Streaming Interactive World Model with Long-Horizon Memory",
+     "url": "https://matrix-game-v3.github.io/",
+     "body": "Matrix-Game 3.0 streams an interactive 720p world in real time with long-horizon memory.",
+     "badges": [
+      [
+       "50 HF upvotes",
+       "https://huggingface.co/papers/2604.08995",
+       "hf"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2604.08995"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2604.08995"
+      ],
+      [
+       "Project page",
+       "https://matrix-game-v3.github.io/"
+      ]
+     ],
+     "byline": "arXiv 2604.08995 · on HF Daily Papers 2026-04-13",
+     "tags": [
+      "World model",
+      "Interactive"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2604.08995.png",
+     "img_alt": "Matrix-Game 3.0: Real-Time and Streaming Interactive World Model with Long-Horizon Memory"
+    },
+    {
+     "title": "Qwen-RobotWorld Technical Report: Unifying Embodied World Modeling through Language-Conditioned Video Generation",
+     "url": "https://pre.qwen.ai/blog?id=qwen-robotworld",
+     "body": "<a href=\"https://huggingface.co/Qwen\">Qwen</a> trains a language-conditioned video world model that predicts futures across many robot types.",
+     "badges": [
+      [
+       "46 HF upvotes",
+       "https://huggingface.co/papers/2606.17030",
+       "hf"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2606.17030"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2606.17030"
+      ],
+      [
+       "Project page",
+       "https://pre.qwen.ai/blog?id=qwen-robotworld"
+      ]
+     ],
+     "byline": "Qwen · arXiv 2606.17030 · on HF Daily Papers 2026-06-16",
+     "tags": [
+      "World model",
+      "Robotics"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2606.17030.png",
+     "img_alt": "Qwen-RobotWorld Technical Report: Unifying Embodied World Modeling through Language-Conditioned Video Generation"
+    },
+    {
+     "title": "WildDet3D: Scaling Promptable 3D Detection in the Wild",
+     "url": "https://allenai.github.io/WildDet3D/",
+     "body": "<a href=\"https://allenai.org/\">Ai2</a> scales promptable 3D object detection in the wild with a new large dataset.",
+     "badges": [
+      [
+       "85 HF upvotes",
+       "https://huggingface.co/papers/2604.08626",
+       "hf"
+      ],
+      [
+       "642 GitHub stars",
+       "https://github.com/allenai/WildDet3D",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2604.08626"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2604.08626"
+      ],
+      [
+       "Code",
+       "https://github.com/allenai/WildDet3D"
+      ],
+      [
+       "Project page",
+       "https://allenai.github.io/WildDet3D/"
+      ]
+     ],
+     "byline": "Ai2 · arXiv 2604.08626 · on HF Daily Papers 2026-04-13",
+     "tags": [
+      "3D",
+      "Perception"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2604.08626.png",
+     "img_alt": "WildDet3D: Scaling Promptable 3D Detection in the Wild"
+    },
+    {
+     "title": "TriSplat: Simulation-Ready Feed-Forward 3D Scene Reconstruction",
+     "url": "https://lhmd.top/trisplat/#interactive",
+     "body": "Feed-forward reconstruction that outputs simulation-ready triangle meshes from a single image.",
+     "badges": [
+      [
+       "54 HF upvotes",
+       "https://huggingface.co/papers/2605.26115",
+       "hf"
+      ],
+      [
+       "365 GitHub stars",
+       "https://github.com/ziplab/TriSplat",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2605.26115"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2605.26115"
+      ],
+      [
+       "Code",
+       "https://github.com/ziplab/TriSplat"
+      ],
+      [
+       "Project page",
+       "https://lhmd.top/trisplat/#interactive"
+      ]
+     ],
+     "byline": "Zhejiang University · arXiv 2605.26115 · on HF Daily Papers 2026-05-26",
+     "tags": [
+      "3D",
+      "Sim-ready"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2605.26115.png",
+     "img_alt": "TriSplat: Simulation-Ready Feed-Forward 3D Scene Reconstruction"
+    }
+   ]
+  },
+  {
+   "heading": "VLAs & Robot Policies",
+   "items": [
+    {
+     "title": "Physical Intelligence π0.7",
+     "url": "https://www.pi.website/blog/pi07",
+     "body": "<a href=\"https://www.pi.website/\">Physical Intelligence</a>'s next generalist model (<a href=\"https://arxiv.org/abs/2604.15483\">arXiv 2604.15483</a>). In June PI and NVIDIA also showed robot policies being <a href=\"https://x.com/physical_int/status/2067678249904493008\">evaluated entirely inside a world model</a>.",
+     "byline": "Physical Intelligence · Apr 16",
+     "tags": [
+      "VLA",
+      "Launch"
+     ],
+     "img": "",
+     "img_alt": "Physical Intelligence π0.7",
+     "refs": [],
+     "badges": [
+      [
+       "892 likes",
+       "https://x.com/physical_int/status/2067678249904493008",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Gemini Robotics-ER 1.6, now inside Boston Dynamics Spot",
+     "url": "https://deepmind.google/blog/gemini-robotics-er-1-6/",
+     "body": "<a href=\"https://deepmind.google/\">Google DeepMind</a> upgraded its embodied-reasoning model for spatial understanding and planning (<a href=\"https://x.com/GoogleDeepMind/status/2044069878781390929\">launch post</a>) and announced it now powers <a href=\"https://x.com/GoogleDeepMind/status/2044763625680765408\">Spot</a> (1.6K likes).",
+     "byline": "Google DeepMind · Apr 14",
+     "tags": [
+      "Embodied reasoning",
+      "Launch"
+     ],
+     "img": "",
+     "img_alt": "Gemini Robotics-ER 1.6, now inside Boston Dynamics Spot",
+     "refs": [],
+     "badges": [
+      [
+       "2.5K likes",
+       "https://x.com/GoogleDeepMind/status/2044069878781390929",
+       "x"
+      ],
+      [
+       "219 HN points",
+       "https://news.ycombinator.com/item?id=47779094",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "MolmoAct2: action reasoning for real-world deployment",
+     "url": "https://allenai.org/blog/molmoact2",
+     "body": "<a href=\"https://allenai.org/\">Ai2</a>'s open action-reasoning model, with open action tokenizers and data; Ai2 says artifacts passed <a href=\"https://x.com/allen_ai/status/2060033532295028988\">400K downloads</a> in under a month, and it <a href=\"https://x.com/LeRobotHF/status/2059984996492832778\">landed in LeRobot</a>. It was the most-upvoted robotics paper on HF this quarter.",
+     "badges": [
+      [
+       "229 HF upvotes",
+       "https://huggingface.co/papers/2605.02881",
+       "hf"
+      ],
+      [
+       "842 GitHub stars",
+       "https://github.com/allenai/molmoact2",
+       "gh"
+      ],
+      [
+       "295 likes",
+       "https://x.com/allen_ai/status/2051708880455868501",
+       "x"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2605.02881"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2605.02881"
+      ],
+      [
+       "Code",
+       "https://github.com/allenai/molmoact2"
+      ],
+      [
+       "Project page",
+       "https://allenai.org/blog/molmoact2"
+      ]
+     ],
+     "byline": "Ai2 · arXiv 2605.02881 · on HF Daily Papers 2026-05-05",
+     "tags": [
+      "VLA",
+      "Open source"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2605.02881.png",
+     "img_alt": "MolmoAct2: Action Reasoning Models for Real-world Deployment"
+    },
+    {
+     "title": "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments",
+     "url": "https://qwen.ai/blog?id=qwenvla",
+     "body": "<a href=\"https://huggingface.co/Qwen\">Qwen</a> unifies manipulation, navigation and driving in one vision-language-action model.",
+     "badges": [
+      [
+       "141 HF upvotes",
+       "https://huggingface.co/papers/2605.30280",
+       "hf"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2605.30280"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2605.30280"
+      ],
+      [
+       "Project page",
+       "https://qwen.ai/blog?id=qwenvla"
+      ]
+     ],
+     "byline": "Qwen · arXiv 2605.30280 · on HF Daily Papers 2026-05-29",
+     "tags": [
+      "VLA"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2605.30280.png",
+     "img_alt": "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments"
+    },
+    {
+     "title": "NVIDIA Isaac GR00T N1.7 early access",
+     "url": "https://x.com/NVIDIARobotics/status/2045172389244240209",
+     "body": "<a href=\"https://developer.nvidia.com/isaac/gr00t\">NVIDIA</a> opened early access to its open, commercially licensed humanoid VLA (<a href=\"https://huggingface.co/nvidia/GR00T-N1.7-3B\">weights</a>).",
+     "byline": "NVIDIA Robotics · Apr 17",
+     "tags": [
+      "VLA",
+      "Humanoids"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2045172361310117888/img/vktFgwb6e20C9b_l.jpg",
+     "img_alt": "NVIDIA Isaac GR00T N1.7 early access",
+     "refs": [],
+     "badges": [
+      [
+       "697 likes",
+       "https://x.com/NVIDIARobotics/status/2045172389244240209",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Generalist GEN-1",
+     "url": "https://www.therobotreport.com/top-10-robotics-stories-april-2026/",
+     "body": "<a href=\"https://generalistai.com/\">Generalist AI</a> claims 99% success where earlier models hit 64%, about 3x faster, with one hour of robot data per task (company figures, via <a href=\"https://www.therobotreport.com/top-10-robotics-stories-april-2026/\">The Robot Report</a>).",
+     "byline": "Generalist AI · April",
+     "tags": [
+      "Foundation model",
+      "Launch"
+     ],
+     "img": "https://www.therobotreport.com/wp-content/uploads/2026/05/TRR-AprilTop10-2026-featured.jpg",
+     "img_alt": "Generalist GEN-1",
+     "refs": [],
+     "badges": [
+      [
+       "125 likes",
+       "https://x.com/GeneralistAI/status/2065436787187609610",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "RLDX-1",
+     "url": "http://rlwrld.ai/rldx-1",
+     "body": "<a href=\"https://huggingface.co/RLWRLD\">RLWRLD</a>'s dexterous-manipulation policy fuses many sensor streams in a multi-stream action transformer.",
+     "badges": [
+      [
+       "106 HF upvotes",
+       "https://huggingface.co/papers/2605.03269",
+       "hf"
+      ],
+      [
+       "368 GitHub stars",
+       "https://github.com/RLWRLD/RLDX-1",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2605.03269"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2605.03269"
+      ],
+      [
+       "Code",
+       "https://github.com/RLWRLD/RLDX-1"
+      ],
+      [
+       "Project page",
+       "http://rlwrld.ai/rldx-1"
+      ]
+     ],
+     "byline": "RLWRLD · arXiv 2605.03269 · on HF Daily Papers 2026-05-07",
+     "tags": [
+      "VLA",
+      "Dexterity"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2605.03269.png",
+     "img_alt": "RLDX-1 Technical Report"
+    },
+    {
+     "title": "HY-Embodied-0.5: Embodied Foundation Models for Real-World Agents",
+     "url": "https://arxiv.org/abs/2604.07430",
+     "body": "<a href=\"https://huggingface.co/tencent\">Tencent Hunyuan</a>'s embodied foundation model family for perception and reasoning on real agents.",
+     "badges": [
+      [
+       "114 HF upvotes",
+       "https://huggingface.co/papers/2604.07430",
+       "hf"
+      ],
+      [
+       "881 GitHub stars",
+       "https://github.com/Tencent-Hunyuan/HY-Embodied",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2604.07430"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2604.07430"
+      ],
+      [
+       "Code",
+       "https://github.com/Tencent-Hunyuan/HY-Embodied"
+      ]
+     ],
+     "byline": "Tencent Hunyuan · arXiv 2604.07430 · on HF Daily Papers 2026-04-10",
+     "tags": [
+      "Embodied",
+      "Foundation model"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2604.07430.png",
+     "img_alt": "HY-Embodied-0.5: Embodied Foundation Models for Real-World Agents"
+    },
+    {
+     "title": "Geometric Action Model for Robot Policy Learning",
+     "url": "https://cvlab-kaist.github.io/Geometric-Action-Model/",
+     "body": "Builds language-conditioned manipulation policies on top of pretrained geometric foundation models.",
+     "badges": [
+      [
+       "109 HF upvotes",
+       "https://huggingface.co/papers/2606.17046",
+       "hf"
+      ],
+      [
+       "208 GitHub stars",
+       "https://github.com/cvlab-kaist/Geometric-Action-Model",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2606.17046"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2606.17046"
+      ],
+      [
+       "Code",
+       "https://github.com/cvlab-kaist/Geometric-Action-Model"
+      ],
+      [
+       "Project page",
+       "https://cvlab-kaist.github.io/Geometric-Action-Model/"
+      ]
+     ],
+     "byline": "ETH Zürich · arXiv 2606.17046 · on HF Daily Papers 2026-06-16",
+     "tags": [
+      "Policy",
+      "3D"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2606.17046.png",
+     "img_alt": "Geometric Action Model for Robot Policy Learning"
+    },
+    {
+     "title": "OneVL: One-Step Latent Reasoning and Planning with Vision-Language Explanation",
+     "url": "https://xiaomi-embodied-intelligence.github.io/OneVL/",
+     "body": "<a href=\"https://huggingface.co/papers/2604.18486\">Xiaomi</a> compresses chain-of-thought for driving into one latent step with language and world-model supervision.",
+     "badges": [
+      [
+       "93 HF upvotes",
+       "https://huggingface.co/papers/2604.18486",
+       "hf"
+      ],
+      [
+       "483 GitHub stars",
+       "https://github.com/xiaomi-research/onevl",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2604.18486"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2604.18486"
+      ],
+      [
+       "Code",
+       "https://github.com/xiaomi-research/onevl"
+      ],
+      [
+       "Project page",
+       "https://xiaomi-embodied-intelligence.github.io/OneVL/"
+      ]
+     ],
+     "byline": "Xiaomi Research · arXiv 2604.18486 · on HF Daily Papers 2026-04-21",
+     "tags": [
+      "AV",
+      "VLA"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2604.18486.png",
+     "img_alt": "OneVL: One-Step Latent Reasoning and Planning with Vision-Language Explanation"
+    },
+    {
+     "title": "Humanoid-GPT: Scaling Data and Structure for Zero-Shot Motion Tracking",
+     "url": "https://qizekun.github.io/Humanoid-GPT/",
+     "body": "<a href=\"https://github.com/GalaxyGeneralRobotics\">Galbot</a> trains a GPT-style motion tracker on a billion-scale motion corpus for zero-shot humanoid control.",
+     "badges": [
+      [
+       "41 HF upvotes",
+       "https://huggingface.co/papers/2606.03985",
+       "hf"
+      ],
+      [
+       "502 GitHub stars",
+       "https://github.com/GalaxyGeneralRobotics/Humanoid-GPT",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2606.03985"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2606.03985"
+      ],
+      [
+       "Code",
+       "https://github.com/GalaxyGeneralRobotics/Humanoid-GPT"
+      ],
+      [
+       "Project page",
+       "https://qizekun.github.io/Humanoid-GPT/"
+      ]
+     ],
+     "byline": "galbot · arXiv 2606.03985 · on HF Daily Papers 2026-06-03",
+     "tags": [
+      "Humanoids",
+      "Control"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2606.03985.png",
+     "img_alt": "Humanoid-GPT: Scaling Data and Structure for Zero-Shot Motion Tracking"
+    }
+   ]
+  },
+  {
+   "heading": "Sim & Robot Learning / Data",
+   "items": [
+    {
+     "title": "ENPIRE: 8 coding agents run their own robot research",
+     "url": "https://x.com/DrJimFan/status/2066921736369766762",
+     "body": "<a href=\"https://research.nvidia.com/labs/gear/\">NVIDIA GEAR</a>'s Jim Fan gave Codex agents a robot fleet, GPUs and a token budget to run experiments autonomously, then followed with <a href=\"https://x.com/DrJimFan/status/2072004190856212902\">ASPIRE</a>, a self-growing robot skills library. His Sequoia talk <a href=\"https://x.com/DrJimFan/status/2052758642781487237\">Robotics: Endgame</a> drew 4.0K likes.",
+     "byline": "@DrJimFan · Jun 16 – Jun 30",
+     "tags": [
+      "Agents",
+      "Robot learning",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2066910077886570496/img/8muvq7KrUsQlpW96.jpg",
+     "img_alt": "ENPIRE: 8 coding agents run their own robot research",
+     "refs": [],
+     "badges": [
+      [
+       "3.7K likes",
+       "https://x.com/DrJimFan/status/2066921736369766762",
+       "x"
+      ],
+      [
+       "687.3K views",
+       "https://x.com/DrJimFan/status/2066921736369766762",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "LeRobot's 'Unfolding Robotics' cloth-folding recipe",
+     "url": "https://x.com/LeRobotHF/status/2041542790610297259",
+     "body": "<a href=\"https://github.com/huggingface/lerobot\">Hugging Face LeRobot</a> published how it trained folding on 8 bimanual setups with 100+ hours of demos, then shipped <a href=\"https://x.com/LeRobotHF/status/2049095159569125505\">lerobot-rollout</a> and <a href=\"https://x.com/LeRobotHF/status/2054247269914828905\">easier RL</a>.",
+     "byline": "LeRobot · Apr 7",
+     "tags": [
+      "Open source",
+      "Data"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2041538290994601984/img/edOdHNnMEFBRqPpu.jpg",
+     "img_alt": "LeRobot's 'Unfolding Robotics' cloth-folding recipe",
+     "refs": [],
+     "badges": [
+      [
+       "790 likes",
+       "https://x.com/LeRobotHF/status/2041542790610297259",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "CaP-X: open-source agents that write robot code",
+     "url": "https://x.com/DrJimFan/status/2039358115318243352",
+     "body": "NVIDIA open-sourced agentic \"code as policies\" tooling; NVIDIA also released <a href=\"https://x.com/NVIDIARobotics/status/2042407241773461942\">RoboLab</a>, a cross-robot simulation benchmark.",
+     "byline": "@DrJimFan · Apr 1",
+     "tags": [
+      "Agents",
+      "Sim"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2039345467038081024/img/0d_LMqHb3PiFLReP.jpg",
+     "img_alt": "CaP-X: open-source agents that write robot code",
+     "refs": [],
+     "badges": [
+      [
+       "739 likes",
+       "https://x.com/DrJimFan/status/2039358115318243352",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "BitRobot's open humanoid whole-body teleop dataset",
+     "url": "https://x.com/LeRobotHF/status/2069774822188495017",
+     "body": "Billed as the largest open humanoid teleop dataset from real homes, with <a href=\"https://x.com/UnitreeRobotics/status/2069770066594550119\">Unitree</a> support; LeRobot re-encoded ~10TB to ~2TB.",
+     "byline": "LeRobot · Jun 24",
+     "tags": [
+      "Dataset",
+      "Humanoids"
+     ],
+     "img": "https://pbs.twimg.com/card_img/2128149619926605824/54g3JsR8?format=jpg&name=medium",
+     "img_alt": "BitRobot's open humanoid whole-body teleop dataset",
+     "refs": [],
+     "badges": [
+      [
+       "276 likes",
+       "https://x.com/LeRobotHF/status/2069774822188495017",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "HumanNet: Scaling Human-centric Video Learning to One Million Hours",
+     "url": "https://dagroup-pku.github.io/HumanNet/",
+     "body": "<a href=\"https://github.com/DAGroup-PKU\">PKU DAGroup</a>: one million hours of annotated human-centric video, which the authors say can stand in for robot data in VLA training.",
+     "badges": [
+      [
+       "53 HF upvotes",
+       "https://huggingface.co/papers/2605.06747",
+       "hf"
+      ],
+      [
+       "376 GitHub stars",
+       "https://github.com/DAGroup-PKU/HumanNet",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2605.06747"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2605.06747"
+      ],
+      [
+       "Code",
+       "https://github.com/DAGroup-PKU/HumanNet"
+      ],
+      [
+       "Project page",
+       "https://dagroup-pku.github.io/HumanNet/"
+      ]
+     ],
+     "byline": "arXiv 2605.06747 · on HF Daily Papers 2026-05-11",
+     "tags": [
+      "Dataset",
+      "Egocentric"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2605.06747.png",
+     "img_alt": "HumanNet: Scaling Human-centric Video Learning to One Million Hours"
+    },
+    {
+     "title": "ACE-Ego-0: Unifying Egocentric Human and Robotic Data for VLA Pretraining",
+     "url": "https://acerobotics-vla.github.io/ACE-Ego/",
+     "body": "<a href=\"https://huggingface.co/papers/2606.17200\">CUHK</a> mixes egocentric human video with robot trajectories for VLA pretraining.",
+     "badges": [
+      [
+       "52 HF upvotes",
+       "https://huggingface.co/papers/2606.17200",
+       "hf"
+      ],
+      [
+       "58 GitHub stars",
+       "https://github.com/ACERobotics-VLA/ACE-Ego-0",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2606.17200"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2606.17200"
+      ],
+      [
+       "Code",
+       "https://github.com/ACERobotics-VLA/ACE-Ego-0"
+      ],
+      [
+       "Project page",
+       "https://acerobotics-vla.github.io/ACE-Ego/"
+      ]
+     ],
+     "byline": "CUHK · arXiv 2606.17200 · on HF Daily Papers 2026-06-17",
+     "tags": [
+      "Dataset",
+      "VLA"
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2606.17200.png",
+     "img_alt": "ACE-Ego-0: Unifying Egocentric Human and Robotic Data for VLA Pretraining"
+    },
+    {
+     "title": "DexJoCo: A Benchmark and Toolkit for Task-Oriented Dexterous Manipulation on MuJoCo",
+     "url": "https://dexjoco.github.io/",
+     "body": "Eleven tool-use and bimanual dexterous tasks on MuJoCo, plus a low-cost data-collection rig.",
+     "badges": [
+      [
+       "54 HF upvotes",
+       "https://huggingface.co/papers/2605.16257",
+       "hf"
+      ],
+      [
+       "303 GitHub stars",
+       "https://github.com/brave-eai/dexjoco",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2605.16257"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2605.16257"
+      ],
+      [
+       "Code",
+       "https://github.com/brave-eai/dexjoco"
+      ],
+      [
+       "Project page",
+       "https://dexjoco.github.io/"
+      ]
+     ],
+     "byline": "arXiv 2605.16257 · on HF Daily Papers 2026-05-18",
+     "tags": [
+      "Benchmark",
+      "Dexterity"
+     ],
+     "img": "",
+     "img_alt": "DexJoCo: A Benchmark and Toolkit for Task-Oriented Dexterous Manipulation on MuJoCo"
+    },
+    {
+     "title": "Playful Agentic Robot Learning",
+     "url": "https://playful-rats.github.io/",
+     "body": "<a href=\"https://huggingface.co/papers/2606.19419\">UC Berkeley</a>: robots learn reusable skills through self-directed play.",
+     "badges": [
+      [
+       "48 HF upvotes",
+       "https://huggingface.co/papers/2606.19419",
+       "hf"
+      ],
+      [
+       "149 GitHub stars",
+       "https://github.com/Playful-RATs/rats",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2606.19419"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2606.19419"
+      ],
+      [
+       "Code",
+       "https://github.com/Playful-RATs/rats"
+      ],
+      [
+       "Project page",
+       "https://playful-rats.github.io/"
+      ]
+     ],
+     "byline": "UC Berkeley · arXiv 2606.19419 · on HF Daily Papers 2026-06-19",
+     "tags": [
+      "Robot learning"
+     ],
+     "img": "",
+     "img_alt": "Playful Agentic Robot Learning"
+    },
+    {
+     "title": "PhysX-Omni: Unified Simulation-Ready Physical 3D Generation for Rigid, Deformable, and Articulated Objects",
+     "url": "https://physx-omni.github.io",
+     "body": "Generates simulation-ready 3D assets with physical properties across rigid, deformable and articulated objects.",
+     "badges": [
+      [
+       "51 HF upvotes",
+       "https://huggingface.co/papers/2605.21572",
+       "hf"
+      ],
+      [
+       "335 GitHub stars",
+       "https://github.com/physx-omni/PhysX-Omni",
+       "gh"
+      ]
+     ],
+     "refs": [
+      [
+       "arXiv",
+       "https://arxiv.org/abs/2605.21572"
+      ],
+      [
+       "HF paper",
+       "https://huggingface.co/papers/2605.21572"
+      ],
+      [
+       "Code",
+       "https://github.com/physx-omni/PhysX-Omni"
+      ],
+      [
+       "Project page",
+       "https://physx-omni.github.io"
+      ]
+     ],
+     "byline": "arXiv 2605.21572 · on HF Daily Papers 2026-05-22",
+     "tags": [
+      "Sim",
+      "3D"
+     ],
+     "img": "",
+     "img_alt": "PhysX-Omni: Unified Simulation-Ready Physical 3D Generation for Rigid, Deformable, and Articulated Objects"
+    }
+   ]
+  },
+  {
+   "heading": "Hardware & Sensors",
+   "items": [
+    {
+     "title": "Hugging Face releases an open biped humanoid for about $2,500 in parts",
+     "url": "https://huggingface.co/blog/virgilebatto/lerobot-humanoid",
+     "body": "The <a href=\"https://github.com/huggingface/lerobot-humanoid\">LeRobot Humanoid</a> ships with open CAD and software (<a href=\"https://huggingface.co/blog/virgilebatto/lerobot-humanoid\">HF blog</a>; <a href=\"https://x.com/lukas_m_ziegler/status/2057515219946205399\">X post</a>).",
+     "byline": "Hugging Face · May",
+     "tags": [
+      "Open hardware",
+      "Humanoids"
+     ],
+     "img": "",
+     "img_alt": "Hugging Face releases an open biped humanoid for about $2,500 in parts",
+     "refs": [],
+     "badges": [
+      [
+       "261 likes",
+       "https://x.com/lukas_m_ziegler/status/2057515219946205399",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "NVIDIA Isaac GR00T Reference Humanoid",
+     "url": "https://x.com/TheHumanoidHub/status/2061318102038745315",
+     "body": "Jensen Huang unveiled an open humanoid reference design at GTC Taipei.",
+     "byline": "GTC Taipei · Jun 1",
+     "tags": [
+      "Humanoids",
+      "Reference design"
+     ],
+     "img": "",
+     "img_alt": "NVIDIA Isaac GR00T Reference Humanoid",
+     "refs": [],
+     "badges": [
+      [
+       "165 likes",
+       "https://x.com/TheHumanoidHub/status/2061318102038745315",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "text-to-cad: design physical products with AI",
+     "url": "https://github.com/earthtojake/text-to-cad",
+     "body": "An open-source text-to-CAD tool that became one of the quarter's fastest-starred hardware repos.",
+     "byline": "GitHub · created Apr 22",
+     "tags": [
+      "Tools",
+      "CAD"
+     ],
+     "img": "",
+     "img_alt": "text-to-cad: design physical products with AI",
+     "refs": [],
+     "badges": [
+      [
+       "28.1K GitHub stars",
+       "https://github.com/earthtojake/text-to-cad",
+       "gh"
+      ]
+     ]
+    },
+    {
+     "title": "Asimov v1 open-source humanoid and OpenArm",
+     "url": "https://github.com/menloresearch/asimov-1",
+     "body": "<a href=\"https://github.com/menloresearch\">Menlo Research</a> posted v1 of its open humanoid; <a href=\"https://x.com/lukas_m_ziegler/status/2043595780695457957\">OpenArm</a> offers full CAD and control code for a humanoid arm.",
+     "byline": "GitHub · Apr 8",
+     "tags": [
+      "Open hardware"
+     ],
+     "img": "",
+     "img_alt": "Asimov v1 open-source humanoid and OpenArm",
+     "refs": [],
+     "badges": [
+      [
+       "1.6K GitHub stars",
+       "https://github.com/menloresearch/asimov-1",
+       "gh"
+      ]
+     ]
+    },
+    {
+     "title": "Espressif announces the ESP32-S31",
+     "url": "https://www.espressif.com/en/products/socs/esp32-s31",
+     "body": "Espressif's new SoC drew the quarter's biggest maker-chip thread (<a href=\"https://news.ycombinator.com/item?id=48385965\">HN thread</a>, 200 comments)",
+     "byline": "Hacker News · 2026-06-03",
+     "tags": [
+      "Chips",
+      "Makers",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "Espressif announces the ESP32-S31",
+     "refs": [],
+     "badges": [
+      [
+       "362 HN points",
+       "https://news.ycombinator.com/item?id=48385965",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "CARA 2.0: 'I built a better robot dog'",
+     "url": "https://www.aaedmusa.com/projects/cara2",
+     "body": "<a href=\"https://www.aaedmusa.com/projects/cara2\">Aaed Musa</a>'s capstan-drive quadruped write-up (<a href=\"https://news.ycombinator.com/item?id=48005432\">HN thread</a>, 65 comments)",
+     "byline": "Hacker News · 2026-05-04",
+     "tags": [
+      "Open hardware",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "CARA 2.0: 'I built a better robot dog'",
+     "refs": [],
+     "badges": [
+      [
+       "477 HN points",
+       "https://news.ycombinator.com/item?id=48005432",
+       "hn"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Dec 4, 2026 for Latent Worlds DevRel from Hugging Face Daily Papers (every day Apr 1 – Jun 30 pulled via the HF API), arXiv, GitHub, Hacker News (Algolia API), X (X API) and lab pages. HF upvotes, GitHub stars, X counts and HN points are lifetime counts read Dec 4, 2026. Paper dates are the day each paper appeared on HF Daily Papers. Benchmark and download figures are the labs' own claims."
+}
