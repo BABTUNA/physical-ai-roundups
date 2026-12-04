@@ -8,6 +8,9 @@ Output: <YYYY-MM-DD>/<kind>.html         one page ("paper") per kind and date
         research/<date>.html, news/<date>.html   redirect stubs for the old URLs (LEGACY_DATES only)
 One-off "idea vault" pages (not part of any date folder): data/ideas/<slug>.json (kind "ideas") -> ideas/<slug>.html,
 linked from the home page under "Idea vaults". Kept in a subfolder so the data/*.json glob above never sees them.
+Archive papers (quarterly and monthly summaries): data/archive/<kind>-<period>.json, kind in research/news/viral,
+period "YYYY-Qn" (quarter) or "YYYY-MM" (month) -> archive/<period>/<kind>.html, archive/<period>/index.html, archive/index.html.
+Linked from a banner at the top of the home page. See README "Recipe: archive papers".
 """
 import json, glob, os, re, html
 from urllib.parse import urlparse
@@ -172,7 +175,7 @@ def render_ideas(ed):
     os.makedirs("ideas", exist_ok=True)
     open(f"ideas/{slg}.html", "w", encoding="utf-8").write("\n".join(o))
 
-def count_items(ed): return sum(len(s["items"]) for s in ed["sections"])
+def count_items(ed): return sum(len(s.get("items", [])) + sum(len(g["items"]) for g in s.get("groups", [])) for s in ed["sections"])
 
 def paper_card(x, weekly=False):
     n, _, blurb = KINDS[x["kind"]]
@@ -198,13 +201,17 @@ def landing(date, eds):
     o.append('<footer><a href="../index.html">← All dates</a></footer></div></body></html>')
     open(f"{date}/index.html", "w", encoding="utf-8").write("\n".join(o))
 
-def home(by_date, vaults=()):
+def home(by_date, vaults=(), by_period=None):
     dates = sorted(by_date, reverse=True)
     latest = sorted(by_date[dates[0]], key=lambda x: ORDER.index(x["kind"]))
     og = next((x.get("og_image") for x in latest if x.get("og_image")), None)
     desc = "Daily Physical AI research, news, and viral & project-ideas papers for Latent Worlds DevRel. Newest: " + latest[0]["date_label"]
     o = [head("Physical AI Roundups", desc, og, SITE + "/", "", "website"), topbar("")]
-    o.append('<header class="masthead"><div class="kicker">Papers · Launches · News · Funding · Viral</div><h1><a href="index.html">Physical AI Roundups</a></h1><div class="dateline">One folder per day, newest first</div></header><ul class="editions">')
+    o.append('<header class="masthead"><div class="kicker">Papers · Launches · News · Funding · Viral</div><h1><a href="index.html">Physical AI Roundups</a></h1><div class="dateline">One folder per day, newest first</div></header>')
+    if by_period:   # prominent archive banner
+        ps = sorted(by_period, reverse=True)
+        o.append('<a class="archbanner" href="archive/index.html"><span class="wkbadge archbadge">Archive</span> <b>The Archive: every quarter and month of 2026, summarized</b><span>' + str(len(by_period)) + (' period' if len(by_period) == 1 else ' periods') + ' · Research, News and Viral &amp; Project Ideas →</span></a>')
+    o.append('<ul class="editions">')
     for d in dates:
         eds = sorted(by_date[d], key=lambda x: ORDER.index(x["kind"]))
         lk = lambda xs: " · ".join(f'<a href="{d}/{x["kind"]}.html">{e(KINDS[x["kind"]][0])}</a>' for x in xs)
@@ -250,6 +257,115 @@ def redirects(by_date):
         for k in ("research", "news"):   # legacy v1 URLs
             if k in have: stub_to(f"{k}/{old}.html", f"../{new}/{k}.html", KINDS[k][0], f"{SITE}/{new}/{k}.html")
 
+# ---------------------------------------------------------------- archive (quarterly + monthly summaries)
+ARCH = {"research": ("Research", "Papers & technical launches by field"),
+        "news": ("News", "Funding · Autonomous vehicles · Robotics labs · Policy"),
+        "viral": ("Viral & Project Ideas", "Maker builds · Viral posts · Ideas · Videos")}
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+def period_info(p):
+    """'2026-Q1' -> ('quarter', 'Q1 2026', 'January–March 2026', ['2026-01','2026-02','2026-03']); '2026-01' -> ('month', ...)."""
+    y, r = p.split("-")
+    if r.startswith("Q"):
+        q = int(r[1]); ms = [3 * (q - 1) + i for i in (1, 2, 3)]
+        return "quarter", f"Q{q} {y}", f"{MONTHS[ms[0]-1]}–{MONTHS[ms[-1]-1]} {y}", [f"{y}-{m:02d}" for m in ms]
+    m = int(r)
+    return "month", f"{MONTHS[m-1]} {y}", f"{MONTHS[m-1]} {y}", [p]
+
+def arch_editions(period, by_date):
+    """Links to every dated edition that falls in the period (auto, from the date folders)."""
+    _, _, _, months = period_info(period)
+    ds = sorted(d for d in by_date if d[:7] in months)
+    if not ds: return ""
+    li = []
+    for d in ds:
+        eds = sorted(by_date[d], key=lambda x: ORDER.index(x["kind"]))
+        li.append(f'<li><b>{e(eds[0]["date_label"])}</b>: ' + " · ".join(f'<a href="../../{d}/{x["kind"]}.html">{e(KINDS[x["kind"]][0])}</a>' for x in eds) + "</li>")
+    return f'<details class="sources arch-eds" open><summary>Editions in this period ({len(ds)} dates)</summary><ul>{"".join(li)}</ul></details>'
+
+def arch_section(s):
+    o = []
+    n = len(s.get("items", [])) + sum(len(g["items"]) for g in s.get("groups", []))
+    o.append(f'<h2 class="section" id="{slug(s["heading"])}">{e(s["heading"])}{f"<small>{n} items</small>" if n else ""}</h2>')
+    if s.get("intro"): o.append(f'<p class="intro">{s["intro"]}</p>')
+    if s.get("notes"): o.append('<ul class="notes">' + "".join(f"<li>{x}</li>" for x in s["notes"]) + "</ul>")
+    if s.get("items"): o.append('<div class="grid">' + "".join(card(i) for i in s["items"]) + "</div>")
+    for g in s.get("groups", []):   # month-by-month (or platform) subheads inside a section
+        o.append(f'<h3 class="subhead">{e(g["subhead"])}</h3>')
+        if g.get("intro"): o.append(f'<p class="intro">{g["intro"]}</p>')
+        o.append('<div class="grid">' + "".join(card(i) for i in g["items"]) + "</div>")
+    if s.get("ledger"): o.append(ledger(s["ledger"]))
+    return "\n".join(o)
+
+def render_archive(ed, by_date):
+    kind, period = ed["kind"], ed["period"]
+    ptype, plabel, prange, _ = period_info(period)
+    name, kicker = ARCH[kind]
+    url = f"{SITE}/archive/{period}/{kind}.html"
+    tag = "Quarterly" if ptype == "quarter" else "Monthly"
+    o = [head(ed["title"], ed["description"], ed.get("og_image"), url, "../../"),
+         f'<div class="topbar"><span><a href="../../index.html">Physical AI Roundups</a></span><span><a href="../index.html">Archive</a> · <a href="index.html">{e(plabel)}</a></span></div>']
+    o.append(f'<header class="masthead"><div class="kicker"><span class="wkbadge archbadge">{tag} archive</span> {e(kicker)}</div><h1><a href="index.html">Physical AI {e(name)} · {e(plabel)}</a></h1><div class="dateline">{e(ed.get("period_label", prange))}</div></header>')
+    if ed.get("status_note"): o.append(f'<div class="archnote">{ed["status_note"]}</div>')
+    th = ed.get("top10_heading", f"Top 10 of the {ptype}")
+    toc = ([(th, "top10")] if ed.get("top10") else []) + ([("Timeline", "timeline")] if ed.get("timeline") else []) + [(s["heading"], slug(s["heading"])) for s in ed["sections"]]
+    o.append('<nav class="toc">' + "".join(f'<a href="#{i}">{e(t)}</a>' for t, i in toc) + "</nav>")
+    body = []
+    if ed.get("lede"): body.append(f'<div class="lede">{ed["lede"]}</div>')
+    if ed.get("top10"):
+        body.append(f'<h2 class="section" id="top10">{e(th)}</h2><div class="top3 top10">')
+        for n, t in enumerate(ed["top10"], 1):
+            body.append(f'<div class="t"><div class="n">{n}</div><h3><a href="{e(t["url"])}">{e(t["title"])}</a></h3>{badges(t.get("badges"))}<p>{t["body"]}</p><div class="tbyline">{refs_html(t.get("refs"))}{" · " + e(t["meta"]) if t.get("meta") else ""}</div></div>')
+        body.append("</div>")
+    if ed.get("timeline"):   # [{"month": "January", "events": ["<b>Jan 6</b> html ...", ...]}]
+        body.append('<h2 class="section" id="timeline">Timeline</h2><div class="timeline">')
+        for m in ed["timeline"]:
+            body.append(f'<div class="tl-month"><h3>{e(m["month"])}</h3><ul>' + "".join(f"<li>{x}</li>" for x in m["events"]) + "</ul></div>")
+        body.append("</div>")
+    for s in ed["sections"]: body.append(arch_section(s))
+    b = "\n".join(body)
+    o.append(b)
+    o.append(f'<footer><p>{ed["footer"]}</p>{arch_editions(period, by_date)}{sources(b)}<p><a href="index.html">← {e(plabel)}</a> · <a href="../index.html">Archive</a> · <a href="../../index.html">All dates</a></p></footer></div></body></html>')
+    os.makedirs(f"archive/{period}", exist_ok=True)
+    open(f"archive/{period}/{kind}.html", "w", encoding="utf-8").write("\n".join(o))
+
+def arch_card(x):
+    n, _ = ARCH[x["kind"]]
+    return f'<a class="paper" href="{x["kind"]}.html">{img(x.get("og_image"), n, "")}<div class="pk">{e(n)}</div><h3>{e(x["title"])}</h3><p>{e(x["description"])}</p><div class="pm">{count_items(x)} items + Top 10</div></a>'
+
+def arch_landing(period, eds, by_date):
+    eds = sorted(eds, key=lambda x: list(ARCH).index(x["kind"]))
+    ptype, plabel, prange, _ = period_info(period)
+    lead = next((x for x in eds if x.get("og_image")), eds[0])
+    tag = "Quarterly" if ptype == "quarter" else "Monthly"
+    o = [head(f"Physical AI Archive · {plabel}", f"Physical AI Roundups {tag.lower()} archive for {prange}: " + ", ".join(ARCH[x["kind"]][0] for x in eds) + ".", lead.get("og_image"), f"{SITE}/archive/{period}/", "../../", "website"),
+         f'<div class="topbar"><span><a href="../../index.html">Physical AI Roundups</a></span><span><a href="../index.html">Archive</a></span></div>']
+    o.append(f'<header class="masthead"><div class="kicker"><span class="wkbadge archbadge">{tag} archive</span> {len(eds)} papers</div><h1><a href="index.html">{e(plabel)}</a></h1><div class="dateline">{e(eds[0].get("period_label", prange))}</div></header>')
+    note = next((x.get("status_note") for x in eds if x.get("status_note")), "")
+    if note: o.append(f'<div class="archnote">{note}</div>')
+    o.append('<div class="papers">' + "".join(arch_card(x) for x in eds) + "</div>")
+    o.append(arch_editions(period, by_date).replace('href="../../', 'href="../../'))
+    o.append('<footer><a href="../index.html">← Archive</a> · <a href="../../index.html">All dates</a></footer></div></body></html>')
+    open(f"archive/{period}/index.html", "w", encoding="utf-8").write("\n".join(o))
+
+def arch_index(by_period):
+    ps = sorted(by_period, key=lambda p: (p[:4], p[5:] if p[5] != "Q" else f"{3*int(p[6]):02d}z"), reverse=True)
+    lead = next((x.get("og_image") for p in ps for x in by_period[p] if x.get("og_image")), None)
+    o = [head("Physical AI Roundups · Archive", "Quarterly and monthly Physical AI summaries: research, news and viral & project ideas, every item linked to its source.", lead, f"{SITE}/archive/", "../", "website"), topbar("../")]
+    o.append('<header class="masthead"><div class="kicker">Quarterly · Monthly</div><h1><a href="index.html">The Archive</a></h1><div class="dateline">Research, News and Viral &amp; Project Ideas, summarized by quarter and by month</div></header>')
+    for label, pred in (("Monthly summaries", lambda p: p[5] != "Q"), ("Quarterly summaries", lambda p: p[5] == "Q")):
+        sel = [p for p in ps if pred(p)]
+        if not sel: continue
+        o.append(f'<h2 class="section">{label}</h2><ul class="editions">')
+        for p in sel:
+            ptype, plabel, prange, _ = period_info(p)
+            eds = sorted(by_period[p], key=lambda x: list(ARCH).index(x["kind"]))
+            links = " · ".join(f'<a href="{p}/{x["kind"]}.html">{e(ARCH[x["kind"]][0])}</a>' for x in eds)
+            note = next((x.get("status_note") for x in eds if x.get("status_note")), "")
+            o.append(f'<li><div class="d">{e(prange)}</div><a class="t" href="{p}/index.html">{e(plabel)}</a><div class="pl">{links}</div>{f"<div class=pm>{note}</div>" if note else ""}</li>')
+        o.append("</ul>")
+    o.append('<footer><a href="../index.html">← All dates</a></footer></div></body></html>')
+    open("archive/index.html", "w", encoding="utf-8").write("\n".join(o))
+
 if __name__ == "__main__":
     eds = [json.load(open(p, encoding="utf-8")) for p in sorted(glob.glob("data/*.json"))]
     by_date = {}
@@ -261,6 +377,13 @@ if __name__ == "__main__":
     redirects(by_date)
     vaults = [json.load(open(p, encoding="utf-8")) for p in sorted(glob.glob("data/ideas/*.json"))]
     for v in vaults: render_ideas(v)
-    home(by_date, vaults)
+    archive = [json.load(open(p, encoding="utf-8")) for p in sorted(glob.glob("data/archive/*.json"))]
+    by_period = {}
+    for a in archive:
+        assert a["kind"] in ARCH and re.fullmatch(r"\d{4}-(Q[1-4]|0[1-9]|1[0-2])", a["period"]), (a["kind"], a["period"])
+        render_archive(a, by_date); by_period.setdefault(a["period"], []).append(a)
+    for p, x in by_period.items(): arch_landing(p, x, by_date)
+    if by_period: arch_index(by_period)
+    home(by_date, vaults, by_period)
     open(".nojekyll", "w").close()
     print("built", len(eds), "papers across", len(by_date), "dates")

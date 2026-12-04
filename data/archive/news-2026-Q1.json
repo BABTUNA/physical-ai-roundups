@@ -1,0 +1,1026 @@
+{
+ "kind": "news",
+ "period": "2026-Q1",
+ "period_label": "January 1 – March 31, 2026",
+ "title": "Physical AI News · Q1 2026 (Jan–Mar)",
+ "description": "Q1 2026 in Physical AI business: Waymo's $16B round, Skild AI's $1.4B, Tesla's first Cybercab, production Atlas, AMI Labs and Unitree's IPO filing. $24.23B in 17 closed USD rounds. Every item links to its source.",
+ "og_image": "https://lh3.googleusercontent.com/Vjv8dZiTWLT9e6SyJfUlEGW6DG9SZQ9RoAQRnP4ZON5a1-1LCr0rPYhUZz0ktYOMI4CIBfXQmN22qAjPoEpD9_iFaLRBDEBHNUw",
+ "top10_heading": "Top 10 of the quarter",
+ "top10": [
+  {
+   "title": "Waymo raises $16B at $126B",
+   "url": "https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round/",
+   "body": "The biggest round in the sector, to take <a href=\"https://waymo.com/\">Waymo</a> to 20+ new cities including London and Tokyo.",
+   "refs": [
+    [
+     "Waymo",
+     "https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round/"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/02/02/waymo-raises-16-billion-round-to-scale-robotaxi-fleet-london-tokyo/"
+    ]
+   ],
+   "badges": [],
+   "meta": "Feb 2"
+  },
+  {
+   "title": "Tesla's first production Cybercab",
+   "url": "https://x.com/elonmusk/status/2023831190302847088",
+   "body": "<a href=\"https://x.com/elonmusk/status/2023831190302847088\">Musk</a> marked the first production unit; driverless Austin rides started Jan 22.",
+   "refs": [
+    [
+     "Reuters (Austin)",
+     "https://www.reuters.com/business/autos-transportation/tesla-starts-robotaxi-rides-without-safety-monitors-austin-2026-01-22/"
+    ]
+   ],
+   "badges": [
+    [
+     "266K likes",
+     "https://x.com/elonmusk/status/2023831190302847088",
+     "x"
+    ]
+   ],
+   "meta": "Feb 17"
+  },
+  {
+   "title": "Skild AI raises $1.4B",
+   "url": "https://skild.ai/blogs/series-c",
+   "body": "<a href=\"https://www.skild.ai/\">Skild AI</a> more than triples its valuation to $14B+ for one brain for any robot.",
+   "refs": [
+    [
+     "Skild",
+     "https://skild.ai/blogs/series-c"
+    ]
+   ],
+   "badges": [],
+   "meta": "Jan 14"
+  },
+  {
+   "title": "Boston Dynamics' production Atlas + DeepMind",
+   "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+   "body": "<a href=\"https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/\">Atlas</a> goes into production and gets <a href=\"https://bostondynamics.com/blog/boston-dynamics-google-deepmind-form-new-ai-partnership/\">Gemini Robotics</a>.",
+   "refs": [
+    [
+     "Engadget",
+     "https://www.engadget.com/big-tech/boston-dynamics-unveils-production-ready-version-of-atlas-robot-at-ces-2026-234047882.html"
+    ]
+   ],
+   "badges": [],
+   "meta": "Jan 5"
+  },
+  {
+   "title": "Saronic closes $1.75B",
+   "url": "https://www.prnewswire.com/news-releases/saronic-closes-1-75b-series-d-at-9-25b-valuation-to-accelerate-a-new-era-of-maritime-autonomy-302729298.html",
+   "body": "Autonomous warships at $9.25B; the quarter's largest startup round after <a href=\"https://skild.ai/blogs/series-c\">Skild</a>.",
+   "refs": [
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/03/31/autonomous-boat-startup-saronic-raises-1point75-billion-.html"
+    ]
+   ],
+   "badges": [],
+   "meta": "Mar 31"
+  },
+  {
+   "title": "Wayve closes $1.2B",
+   "url": "https://wayve.ai/press/series-d/",
+   "body": "<a href=\"https://wayve.ai/\">Wayve</a> brings in Microsoft, NVIDIA, Uber and three automakers.",
+   "refs": [
+    [
+     "Wayve",
+     "https://wayve.ai/press/series-d/"
+    ]
+   ],
+   "badges": [],
+   "meta": "Feb 25"
+  },
+  {
+   "title": "AMI Labs raises $1.03B",
+   "url": "https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03-billion-to-build-world-models/",
+   "body": "LeCun's world-model lab, <a href=\"https://amilabs.xyz/\">AMI</a>, launches with one of the largest first rounds ever.",
+   "refs": [],
+   "badges": [
+    [
+     "612 HN points",
+     "https://news.ycombinator.com/item?id=47320600",
+     "hn"
+    ]
+   ],
+   "meta": "Mar 9"
+  },
+  {
+   "title": "Tesla turns Fremont S/X space over to Optimus",
+   "url": "https://www.cnbc.com/2026/01/28/tesla-ending-model-s-x-production.html",
+   "body": "<a href=\"https://www.tesla.com/\">Tesla</a> ends its flagship cars to build humanoids.",
+   "refs": [],
+   "badges": [
+    [
+     "566 HN points",
+     "https://news.ycombinator.com/item?id=46802867",
+     "hn"
+    ]
+   ],
+   "meta": "Jan 28"
+  },
+  {
+   "title": "Unitree files for its IPO",
+   "url": "https://www.yicaiglobal.com/news/chinas-unitree-robotics-to-raise-usd608-million-in-shanghai-star-market-ipo",
+   "body": "<a href=\"https://www.unitree.com/\">Unitree</a> seeks ~$608M on the STAR Market after 335% revenue growth.",
+   "refs": [
+    [
+     "Prospectus",
+     "https://static.sse.com.cn/stock/disclosure/announcement/c/202603/002178_20260320_QFQD.pdf"
+    ]
+   ],
+   "badges": [],
+   "meta": "Mar 20"
+  },
+  {
+   "title": "Apptronik adds $520M",
+   "url": "https://apptronik.com/news-collection/apptronik-closes-over-935-million-series-a",
+   "body": "<a href=\"https://apptronik.com/\">Apptronik</a>'s Series A passes $935M as Apollo production ramps.",
+   "refs": [
+    [
+     "Reuters",
+     "https://www.reuters.com/technology/humanoid-startup-apptronik-raises-520-million-with-backing-google-mercedes-benz-2026-02-11/"
+    ]
+   ],
+   "badges": [],
+   "meta": "Feb 11"
+  }
+ ],
+ "timeline": [
+  {
+   "month": "January",
+   "events": [
+    "<b>Jan 5</b> CES: production <a href=\"https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/\">Atlas</a>; <a href=\"https://www.therobotreport.com/lyte-brings-in-107m-to-build-perception-systems-for-ai-enabled-robots/\">Lyte</a> exits stealth",
+    "<b>Jan 12</b> <a href=\"https://www.globenewswire.com/news-release/2026/01/12/3217155/0/en/1x-unveils-paradigm-shift-in-humanoid-ai-neo-s-starting-to-learn-on-its-own.html\">1X world model</a>; <a href=\"https://www.prnewswire.com/news-releases/x-square-robot-secures-140-million-in-series-a-funding-302659245.html\">X Square $140M</a>",
+    "<b>Jan 14</b> <a href=\"https://skild.ai/blogs/series-c\">Skild AI $1.4B</a>",
+    "<b>Jan 22</b> <a href=\"https://www.reuters.com/business/autos-transportation/tesla-starts-robotaxi-rides-without-safety-monitors-austin-2026-01-22/\">Tesla driverless Austin rides</a>; <a href=\"https://www.cnbc.com/2026/01/22/waymo-launches-robotaxi-service-in-miami-extending-us-lead.html\">Waymo Miami</a>",
+    "<b>Jan 27–29</b> <a href=\"https://www.figure.ai/news/helix-02\">Helix 02</a>; <a href=\"https://www.therobotreport.com/vention-raises-110m-to-accelerate-physical-ai-deployments-in-manufacturing/\">Vention</a>, <a href=\"https://www.therobotreport.com/waabi-raises-1b-to-advance-autonomous-trucks-and-robotaxis/\">Waabi</a>, <a href=\"https://www.therobotreport.com/robco-raises-100m-scale-industrial-automation/\">RobCo</a> rounds; <a href=\"https://www.cnbc.com/2026/01/28/tesla-ending-model-s-x-production.html\">Tesla ends S/X</a>"
+   ]
+  },
+  {
+   "month": "February",
+   "events": [
+    "<b>Feb 2</b> <a href=\"https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round/\">Waymo $16B</a>",
+    "<b>Feb 3–4</b> <a href=\"https://www.limxdynamics.com/en/news/BK000057\">LimX $200M</a>, <a href=\"https://www.prnewswire.com/news-releases/bedrock-robotics-raises-270-million-in-series-b-funding-to-accelerate-the-future-of-autonomous-construction-302679014.html\">Bedrock $270M</a>; robotics-commission bill",
+    "<b>Feb 11</b> <a href=\"https://apptronik.com/news-collection/apptronik-closes-over-935-million-series-a\">Apptronik $520M</a>",
+    "<b>Feb 12</b> <a href=\"https://waymo.com/blog/2026/02/ro-on-6th-gen-waymo-driver\">Waymo 6th-gen goes driverless</a>",
+    "<b>Feb 16–17</b> <a href=\"https://www.reuters.com/business/media-telecom/chinas-humanoid-robots-ready-lunar-new-year-showtime-2026-02-16/\">Spring Festival Gala robots</a>; <a href=\"https://x.com/elonmusk/status/2023831190302847088\">first production Cybercab</a>",
+    "<b>Feb 25</b> <a href=\"https://wayve.ai/press/series-d/\">Wayve $1.2B</a>"
+   ]
+  },
+  {
+   "month": "March",
+   "events": [
+    "<b>Mar 2</b> <a href=\"https://technode.com/2026/03/02/humanoid-robot-maker-galbot-raises-rmb-2-5-billion/\">Galbot RMB 2.5B</a>",
+    "<b>Mar 9–12</b> <a href=\"https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03-billion-to-build-world-models/\">AMI Labs $1.03B</a>, <a href=\"https://www.businesswire.com/news/home/20260311414783/en/Mind-Robotics-Announces-%24500M-Financing-to-Support-Deployment-of-AI-Powered-Robots-at-Industrial-Scale\">Mind Robotics $500M</a>, <a href=\"https://www.sunday.ai/blog/series-b\">Sunday $165M</a>",
+    "<b>Mar 16–19</b> <a href=\"https://nvidianews.nvidia.com/news/nvidia-and-global-robotics-leaders-take-physical-ai-to-the-real-world\">NVIDIA GTC</a>",
+    "<b>Mar 20</b> <a href=\"https://static.sse.com.cn/stock/disclosure/announcement/c/202603/002178_20260320_QFQD.pdf\">Unitree IPO filing</a>",
+    "<b>Mar 24</b> <a href=\"https://www.cnbc.com/2026/03/24/amazon-humanoid-maker-fauna-robotics-sprout.html\">Amazon buys Fauna</a>",
+    "<b>Mar 26</b> <a href=\"https://shield.ai/shield-ai-to-acquire-software-simulation-company-aechelon-and-raise-2b-at-12-7b-valuation/\">Shield AI $2B announced</a>",
+    "<b>Mar 31</b> <a href=\"https://www.prnewswire.com/news-releases/saronic-closes-1-75b-series-d-at-9-25b-valuation-to-accelerate-a-new-era-of-maritime-autonomy-302729298.html\">Saronic $1.75B</a>"
+   ]
+  }
+ ],
+ "lede": "<strong>The quarter money poured into robot brains and robotaxis:</strong> $24.23B across 17 closed, USD-disclosed rounds in our ledger, led by <a href=\"https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round/\">Waymo</a>, <a href=\"https://www.prnewswire.com/news-releases/saronic-closes-1-75b-series-d-at-9-25b-valuation-to-accelerate-a-new-era-of-maritime-autonomy-302729298.html\">Saronic</a> and <a href=\"https://skild.ai/blogs/series-c\">Skild AI</a>. Driverless Teslas hit Austin, Atlas went into production and China's humanoids took the Lunar New Year stage. This archive paper predates the Mon/Wed/Fri editions, so it was compiled fresh from primary sources.",
+ "sections": [
+  {
+   "heading": "Funding",
+   "intro": "Image cards for the biggest rounds, then the full ledger. Only closed rounds with a disclosed USD amount count toward the total.",
+   "items": [
+    {
+     "title": "Waymo raises $16B at a $126B valuation",
+     "url": "https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round/",
+     "body": "<a href=\"https://waymo.com/\">Waymo</a> raised the largest round of the quarter, led by <a href=\"https://www.dragoneer.com/\">Dragoneer</a>, <a href=\"https://dst.global/\">DST Global</a> and <a href=\"https://www.sequoiacap.com/\">Sequoia</a>, after tripling to 15 million rides in 2025 and passing 400,000 paid rides a week (<a href=\"https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round/\">Waymo blog</a>, <a href=\"https://techcrunch.com/2026/02/02/waymo-raises-16-billion-round-to-scale-robotaxi-fleet-london-tokyo/\">TechCrunch</a>). It plans 20+ new cities in 2026, including London and Tokyo.",
+     "stat": "$16B · $126B post-money",
+     "byline": "Feb 2",
+     "tags": [
+      "News",
+      "Funding"
+     ],
+     "img": "https://lh3.googleusercontent.com/Vjv8dZiTWLT9e6SyJfUlEGW6DG9SZQ9RoAQRnP4ZON5a1-1LCr0rPYhUZz0ktYOMI4CIBfXQmN22qAjPoEpD9_iFaLRBDEBHNUw",
+     "img_alt": "Waymo raises $16B at a $126B valuation",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Skild AI raises $1.4B, valuation tops $14B",
+     "url": "https://skild.ai/blogs/series-c",
+     "body": "<a href=\"https://www.skild.ai/\">Skild AI</a> says its Skild Brain controls quadrupeds, humanoids, arms and mobile manipulators with one model. <a href=\"https://group.softbank/en\">SoftBank</a> led, with <a href=\"https://www.nvidia.com/en-us/startups/nventures/\">NVentures</a> and Jeff Bezos joining; the company claims about $30M in 2025 revenue (<a href=\"https://skild.ai/blogs/series-c\">Skild blog</a>, <a href=\"https://www.therobotreport.com/skild-ai-raises-1-4b-building-omni-bodied-robot-skild-brain/\">The Robot Report</a>).",
+     "stat": "$1.4B Series C",
+     "byline": "Jan 14",
+     "tags": [
+      "News",
+      "Funding"
+     ],
+     "img": "https://www.skild.ai/_next/static/immutable/media/press_release-2.07khopfvdlxwd.jpg",
+     "img_alt": "Skild AI raises $1.4B, valuation tops $14B",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Saronic closes $1.75B for autonomous warships",
+     "url": "https://www.prnewswire.com/news-releases/saronic-closes-1-75b-series-d-at-9-25b-valuation-to-accelerate-a-new-era-of-maritime-autonomy-302729298.html",
+     "body": "<a href=\"https://www.saronic.com/\">Saronic</a> (Austin) more than doubled its valuation to $9.25B in a <a href=\"https://www.kleinerperkins.com/perspectives/saronic-redefining-maritime-superiority/\">Kleiner Perkins</a>-led Series D that funds its Port Alpha shipyard (<a href=\"https://www.prnewswire.com/news-releases/saronic-closes-1-75b-series-d-at-9-25b-valuation-to-accelerate-a-new-era-of-maritime-autonomy-302729298.html\">PR Newswire</a>, <a href=\"https://www.cnbc.com/2026/03/31/autonomous-boat-startup-saronic-raises-1point75-billion-.html\">CNBC</a>).",
+     "stat": "$1.75B Series D · $9.25B valuation",
+     "byline": "Mar 31",
+     "tags": [
+      "News",
+      "Funding",
+      "Defense"
+     ],
+     "img": "https://mma.prnewswire.com/media/2946204/SARONIC_Lousiana_shipyard.jpg?p=facebook",
+     "img_alt": "Saronic closes $1.75B for autonomous warships",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Wayve closes a $1.2B Series D",
+     "url": "https://wayve.ai/press/series-d/",
+     "body": "<a href=\"https://wayve.ai/\">Wayve</a> closed $1.2B from financial investors plus <a href=\"https://www.microsoft.com/\">Microsoft</a>, <a href=\"https://www.nvidia.com/\">NVIDIA</a>, <a href=\"https://www.uber.com/\">Uber</a>, Mercedes-Benz, Nissan and Stellantis; with Uber's milestone money it frames the total as $1.5B (<a href=\"https://wayve.ai/press/series-d/\">Wayve</a>, <a href=\"https://www.cnbc.com/2026/02/24/wayve-fundraise-nvidia-microsoft.html\">CNBC</a>).",
+     "stat": "$1.2B closed · $8.6B valuation (CNBC)",
+     "byline": "Feb 25",
+     "tags": [
+      "News",
+      "Funding",
+      "AV"
+     ],
+     "img": "https://wayve.ai/wp-content/uploads/2026/02/Screenshot-2026-02-17-at-14.33.59-copy-1024x555.jpg",
+     "img_alt": "Wayve closes a $1.2B Series D",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Yann LeCun's AMI Labs raises $1.03B for world models",
+     "url": "https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03-billion-to-build-world-models/",
+     "body": "<a href=\"https://amilabs.xyz/\">AMI Labs</a> is LeCun's bet that AI needs world models rather than bigger LLMs; backers include <a href=\"https://cathayinnovation.com/advanced-machine-intelligence-ami-is-enabling-the-next-ai-revolution-built-on-foundational-world-models/\">Cathay Innovation</a>, Bezos Expeditions, NVIDIA, Samsung and Toyota Ventures (<a href=\"https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03-billion-to-build-world-models/\">TechCrunch</a>). The <a href=\"https://www.wired.com/story/yann-lecun-raises-dollar1-billion-to-build-ai-that-understands-the-physical-world/\">Wired story</a> hit 612 points on <a href=\"https://news.ycombinator.com/item?id=47320600\">Hacker News</a>.",
+     "stat": "$1.03B",
+     "byline": "Mar 9",
+     "tags": [
+      "News",
+      "Funding",
+      "Research lab"
+     ],
+     "img": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2261869274.jpg?resize=1200,800",
+     "img_alt": "Yann LeCun's AMI Labs raises $1.03B for world models",
+     "refs": [],
+     "badges": [
+      [
+       "612 HN points",
+       "https://news.ycombinator.com/item?id=47320600",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Apptronik adds $520M; Series A tops $935M",
+     "url": "https://apptronik.com/news-collection/apptronik-closes-over-935-million-series-a",
+     "body": "<a href=\"https://apptronik.com/\">Apptronik</a> opened its extension at 3x the Series A valuation, adding <a href=\"https://www.deere.com/\">John Deere</a>, AT&T Ventures and QIA alongside <a href=\"https://about.google/\">Google</a> and Mercedes-Benz, to ramp Apollo production (<a href=\"https://apptronik.com/news-collection/apptronik-closes-over-935-million-series-a\">Apptronik</a>). <a href=\"https://www.reuters.com/technology/humanoid-startup-apptronik-raises-520-million-with-backing-google-mercedes-benz-2026-02-11/\">Reuters</a> put the valuation at about $5B, citing a source.",
+     "stat": "$520M Series A-X",
+     "byline": "Feb 11",
+     "tags": [
+      "News",
+      "Funding",
+      "Humanoids"
+     ],
+     "img": "",
+     "img_alt": "Apptronik adds $520M; Series A tops $935M",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Mind Robotics: Rivian's robot spinout raises $500M",
+     "url": "https://www.businesswire.com/news/home/20260311414783/en/Mind-Robotics-Announces-%24500M-Financing-to-Support-Deployment-of-AI-Powered-Robots-at-Industrial-Scale",
+     "body": "RJ Scaringe's <a href=\"https://www.businesswire.com/news/home/20260311414783/en/Mind-Robotics-Announces-%24500M-Financing-to-Support-Deployment-of-AI-Powered-Robots-at-Industrial-Scale\">Mind Robotics</a> trains industrial robots on Rivian production data; <a href=\"https://www.accel.com/news/mind-robotics-bringing-ai-to-the-physical-world\">Accel</a> and <a href=\"https://a16z.com/announcement/investing-in-mind-robotics/\">a16z</a> co-led. <a href=\"https://www.reuters.com/business/rivian-spinout-mind-robotics-valued-2-billion-series-funding-round-2026-03-11/\">Reuters</a> reported a $2B valuation.",
+     "stat": "$500M Series A",
+     "byline": "Mar 11",
+     "tags": [
+      "News",
+      "Funding"
+     ],
+     "img": "",
+     "img_alt": "Mind Robotics: Rivian's robot spinout raises $500M",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Sunday becomes a unicorn with a $165M Series B",
+     "url": "https://www.sunday.ai/blog/series-b",
+     "body": "<a href=\"https://www.sunday.ai/\">Sunday</a>, founded by Tony Zhao and Cheng Chi, raised at a $1.15B valuation led by <a href=\"https://www.coatue.com/\">Coatue</a> to put its Memo home robot into a beta this fall (<a href=\"https://www.sunday.ai/blog/series-b\">Sunday blog</a>, <a href=\"https://techcrunch.com/2026/03/12/humanoid-robotics-maker-sunday-reaches-1-15b-valuation-to-build-household-robots/\">TechCrunch</a>).",
+     "stat": "$165M Series B · $1.15B valuation",
+     "byline": "Mar 12",
+     "tags": [
+      "News",
+      "Funding",
+      "Home robots"
+     ],
+     "img": "https://cdn.sanity.io/images/1omys9i3/production/82e47a8bf06f9832e0578a060c07a30639e694d9-8192x5464.jpg",
+     "img_alt": "Sunday becomes a unicorn with a $165M Series B",
+     "refs": [],
+     "badges": []
+    }
+   ],
+   "ledger": {
+    "heading": "Q1 2026 funding ledger",
+    "rows": [
+     {
+      "company": "Skild AI",
+      "company_url": "https://www.skild.ai/",
+      "location": "Pittsburgh, Pennsylvania, US",
+      "location_url": "https://skild.ai/blogs/series-c",
+      "what": "One 'omni-bodied' foundation model (Skild Brain) for any robot body",
+      "amount": "$1.4B",
+      "stage": "Series C",
+      "status": "Closed · Jan 14",
+      "counted": "Yes",
+      "investors": "SoftBank (lead), NVentures, Macquarie Capital, Bezos Expeditions, Lightspeed, Felicis, Coatue, Sequoia",
+      "source": "Skild AI blog",
+      "source_url": "https://skild.ai/blogs/series-c"
+     },
+     {
+      "company": "X Square Robot",
+      "company_url": "https://www.prnewswire.com/news-releases/x-square-robot-secures-140-million-in-series-a-funding-302659245.html",
+      "location": "Shenzhen, China",
+      "location_url": "https://www.prnewswire.com/news-releases/x-square-robot-secures-140-million-in-series-a-funding-302659245.html",
+      "what": "WALL-A VLA + world-model 'robot brain' and Quanta wheeled humanoids",
+      "amount": "$140M (RMB 1B)",
+      "stage": "Series A++",
+      "status": "Closed · Jan 12",
+      "counted": "Yes",
+      "investors": "ByteDance, HongShan",
+      "source": "PR Newswire",
+      "source_url": "https://www.prnewswire.com/news-releases/x-square-robot-secures-140-million-in-series-a-funding-302659245.html"
+     },
+     {
+      "company": "Booster Robotics",
+      "company_url": "https://en.tmtpost.com/post/7838958",
+      "location": "Beijing, China",
+      "location_url": "https://en.tmtpost.com/post/7838958",
+      "what": "Low-cost humanoids (Booster K1) for research and education",
+      "amount": "RMB 100M+ (~$14M)",
+      "stage": "Series A+",
+      "status": "Closed · Jan 12",
+      "counted": "No (RMB-denominated)",
+      "investors": "IDG Capital (lead), Beijing Yizhuang Investment",
+      "source": "TMTPost",
+      "source_url": "https://en.tmtpost.com/post/7838958"
+     },
+     {
+      "company": "Flexion Robotics",
+      "company_url": "https://flexion.ai/",
+      "location": "Zurich, Switzerland",
+      "location_url": "https://app.dealroom.co/news/feed/redalpine-co-invests-in-flexion-robotics-50m-series-a-for-humanoid-robot-intelligence-1",
+      "what": "RL + sim-to-real intelligence layer for humanoid and industrial robots",
+      "amount": "$50M",
+      "stage": "Series A",
+      "status": "Closed · Jan 2026",
+      "counted": "Yes",
+      "investors": "DST Global (lead), NVentures, Prosus Ventures, Moonfire, Redalpine",
+      "source": "Dealroom",
+      "source_url": "https://app.dealroom.co/news/feed/redalpine-co-invests-in-flexion-robotics-50m-series-a-for-humanoid-robot-intelligence-1"
+     },
+     {
+      "company": "Lyte",
+      "company_url": "https://lyte.ai/",
+      "location": "Mountain View, California, US",
+      "location_url": "https://www.therobotreport.com/lyte-brings-in-107m-to-build-perception-systems-for-ai-enabled-robots/",
+      "what": "LyteVision unified 4D perception for robots (ex-Apple Face ID team)",
+      "amount": "$107M",
+      "stage": "Aggregate (out of stealth)",
+      "status": "Disclosed · Jan 5",
+      "counted": "No (aggregate of earlier rounds)",
+      "investors": "Not itemized",
+      "source": "The Robot Report",
+      "source_url": "https://www.therobotreport.com/lyte-brings-in-107m-to-build-perception-systems-for-ai-enabled-robots/"
+     },
+     {
+      "company": "Vention",
+      "company_url": "https://vention.io/",
+      "location": "Montreal, Canada",
+      "location_url": "https://www.therobotreport.com/vention-raises-110m-to-accelerate-physical-ai-deployments-in-manufacturing/",
+      "what": "Zero-Shot Automation platform: physical AI for factory workcells",
+      "amount": "$110M (C$150M)",
+      "stage": "Series D",
+      "status": "Closed · Jan 27",
+      "counted": "Yes",
+      "investors": "Investissement Québec, Desjardins, Fidelity Canada, NVentures",
+      "source": "The Robot Report",
+      "source_url": "https://www.therobotreport.com/vention-raises-110m-to-accelerate-physical-ai-deployments-in-manufacturing/"
+     },
+     {
+      "company": "Waabi",
+      "company_url": "https://waabi.ai/",
+      "location": "Toronto, Canada",
+      "location_url": "https://www.therobotreport.com/waabi-raises-1b-to-advance-autonomous-trucks-and-robotaxis/",
+      "what": "End-to-end AI driver and neural simulator for trucks and robotaxis",
+      "amount": "$750M",
+      "stage": "Series C",
+      "status": "Closed · Jan 28",
+      "counted": "Yes (Uber milestone capital excluded)",
+      "investors": "Khosla Ventures, G2 Venture Partners (co-leads), NVentures, Volvo, Porsche SE",
+      "source": "The Robot Report",
+      "source_url": "https://www.therobotreport.com/waabi-raises-1b-to-advance-autonomous-trucks-and-robotaxis/"
+     },
+     {
+      "company": "RobCo",
+      "company_url": "https://www.robco.de/",
+      "location": "Munich, Germany",
+      "location_url": "https://www.therobotreport.com/robco-raises-100m-scale-industrial-automation/",
+      "what": "Modular industrial robots with a physical-AI software stack",
+      "amount": "$100M",
+      "stage": "Series C",
+      "status": "Closed · Jan 29",
+      "counted": "Yes",
+      "investors": "Lightspeed, Lingotto Innovation (co-leads), Sequoia",
+      "source": "The Robot Report",
+      "source_url": "https://www.therobotreport.com/robco-raises-100m-scale-industrial-automation/"
+     },
+     {
+      "company": "Waymo",
+      "company_url": "https://waymo.com/",
+      "location": "Mountain View, California, US",
+      "location_url": "https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round/",
+      "what": "Driverless ride-hailing (Waymo Driver)",
+      "amount": "$16B",
+      "stage": "Investment round",
+      "status": "Closed · Feb 2",
+      "counted": "Yes",
+      "investors": "Dragoneer, DST Global, Sequoia (leads), Alphabet, a16z, Mubadala",
+      "source": "Waymo blog",
+      "source_url": "https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round/"
+     },
+     {
+      "company": "LimX Dynamics",
+      "company_url": "https://www.limxdynamics.com/en",
+      "location": "Shenzhen, China",
+      "location_url": "https://www.limxdynamics.com/en/news/BK000057",
+      "what": "Humanoid and legged robots plus the COSA agent OS",
+      "amount": "$200M",
+      "stage": "Series B",
+      "status": "Closed · Feb 3",
+      "counted": "Yes",
+      "investors": "Stone Venture, JD, Oriental Fortune Capital, SAIC's Shangqi Capital, NIO Capital",
+      "source": "LimX Dynamics",
+      "source_url": "https://www.limxdynamics.com/en/news/BK000057"
+     },
+     {
+      "company": "Bedrock Robotics",
+      "company_url": "https://bedrockrobotics.com/",
+      "location": "San Francisco, California, US",
+      "location_url": "https://www.prnewswire.com/news-releases/bedrock-robotics-raises-270-million-in-series-b-funding-to-accelerate-the-future-of-autonomous-construction-302679014.html",
+      "what": "Autonomy retrofits for excavators and construction fleets",
+      "amount": "$270M",
+      "stage": "Series B",
+      "status": "Closed · Feb 4",
+      "counted": "Yes",
+      "investors": "CapitalG, Valor Atreides AI Fund (co-leads), 8VC, Eclipse, NVentures",
+      "source": "PR Newswire",
+      "source_url": "https://www.prnewswire.com/news-releases/bedrock-robotics-raises-270-million-in-series-b-funding-to-accelerate-the-future-of-autonomous-construction-302679014.html"
+     },
+     {
+      "company": "Haply Robotics",
+      "company_url": "https://www.haply.co/",
+      "location": "Montreal, Canada",
+      "location_url": "https://betakit.com/haply-robotics-raises-16-million-to-build-the-steering-wheels-for-physical-ai/",
+      "what": "Haptic controllers ('steering wheels') for teleoperating robots",
+      "amount": "$11.75M (C$16M)",
+      "stage": "Seed-plus",
+      "status": "Closed · early Feb",
+      "counted": "Yes",
+      "investors": "Sound Media Ventures (lead), Amazon Industrial Innovation Fund, Hanwha",
+      "source": "BetaKit",
+      "source_url": "https://betakit.com/haply-robotics-raises-16-million-to-build-the-steering-wheels-for-physical-ai/"
+     },
+     {
+      "company": "Trener Robotics",
+      "company_url": "https://trener.ai/",
+      "location": "San Francisco, US / Trondheim, Norway",
+      "location_url": "https://trener.ai/news/trener-robotics-raises-32m-series-a-to-bring-physical-intelligence-to-industrial-automation-providing-a-foundational-intelligence-layer-that-enables-software-defined-control-of-robots",
+      "what": "Acteris: robot-agnostic skills platform driven by plain language",
+      "amount": "$32M",
+      "stage": "Series A",
+      "status": "Closed · Feb 10",
+      "counted": "Yes",
+      "investors": "Engine Ventures, IAG Capital Partners (co-leads), Cadence, Nikon NFocus",
+      "source": "Trener Robotics",
+      "source_url": "https://trener.ai/news/trener-robotics-raises-32m-series-a-to-bring-physical-intelligence-to-industrial-automation-providing-a-foundational-intelligence-layer-that-enables-software-defined-control-of-robots"
+     },
+     {
+      "company": "Apptronik",
+      "company_url": "https://apptronik.com/",
+      "location": "Austin, Texas, US",
+      "location_url": "https://apptronik.com/news-collection/apptronik-closes-over-935-million-series-a",
+      "what": "Apollo humanoid for logistics and manufacturing",
+      "amount": "$520M",
+      "stage": "Series A-X (extension)",
+      "status": "Closed · Feb 11",
+      "counted": "Yes",
+      "investors": "B Capital, Google, Mercedes-Benz, PEAK6, AT&T Ventures, John Deere, QIA",
+      "source": "Apptronik",
+      "source_url": "https://apptronik.com/news-collection/apptronik-closes-over-935-million-series-a"
+     },
+     {
+      "company": "Galaxea AI",
+      "company_url": "https://www.caixinglobal.com/2026-02-12/galaxea-ai-raises-144-million-as-chinas-robot-investment-frenzy-mounts-102413767.html",
+      "location": "Beijing, China",
+      "location_url": "https://www.caixinglobal.com/2026-02-12/galaxea-ai-raises-144-million-as-chinas-robot-investment-frenzy-mounts-102413767.html",
+      "what": "Embodied-AI models and dual-arm mobile robots",
+      "amount": "RMB 1B (~$144M)",
+      "stage": "Series B",
+      "status": "Closed · Feb 12",
+      "counted": "No (RMB-denominated)",
+      "investors": "Jinding Capital, BAIC Industrial Investment, Hone Capital",
+      "source": "Caixin Global",
+      "source_url": "https://www.caixinglobal.com/2026-02-12/galaxea-ai-raises-144-million-as-chinas-robot-investment-frenzy-mounts-102413767.html"
+     },
+     {
+      "company": "Wayve",
+      "company_url": "https://wayve.ai/",
+      "location": "London, UK",
+      "location_url": "https://wayve.ai/press/series-d/",
+      "what": "End-to-end embodied-AI driver licensed to automakers and Uber",
+      "amount": "$1.2B",
+      "stage": "Series D",
+      "status": "Closed · Feb 25",
+      "counted": "Yes (Uber milestone capital excluded)",
+      "investors": "Microsoft, NVIDIA, Uber, Mercedes-Benz, Nissan, Stellantis",
+      "source": "Wayve",
+      "source_url": "https://wayve.ai/press/series-d/"
+     },
+     {
+      "company": "Galbot",
+      "company_url": "https://www.galbot.com/",
+      "location": "Beijing, China",
+      "location_url": "https://technode.com/2026/03/02/humanoid-robot-maker-galbot-raises-rmb-2-5-billion/",
+      "what": "Wheeled dual-arm humanoids for factories, retail and pharmacies",
+      "amount": "RMB 2.5B (~$362M)",
+      "stage": "Financing round",
+      "status": "Closed · Mar 2",
+      "counted": "No (RMB-denominated)",
+      "investors": "China IC Industry Investment Fund, Sinopec, CITIC entities, SAIC",
+      "source": "TechNode",
+      "source_url": "https://technode.com/2026/03/02/humanoid-robot-maker-galbot-raises-rmb-2-5-billion/"
+     },
+     {
+      "company": "AMI Labs",
+      "company_url": "https://amilabs.xyz/",
+      "location": "Paris, France",
+      "location_url": "https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03-billion-to-build-world-models/",
+      "what": "Yann LeCun's world-model lab (JEPA-style AI for the physical world)",
+      "amount": "$1.03B",
+      "stage": "First round",
+      "status": "Closed · Mar 9",
+      "counted": "Yes",
+      "investors": "Cathay Innovation, Greycroft, Hiro Capital, HV Capital, Bezos Expeditions (co-leads), NVIDIA, Samsung, Toyota Ventures",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03-billion-to-build-world-models/"
+     },
+     {
+      "company": "Mind Robotics",
+      "company_url": "https://www.businesswire.com/news/home/20260311414783/en/Mind-Robotics-Announces-%24500M-Financing-to-Support-Deployment-of-AI-Powered-Robots-at-Industrial-Scale",
+      "location": "Palo Alto, California, US",
+      "location_url": "https://www.businesswire.com/news/home/20260311414783/en/Mind-Robotics-Announces-%24500M-Financing-to-Support-Deployment-of-AI-Powered-Robots-at-Industrial-Scale",
+      "what": "Rivian spinout building AI robots for industrial plants",
+      "amount": "$500M",
+      "stage": "Series A",
+      "status": "Closed · Mar 11",
+      "counted": "Yes",
+      "investors": "Accel, Andreessen Horowitz (co-leads)",
+      "source": "Business Wire",
+      "source_url": "https://www.businesswire.com/news/home/20260311414783/en/Mind-Robotics-Announces-%24500M-Financing-to-Support-Deployment-of-AI-Powered-Robots-at-Industrial-Scale"
+     },
+     {
+      "company": "Sunday",
+      "company_url": "https://www.sunday.ai/",
+      "location": "Mountain View, California, US",
+      "location_url": "https://www.sunday.ai/blog/series-b",
+      "what": "Memo, a wheeled household robot trained with glove-collected data",
+      "amount": "$165M",
+      "stage": "Series B",
+      "status": "Closed · Mar 12",
+      "counted": "Yes",
+      "investors": "Coatue (lead), Bain Capital Ventures, Fidelity, Tiger Global, Benchmark, Conviction",
+      "source": "Sunday blog",
+      "source_url": "https://www.sunday.ai/blog/series-b"
+     },
+     {
+      "company": "Shield AI",
+      "company_url": "https://shield.ai/",
+      "location": "San Diego, California, US",
+      "location_url": "https://shield.ai/shield-ai-to-acquire-software-simulation-company-aechelon-and-raise-2b-at-12-7b-valuation/",
+      "what": "Hivemind autonomy software for military drones and aircraft",
+      "amount": "$2B ($1.5B Series G + $500M preferred)",
+      "stage": "Series G",
+      "status": "Announced · Mar 26",
+      "counted": "No (announced alongside a pending acquisition; close not confirmed)",
+      "investors": "Not itemized here",
+      "source": "Shield AI",
+      "source_url": "https://shield.ai/shield-ai-to-acquire-software-simulation-company-aechelon-and-raise-2b-at-12-7b-valuation/"
+     },
+     {
+      "company": "Saronic",
+      "company_url": "https://www.saronic.com/",
+      "location": "Austin, Texas, US",
+      "location_url": "https://www.prnewswire.com/news-releases/saronic-closes-1-75b-series-d-at-9-25b-valuation-to-accelerate-a-new-era-of-maritime-autonomy-302729298.html",
+      "what": "Autonomous surface vessels and the Port Alpha shipyard",
+      "amount": "$1.75B",
+      "stage": "Series D",
+      "status": "Closed · Mar 31",
+      "counted": "Yes",
+      "investors": "Kleiner Perkins (lead)",
+      "source": "PR Newswire",
+      "source_url": "https://www.prnewswire.com/news-releases/saronic-closes-1-75b-series-d-at-9-25b-valuation-to-accelerate-a-new-era-of-maritime-autonomy-302729298.html"
+     }
+    ],
+    "total": "Quarter total: $24.23B across 17 closed rounds with a disclosed USD amount (Jan 1 – Mar 31, 2026). Not counted: RMB-only rounds (Booster, Galaxea, Galbot), Lyte's aggregate, Shield AI's announced raise, and Uber's milestone-based commitments to Waabi and Wayve."
+   }
+  },
+  {
+   "heading": "Autonomous Vehicles",
+   "items": [
+    {
+     "title": "Tesla starts Robotaxi rides with no safety monitor in Austin",
+     "url": "https://www.reuters.com/business/autos-transportation/tesla-starts-robotaxi-rides-without-safety-monitors-austin-2026-01-22/",
+     "body": "<a href=\"https://www.tesla.com/\">Tesla</a> pulled the in-car monitor from a small number of Austin Robotaxis on Jan 22 (<a href=\"https://www.reuters.com/business/autos-transportation/tesla-starts-robotaxi-rides-without-safety-monitors-austin-2026-01-22/\">Reuters</a>); <a href=\"https://x.com/elonmusk/status/2014397578352226423\">Elon Musk's post</a> drew 67.6K likes. By Mar 31 the unsupervised geofence had grown but only a handful of cars ran without monitors (<a href=\"https://electrek.co/2026/03/31/tesla-expands-unsupervised-robotaxi-service-area-still-only-handful-vehicles/\">Electrek</a>). Electrek's read of Tesla's own crash filings (<a href=\"https://electrek.co/2026/01/29/teslas-own-robotaxi-data-confirms-crash-rate-3x-worse-than-humans-even-with-monitor/\">Jan 29</a>, <a href=\"https://electrek.co/2026/02/17/tesla-robotaxi-adds-5-more-crashes-austin-month-4x-worse-than-humans/\">Feb 17</a>) drew 495 and 462 HN points.",
+     "stat": "67.6K likes on Musk's post",
+     "byline": "Jan 22 – Mar 31",
+     "tags": [
+      "AV",
+      "X",
+      "HN"
+     ],
+     "img": "https://electrek.co/wp-content/uploads/sites/3/2025/06/Tesla-Robotaxi-hero.jpg",
+     "img_alt": "Tesla starts Robotaxi rides with no safety monitor in Austin",
+     "refs": [],
+     "badges": [
+      [
+       "67.6K likes",
+       "https://x.com/elonmusk/status/2014397578352226423",
+       "x"
+      ],
+      [
+       "495 HN points",
+       "https://news.ycombinator.com/item?id=46822632",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "First production Cybercab rolls off the line",
+     "url": "https://x.com/elonmusk/status/2023831190302847088",
+     "body": "Musk said the pedal-less, wheel-less <a href=\"https://www.tesla.com/cybercab\">Cybercab</a> starts production in April (<a href=\"https://x.com/elonmusk/status/2023409484757147983\">Feb 16 post</a>, 90.7K likes), then congratulated the team on the first production unit a day later (<a href=\"https://x.com/elonmusk/status/2023831190302847088\">Feb 17 post</a>, 266K likes and 36.2M views, the most-liked Physical AI post of the quarter we found).",
+     "stat": "266K likes · 36.2M views",
+     "byline": "Feb 17",
+     "tags": [
+      "AV",
+      "X"
+     ],
+     "img": "",
+     "img_alt": "First production Cybercab rolls off the line",
+     "refs": [],
+     "badges": [
+      [
+       "266K likes",
+       "https://x.com/elonmusk/status/2023831190302847088",
+       "x"
+      ],
+      [
+       "36.2M views",
+       "https://x.com/elonmusk/status/2023831190302847088",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Waymo goes fully driverless on its 6th-gen Driver, adds Miami and four Sun Belt cities",
+     "url": "https://waymo.com/blog/2026/02/ro-on-6th-gen-waymo-driver",
+     "body": "<a href=\"https://waymo.com/\">Waymo</a> launched public service in <a href=\"https://www.cnbc.com/2026/01/22/waymo-launches-robotaxi-service-in-miami-extending-us-lead.html\">Miami</a> on Jan 22, began fully autonomous rides on the cheaper 6th-generation Driver on Feb 12 (<a href=\"https://waymo.com/blog/2026/02/ro-on-6th-gen-waymo-driver\">Waymo blog</a>, 296 HN points), opened <a href=\"https://waymo.com/blog/2026/01/waymo-rides-at-sfo\">SFO airport</a> pickups, and welcomed first riders in Dallas, Houston, San Antonio and Orlando (<a href=\"https://x.com/Waymo/status/2026297313983975588\">Waymo on X</a>). By Mar 26 it said paid rides per week had doubled in under a year (<a href=\"https://x.com/Waymo/status/2037213042966983000\">X</a>).",
+     "stat": "Paid weekly rides doubled in <1 year (company)",
+     "byline": "Jan 22 – Mar 26",
+     "tags": [
+      "AV",
+      "HN",
+      "X"
+     ],
+     "img": "https://lh3.googleusercontent.com/ZGX4QSQCSXHhnO7MuiT96ipUuVp98VoNu6-YvkvG7jHp2GKyM5RHJg4t2Bp68ltZoUIshDv9e621DTmGmBqAS1Dpu3eLG6CXDg",
+     "img_alt": "Waymo goes fully driverless on its 6th-gen Driver, adds Miami and four Sun Belt cities",
+     "refs": [],
+     "badges": [
+      [
+       "296 HN points",
+       "https://news.ycombinator.com/item?id=46990578",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "A Waymo hits a child near a Santa Monica school",
+     "url": "https://techcrunch.com/2026/01/29/waymo-robotaxi-hits-a-child-near-an-elementary-school-in-santa-monica/",
+     "body": "The incident drew 787 comments on <a href=\"https://news.ycombinator.com/item?id=46810401\">Hacker News</a> and renewed scrutiny of robotaxis around schools (<a href=\"https://techcrunch.com/2026/01/29/waymo-robotaxi-hits-a-child-near-an-elementary-school-in-santa-monica/\">TechCrunch</a>). Waymo later published an updated <a href=\"https://waymo.com/safety/impact/\">safety-impact hub</a> (351 HN points, Mar 19).",
+     "stat": "482 HN points · 787 comments",
+     "byline": "Jan 29",
+     "tags": [
+      "AV",
+      "Safety",
+      "HN"
+     ],
+     "img": "https://techcrunch.com/wp-content/uploads/2025/10/waymo-nyc.jpg?w=1121",
+     "img_alt": "A Waymo hits a child near a Santa Monica school",
+     "refs": [],
+     "badges": [
+      [
+       "482 HN points",
+       "https://news.ycombinator.com/item?id=46810401",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Sub-$200 solid-state lidar could reset sensor economics",
+     "url": "https://spectrum.ieee.org/solid-state-lidar-microvision-adas",
+     "body": "<a href=\"https://spectrum.ieee.org/solid-state-lidar-microvision-adas\">IEEE Spectrum</a> on <a href=\"https://microvision.com/\">MicroVision</a>'s push for automotive lidar under $200, while <a href=\"https://thedriven.io/2026/01/11/byds-cheapest-electric-cars-to-have-lidar-self-driving-tech/\">BYD</a> said even its cheapest EVs would get lidar-based driver assist.",
+     "stat": "422 HN points · 564 comments",
+     "byline": "Feb 19",
+     "tags": [
+      "AV",
+      "Sensors",
+      "HN"
+     ],
+     "img": "https://spectrum.ieee.org/media-library/image.jpg?id=64423665&width=1200&height=600&coordinates=0%2C330%2C0%2C170",
+     "img_alt": "Sub-$200 solid-state lidar could reset sensor economics",
+     "refs": [],
+     "badges": [
+      [
+       "422 HN points",
+       "https://news.ycombinator.com/item?id=47075455",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Waabi takes its truck driver into robotaxis with Uber",
+     "url": "https://www.therobotreport.com/waabi-raises-1b-to-advance-autonomous-trucks-and-robotaxis/",
+     "body": "Alongside its $750M Series C, <a href=\"https://waabi.ai/\">Waabi</a> and <a href=\"https://www.uber.com/\">Uber</a> plan 25,000+ robotaxis on the same \"shared brain\" that drives its trucks (<a href=\"https://www.therobotreport.com/waabi-raises-1b-to-advance-autonomous-trucks-and-robotaxis/\">The Robot Report</a>).",
+     "stat": "25,000+ planned AVs (company)",
+     "byline": "Jan 28",
+     "tags": [
+      "AV",
+      "Trucks"
+     ],
+     "img": "https://www.therobotreport.com/wp-content/uploads/2026/01/Waabi_SeriesC.jpg",
+     "img_alt": "Waabi takes its truck driver into robotaxis with Uber",
+     "refs": [],
+     "badges": []
+    }
+   ]
+  },
+  {
+   "heading": "Robotics Labs",
+   "items": [
+    {
+     "title": "Boston Dynamics shows the production Atlas at CES and partners with Google DeepMind",
+     "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+     "body": "<a href=\"https://bostondynamics.com/\">Boston Dynamics</a> said electric Atlas is in production, with 2026 fleets committed to <a href=\"https://www.hyundaimotorgroup.com/en/news/hyundai-motor-group-announces-ai-robotics-strategy--to-lead-human-centered-robotics-era-at-ces-2026\">Hyundai</a> and <a href=\"https://bostondynamics.com/blog/boston-dynamics-google-deepmind-form-new-ai-partnership/\">Google DeepMind</a>, whose Gemini Robotics models will run on it. Hyundai targets parts sequencing at its Savannah plant from 2028 (<a href=\"https://www.engadget.com/big-tech/boston-dynamics-unveils-production-ready-version-of-atlas-robot-at-ces-2026-234047882.html\">Engadget</a>).",
+     "stat": "Production Atlas · Savannah deployment from 2028 (company)",
+     "byline": "Jan 5 (CES)",
+     "tags": [
+      "Labs",
+      "Humanoids"
+     ],
+     "img": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-announcement.jpg",
+     "img_alt": "Boston Dynamics shows the production Atlas at CES and partners with Google DeepMind",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Tesla ends Model S and X to turn Fremont into an Optimus factory",
+     "url": "https://www.cnbc.com/2026/01/28/tesla-ending-model-s-x-production.html",
+     "body": "On the Q4 call (<a href=\"https://www.fool.com/earnings/call-transcripts/2026/01/28/tesla-tsla-q4-2025-earnings-call-transcript/\">transcript</a>), Musk said S/X production would wind down and the space would build Optimus, aiming at 1M robots a year eventually (<a href=\"https://www.cnbc.com/2026/01/28/tesla-ending-model-s-x-production.html\">CNBC</a>, 566 HN points). The <a href=\"https://x.com/Tesla_Optimus/status/2016651103417627034\">@Tesla_Optimus reply</a> \"Model S & X will live on through me\" got 23.5K likes.",
+     "stat": "23.5K likes · 566 HN points",
+     "byline": "Jan 28",
+     "tags": [
+      "Labs",
+      "Humanoids",
+      "X",
+      "HN"
+     ],
+     "img": "https://image.cnbcfm.com/api/v1/image/108258667-1769640842986-gettyimages-1246210638-TESLA_PRICES.jpeg?v=1769640870&w=1920&h=1080",
+     "img_alt": "Tesla ends Model S and X to turn Fremont into an Optimus factory",
+     "refs": [],
+     "badges": [
+      [
+       "23.5K likes",
+       "https://x.com/Tesla_Optimus/status/2016651103417627034",
+       "x"
+      ],
+      [
+       "566 HN points",
+       "https://news.ycombinator.com/item?id=46802867",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Figure ships Helix 02: one network from pixels to torque",
+     "url": "https://www.figure.ai/news/helix-02",
+     "body": "<a href=\"https://www.figure.ai/\">Figure</a> says Helix 02 drives Figure 03's whole body, walking and manipulating at once, for multi-minute autonomous chores like loading a dishwasher (<a href=\"https://www.figure.ai/news/helix-02\">Figure</a>). Brett Adcock's <a href=\"https://x.com/adcock_brett/status/2016600196428550309\">glassware clip</a> drew 2.6K likes.",
+     "stat": "2.6K likes on the demo clip",
+     "byline": "Jan 27",
+     "tags": [
+      "Labs",
+      "Humanoids",
+      "X"
+     ],
+     "img": "https://images.ctfassets.net/qx5k8y1u9drj/7qpJLAT9FKWaptebSQgA0Y/4e2bdb81cbecddfd7cbea49f8ab143ac/Open_Graph_Image__4_.jpg",
+     "img_alt": "Figure ships Helix 02: one network from pixels to torque",
+     "refs": [],
+     "badges": [
+      [
+       "2.6K likes",
+       "https://x.com/adcock_brett/status/2016600196428550309",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "1X gives NEO a world model that learns from video",
+     "url": "https://www.globenewswire.com/news-release/2026/01/12/3217155/0/en/1x-unveils-paradigm-shift-in-humanoid-ai-neo-s-starting-to-learn-on-its-own.html",
+     "body": "<a href=\"https://www.1x.tech/\">1X</a> says its <a href=\"https://www.1x.tech/discover/neo-home-robot\">NEO home robot</a> can now turn prompts into actions by learning from internet-scale video plus robot data (<a href=\"https://www.globenewswire.com/news-release/2026/01/12/3217155/0/en/1x-unveils-paradigm-shift-in-humanoid-ai-neo-s-starting-to-learn-on-its-own.html\">GlobeNewswire</a>).",
+     "byline": "Jan 12",
+     "tags": [
+      "Labs",
+      "Home robots"
+     ],
+     "img": "",
+     "img_alt": "1X gives NEO a world model that learns from video",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Unitree files for a $608M Shanghai IPO, revenue up 335%",
+     "url": "https://www.yicaiglobal.com/news/chinas-unitree-robotics-to-raise-usd608-million-in-shanghai-star-market-ipo",
+     "body": "<a href=\"https://www.unitree.com/\">Unitree</a>'s STAR Market <a href=\"https://static.sse.com.cn/stock/disclosure/announcement/c/202603/002178_20260320_QFQD.pdf\">prospectus</a> (Mar 20) seeks about RMB 4.2B (<a href=\"https://www.yicaiglobal.com/news/chinas-unitree-robotics-to-raise-usd608-million-in-shanghai-star-market-ipo\">Yicai Global</a>, <a href=\"https://www.scmp.com/business/banking-finance/article/3347365/chinas-unitree-robotics-rides-humanoid-tide-it-targets-us610m-ipo\">SCMP</a>). Earlier, <a href=\"https://www.agibot.com/\">AgiBot</a> said it shipped 5,000+ humanoids in 2025, No. 1 by Omdia's count (<a href=\"https://x.com/lukas_m_ziegler/status/2012097332934803521\">Lukas Ziegler on X</a>).",
+     "stat": "~$608M IPO target",
+     "byline": "Mar 20",
+     "tags": [
+      "Labs",
+      "China",
+      "IPO"
+     ],
+     "img": "https://img.yicaiglobal.com/src/image/2026/03/114930500794053.jpg",
+     "img_alt": "Unitree files for a $608M Shanghai IPO, revenue up 335%",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Amazon buys Fauna Robotics; Symbotic buys Fox Robotics",
+     "url": "https://www.therobotreport.com/amazon-acquires-humanoid-developer-fauna-robotics/",
+     "body": "<a href=\"https://www.aboutamazon.com/\">Amazon</a> acquired New York's <a href=\"https://www.faunarobotics.com/news/fauna-robotics-joins-amazon\">Fauna Robotics</a>, maker of the 3.5-ft Sprout developer humanoid (<a href=\"https://www.cnbc.com/2026/03/24/amazon-humanoid-maker-fauna-robotics-sprout.html\">CNBC</a>); <a href=\"https://x.com/TheHumanoidHub/status/2036559641619177960\">The Humanoid Hub's post</a> got 1.3K likes. In February <a href=\"https://www.symbotic.com/\">Symbotic</a> bought autonomous-forklift maker <a href=\"https://www.therobotreport.com/symbotic-acquires-autonomous-forklift-maker-fox-robotics/\">Fox Robotics</a>. Terms were not disclosed for either deal.",
+     "stat": "Terms undisclosed",
+     "byline": "Feb – Mar 24",
+     "tags": [
+      "Labs",
+      "M&A"
+     ],
+     "img": "https://www.therobotreport.com/wp-content/uploads/2026/03/Sprout-Standing-featured.jpg",
+     "img_alt": "Amazon buys Fauna Robotics; Symbotic buys Fox Robotics",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Unitree's kung-fu robots steal the Spring Festival Gala",
+     "url": "https://www.reuters.com/business/media-telecom/chinas-humanoid-robots-ready-lunar-new-year-showtime-2026-02-16/",
+     "body": "<a href=\"https://www.unitree.com/\">Unitree</a> G1, H1 and H2 robots ran a nunchaku-and-flips routine on CCTV's Feb 16 gala, with <a href=\"https://www.galbot.com/\">Galbot</a> and MagicLab also on the bill (<a href=\"https://www.reuters.com/business/media-telecom/chinas-humanoid-robots-ready-lunar-new-year-showtime-2026-02-16/\">Reuters</a>, <a href=\"https://www.cnbc.com/2026/02/20/china-humanoid-robots-spring-festival-gala-unitree-tesla-ai-race.html\">CNBC</a>). Unitree's <a href=\"https://www.youtube.com/watch?v=Ykiuz1ZdGBc\">follow-up video</a> has 6.58M YouTube views.",
+     "stat": "6.58M YouTube views (follow-up video)",
+     "byline": "Feb 16",
+     "tags": [
+      "Labs",
+      "China",
+      "YouTube"
+     ],
+     "img": "https://img.youtube.com/vi/Ykiuz1ZdGBc/hqdefault.jpg",
+     "img_alt": "Unitree's kung-fu robots steal the Spring Festival Gala",
+     "refs": [],
+     "badges": [
+      [
+       "6.58M views",
+       "https://www.youtube.com/watch?v=Ykiuz1ZdGBc",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "BMW puts a humanoid on a European line; Schaeffler launches a humanoid company",
+     "url": "https://x.com/XRoboHub/status/2027782890583691369",
+     "body": "<a href=\"https://hexagon.com/\">Hexagon Robotics</a>' AEON humanoid started work at <a href=\"https://www.bmwgroup.com/\">BMW</a>'s Leipzig plant (<a href=\"https://x.com/XRoboHub/status/2027782890583691369\">XRoboHub on X</a>), and <a href=\"https://www.schaeffler.com/\">Schaeffler</a> set up a dedicated embodied-AI robot company in Taicang, China (<a href=\"https://x.com/XRoboHub/status/2030925968857329729\">XRoboHub</a>). Both are summarized from posts; details are the companies' own.",
+     "byline": "Feb 28 – Mar 9",
+     "tags": [
+      "Labs",
+      "Factories",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2027777657166082048/img/mXo0DsfnvH_zHHf0.jpg",
+     "img_alt": "BMW puts a humanoid on a European line; Schaeffler launches a humanoid company",
+     "refs": [],
+     "badges": []
+    }
+   ]
+  },
+  {
+   "heading": "Policy, Defense & Security",
+   "items": [
+    {
+     "title": "Congress moves on a national robotics commission and a ban on Chinese humanoids in government",
+     "url": "https://www.therobotreport.com/bills-introduced-strengthen-u-s-robotics-competitiveness-humanoid-security/",
+     "body": "H.R. 7334, the National Commission on Robotics Act, would set up an 18-member Commerce-led commission (<a href=\"https://mcclellan.house.gov/2026/02/03/mcclellan-introduces-bipartisan-legislation-strengthen-us-leadership-robotics/\">Rep. McClellan</a>, <a href=\"https://fedscoop.com/robotics-commission-commerce-department-legislation/\">FedScoop</a>); S. 3275 would bar federal buying of AI humanoids from China, Russia, Iran and North Korea (<a href=\"https://www.therobotreport.com/bills-introduced-strengthen-u-s-robotics-competitiveness-humanoid-security/\">The Robot Report</a>). A robotics executive order was reported to be under consideration but not issued (<a href=\"https://www.robotics247.com/article/trump_administration_eyes_national_robotics_strategy_in_effort_to_compete_with_china\">Robotics 24/7</a>).",
+     "byline": "Feb 3",
+     "tags": [
+      "Policy"
+     ],
+     "img": "https://www.therobotreport.com/wp-content/uploads/2026/02/AdobeStock_524181667-copy.jpg",
+     "img_alt": "Congress moves on a national robotics commission and a ban on Chinese humanoids in government",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "New York and California bills target 3D printers",
+     "url": "https://blog.adafruit.com/2026/02/03/new-york-wants-to-ctrlaltdelete-your-3d-printer/",
+     "body": "New York's budget bill would require \"blocking technology\" on 3D printers (<a href=\"https://blog.adafruit.com/2026/02/03/new-york-wants-to-ctrlaltdelete-your-3d-printer/\">Adafruit</a>, 683 HN points), and a California bill would require DOJ-approved printers (<a href=\"https://blog.adafruit.com/2026/02/19/californias-new-bill-requires-doj-approved-3d-printers-that-report-on-themselves/\">Adafruit</a>, 318 HN points), a big deal for the maker hardware community.",
+     "stat": "683 + 318 HN points",
+     "byline": "Feb 3 – Feb 19",
+     "tags": [
+      "Policy",
+      "Makers",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "New York and California bills target 3D printers",
+     "refs": [],
+     "badges": [
+      [
+       "683 HN points",
+       "https://news.ycombinator.com/item?id=46872540",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Drones: El Paso airport shutdown, ICE no-fly zones and the Pentagon's Drone Dominance Program",
+     "url": "https://www.war.gov/News/Releases/Release/Article/4396462/war-department-announces-vendors-invited-to-compete-in-phase-i-of-the-drone-dom/",
+     "body": "Officials blamed a drone incursion for closing El Paso's airport (<a href=\"https://www.nytimes.com/2026/02/11/us/faa-el-paso-flight-restrictions.html\">NYT</a>, 366 HN points); the FAA set nationwide no-fly zones around ICE operations (<a href=\"https://www.aerotime.aero/articles/faa-drone-no-fly-zone-ice-dhs\">AeroTime</a>); and the <a href=\"https://www.war.gov/News/Releases/Release/Article/4396462/war-department-announces-vendors-invited-to-compete-in-phase-i-of-the-drone-dom/\">War Department</a> named the vendors invited to Phase I of its Drone Dominance Program.",
+     "stat": "366 HN points (El Paso)",
+     "byline": "Jan 25 – Feb",
+     "tags": [
+      "Defense",
+      "Drones",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "Drones: El Paso airport shutdown, ICE no-fly zones and the Pentagon's Drone Dominance Program",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Shield AI announces $2B and an acquisition at a $12.7B valuation",
+     "url": "https://shield.ai/shield-ai-to-acquire-software-simulation-company-aechelon-and-raise-2b-at-12-7b-valuation/",
+     "body": "<a href=\"https://shield.ai/\">Shield AI</a> said it will raise $2B and buy simulation firm Aechelon to grow its Hivemind autonomy stack (<a href=\"https://shield.ai/shield-ai-to-acquire-software-simulation-company-aechelon-and-raise-2b-at-12-7b-valuation/\">Shield AI</a>, <a href=\"https://www.reuters.com/business/aerospace-defense/defense-technology-startup-shield-ai-valued-127-billion-latest-funding-round-2026-03-26/\">Reuters</a>). Listed in the ledger but not counted in the total.",
+     "stat": "$12.7B valuation",
+     "byline": "Mar 26",
+     "tags": [
+      "Defense",
+      "Funding"
+     ],
+     "img": "https://shield.ai/wp-content/uploads/2026/03/2026_MAR_Aechelon_HERO-scaled.jpg",
+     "img_alt": "Shield AI announces $2B and an acquisition at a $12.7B valuation",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "A man accidentally takes control of 7,000 robot vacuums",
+     "url": "https://www.popsci.com/technology/robot-vacuum-army/",
+     "body": "A security story about cloud-connected home robots (<a href=\"https://www.popsci.com/technology/robot-vacuum-army/\">Popular Science</a>) that reached 423 points on <a href=\"https://news.ycombinator.com/item?id=47111400\">Hacker News</a>, a reminder that fleet security matters as robots enter homes.",
+     "stat": "423 HN points",
+     "byline": "Feb 22",
+     "tags": [
+      "Security",
+      "HN"
+     ],
+     "img": "https://www.popsci.com/wp-content/uploads/2026/02/robot_army.jpg?quality=85&w=1200",
+     "img_alt": "A man accidentally takes control of 7,000 robot vacuums",
+     "refs": [],
+     "badges": [
+      [
+       "423 HN points",
+       "https://news.ycombinator.com/item?id=47111400",
+       "hn"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Dec 4, 2026 for Latent Worlds DevRel, covering Jan 1 – Mar 31, 2026. Figures are as reported by the linked sources; company claims are labeled. X likes/views, YouTube views and HN points were read Dec 4, 2026 (X via the X API, HN via the Algolia API), so they are lifetime counts, not counts at the time. Research papers live in the Research paper; maker builds, viral posts and videos live in the Viral & Project Ideas paper."
+}

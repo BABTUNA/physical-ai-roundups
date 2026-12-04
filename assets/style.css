@@ -103,3 +103,19 @@ p.tiernote{text-align:center;font:italic 14px/1.4 Georgia,serif;color:var(--mute
 a.paper.weekly{background:#ffffff;border:1px dashed #16130e;border-top:4px solid #a3281d}
 a.paper.weekly:hover{border-style:solid;border-top-color:#a3281d}
 .wkbadge{display:inline-block;font:800 10.5px/1 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;background:#a3281d;color:#fff;padding:4px 7px;border-radius:3px;margin-right:8px;vertical-align:1px}
+
+/* archive */
+.archbadge{background:#0b4f8a!important}
+.archbanner{display:block;border:3px solid var(--rule);padding:14px 16px;margin:18px 0 8px;text-decoration:none;color:var(--ink);font:17px/1.4 Georgia,serif;background:#f6f8fb}
+.archbanner b{font:900 20px/1.25 Georgia,serif;margin-left:6px}
+.archbanner span:last-child{display:block;font:13px/1.4 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:var(--muted);margin-top:4px}
+.archbanner:hover b{color:var(--accent)}
+.archnote{border:1px dashed var(--rule);background:#fffbea;padding:10px 14px;margin:14px 0;font:14px/1.5 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+.top10{grid-template-columns:repeat(2,1fr)}
+.top10 .t{border-bottom:1px solid var(--rule)}
+.top10 .t:nth-child(2n){border-right:0}
+.timeline{border-left:3px solid var(--rule);margin:8px 0 8px 6px;padding-left:18px}
+.tl-month h3{font:900 18px/1.2 Georgia,serif;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin:14px 0 6px}
+.tl-month ul{margin:0;padding-left:18px;font-size:15.5px}
+.tl-month li{margin:0 0 5px}
+@media(max-width:760px){.top10{grid-template-columns:1fr}.top10 .t{border-right:0}}

@@ -1,0 +1,1115 @@
+{
+ "kind": "viral",
+ "period": "2026-Q1",
+ "period_label": "January 1 – March 31, 2026",
+ "title": "Physical AI Viral & Project Ideas · Q1 2026 (Jan–Mar)",
+ "description": "Q1 2026: the first production Cybercab (266K likes), Unitree's 27M-view kung-fu short, Project Genie, ESP32 desk robots and six project ideas for Latent Worlds. Real engagement counts, every item linked.",
+ "og_image": "https://img.youtube.com/vi/eQpyvR-B7hc/hqdefault.jpg",
+ "lede": "<strong>Robots as entertainment:</strong> China's <a href=\"https://www.reuters.com/business/media-telecom/chinas-humanoid-robots-ready-lunar-new-year-showtime-2026-02-16/\">Spring Festival Gala</a> kung-fu routine and Unitree's shorts out-drew everything on YouTube, while <a href=\"https://x.com/elonmusk/status/2023831190302847088\">Cybercab</a> ruled X and makers turned ESP32s into AI desk pets.",
+ "top10_heading": "Top 10 viral of the quarter",
+ "top10": [
+  {
+   "title": "Musk: first production Cybercab",
+   "url": "https://x.com/elonmusk/status/2023831190302847088",
+   "body": "The quarter's most-liked Physical AI post we found.",
+   "refs": [],
+   "badges": [
+    [
+     "266K likes",
+     "https://x.com/elonmusk/status/2023831190302847088",
+     "x"
+    ],
+    [
+     "36.2M views",
+     "https://x.com/elonmusk/status/2023831190302847088",
+     "x"
+    ]
+   ],
+   "meta": "X · Feb 17"
+  },
+  {
+   "title": "Unitree Kung Fu Bot at the Temple of Heaven",
+   "url": "https://www.youtube.com/watch?v=eQpyvR-B7hc",
+   "body": "<a href=\"https://www.unitree.com/\">Unitree</a>'s post-gala short.",
+   "refs": [],
+   "badges": [
+    [
+     "27.17M views",
+     "https://www.youtube.com/watch?v=eQpyvR-B7hc",
+     "yt"
+    ]
+   ],
+   "meta": "YouTube · Feb 23"
+  },
+  {
+   "title": "Unitree As2 companion robot dog",
+   "url": "https://www.youtube.com/watch?v=1ONE4l_pgHw",
+   "body": "A product short that became a mass-market hit.",
+   "refs": [],
+   "badges": [
+    [
+     "23.97M views",
+     "https://www.youtube.com/watch?v=1ONE4l_pgHw",
+     "yt"
+    ]
+   ],
+   "meta": "YouTube · Feb 24"
+  },
+  {
+   "title": "Tesla Robotaxi with no safety monitor",
+   "url": "https://x.com/elonmusk/status/2014397578352226423",
+   "body": "Driverless Austin rides begin.",
+   "refs": [],
+   "badges": [
+    [
+     "67.6K likes",
+     "https://x.com/elonmusk/status/2014397578352226423",
+     "x"
+    ]
+   ],
+   "meta": "X · Jan 22"
+  },
+  {
+   "title": "Project Genie",
+   "url": "https://x.com/GoogleDeepMind/status/2016919756440240479",
+   "body": "<a href=\"https://deepmind.google/\">DeepMind</a>'s world-model app.",
+   "refs": [],
+   "badges": [
+    [
+     "33.7K likes",
+     "https://x.com/GoogleDeepMind/status/2016919756440240479",
+     "x"
+    ],
+    [
+     "13.5M views",
+     "https://x.com/GoogleDeepMind/status/2016919756440240479",
+     "x"
+    ]
+   ],
+   "meta": "X · Jan 29"
+  },
+  {
+   "title": "@Tesla_Optimus on the end of Model S/X",
+   "url": "https://x.com/Tesla_Optimus/status/2016651103417627034",
+   "body": "\"Model S & X will live on through me.\"",
+   "refs": [],
+   "badges": [
+    [
+     "23.5K likes",
+     "https://x.com/Tesla_Optimus/status/2016651103417627034",
+     "x"
+    ]
+   ],
+   "meta": "X · Jan 28"
+  },
+  {
+   "title": "I Stayed in Every Robot Hotel",
+   "url": "https://www.youtube.com/watch?v=GIt5L4ZSPEo",
+   "body": "<a href=\"https://www.youtube.com/watch?v=GIt5L4ZSPEo\">drewdoes</a>' long-form tour.",
+   "refs": [],
+   "badges": [
+    [
+     "16.99M views",
+     "https://www.youtube.com/watch?v=GIt5L4ZSPEo",
+     "yt"
+    ]
+   ],
+   "meta": "YouTube · Mar 29"
+  },
+  {
+   "title": "The Waymo World Model",
+   "url": "https://news.ycombinator.com/item?id=46914785",
+   "body": "The top robotics thread on Hacker News this quarter.",
+   "refs": [],
+   "badges": [
+    [
+     "1,160 HN points",
+     "https://news.ycombinator.com/item?id=46914785",
+     "hn"
+    ]
+   ],
+   "meta": "HN · Feb 6"
+  },
+  {
+   "title": "BMO local AI agent on a Raspberry Pi",
+   "url": "https://www.youtube.com/watch?v=l5ggH-YhuAw",
+   "body": "<a href=\"https://www.youtube.com/watch?v=l5ggH-YhuAw\">Bren Poly</a>'s maker hit.",
+   "refs": [],
+   "badges": [
+    [
+     "4.53M views",
+     "https://www.youtube.com/watch?v=l5ggH-YhuAw",
+     "yt"
+    ]
+   ],
+   "meta": "YouTube · Feb 2"
+  },
+  {
+   "title": "Clawd Mochi ESP32 desk robot",
+   "url": "https://x.com/om_patel5/status/2037776537341051300",
+   "body": "The quarter's most-shared ESP32 build in our X pull.",
+   "refs": [],
+   "badges": [
+    [
+     "1.8K likes",
+     "https://x.com/om_patel5/status/2037776537341051300",
+     "x"
+    ]
+   ],
+   "meta": "X · Mar 28"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Maker / Arduino / ESP32",
+   "intro": "Builds worth copying, with the original post linked.",
+   "items": [
+    {
+     "title": "Clawd Mochi: a 3D-printed ESP32 desk robot for Claude",
+     "url": "https://x.com/om_patel5/status/2037776537341051300",
+     "body": "A tiny vibe-coded companion with animated eyes on a small display; it hosts its own Wi-Fi hotspot (<a href=\"https://x.com/om_patel5/status/2037776537341051300\">post</a>). An easy weekend build to copy.",
+     "byline": "@om_patel5 on X · 2026-03-28",
+     "tags": [
+      "Maker",
+      "ESP32",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2037746493629562880/img/boAdVn-bdsU5774d.jpg",
+     "img_alt": "Clawd Mochi: a 3D-printed ESP32 desk robot for Claude",
+     "refs": [],
+     "badges": [
+      [
+       "1.8K likes",
+       "https://x.com/om_patel5/status/2037776537341051300",
+       "x"
+      ],
+      [
+       "156.5K views",
+       "https://x.com/om_patel5/status/2037776537341051300",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "PAROL6 open-source arm driven by a LEAP Motion hand tracker",
+     "url": "https://x.com/IlirAliu_/status/2014985571819548685",
+     "body": "The 3D-printed desktop <a href=\"https://github.com/PCrnjak/PAROL6-Desktop-robot-arm\">PAROL6</a> arm mirrors your hand in real time, a cheap teleop rig (<a href=\"https://x.com/IlirAliu_/status/2014985571819548685\">Ilir Aliu on X</a>).",
+     "byline": "@IlirAliu_ on X · 2026-01-24",
+     "tags": [
+      "Maker",
+      "Robot arm",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/ext_tw_video_thumb/2014985526453886976/pu/img/LyUfTi8FQUF_UOXY.jpg",
+     "img_alt": "PAROL6 open-source arm driven by a LEAP Motion hand tracker",
+     "refs": [],
+     "badges": [
+      [
+       "1K likes",
+       "https://x.com/IlirAliu_/status/2014985571819548685",
+       "x"
+      ],
+      [
+       "33.3K views",
+       "https://x.com/IlirAliu_/status/2014985571819548685",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "An open-source 3D-printed differential wrist",
+     "url": "https://x.com/IlirAliu_/status/2018609427117465775",
+     "body": "Released early as a test fixture for future robots (<a href=\"https://x.com/IlirAliu_/status/2018609427117465775\">Ilir Aliu on X</a>).",
+     "byline": "@IlirAliu_ on X · 2026-02-03",
+     "tags": [
+      "Maker",
+      "3D printing",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/ext_tw_video_thumb/2018609405613252608/pu/img/TyWbUlMX8aR9JPce.jpg",
+     "img_alt": "An open-source 3D-printed differential wrist",
+     "refs": [],
+     "badges": [
+      [
+       "957 likes",
+       "https://x.com/IlirAliu_/status/2018609427117465775",
+       "x"
+      ],
+      [
+       "49.6K views",
+       "https://x.com/IlirAliu_/status/2018609427117465775",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "A 3D-printed ESP32-S3 body for an AI agent",
+     "url": "https://x.com/Sarv_shaktiman/status/2028164848484528203",
+     "body": "The builder told an OpenClaw agent about its ESP32-S3, four buttons and printed shell, then gave it a face (<a href=\"https://x.com/Sarv_shaktiman/status/2028164848484528203\">post</a>).",
+     "byline": "@Sarv_shaktiman on X · 2026-03-01",
+     "tags": [
+      "Maker",
+      "ESP32",
+      "Agents"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2028163470093651969/img/vLFnc_HTmx-PTlgw.jpg",
+     "img_alt": "A 3D-printed ESP32-S3 body for an AI agent",
+     "refs": [],
+     "badges": [
+      [
+       "502 likes",
+       "https://x.com/Sarv_shaktiman/status/2028164848484528203",
+       "x"
+      ],
+      [
+       "39K views",
+       "https://x.com/Sarv_shaktiman/status/2028164848484528203",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "A $3.88 Walmart clock becomes an ESP8266 Wi-Fi clock",
+     "url": "https://github.com/jim11662418/ESP8266_WiFi_Analog_Clock",
+     "body": "<a href=\"https://github.com/jim11662418/ESP8266_WiFi_Analog_Clock\">jim11662418</a> drives a cheap analog movement from NTP time (<a href=\"https://news.ycombinator.com/item?id=46947096\">HN thread</a>, 193 comments)",
+     "byline": "Hacker News · 2026-02-09",
+     "tags": [
+      "HN"
+     ],
+     "img": "https://opengraph.githubassets.com/f3c7d803e250ece725af45514234b5dd66fcc7426e7cfaf2488ca66231f45f36/jim11662418/ESP8266_WiFi_Analog_Clock",
+     "img_alt": "A $3.88 Walmart clock becomes an ESP8266 Wi-Fi clock",
+     "refs": [],
+     "badges": [
+      [
+       "606 HN points",
+       "https://news.ycombinator.com/item?id=46947096",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "An open-source lock-picking robot",
+     "url": "https://github.com/etinaude/Lock-Picking-Robot",
+     "body": "<a href=\"https://github.com/etinaude/Lock-Picking-Robot\">etinaude</a>'s rig automates single-pin picking (<a href=\"https://news.ycombinator.com/item?id=46588379\">HN thread</a>, 141 comments)",
+     "byline": "Hacker News · 2026-01-12",
+     "tags": [
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "An open-source lock-picking robot",
+     "refs": [],
+     "badges": [
+      [
+       "314 HN points",
+       "https://news.ycombinator.com/item?id=46588379",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "BreezyBox: a shell, app installer, vi and cc on an ESP32-S3, no Linux",
+     "url": "https://github.com/valdanylchuk/breezydemo",
+     "body": "<a href=\"https://github.com/valdanylchuk/breezydemo\">valdanylchuk</a> shows how much a $5 chip can host (<a href=\"https://news.ycombinator.com/item?id=46918429\">HN thread</a>, 40 comments)",
+     "byline": "Hacker News · 2026-02-06",
+     "tags": [
+      "HN"
+     ],
+     "img": "https://opengraph.githubassets.com/f00c055b5fd1790dc793015fe1fd7fa6bf327019ac0e34517c98f2969fb5b7d5/valdanylchuk/breezydemo",
+     "img_alt": "BreezyBox: a shell, app installer, vi and cc on an ESP32-S3, no Linux",
+     "refs": [],
+     "badges": [
+      [
+       "327 HN points",
+       "https://news.ycombinator.com/item?id=46918429",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "zclaw: a personal AI assistant in under 888 KB on an ESP32",
+     "url": "https://github.com/tnm/zclaw",
+     "body": "<a href=\"https://github.com/tnm/zclaw\">tnm</a> squeezes an agent client onto a microcontroller (<a href=\"https://news.ycombinator.com/item?id=47100232\">HN thread</a>, 148 comments)",
+     "byline": "Hacker News · 2026-02-21",
+     "tags": [
+      "HN"
+     ],
+     "img": "https://opengraph.githubassets.com/e8c69a3e025d19b534d2192d1c565d176cf3723b317f9a33ecaa6174be90eb64/tnm/zclaw",
+     "img_alt": "zclaw: a personal AI assistant in under 888 KB on an ESP32",
+     "refs": [],
+     "badges": [
+      [
+       "284 HN points",
+       "https://news.ycombinator.com/item?id=47100232",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "I made a real BMO local AI agent with a Raspberry Pi and Ollama",
+     "url": "https://www.youtube.com/watch?v=l5ggH-YhuAw",
+     "body": "<a href=\"https://www.youtube.com/watch?v=l5ggH-YhuAw\">Bren Poly</a> builds the Adventure Time character as a local-LLM companion; one of the biggest maker videos of the quarter.",
+     "byline": "Bren Poly on YouTube · 2026-02-02 · 20:29",
+     "tags": [
+      "Maker",
+      "Raspberry Pi",
+      "YouTube"
+     ],
+     "img": "https://img.youtube.com/vi/l5ggH-YhuAw/hqdefault.jpg",
+     "img_alt": "I made a real BMO local AI agent with a Raspberry Pi and Ollama",
+     "refs": [],
+     "badges": [
+      [
+       "4.53M views",
+       "https://www.youtube.com/watch?v=l5ggH-YhuAw",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "A solo developer's 34-DoF semi-humanoid",
+     "url": "https://x.com/IlirAliu_/status/2038678883285827986",
+     "body": "One builder in Japan, a mobile base, a lift and two arms, built from scratch (<a href=\"https://x.com/IlirAliu_/status/2038678883285827986\">Ilir Aliu on X</a>).",
+     "byline": "@IlirAliu_ on X · 2026-03-30",
+     "tags": [
+      "Maker",
+      "Humanoid",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2038678829053743104/img/ki9W9gzkw69re9-a.jpg",
+     "img_alt": "A solo developer's 34-DoF semi-humanoid",
+     "refs": [],
+     "badges": [
+      [
+       "190 likes",
+       "https://x.com/IlirAliu_/status/2038678883285827986",
+       "x"
+      ],
+      [
+       "12.1K views",
+       "https://x.com/IlirAliu_/status/2038678883285827986",
+       "x"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Viral in Physical AI",
+   "intro": "By platform, with lifetime engagement counts read Dec 4, 2026.",
+   "groups": [
+    {
+     "subhead": "X",
+     "items": [
+      {
+       "title": "Musk: the first production Cybercab",
+       "url": "https://x.com/elonmusk/status/2023831190302847088",
+       "body": "The most-liked Physical AI post of the quarter in our X pull; <a href=\"https://x.com/elonmusk/status/2023409484757147983\">Feb 16</a> he said production starts in April (90.7K likes).",
+       "byline": "@elonmusk on X · 2026-02-17",
+       "tags": [
+        "X"
+       ],
+       "img": "",
+       "img_alt": "Musk: the first production Cybercab",
+       "refs": [],
+       "badges": [
+        [
+         "266.1K likes",
+         "https://x.com/elonmusk/status/2023831190302847088",
+         "x"
+        ],
+        [
+         "36.24M views",
+         "https://x.com/elonmusk/status/2023831190302847088",
+         "x"
+        ]
+       ]
+      },
+      {
+       "title": "Tesla Robotaxi drives in Austin with no safety monitor",
+       "url": "https://x.com/elonmusk/status/2014397578352226423",
+       "body": "<a href=\"https://x.com/elonmusk/status/2014397578352226423\">Musk</a> on the first unsupervised rides (<a href=\"https://www.reuters.com/business/autos-transportation/tesla-starts-robotaxi-rides-without-safety-monitors-austin-2026-01-22/\">Reuters</a>).",
+       "byline": "@elonmusk on X · 2026-01-22",
+       "tags": [
+        "X"
+       ],
+       "img": "",
+       "img_alt": "Tesla Robotaxi drives in Austin with no safety monitor",
+       "refs": [],
+       "badges": [
+        [
+         "67.6K likes",
+         "https://x.com/elonmusk/status/2014397578352226423",
+         "x"
+        ],
+        [
+         "8.99M views",
+         "https://x.com/elonmusk/status/2014397578352226423",
+         "x"
+        ]
+       ]
+      },
+      {
+       "title": "Project Genie launch",
+       "url": "https://x.com/GoogleDeepMind/status/2016919756440240479",
+       "body": "<a href=\"https://x.com/GoogleDeepMind/status/2016919756440240479\">Google DeepMind</a>'s explorable-worlds prototype.",
+       "byline": "@GoogleDeepMind on X · 2026-01-29",
+       "tags": [
+        "X"
+       ],
+       "img": "https://pbs.twimg.com/media/G_2J6n3XEAA6i5L.jpg",
+       "img_alt": "Project Genie launch",
+       "refs": [],
+       "badges": [
+        [
+         "33.7K likes",
+         "https://x.com/GoogleDeepMind/status/2016919756440240479",
+         "x"
+        ],
+        [
+         "13.50M views",
+         "https://x.com/GoogleDeepMind/status/2016919756440240479",
+         "x"
+        ]
+       ]
+      },
+      {
+       "title": "@Tesla_Optimus: \"Model S & X will live on through me\"",
+       "url": "https://x.com/Tesla_Optimus/status/2016651103417627034",
+       "body": "Tesla's robot account on the S/X wind-down (<a href=\"https://www.cnbc.com/2026/01/28/tesla-ending-model-s-x-production.html\">CNBC</a>).",
+       "byline": "@Tesla_Optimus on X · 2026-01-28",
+       "tags": [
+        "X"
+       ],
+       "img": "https://pbs.twimg.com/amplify_video_thumb/1986557625534676992/img/pmRWRqbZY-WoWbRw.jpg",
+       "img_alt": "@Tesla_Optimus: \"Model S & X will live on through me\"",
+       "refs": [],
+       "badges": [
+        [
+         "23.5K likes",
+         "https://x.com/Tesla_Optimus/status/2016651103417627034",
+         "x"
+        ],
+        [
+         "2.85M views",
+         "https://x.com/Tesla_Optimus/status/2016651103417627034",
+         "x"
+        ]
+       ]
+      },
+      {
+       "title": "Optimus \"back to work\" at the Tesla Diner",
+       "url": "https://x.com/Tesla_Optimus/status/2038663552928801095",
+       "body": "<a href=\"https://x.com/Tesla_Optimus/status/2038663552928801095\">@Tesla_Optimus</a> teasing its popcorn-serving stint.",
+       "byline": "@Tesla_Optimus on X · 2026-03-30",
+       "tags": [
+        "X"
+       ],
+       "img": "https://pbs.twimg.com/media/HErJsmUaYAAaMd0.jpg",
+       "img_alt": "Optimus \"back to work\" at the Tesla Diner",
+       "refs": [],
+       "badges": [
+        [
+         "8.5K likes",
+         "https://x.com/Tesla_Optimus/status/2038663552928801095",
+         "x"
+        ],
+        [
+         "553.5K views",
+         "https://x.com/Tesla_Optimus/status/2038663552928801095",
+         "x"
+        ]
+       ]
+      },
+      {
+       "title": "Chancellor Merz visits Unitree",
+       "url": "https://x.com/UnitreeRobotics/status/2027017274666754551",
+       "body": "<a href=\"https://x.com/UnitreeRobotics/status/2027017274666754551\">Unitree</a> hosts Germany's chancellor; 5.3M views.",
+       "byline": "@UnitreeRobotics on X · 2026-02-26",
+       "tags": [
+        "X"
+       ],
+       "img": "https://pbs.twimg.com/amplify_video_thumb/2027016037531852800/img/0_HJWfGIwoULqF22.jpg",
+       "img_alt": "Chancellor Merz visits Unitree",
+       "refs": [],
+       "badges": [
+        [
+         "3.4K likes",
+         "https://x.com/UnitreeRobotics/status/2027017274666754551",
+         "x"
+        ],
+        [
+         "5.33M views",
+         "https://x.com/UnitreeRobotics/status/2027017274666754551",
+         "x"
+        ]
+       ]
+      },
+      {
+       "title": "Figure's Helix 02 handles glassware",
+       "url": "https://x.com/adcock_brett/status/2016600196428550309",
+       "body": "<a href=\"https://x.com/adcock_brett/status/2016600196428550309\">Brett Adcock</a>: \"as always fully autonomous.\"",
+       "byline": "@adcock_brett on X · 2026-01-28",
+       "tags": [
+        "X"
+       ],
+       "img": "https://pbs.twimg.com/amplify_video_thumb/2016599269235707905/img/R_xfLcf1utYNwgGt.jpg",
+       "img_alt": "Figure's Helix 02 handles glassware",
+       "refs": [],
+       "badges": [
+        [
+         "2.6K likes",
+         "https://x.com/adcock_brett/status/2016600196428550309",
+         "x"
+        ],
+        [
+         "354.6K views",
+         "https://x.com/adcock_brett/status/2016600196428550309",
+         "x"
+        ]
+       ]
+      },
+      {
+       "title": "Amazon acquires Fauna Robotics",
+       "url": "https://x.com/TheHumanoidHub/status/2036559641619177960",
+       "body": "<a href=\"https://x.com/TheHumanoidHub/status/2036559641619177960\">The Humanoid Hub</a> broke down the Sprout deal.",
+       "byline": "@TheHumanoidHub on X · 2026-03-24",
+       "tags": [
+        "X"
+       ],
+       "img": "https://pbs.twimg.com/amplify_video_thumb/2036559320964616192/img/z_uVHN3zxYCzyWx1.jpg",
+       "img_alt": "Amazon acquires Fauna Robotics",
+       "refs": [],
+       "badges": [
+        [
+         "1.3K likes",
+         "https://x.com/TheHumanoidHub/status/2036559641619177960",
+         "x"
+        ],
+        [
+         "132.4K views",
+         "https://x.com/TheHumanoidHub/status/2036559641619177960",
+         "x"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "subhead": "YouTube",
+     "items": [
+      {
+       "title": "Unitree Kung Fu Bot prays for blessings at the Temple of Heaven",
+       "url": "https://www.youtube.com/watch?v=eQpyvR-B7hc",
+       "body": "<a href=\"https://www.youtube.com/@unitreerobotics\">Unitree</a>'s post-gala short was the most-viewed robot video of the quarter we found.",
+       "byline": "Unitree Robotics on YouTube · 2026-02-23 · 0:41",
+       "tags": [
+        "YouTube",
+        "Video"
+       ],
+       "img": "https://img.youtube.com/vi/eQpyvR-B7hc/hqdefault.jpg",
+       "img_alt": "Unitree Kung Fu Bot prays for blessings at the Temple of Heaven",
+       "refs": [],
+       "badges": [
+        [
+         "27.17M views",
+         "https://www.youtube.com/watch?v=eQpyvR-B7hc",
+         "yt"
+        ]
+       ]
+      },
+      {
+       "title": "Unitree introduces the As2 companion robot dog",
+       "url": "https://www.youtube.com/watch?v=1ONE4l_pgHw",
+       "body": "A <a href=\"https://www.unitree.com/\">Unitree</a> product short that crossed 23M views.",
+       "byline": "Unitree Robotics on YouTube · 2026-02-24 · 0:58",
+       "tags": [
+        "YouTube",
+        "Video"
+       ],
+       "img": "https://img.youtube.com/vi/1ONE4l_pgHw/hqdefault.jpg",
+       "img_alt": "Unitree introduces the As2 companion robot dog",
+       "refs": [],
+       "badges": [
+        [
+         "23.97M views",
+         "https://www.youtube.com/watch?v=1ONE4l_pgHw",
+         "yt"
+        ]
+       ]
+      },
+      {
+       "title": "I Stayed in Every Robot Hotel",
+       "url": "https://www.youtube.com/watch?v=GIt5L4ZSPEo",
+       "body": "<a href=\"https://www.youtube.com/watch?v=GIt5L4ZSPEo\">drewdoes</a> tours robot-run hotels; a long-form creator hit.",
+       "byline": "drewdoes on YouTube · 2026-03-29 · 21:25",
+       "tags": [
+        "YouTube",
+        "Video"
+       ],
+       "img": "https://img.youtube.com/vi/GIt5L4ZSPEo/hqdefault.jpg",
+       "img_alt": "I Stayed in Every Robot Hotel",
+       "refs": [],
+       "badges": [
+        [
+         "16.99M views",
+         "https://www.youtube.com/watch?v=GIt5L4ZSPEo",
+         "yt"
+        ]
+       ]
+      },
+      {
+       "title": "Build The Deadliest Robot, Win $1,000!",
+       "url": "https://www.youtube.com/watch?v=82QfRP6PSko",
+       "body": "<a href=\"https://www.youtube.com/watch?v=82QfRP6PSko\">Stay Wild</a>'s combat-robot challenge.",
+       "byline": "Stay Wild on YouTube · 2026-01-18 · 33:05",
+       "tags": [
+        "YouTube",
+        "Video"
+       ],
+       "img": "https://img.youtube.com/vi/82QfRP6PSko/hqdefault.jpg",
+       "img_alt": "Build The Deadliest Robot, Win $1,000!",
+       "refs": [],
+       "badges": [
+        [
+         "16.78M views",
+         "https://www.youtube.com/watch?v=82QfRP6PSko",
+         "yt"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "subhead": "Hacker News",
+     "items": [
+      {
+       "title": "The Waymo World Model",
+       "url": "https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation",
+       "body": "<a href=\"https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation\">Waymo</a>'s generative simulator topped HN (<a href=\"https://news.ycombinator.com/item?id=46914785\">HN thread</a>, 663 comments)",
+       "byline": "Hacker News · 2026-02-06",
+       "tags": [
+        "HN"
+       ],
+       "img": "https://lh3.googleusercontent.com/pcL3e60qMHH67WyyOeA1d-8Tjx2B4kwe90bpyvAyWOgf8Clb40mPxyjhpSAaH1ZsJzvtOxhU-eMYvfy5G_YYPYyGvRmRYlLHxOs",
+       "img_alt": "The Waymo World Model",
+       "refs": [],
+       "badges": [
+        [
+         "1160 HN points",
+         "https://news.ycombinator.com/item?id=46914785",
+         "hn"
+        ]
+       ]
+      },
+      {
+       "title": "Yann LeCun raises $1B for AI that understands the physical world",
+       "url": "https://www.wired.com/story/yann-lecun-raises-dollar1-billion-to-build-ai-that-understands-the-physical-world/",
+       "body": "<a href=\"https://www.wired.com/story/yann-lecun-raises-dollar1-billion-to-build-ai-that-understands-the-physical-world/\">Wired</a> on AMI Labs (<a href=\"https://news.ycombinator.com/item?id=47320600\">HN thread</a>, 506 comments)",
+       "byline": "Hacker News · 2026-03-10",
+       "tags": [
+        "HN"
+       ],
+       "img": "https://media.wired.com/photos/69ab547169eb9242c51148d7/191:100/w_1280,c_limit/Yann-LeCun-QA-Business-2198379404.jpg",
+       "img_alt": "Yann LeCun raises $1B for AI that understands the physical world",
+       "refs": [],
+       "badges": [
+        [
+         "612 HN points",
+         "https://news.ycombinator.com/item?id=47320600",
+         "hn"
+        ]
+       ]
+      },
+      {
+       "title": "A Waymo robotaxi hits a child near a Santa Monica school",
+       "url": "https://techcrunch.com/2026/01/29/waymo-robotaxi-hits-a-child-near-an-elementary-school-in-santa-monica/",
+       "body": "<a href=\"https://techcrunch.com/2026/01/29/waymo-robotaxi-hits-a-child-near-an-elementary-school-in-santa-monica/\">TechCrunch</a> (<a href=\"https://news.ycombinator.com/item?id=46810401\">HN thread</a>, 787 comments)",
+       "byline": "Hacker News · 2026-01-29",
+       "tags": [
+        "HN"
+       ],
+       "img": "https://techcrunch.com/wp-content/uploads/2025/10/waymo-nyc.jpg?w=1121",
+       "img_alt": "A Waymo robotaxi hits a child near a Santa Monica school",
+       "refs": [],
+       "badges": [
+        [
+         "482 HN points",
+         "https://news.ycombinator.com/item?id=46810401",
+         "hn"
+        ]
+       ]
+      },
+      {
+       "title": "Man accidentally gains control of 7K robot vacuums",
+       "url": "https://www.popsci.com/technology/robot-vacuum-army/",
+       "body": "<a href=\"https://www.popsci.com/technology/robot-vacuum-army/\">Popular Science</a> (<a href=\"https://news.ycombinator.com/item?id=47111400\">HN thread</a>, 240 comments)",
+       "byline": "Hacker News · 2026-02-22",
+       "tags": [
+        "HN"
+       ],
+       "img": "https://www.popsci.com/wp-content/uploads/2026/02/robot_army.jpg?quality=85&w=1200",
+       "img_alt": "Man accidentally gains control of 7K robot vacuums",
+       "refs": [],
+       "badges": [
+        [
+         "423 HN points",
+         "https://news.ycombinator.com/item?id=47111400",
+         "hn"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Cool Ideas & Concepts for Latent Worlds",
+   "intro": "Content ideas drawn from what worked this quarter.",
+   "items": [
+    {
+     "title": "Idea: a 'Genie-style' prompt-to-world playground",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/",
+     "body": "<a href=\"https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/\">Project Genie</a> (33.7K likes) proved people love typing a prompt and walking around the result. Pair an open model like <a href=\"https://github.com/Robbyant/lingbot-world\">LingBot-World</a> with a robot dropped into the generated scene for a shareable demo.",
+     "byline": "",
+     "tags": [
+      "Idea",
+      "World model"
+     ],
+     "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/genie-3__project-genie__hero-film_social-shar.width-1300.jpg",
+     "img_alt": "Idea: a 'Genie-style' prompt-to-world playground",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Idea: a desk companion robot on a $5 chip",
+     "url": "https://x.com/om_patel5/status/2037776537341051300",
+     "body": "<a href=\"https://x.com/om_patel5/status/2037776537341051300\">Clawd Mochi</a> and the <a href=\"https://x.com/Sarv_shaktiman/status/2028164848484528203\">ESP32-S3 agent body</a> show the format: printed shell, small screen, an LLM behind it. Build one that shows live robot telemetry from a sim.",
+     "byline": "",
+     "tags": [
+      "Idea",
+      "ESP32"
+     ],
+     "img": "",
+     "img_alt": "Idea: a desk companion robot on a $5 chip",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Idea: hand-tracking teleop for a printed arm",
+     "url": "https://x.com/IlirAliu_/status/2014985571819548685",
+     "body": "Copy the <a href=\"https://x.com/IlirAliu_/status/2014985571819548685\">PAROL6 + LEAP Motion</a> setup, record demos into a <a href=\"https://github.com/huggingface/lerobot\">LeRobot</a> dataset with the new <a href=\"https://x.com/LeRobotHF/status/2017628672547524785\">subtask annotations</a>, and train a policy on camera.",
+     "byline": "",
+     "tags": [
+      "Idea",
+      "Teleop"
+     ],
+     "img": "",
+     "img_alt": "Idea: hand-tracking teleop for a printed arm",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Idea: phone-only data collection",
+     "url": "https://robo-pocket.github.io",
+     "body": "<a href=\"https://robo-pocket.github.io\">RoboPocket</a> improves policies from a phone with AR previews. A \"no robot needed\" tutorial lowers the barrier for viewers.",
+     "byline": "",
+     "tags": [
+      "Idea",
+      "Data"
+     ],
+     "img": "",
+     "img_alt": "Idea: phone-only data collection",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Idea: choreographed multi-robot routine in sim",
+     "url": "https://www.reuters.com/business/media-telecom/chinas-humanoid-robots-ready-lunar-new-year-showtime-2026-02-16/",
+     "body": "The <a href=\"https://www.reuters.com/business/media-telecom/chinas-humanoid-robots-ready-lunar-new-year-showtime-2026-02-16/\">Spring Festival Gala</a> kung-fu routine and Unitree's <a href=\"https://www.youtube.com/watch?v=eQpyvR-B7hc\">27M-view temple short</a> show synchronized robots go viral. Recreate a short routine with several sim humanoids.",
+     "byline": "",
+     "tags": [
+      "Idea",
+      "Sim"
+     ],
+     "img": "",
+     "img_alt": "Idea: choreographed multi-robot routine in sim",
+     "refs": [],
+     "badges": []
+    },
+    {
+     "title": "Idea: bench-boot a robot's brain",
+     "url": "https://bugs.xdavidhu.me/tesla/2026/03/23/running-tesla-model-3s-computer-on-my-desk-using-parts-from-crashed-cars/",
+     "body": "<a href=\"https://bugs.xdavidhu.me/tesla/2026/03/23/running-tesla-model-3s-computer-on-my-desk-using-parts-from-crashed-cars/\">Running a Tesla computer on a desk</a> hit 983 HN points. A teardown of a robot or AV compute stack is proven content.",
+     "byline": "",
+     "tags": [
+      "Idea",
+      "Teardown"
+     ],
+     "img": "",
+     "img_alt": "Idea: bench-boot a robot's brain",
+     "refs": [],
+     "badges": []
+    }
+   ]
+  },
+  {
+   "heading": "Viral in Tech",
+   "intro": "Non-robotics tech that dominated the quarter.",
+   "items": [
+    {
+     "title": "Google launches Nano Banana 2",
+     "url": "https://x.com/GoogleDeepMind/status/2027051577899380991",
+     "body": "<a href=\"https://x.com/GoogleDeepMind/status/2027051577899380991\">Google DeepMind</a>'s image model on Gemini Flash.",
+     "byline": "@GoogleDeepMind on X · 2026-02-26",
+     "tags": [
+      "Tech",
+      "X"
+     ],
+     "img": "https://pbs.twimg.com/tweet_video_thumb/HCGHbQnaYAEbEM-.jpg",
+     "img_alt": "Google launches Nano Banana 2",
+     "refs": [],
+     "badges": [
+      [
+       "4K likes",
+       "https://x.com/GoogleDeepMind/status/2027051577899380991",
+       "x"
+      ],
+      [
+       "1.29M views",
+       "https://x.com/GoogleDeepMind/status/2027051577899380991",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "OpenAI raises $110B on a $730B pre-money valuation",
+     "url": "https://techcrunch.com/2026/02/27/openai-raises-110b-in-one-of-the-largest-private-funding-rounds-in-history/",
+     "body": "<a href=\"https://techcrunch.com/2026/02/27/openai-raises-110b-in-one-of-the-largest-private-funding-rounds-in-history/\">TechCrunch</a> (<a href=\"https://news.ycombinator.com/item?id=47181211\">HN thread</a>, 591 comments)",
+     "byline": "Hacker News · 2026-02-27",
+     "tags": [
+      "Tech",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "OpenAI raises $110B on a $730B pre-money valuation",
+     "refs": [],
+     "badges": [
+      [
+       "561 HN points",
+       "https://news.ycombinator.com/item?id=47181211",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Cursor's \"browser experiment\" claim challenged",
+     "url": "https://embedding-shapes.github.io/cursor-implied-success-without-evidence/",
+     "body": "A critique of <a href=\"https://cursor.com/\">Cursor</a>'s long-running agent post (<a href=\"https://news.ycombinator.com/item?id=46646777\">HN thread</a>, 309 comments)",
+     "byline": "Hacker News · 2026-01-16",
+     "tags": [
+      "Tech",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "Cursor's \"browser experiment\" claim challenged",
+     "refs": [],
+     "badges": [
+      [
+       "724 HN points",
+       "https://news.ycombinator.com/item?id=46646777",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "An Erdős problem solved \"more or less autonomously by AI\"",
+     "url": "https://mathstodon.xyz/@tao/115855840223258103",
+     "body": "<a href=\"https://mathstodon.xyz/@tao/115855840223258103\">Terence Tao</a> on AI-assisted math (<a href=\"https://news.ycombinator.com/item?id=46560445\">HN thread</a>, 363 comments)",
+     "byline": "Hacker News · 2026-01-09",
+     "tags": [
+      "Tech",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "An Erdős problem solved \"more or less autonomously by AI\"",
+     "refs": [],
+     "badges": [
+      [
+       "619 HN points",
+       "https://news.ycombinator.com/item?id=46560445",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "A 30B Qwen model runs in real time on a Raspberry Pi",
+     "url": "https://byteshape.com/blogs/Qwen3-30B-A3B-Instruct-2507/",
+     "body": "<a href=\"https://byteshape.com/blogs/Qwen3-30B-A3B-Instruct-2507/\">ByteShape</a> (<a href=\"https://news.ycombinator.com/item?id=46518573\">HN thread</a>, 135 comments)",
+     "byline": "Hacker News · 2026-01-06",
+     "tags": [
+      "Tech",
+      "Edge AI",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "A 30B Qwen model runs in real time on a Raspberry Pi",
+     "refs": [],
+     "badges": [
+      [
+       "363 HN points",
+       "https://news.ycombinator.com/item?id=46518573",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "Kitten TTS: new models, the smallest under 25 MB",
+     "url": "https://github.com/KittenML/KittenTTS",
+     "body": "<a href=\"https://github.com/KittenML/KittenTTS\">KittenML</a> on-device speech (<a href=\"https://news.ycombinator.com/item?id=47441546\">HN thread</a>, 181 comments)",
+     "byline": "Hacker News · 2026-03-19",
+     "tags": [
+      "Tech",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "Kitten TTS: new models, the smallest under 25 MB",
+     "refs": [],
+     "badges": [
+      [
+       "561 HN points",
+       "https://news.ycombinator.com/item?id=47441546",
+       "hn"
+      ]
+     ]
+    },
+    {
+     "title": "There's a ridiculous amount of tech in a disposable vape",
+     "url": "https://blog.jgc.org/2026/01/theres-ridiculous-amount-of-tech-in.html",
+     "body": "<a href=\"https://blog.jgc.org/2026/01/theres-ridiculous-amount-of-tech-in.html\">John Graham-Cumming</a>'s teardown (<a href=\"https://news.ycombinator.com/item?id=46591810\">HN thread</a>, 654 comments)",
+     "byline": "Hacker News · 2026-01-12",
+     "tags": [
+      "Tech",
+      "Teardown",
+      "HN"
+     ],
+     "img": "",
+     "img_alt": "There's a ridiculous amount of tech in a disposable vape",
+     "refs": [],
+     "badges": [
+      [
+       "758 HN points",
+       "https://news.ycombinator.com/item?id=46591810",
+       "hn"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Videos",
+   "items": [
+    {
+     "title": "Unitree Open-Source: High-Quality Real-Robot Dataset for Humanoids",
+     "url": "https://www.youtube.com/watch?v=pN_bj5-QyW8",
+     "body": "The video for <a href=\"https://x.com/UnitreeRobotics/status/2037440578275946551\">UnifoLM-WBT-Dataset</a>.",
+     "byline": "Unitree Robotics on YouTube · 2026-03-27 · 1:28",
+     "tags": [
+      "YouTube",
+      "Video"
+     ],
+     "img": "",
+     "img_alt": "Unitree Open-Source: High-Quality Real-Robot Dataset for Humanoids",
+     "refs": [],
+     "badges": [
+      [
+       "11.05M views",
+       "https://www.youtube.com/watch?v=pN_bj5-QyW8",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "Unitree Spring Festival Gala robots: full details",
+     "url": "https://www.youtube.com/watch?v=Ykiuz1ZdGBc",
+     "body": "<a href=\"https://www.unitree.com/\">Unitree</a> breaks down the gala routine.",
+     "byline": "Unitree Robotics on YouTube · 2026-02-16 · 1:41",
+     "tags": [
+      "YouTube",
+      "Video"
+     ],
+     "img": "",
+     "img_alt": "Unitree Spring Festival Gala robots: full details",
+     "refs": [],
+     "badges": [
+      [
+       "6.58M views",
+       "https://www.youtube.com/watch?v=Ykiuz1ZdGBc",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "Martial arts robots dazzle at the 2026 Spring Festival Gala",
+     "url": "https://www.youtube.com/watch?v=mUmlv814aJo",
+     "body": "<a href=\"https://www.youtube.com/watch?v=mUmlv814aJo\">CGTN</a>'s cut of the show.",
+     "byline": "CGTN and 4 more on YouTube · 2026-02-16 · 4:51",
+     "tags": [
+      "YouTube",
+      "Video"
+     ],
+     "img": "",
+     "img_alt": "Martial arts robots dazzle at the 2026 Spring Festival Gala",
+     "refs": [],
+     "badges": [
+      [
+       "6.33M views",
+       "https://www.youtube.com/watch?v=mUmlv814aJo",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "Unitree Humanoid Robot Daily Training",
+     "url": "https://www.youtube.com/watch?v=JZllfrHRc4g",
+     "body": "A 32-second <a href=\"https://www.unitree.com/\">Unitree</a> training montage.",
+     "byline": "Unitree Robotics on YouTube · 2026-01-04 · 0:32",
+     "tags": [
+      "YouTube",
+      "Video"
+     ],
+     "img": "",
+     "img_alt": "Unitree Humanoid Robot Daily Training",
+     "refs": [],
+     "badges": [
+      [
+       "8.63M views",
+       "https://www.youtube.com/watch?v=JZllfrHRc4g",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "I tried a ₹12,00,000 human robot",
+     "url": "https://www.youtube.com/watch?v=CK5wJTbbcas",
+     "body": "<a href=\"https://www.youtube.com/watch?v=CK5wJTbbcas\">TechShot</a> reviews a humanoid in India.",
+     "byline": "TechShot on YouTube · 2026-03-07 · 8:57",
+     "tags": [
+      "YouTube",
+      "Video"
+     ],
+     "img": "",
+     "img_alt": "I tried a ₹12,00,000 human robot",
+     "refs": [],
+     "badges": [
+      [
+       "5.91M views",
+       "https://www.youtube.com/watch?v=CK5wJTbbcas",
+       "yt"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Dec 4, 2026 for Latent Worlds DevRel, covering Jan 1 – Mar 31, 2026. X likes and views come from the X API, YouTube views from each video page, HN points from the Algolia API, all read Dec 4, 2026 (lifetime counts). Reddit scores come from the Arctic Shift archive and can trail live counts. LinkedIn was not searchable for past quarters, so it is not covered."
+}
