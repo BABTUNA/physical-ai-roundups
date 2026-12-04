@@ -5,12 +5,6 @@
  "title": "Physical AI Research Daily — Dec 3, 2026",
  "description": "Top 3: Runway's Praxis-1 tech report (27B open world-action model, top open model on RoboLab-120), EmbodiVerse (1,000 tasks × 143 embodiments benchmark), ABot-World 0.5 (open 5B interactive world model, 2.6k GitHub stars). 22 papers and launches, by field.",
  "og_image": "https://www.therobotreport.com/wp-content/uploads/2026/11/praxis-1-featured.jpg",
- "lede": "<strong>Papers and launches only.</strong> 22 papers and technical launches from Nov 26 – Dec 3, 2026, skipping everything in the Nov 28, Nov 30, Dec 1 and Dec 2 editions. Ranked by <a href=\"https://huggingface.co/papers\">HF Daily Papers</a> upvotes, GitHub stars, X engagement and released code. Company specs and self-run evals are the company's own claims. <strong>Front-page read:</strong> video-pretrained world-action models are now shipping as open weights (<a href=\"https://arxiv.org/abs/2612.04352\">Praxis-1</a>, <a href=\"https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries\">GR00T 2</a>), and the evaluation layer is catching up: <a href=\"https://huggingface.co/papers/2612.04362\">EmbodiVerse</a> and <a href=\"https://github.com/robodeltas/inspect-robots\">Inspect Robots</a> both aim to test any policy on any embodiment.",
- "hero": {
-  "img": "https://www.therobotreport.com/wp-content/uploads/2026/11/praxis-1-featured.jpg",
-  "alt": "Runway Praxis-1 world action model",
-  "caption": "Lead story: Runway's <a href=\"https://arxiv.org/abs/2612.04352\">Praxis-1 technical report</a> (image: <a href=\"https://www.therobotreport.com/runways-praxis-1-world-action-model-for-robotics-is-now-available/\">The Robot Report</a>)."
- },
  "top3": [
   {
    "title": "Praxis-1 technical report (Runway)",
@@ -30,7 +24,14 @@
      "https://www.youtube.com/watch?v=sXiLq_3TaAI"
     ]
    ],
-   "meta": "Dec 2, 2026"
+   "meta": "Dec 2, 2026",
+   "badges": [
+    [
+     "♥ 74 likes on X · @asierarranz",
+     "https://x.com/asierarranz/status/2127637464257065330",
+     "x"
+    ]
+   ]
   },
   {
    "title": "EmbodiVerse",
@@ -54,7 +55,14 @@
      "https://embodiverse.github.io"
     ]
    ],
-   "meta": "Dec 2, 2026"
+   "meta": "Dec 2, 2026",
+   "badges": [
+    [
+     "▲ 108 HF upvotes",
+     "https://huggingface.co/papers/2612.04362",
+     "hf"
+    ]
+   ]
   },
   {
    "title": "ABot-World 0.5 (Amap)",
@@ -74,7 +82,14 @@
      "https://amap-cvlab.github.io/ABot-World/"
     ]
    ],
-   "meta": "~Nov 28, 2026"
+   "meta": "~Nov 28, 2026",
+   "badges": [
+    [
+     "★ 2,630 GitHub stars",
+     "https://github.com/amap-cvlab/ABot-World",
+     "gh"
+    ]
+   ]
   }
  ],
  "sections": [
@@ -108,6 +123,23 @@
       "GitHub",
       "HF",
       "Project"
+     ],
+     "badges": [
+      [
+       "★ 2,630 GitHub stars",
+       "https://github.com/amap-cvlab/ABot-World",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/amap-cvlab/ABot-World",
+       "code"
+      ],
+      [
+       "✓ Weights released",
+       "https://huggingface.co/acvlab/ABot-World-0-5-5B-Iris",
+       "code"
+      ]
      ]
     },
     {
@@ -141,6 +173,23 @@
       "arXiv",
       "HF Papers",
       "GitHub"
+     ],
+     "badges": [
+      [
+       "▲ 128 HF upvotes",
+       "https://huggingface.co/papers/2612.02428",
+       "hf"
+      ],
+      [
+       "★ 115 GitHub stars",
+       "https://github.com/GenRender-Hub/Awesome-Generative-Renderers",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/GenRender-Hub/Awesome-Generative-Renderers",
+       "code"
+      ]
      ]
     },
     {
@@ -178,6 +227,18 @@
       "arXiv",
       "HF Papers",
       "X"
+     ],
+     "badges": [
+      [
+       "▲ 55 HF upvotes",
+       "https://huggingface.co/papers/2611.41909",
+       "hf"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/KlingAIResearch/Semantic-Forcing",
+       "code"
+      ]
      ]
     },
     {
@@ -210,6 +271,18 @@
      "tags": [
       "arXiv",
       "HF Papers"
+     ],
+     "badges": [
+      [
+       "▲ 55 HF upvotes",
+       "https://huggingface.co/papers/2612.04349",
+       "hf"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/cvlab-kaist/Quartet4D",
+       "code"
+      ]
      ]
     },
     {
@@ -242,6 +315,18 @@
      "tags": [
       "arXiv",
       "HF Papers"
+     ],
+     "badges": [
+      [
+       "▲ 39 HF upvotes",
+       "https://huggingface.co/papers/2612.04359",
+       "hf"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/cvlab-kaist/WAMderer",
+       "code"
+      ]
      ]
     },
     {
@@ -274,6 +359,23 @@
      "tags": [
       "arXiv",
       "HF Papers"
+     ],
+     "badges": [
+      [
+       "▲ 38 HF upvotes",
+       "https://huggingface.co/papers/2612.04169",
+       "hf"
+      ],
+      [
+       "★ 14 GitHub stars",
+       "https://github.com/minseop-kwak/DriveBlox",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/minseop-kwak/DriveBlox",
+       "code"
+      ]
      ]
     },
     {
@@ -306,6 +408,18 @@
      "tags": [
       "arXiv",
       "HF Papers"
+     ],
+     "badges": [
+      [
+       "▲ 11 HF upvotes",
+       "https://huggingface.co/papers/2612.04354",
+       "hf"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/nv-tlabs/Rover",
+       "code"
+      ]
      ]
     },
     {
@@ -334,6 +448,13 @@
      "tags": [
       "arXiv",
       "HF Papers"
+     ],
+     "badges": [
+      [
+       "▲ 7 HF upvotes",
+       "https://huggingface.co/papers/2612.04228",
+       "hf"
+      ]
      ]
     },
     {
@@ -350,6 +471,18 @@
      ],
      "tags": [
       "GitHub"
+     ],
+     "badges": [
+      [
+       "★ 122 GitHub stars",
+       "https://github.com/HappyFox001/CleanJepa",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/HappyFox001/CleanJepa",
+       "code"
+      ]
      ]
     }
    ]
@@ -388,6 +521,13 @@
       "arXiv",
       "YouTube",
       "X"
+     ],
+     "badges": [
+      [
+       "♥ 74 likes on X · @asierarranz",
+       "https://x.com/asierarranz/status/2127637464257065330",
+       "x"
+      ]
      ]
     },
     {
@@ -412,6 +552,13 @@
      "tags": [
       "Press",
       "X"
+     ],
+     "badges": [
+      [
+       "♥ 263 likes on X · @NVIDIARobotics",
+       "https://x.com/NVIDIARobotics/status/2127877176745709824",
+       "x"
+      ]
      ]
     },
     {
@@ -441,6 +588,23 @@
       "arXiv",
       "HF Papers",
       "GitHub"
+     ],
+     "badges": [
+      [
+       "▲ 42 HF upvotes",
+       "https://huggingface.co/papers/2612.02557",
+       "hf"
+      ],
+      [
+       "★ 83 GitHub stars",
+       "https://github.com/molinx-ai/Neso",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/molinx-ai/Neso",
+       "code"
+      ]
      ]
     },
     {
@@ -461,7 +625,8 @@
      ],
      "tags": [
       "Press"
-     ]
+     ],
+     "badges": []
     },
     {
      "title": "PoolBot: a humanoid that plays complete racks of pool",
@@ -493,6 +658,18 @@
      "tags": [
       "arXiv",
       "HF Papers"
+     ],
+     "badges": [
+      [
+       "▲ 9 HF upvotes",
+       "https://huggingface.co/papers/2612.01696",
+       "hf"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/Alice-in-oven/PoolBot",
+       "code"
+      ]
      ]
     }
    ]
@@ -531,6 +708,23 @@
       "arXiv",
       "HF Papers",
       "GitHub"
+     ],
+     "badges": [
+      [
+       "▲ 108 HF upvotes",
+       "https://huggingface.co/papers/2612.04362",
+       "hf"
+      ],
+      [
+       "★ 56 GitHub stars",
+       "https://github.com/MirroS-Lab/EmbodiVerse",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/MirroS-Lab/EmbodiVerse",
+       "code"
+      ]
      ]
     },
     {
@@ -550,6 +744,18 @@
      ],
      "tags": [
       "GitHub"
+     ],
+     "badges": [
+      [
+       "★ 127 GitHub stars",
+       "https://github.com/MetaCircleAI/supermimic-speedrun",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/MetaCircleAI/supermimic-speedrun",
+       "code"
+      ]
      ]
     },
     {
@@ -566,6 +772,18 @@
      ],
      "tags": [
       "GitHub"
+     ],
+     "badges": [
+      [
+       "★ 79 GitHub stars",
+       "https://github.com/robodeltas/inspect-robots",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/robodeltas/inspect-robots",
+       "code"
+      ]
      ]
     },
     {
@@ -590,6 +808,18 @@
      "tags": [
       "GitHub",
       "Blog"
+     ],
+     "badges": [
+      [
+       "★ 34 GitHub stars",
+       "https://github.com/Fauna-Robotics/fauna-lab",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/Fauna-Robotics/fauna-lab",
+       "code"
+      ]
      ]
     },
     {
@@ -618,6 +848,18 @@
      "tags": [
       "arXiv",
       "GitHub"
+     ],
+     "badges": [
+      [
+       "★ 31 GitHub stars",
+       "https://github.com/Beat-in-our-hearts/EMR",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/Beat-in-our-hearts/EMR",
+       "code"
+      ]
      ]
     },
     {
@@ -647,6 +889,18 @@
      "tags": [
       "arXiv",
       "HF Papers"
+     ],
+     "badges": [
+      [
+       "▲ 16 HF upvotes",
+       "https://huggingface.co/papers/2611.32622",
+       "hf"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/zju3dv/RoboRecast",
+       "code"
+      ]
      ]
     }
    ]
@@ -675,7 +929,8 @@
      ],
      "tags": [
       "Press"
-     ]
+     ],
+     "badges": []
     },
     {
      "title": "Contactile 3D Force Button Sensor expands to an 18-variant range",
@@ -695,10 +950,12 @@
      ],
      "tags": [
       "Product"
-     ]
+     ],
+     "badges": []
     }
    ]
   }
  ],
- "footer": "Compiled Dec 3, 2026 for Latent Worlds DevRel. Sources: <a href=\"https://huggingface.co/papers\">Hugging Face Daily Papers</a>, arXiv, <a href=\"https://github.com\">GitHub</a>, public posts on X, <a href=\"https://nvidianews.nvidia.com/\">NVIDIA Newsroom</a>, <a href=\"https://www.therobotreport.com/\">The Robot Report</a>, <a href=\"https://therobotdaily.com/\">The Robot Daily</a>, <a href=\"https://www.ctrltechdaily.com/\">CtrlTech Daily</a>, lab project pages and YouTube. HF upvotes, GitHub stars and X engagement as checked the morning of Dec 3, 2026 (ET). Hacker News had no qualifying technical stories this window; the Reddit archive was unavailable this morning; LinkedIn was not checked separately this morning."
+ "footer": "Compiled Dec 3, 2026 for Latent Worlds DevRel. Sources: <a href=\"https://huggingface.co/papers\">Hugging Face Daily Papers</a>, arXiv, <a href=\"https://github.com\">GitHub</a>, public posts on X, <a href=\"https://nvidianews.nvidia.com/\">NVIDIA Newsroom</a>, <a href=\"https://www.therobotreport.com/\">The Robot Report</a>, <a href=\"https://therobotdaily.com/\">The Robot Daily</a>, <a href=\"https://www.ctrltechdaily.com/\">CtrlTech Daily</a>, lab project pages and YouTube. HF upvotes, GitHub stars and X engagement as checked the morning of Dec 3, 2026 (ET). Hacker News had no qualifying technical stories this window; the Reddit archive was unavailable this morning; LinkedIn was not checked separately this morning.",
+ "lede": "<strong>Papers and launches only:</strong> 22 papers and technical launches from Nov 26 – Dec 3, 2026, ranked by <a href=\"https://huggingface.co/papers\">HF Daily Papers</a> upvotes, GitHub stars, X engagement and released code. Company specs and self-run evals are the company's own claims."
 }

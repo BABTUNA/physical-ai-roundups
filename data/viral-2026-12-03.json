@@ -1,0 +1,1194 @@
+{
+ "kind": "viral",
+ "date": "2026-12-03",
+ "date_label": "Thursday, December 3, 2026",
+ "title": "Physical AI Viral & Project Ideas — Dec 3, 2026",
+ "description": "Tesla's Robotaxi push and Optimus talk, China's robot soldier, post-quantum panic, plus maker builds, DevRel project ideas and videos. Real engagement counts, every item linked.",
+ "og_image": "https://pbs.twimg.com/amplify_video_thumb/2128412634844430336/img/h8MCtVaEKyn1rUD3.jpg",
+ "top3_heading": "Top 3 viral",
+ "top3": [
+  {
+   "title": "Tesla: Robotaxi Austin +56% and “highway operations coming soon”; Optimus takes the shareholder meeting",
+   "url": "https://x.com/elonmusk/status/2128358917470318873",
+   "body": "Austin coverage up to 690 sq mi (as posted). At the meeting Musk said Optimus could be ~80% of Tesla revenue long term.",
+   "badges": [
+    [
+     "♥ 16,885 likes · 2.59M views",
+     "https://x.com/elonmusk/status/2128358917470318873",
+     "x"
+    ]
+   ],
+   "refs": [
+    [
+     "Merritt",
+     "https://x.com/SawyerMerritt/status/2128230550578053521"
+    ],
+    [
+     "Optimus clip",
+     "https://x.com/TheHumanoidHub/status/2128613603117076863"
+    ]
+   ],
+   "meta": "Dec 2–3"
+  },
+  {
+   "title": "China's NORINCO “robot soldier” is the robot clip of the day",
+   "url": "https://x.com/CyberRobooo/status/2128414158135644463",
+   "body": "It crawls, signals robot wolves and places charges in CCTV footage ahead of Airshow China.",
+   "badges": [
+    [
+     "♥ 1,394 likes · 157,755 views",
+     "https://x.com/CyberRobooo/status/2128414158135644463",
+     "x"
+    ],
+    [
+     "▶ 18,235 views",
+     "https://www.youtube.com/watch?v=rX9ygTVoa2w",
+     "yt"
+    ]
+   ],
+   "refs": [
+    [
+     "ShanghaiEye video",
+     "https://www.youtube.com/watch?v=rX9ygTVoa2w"
+    ]
+   ],
+   "meta": "Dec 3"
+  },
+  {
+   "title": "Outside robotics: NSA + eight tech giants say move to post-quantum crypto now",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "body": "The #1 Hacker News story of the window, and Anthropic's copy of the joint statement passed 45M views.",
+   "badges": [
+    [
+     "Y 2,726 HN points",
+     "https://news.ycombinator.com/item?id=50730738",
+     "hn"
+    ],
+    [
+     "♥ 84,565 likes",
+     "https://x.com/AnthropicAI/status/2128328091781226844",
+     "x"
+    ]
+   ],
+   "refs": [
+    [
+     "Joint statement",
+     "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+    ]
+   ],
+   "meta": "Dec 2–3"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Maker / Arduino / ESP32",
+   "intro": "The best hobby builds from r/arduino, r/esp32, r/robotics and YouTube, Dec 2–3.",
+   "items": [
+    {
+     "title": "A dad-and-son robot built to explore a partially collapsed tunnel in the woods",
+     "url": "https://www.reddit.com/r/robotics/comments/1yc42wx/built_my_first_robot_to_explore_a_partially/",
+     "body": "u/Yaszczur built his first robot to explore a partially collapsed tunnel he and his son found in the woods, and posted the video. It was the top post of the window on <a href=\"https://www.reddit.com/r/robotics/comments/1yc42wx/built_my_first_robot_to_explore_a_partially/\">r/robotics</a>.",
+     "badges": [
+      [
+       "▲ 187 upvotes · 17 comments",
+       "https://www.reddit.com/r/robotics/comments/1yc42wx/built_my_first_robot_to_explore_a_partially/",
+       "rd"
+      ]
+     ],
+     "byline": "r/robotics · Dec 3",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "r/robotics thread",
+       "https://www.reddit.com/r/robotics/comments/1yc42wx/built_my_first_robot_to_explore_a_partially/"
+      ]
+     ],
+     "img": "https://external-preview.redd.it/M24xM2VmMzFpZTVpMY4bf9NwSv6alXcHIrGO1TgV21iv5IasJhgSTjPlmom9.png?format=pjpg&auto=webp&s=f6daadb649f98bf36b9229711fc11d6a784aba0d",
+     "img_alt": "Tunnel exploring robot",
+     "caption": "u/Yaszczur (r/robotics)"
+    },
+    {
+     "title": "A wireless motion-capture suit from ESP32-C3/S3 boards and MPU-6050 IMUs over ESP-NOW",
+     "url": "https://www.reddit.com/r/esp32/comments/1ybw788/wireless_motion_gesture_capture_suit_using/",
+     "body": "A body-worn IMU suit that streams motion and gestures over ESP-NOW with no Wi-Fi router in the loop (<a href=\"https://www.reddit.com/r/esp32/comments/1ybw788/wireless_motion_gesture_capture_suit_using/\">r/esp32</a>, cross-posted to <a href=\"https://www.reddit.com/r/arduino/comments/1ybw6bp/wireless_motion_gesture_capture_suit_using/\">r/arduino</a>). Low-cost teleop input is exactly what hobby arms like the SO-101 are missing.",
+     "badges": [
+      [
+       "▲ 40 upvotes on r/esp32",
+       "https://www.reddit.com/r/esp32/comments/1ybw788/wireless_motion_gesture_capture_suit_using/",
+       "rd"
+      ],
+      [
+       "▲ 11 upvotes on r/arduino",
+       "https://www.reddit.com/r/arduino/comments/1ybw6bp/wireless_motion_gesture_capture_suit_using/",
+       "rd"
+      ]
+     ],
+     "byline": "Dec 3",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "r/esp32 thread",
+       "https://www.reddit.com/r/esp32/comments/1ybw788/wireless_motion_gesture_capture_suit_using/"
+      ],
+      [
+       "r/arduino thread",
+       "https://www.reddit.com/r/arduino/comments/1ybw6bp/wireless_motion_gesture_capture_suit_using/"
+      ]
+     ],
+     "img": "https://external-preview.redd.it/amh5NWQ4bjAwZDVpMXR-6jk2mnn-EVxNnzQfEEORNnNqE4Rw4fXESlJNmvPq.png?auto=webp&s=01fcf6df56751aa09a8dcb3753e92d3fae383c7d",
+     "img_alt": "ESP32 motion capture suit",
+     "caption": "u/Dmy1703 (r/esp32)"
+    },
+    {
+     "title": "A 30M-parameter language model running offline on a XIAO ESP32-S3",
+     "url": "https://www.reddit.com/r/esp32/comments/1yb7okm/i_ran_my_30m_parameter_model_locally_on_an_esp32/",
+     "body": "After months of work, the builder runs the model from 8 MB flash plus 8 MB PSRAM, using a 6,144-token SentencePiece vocabulary (<a href=\"https://www.reddit.com/r/esp32/comments/1yb7okm/i_ran_my_30m_parameter_model_locally_on_an_esp32/\">r/esp32</a>).",
+     "stat": "1.12 tokens/s on 8 MB flash + 8 MB PSRAM",
+     "byline": "r/esp32 · Dec 2",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "r/esp32 thread",
+       "https://www.reddit.com/r/esp32/comments/1yb7okm/i_ran_my_30m_parameter_model_locally_on_an_esp32/"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 165 upvotes · 17 comments",
+       "https://www.reddit.com/r/esp32/comments/1yb7okm/i_ran_my_30m_parameter_model_locally_on_an_esp32/",
+       "rd"
+      ]
+     ],
+     "img": "https://preview.redd.it/2r3vjq3z175i1.jpeg?auto=webp&s=4671ddfa64533e66618a6f00a0133d33c0aa0eb5",
+     "img_alt": "30M-parameter model running on an ESP32",
+     "caption": "u/Responsible_Bid2834 (r/esp32)"
+    },
+    {
+     "title": "Can 32 neurons balance a real robot? A tiny neural net on an ESP32",
+     "url": "https://www.youtube.com/watch?v=D9u_bkpbzOM",
+     "body": "Build Mode's balancing robot runs on a 32-neuron network (<a href=\"https://www.youtube.com/watch?v=D9u_bkpbzOM\">YouTube, 5:42</a>). It got a fresh push on X today, where <a href=\"https://x.com/make2explore/status/2128481281168364001\">@make2explore</a> puts inference at 33 µs (figure from the X post).",
+     "stat": "32 neurons",
+     "byline": "Uploaded Nov 29 · 5:42",
+     "tags": [
+      "YouTube",
+      "X"
+     ],
+     "refs": [
+      [
+       "Watch on YouTube",
+       "https://www.youtube.com/watch?v=D9u_bkpbzOM"
+      ]
+     ],
+     "img": "https://img.youtube.com/vi/D9u_bkpbzOM/hqdefault.jpg",
+     "img_alt": "Build Mode ESP32 balancing robot thumbnail",
+     "caption": "Build Mode (YouTube)",
+     "badges": [
+      [
+       "▶ 312,003 views · 4,511 likes",
+       "https://www.youtube.com/watch?v=D9u_bkpbzOM",
+       "yt"
+      ],
+      [
+       "read Dec 4, 12:21 AM ET",
+       "",
+       "read"
+      ]
+     ]
+    },
+    {
+     "title": "I²C Doctor: a pocket ESP32 tool that tells you why your sensor won't show up",
+     "url": "https://www.reddit.com/r/arduino/comments/1yb031b/i_made_a_pocketsized_opensource_i²c_diagnostic/",
+     "body": "Maker u/HaldemannEngineering built an open-source tester with a 1.3\" TFT that checks bus quality, gives a health score and suggests fixes in plain English, such as “Fix SCL-GND short” (<a href=\"https://www.reddit.com/r/arduino/comments/1yb031b/i_made_a_pocketsized_opensource_i²c_diagnostic/\">r/arduino</a>).",
+     "stat": "",
+     "byline": "r/arduino · Dec 2",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "r/arduino thread",
+       "https://www.reddit.com/r/arduino/comments/1yb031b/i_made_a_pocketsized_opensource_i²c_diagnostic/"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 268 upvotes · 38 comments",
+       "https://www.reddit.com/r/arduino/comments/1yb031b/i_made_a_pocketsized_opensource_i²c_diagnostic/",
+       "rd"
+      ],
+      [
+       "Reddit score via Arctic Shift, read Dec 4, 12:20 AM ET",
+       "",
+       "read"
+      ]
+     ]
+    },
+    {
+     "title": "Domino: an ESP32 quadruped that tilts without moving its feet",
+     "url": "https://www.reddit.com/r/arduino/comments/1ybq90h/my_esp32_robot_dog_can_tilt_without_moving_its/",
+     "body": "It runs the Arduino framework with a PCA9685 driving 12 servos through four-bar-linkage legs, and the project files are on <a href=\"https://github.com/Blacksheep909/Domino-ESP32-Quadruped\">GitHub</a> (<a href=\"https://www.reddit.com/r/arduino/comments/1ybq90h/my_esp32_robot_dog_can_tilt_without_moving_its/\">r/arduino</a>).",
+     "stat": "",
+     "byline": "r/arduino · Dec 3",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "r/arduino thread",
+       "https://www.reddit.com/r/arduino/comments/1ybq90h/my_esp32_robot_dog_can_tilt_without_moving_its/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/Blacksheep909/Domino-ESP32-Quadruped"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 194 upvotes · 10 comments",
+       "https://www.reddit.com/r/arduino/comments/1ybq90h/my_esp32_robot_dog_can_tilt_without_moving_its/",
+       "rd"
+      ],
+      [
+       "✓ Code on GitHub",
+       "https://github.com/Blacksheep909/Domino-ESP32-Quadruped",
+       "code"
+      ]
+     ]
+    },
+    {
+     "title": "TNY-360 V2: an open-source ESP32-S3 robot dog with a 200 Hz control loop",
+     "url": "https://www.cnx-software.com/2026/12/02/tny-360-an-esp32-s3-quadruped-robot-with-200hz-closed-loop-control-and-modified-mg996r-servos/",
+     "body": "TNY Robotics adds an op-amp feedback buffer to each of 12 MG996R hobby servos so the firmware can read real joint angles. One core runs Wi-Fi and the UI, and the other runs inverse kinematics at 200 Hz (<a href=\"https://www.cnx-software.com/2026/12/02/tny-360-an-esp32-s3-quadruped-robot-with-200hz-closed-loop-control-and-modified-mg996r-servos/\">CNX Software</a>, <a href=\"https://x.com/cnxsoft/status/2128135744942485511\">on X</a>).",
+     "stat": "12 modified servos · 200 Hz loop",
+     "byline": "Dec 2",
+     "tags": [
+      "News",
+      "X"
+     ],
+     "refs": [
+      [
+       "Read: CNX Software",
+       "https://www.cnx-software.com/2026/12/02/tny-360-an-esp32-s3-quadruped-robot-with-200hz-closed-loop-control-and-modified-mg996r-servos/"
+      ]
+     ],
+     "badges": []
+    },
+    {
+     "title": "ESP32 “AI glasses” build log: chunked-HTTP mic streaming and capture-on-press camera",
+     "url": "https://www.reddit.com/r/esp32/comments/1ybyoej/esp32_ai_glasses_build_log_streaming_mic_audio/",
+     "body": "A maker documents DIY smart glasses that stream microphone audio over chunked HTTP and grab a camera frame on a button press (<a href=\"https://www.reddit.com/r/esp32/comments/1ybyoej/esp32_ai_glasses_build_log_streaming_mic_audio/\">r/esp32</a>).",
+     "badges": [
+      [
+       "▲ 53 upvotes · 12 comments",
+       "https://www.reddit.com/r/esp32/comments/1ybyoej/esp32_ai_glasses_build_log_streaming_mic_audio/",
+       "rd"
+      ]
+     ],
+     "byline": "r/esp32 · Dec 3",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "r/esp32 thread",
+       "https://www.reddit.com/r/esp32/comments/1ybyoej/esp32_ai_glasses_build_log_streaming_mic_audio/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Viral in Physical AI",
+   "intro": "Grouped by platform: X, YouTube, Reddit, Hacker News, LinkedIn. Engagement counts are real reads with the read time shown, never estimates.",
+   "items": [
+    {
+     "title": "Tesla grows its Austin Robotaxi area 56%, and Musk says “Highway operations coming soon”",
+     "url": "https://x.com/elonmusk/status/2128358917470318873",
+     "body": "<a href=\"https://x.com/SawyerMerritt/status/2128230550578053521\">Sawyer Merritt</a> reported Tesla added 248 sq mi to its Austin Robotaxi service area, for 690 sq mi total (up from 442). <a href=\"https://x.com/elonmusk/status/2128358917470318873\">Elon Musk quoted it</a> with “Highway operations coming soon.” Area figures are as posted, not confirmed by Tesla.",
+     "badges": [
+      [
+       "♥ 16,885 likes · 2.59M views (Musk)",
+       "https://x.com/elonmusk/status/2128358917470318873",
+       "x"
+      ],
+      [
+       "♥ 5,206 likes · 1.96M views (Merritt)",
+       "https://x.com/SawyerMerritt/status/2128230550578053521",
+       "x"
+      ],
+      [
+       "read Dec 4, 12:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "X · Dec 2–3",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Musk on X",
+       "https://x.com/elonmusk/status/2128358917470318873"
+      ],
+      [
+       "Sawyer Merritt on X",
+       "https://x.com/SawyerMerritt/status/2128230550578053521"
+      ]
+     ],
+     "img": "https://pbs.twimg.com/media/HYj-G97WIAEegHW.jpg",
+     "img_alt": "Tesla Robotaxi Austin service area map",
+     "caption": "Map posted by <a href=\"https://x.com/SawyerMerritt/status/2128230550578053521\">@SawyerMerritt</a>"
+    },
+    {
+     "title": "China's NORINCO humanoid “robot soldier” is the most-shared robot clip of the day",
+     "url": "https://x.com/CyberRobooo/status/2128414158135644463",
+     "body": "<a href=\"https://x.com/CyberRobooo/status/2128414158135644463\">@CyberRobooo</a>'s thread on the CCTV Military footage: adult-height, helmeted, it crawls, signals three robot wolves and places a demolition charge. It runs onboard autonomy for navigation or a teleop suit. The full news write-up is in today's <a href=\"news.html#policy-defense-security\">News Daily</a>.",
+     "badges": [
+      [
+       "♥ 1,394 likes · 271 reposts · 157,755 views",
+       "https://x.com/CyberRobooo/status/2128414158135644463",
+       "x"
+      ],
+      [
+       "▶ 18,235 views (ShanghaiEye)",
+       "https://www.youtube.com/watch?v=rX9ygTVoa2w",
+       "yt"
+      ],
+      [
+       "read Dec 4, 12:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "X · Dec 3",
+     "tags": [
+      "X",
+      "YouTube"
+     ],
+     "refs": [
+      [
+       "X thread",
+       "https://x.com/CyberRobooo/status/2128414158135644463"
+      ],
+      [
+       "ShanghaiEye video",
+       "https://www.youtube.com/watch?v=rX9ygTVoa2w"
+      ]
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2128412634844430336/img/h8MCtVaEKyn1rUD3.jpg",
+     "img_alt": "NORINCO humanoid robot soldier",
+     "caption": "CCTV footage via <a href=\"https://x.com/CyberRobooo/status/2128414158135644463\">@CyberRobooo</a>"
+    },
+    {
+     "title": "Tesla shareholder meeting: Musk on Optimus actuators, and “Optimus is probably 80% of Tesla revenue”",
+     "url": "https://x.com/TheHumanoidHub/status/2128613603117076863",
+     "body": "Roboticist Scott Walter (<a href=\"https://x.com/GoingBallistic5\">@GoingBallistic5</a>) asked how harmonic drives and roller screws scale to millions of robots. Musk agreed it is hard and said Tesla must design its own machines to build Optimus (<a href=\"https://x.com/TheHumanoidHub/status/2128613603117076863\">clip + transcript</a>). In <a href=\"https://x.com/TheHumanoidHub/status/2128606385642627114\">another clip</a> he said Optimus will be “probably 80%” of Tesla revenue long term. Full stream: <a href=\"https://www.youtube.com/watch?v=jx2kUDhxWMI\">Benzinga</a>.",
+     "badges": [
+      [
+       "♥ 649 likes · 120,949 views",
+       "https://x.com/TheHumanoidHub/status/2128613603117076863",
+       "x"
+      ],
+      [
+       "♥ 238 likes · 33,764 views",
+       "https://x.com/TheHumanoidHub/status/2128606385642627114",
+       "x"
+      ],
+      [
+       "▶ 28,882 views (stream)",
+       "https://www.youtube.com/watch?v=jx2kUDhxWMI",
+       "yt"
+      ],
+      [
+       "read Dec 4, 12:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "X / YouTube · Dec 3",
+     "tags": [
+      "X",
+      "YouTube"
+     ],
+     "refs": [
+      [
+       "Actuator clip",
+       "https://x.com/TheHumanoidHub/status/2128613603117076863"
+      ],
+      [
+       "80% clip",
+       "https://x.com/TheHumanoidHub/status/2128606385642627114"
+      ],
+      [
+       "Benzinga stream",
+       "https://www.youtube.com/watch?v=jx2kUDhxWMI"
+      ]
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2128611723963953152/img/nEAgfjybO4snaUcR.jpg",
+     "img_alt": "Tesla shareholder meeting Optimus Q&A",
+     "caption": "Clip via <a href=\"https://x.com/TheHumanoidHub/status/2128613603117076863\">@TheHumanoidHub</a>"
+    },
+    {
+     "title": "A close-up of the 1X NEO hand gets passed around",
+     "url": "https://x.com/CyberRobooo/status/2128320829616435339",
+     "body": "A short macro clip of <a href=\"https://www.1x.tech/\">1X</a>'s NEO hand flexing (<a href=\"https://x.com/CyberRobooo/status/2128320829616435339\">X</a>).",
+     "badges": [
+      [
+       "♥ 293 likes · 46 reposts · 16,093 views",
+       "https://x.com/CyberRobooo/status/2128320829616435339",
+       "x"
+      ]
+     ],
+     "byline": "X · Dec 3",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "X post",
+       "https://x.com/CyberRobooo/status/2128320829616435339"
+      ]
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2128279473388929024/img/OPZSANH7Urpku5hL.jpg",
+     "img_alt": "1X NEO robot hand close-up",
+     "caption": "Clip via <a href=\"https://x.com/CyberRobooo/status/2128320829616435339\">@CyberRobooo</a>"
+    },
+    {
+     "title": "Physical Intelligence spotlights Rodeo Robotics (YC F26) building vehicle-maintenance robots on the Pi API",
+     "url": "https://x.com/physical_int/status/2128609483085770823",
+     "body": "On YC Demo Day, <a href=\"https://x.com/michael_hazard_/status/2128598322395115596\">Rodeo's Michael Hazard</a> announced the collaboration and said Pi's instruction following and memory let Rodeo run long-horizon maintenance tasks. <a href=\"https://x.com/physical_int/status/2128609483085770823\">Physical Intelligence reposted it</a>. It is an early public case of a startup building on a third-party robot foundation-model API.",
+     "badges": [
+      [
+       "♥ 286 likes · 22,322 views (Pi)",
+       "https://x.com/physical_int/status/2128609483085770823",
+       "x"
+      ],
+      [
+       "♥ 117 likes (Rodeo)",
+       "https://x.com/michael_hazard_/status/2128598322395115596",
+       "x"
+      ]
+     ],
+     "byline": "X · Dec 3",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Pi on X",
+       "https://x.com/physical_int/status/2128609483085770823"
+      ],
+      [
+       "Rodeo on X",
+       "https://x.com/michael_hazard_/status/2128598322395115596"
+      ]
+     ]
+    },
+    {
+     "title": "A Mitsubishi Electric robot solves a Rubik's Cube in 0.081 seconds, a new world record",
+     "url": "https://www.youtube.com/watch?v=YkmGEhigodg",
+     "body": "Footage of the record run spread on YouTube through <a href=\"https://www.youtube.com/watch?v=YkmGEhigodg\">No Comment TV</a> and <a href=\"https://www.youtube.com/watch?v=FESL6XdBLgg\">euronews (Spanish)</a>. The record claim is from the video titles.",
+     "badges": [
+      [
+       "▶ 31,273 views (No Comment TV)",
+       "https://www.youtube.com/watch?v=YkmGEhigodg",
+       "yt"
+      ],
+      [
+       "▶ 40,106 views (euronews es)",
+       "https://www.youtube.com/watch?v=FESL6XdBLgg",
+       "yt"
+      ],
+      [
+       "read Dec 4, 12:21 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "YouTube · Dec 3",
+     "tags": [
+      "YouTube"
+     ],
+     "refs": [
+      [
+       "No Comment TV",
+       "https://www.youtube.com/watch?v=YkmGEhigodg"
+      ],
+      [
+       "euronews",
+       "https://www.youtube.com/watch?v=FESL6XdBLgg"
+      ]
+     ],
+     "img": "https://img.youtube.com/vi/YkmGEhigodg/hqdefault.jpg",
+     "img_alt": "Robot solving Rubik's cube",
+     "caption": "No Comment TV (YouTube)"
+    },
+    {
+     "title": "Reddit and HN: “China proposes rules to stop people falling in love with humanoid robots”",
+     "url": "https://www.independent.co.uk/asia/china/china-rules-people-love-humanoid-robots-b3096103.html",
+     "body": "The <a href=\"https://www.independent.co.uk/asia/china/china-rules-people-love-humanoid-robots-b3096103.html\">Independent</a>'s framing of China's draft humanoid ethics rules (robots must say they are machines) drew the day's biggest robot discussion on <a href=\"https://www.reddit.com/r/Futurology/comments/1yc2mo4/china_proposes_rules_to_stop_people_falling_in/\">r/Futurology</a>. On <a href=\"https://news.ycombinator.com/item?id=50752450\">Hacker News</a> it was also the top robotics story, though no robotics story broke 10 points there.",
+     "badges": [
+      [
+       "▲ 245 upvotes · 58 comments",
+       "https://www.reddit.com/r/Futurology/comments/1yc2mo4/china_proposes_rules_to_stop_people_falling_in/",
+       "rd"
+      ],
+      [
+       "Y 8 points · 1 comment",
+       "https://news.ycombinator.com/item?id=50752450",
+       "hn"
+      ],
+      [
+       "Reddit score via Arctic Shift, read Dec 4, 12:20 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "Reddit / HN · Dec 3",
+     "tags": [
+      "Reddit",
+      "HN"
+     ],
+     "refs": [
+      [
+       "Independent",
+       "https://www.independent.co.uk/asia/china/china-rules-people-love-humanoid-robots-b3096103.html"
+      ],
+      [
+       "r/Futurology",
+       "https://www.reddit.com/r/Futurology/comments/1yc2mo4/china_proposes_rules_to_stop_people_falling_in/"
+      ],
+      [
+       "HN",
+       "https://news.ycombinator.com/item?id=50752450"
+      ]
+     ]
+    },
+    {
+     "title": "LinkedIn: no in-window post surfaced",
+     "url": "https://www.linkedin.com/feed/",
+     "body": "LinkedIn can't be searched directly from here. The public search index returned no robotics posts from Dec 2–3 with visible reaction counts, so nothing is listed rather than guessing. The most recent indexed robotics post was XPENG CEO <a href=\"https://www.linkedin.com/posts/xiaopeng-he-41615484_honored-to-share-my-thoughts-on-the-future-activity-7532115939132334080-A860\">He Xiaopeng on humanoids in The Economist's “World Ahead 2027”</a> (Nov 27, 395 reactions in the index).",
+     "badges": [],
+     "byline": "LinkedIn",
+     "tags": [
+      "LinkedIn"
+     ],
+     "refs": []
+    }
+   ]
+  },
+  {
+   "heading": "Cool Ideas & Concepts",
+   "intro": "Project and content ideas for Latent Worlds DevRel, each built on something that surfaced in the last 48 hours.",
+   "items": [
+    {
+     "title": "Idea: a “where policies fail” gallery built from LeRobot's 25,000 open eval runs",
+     "url": "https://x.com/LeRobotHF/status/2128495604515172517",
+     "body": "<a href=\"https://x.com/LeRobotHF/status/2128495604515172517\">LeRobot</a> published 25,000+ real-world eval runs (~800 h on Franka, YAM, SO-101 and Unitree G1) with synced video, joint states and commands. <strong>DevRel angle:</strong> a short series that scrubs failure frames on the SO-101 runs and asks a world model to predict the failure before it happens.",
+     "badges": [
+      [
+       "♥ 30 likes · 2,229 views",
+       "https://x.com/LeRobotHF/status/2128495604515172517",
+       "x"
+      ]
+     ],
+     "byline": "Dataset · Dec 3",
+     "tags": [
+      "Project idea",
+      "X"
+     ],
+     "refs": [
+      [
+       "LeRobot on X",
+       "https://x.com/LeRobotHF/status/2128495604515172517"
+      ]
+     ]
+    },
+    {
+     "title": "Idea: explain Flexion's FUSE “skill factory” (sim RL → real) in one diagram",
+     "url": "https://www.youtube.com/watch?v=uWEvAeAvPbQ",
+     "body": "<a href=\"https://x.com/FlexionAI\">Flexion</a> launched Reflect v1.5 on FUSE, which trains skills with RL in simulation and runs them on the real robot (<a href=\"https://www.youtube.com/watch?v=uWEvAeAvPbQ\">video</a>, <a href=\"https://x.com/lukas_m_ziegler/status/2128538504556646469\">Lukas Ziegler</a>, <a href=\"https://x.com/IlirAliu_/status/2128541224831221882\">Ilir Aliu</a>). The company claims new skills now take days instead of months. <strong>DevRel angle:</strong> a side-by-side of teleop-hours vs sim-batches for one pick task, using their own 100,000-combination example.",
+     "badges": [
+      [
+       "▶ 2,665 views",
+       "https://www.youtube.com/watch?v=uWEvAeAvPbQ",
+       "yt"
+      ],
+      [
+       "♥ 48 likes",
+       "https://x.com/lukas_m_ziegler/status/2128538504556646469",
+       "x"
+      ],
+      [
+       "♥ 18 likes",
+       "https://x.com/IlirAliu_/status/2128541224831221882",
+       "x"
+      ]
+     ],
+     "byline": "Launch · Dec 3",
+     "tags": [
+      "Project idea",
+      "YouTube",
+      "X"
+     ],
+     "refs": [
+      [
+       "Video",
+       "https://www.youtube.com/watch?v=uWEvAeAvPbQ"
+      ],
+      [
+       "Lukas Ziegler",
+       "https://x.com/lukas_m_ziegler/status/2128538504556646469"
+      ],
+      [
+       "Ilir Aliu",
+       "https://x.com/IlirAliu_/status/2128541224831221882"
+      ]
+     ],
+     "img": "https://img.youtube.com/vi/uWEvAeAvPbQ/hqdefault.jpg",
+     "img_alt": "Flexion FUSE video",
+     "caption": "Flexion (YouTube)"
+    },
+    {
+     "title": "Idea: “an agent builds its own sim” demo, after Cléo",
+     "url": "https://x.com/IlirAliu_/status/2128066798297718920",
+     "body": "Cléo is a robot-dev agent: a frontier model builds the simulation, generates data, trains a real-time policy and iterates, with zero task-specific demos (<a href=\"https://x.com/IlirAliu_/status/2128066798297718920\">Ilir Aliu</a>, authors <a href=\"https://x.com/junyi42\">@junyi42</a>, <a href=\"https://x.com/_wenlixiao\">@_wenlixiao</a>). <strong>DevRel angle:</strong> recreate one task (pin insertion) where the agent writes the scene into a Latent Worlds environment, and livestream the iterations.",
+     "badges": [
+      [
+       "♥ 21 likes · 2,145 views",
+       "https://x.com/IlirAliu_/status/2128066798297718920",
+       "x"
+      ]
+     ],
+     "byline": "Research demo · Dec 2",
+     "tags": [
+      "Project idea",
+      "X"
+     ],
+     "refs": [
+      [
+       "X post",
+       "https://x.com/IlirAliu_/status/2128066798297718920"
+      ]
+     ],
+     "img": "https://pbs.twimg.com/ext_tw_video_thumb/2128066759945031681/pu/img/Jj4In7pWKYxaPMzY.jpg",
+     "img_alt": "Cléo robot-dev agent",
+     "caption": "Video via <a href=\"https://x.com/IlirAliu_/status/2128066798297718920\">@IlirAliu_</a>"
+    },
+    {
+     "title": "Concept: ETH Zurich's walking hand (“Thing”)",
+     "url": "https://x.com/IlirAliu_/status/2128535234652057970",
+     "body": "An unmodified WUJI hand with onboard power walks on its fingers across 14 surfaces, gets up after falls, and pressed 12 keys in a row to finish a Sokoban level without vision (<a href=\"https://x.com/IlirAliu_/status/2128535234652057970\">X</a>). The trick is a reward written for a hand's uneven fingers. <strong>Content angle:</strong> a 30-second short on why “legs” don't have to be legs.",
+     "badges": [
+      [
+       "♥ 23 likes · 1,626 views",
+       "https://x.com/IlirAliu_/status/2128535234652057970",
+       "x"
+      ]
+     ],
+     "byline": "Research · Dec 3",
+     "tags": [
+      "Concept",
+      "X"
+     ],
+     "refs": [
+      [
+       "X post",
+       "https://x.com/IlirAliu_/status/2128535234652057970"
+      ]
+     ],
+     "img": "https://pbs.twimg.com/ext_tw_video_thumb/2128535210195107840/pu/img/UHEkmqvkOfIcZYlV.jpg",
+     "img_alt": "Robotic hand walking on its fingers",
+     "caption": "Video via <a href=\"https://x.com/IlirAliu_/status/2128535234652057970\">@IlirAliu_</a>"
+    },
+    {
+     "title": "Concept: a drone that throws a rope-slung payload within 8 cm (UZH)",
+     "url": "https://x.com/IlirAliu_/status/2128127140197445997",
+     "body": "<a href=\"https://x.com/davsca1\">Davide Scaramuzza</a>'s group trained an RL policy in a sim that models quadrotor, rope and payload together, then ran it zero-shot (<a href=\"https://x.com/IlirAliu_/status/2128127140197445997\">X</a>). They report up to 75% lower landing error than trajectory optimization. <strong>DevRel angle:</strong> deformable, swinging objects are a strong showcase for a learned world model.",
+     "badges": [
+      [
+       "♥ 99 likes · 5,685 views",
+       "https://x.com/IlirAliu_/status/2128127140197445997",
+       "x"
+      ]
+     ],
+     "byline": "Research · Dec 2",
+     "tags": [
+      "Concept",
+      "X"
+     ],
+     "refs": [
+      [
+       "X post",
+       "https://x.com/IlirAliu_/status/2128127140197445997"
+      ]
+     ],
+     "img": "https://pbs.twimg.com/ext_tw_video_thumb/2128127127924940800/pu/img/cNM2vFa6zRyxmJuJ.jpg",
+     "img_alt": "Drone throwing a payload",
+     "caption": "Video via <a href=\"https://x.com/IlirAliu_/status/2128127140197445997\">@IlirAliu_</a>"
+    },
+    {
+     "title": "Project idea: a $50 teleop rig, ESP32 IMU suit → SO-101 arm",
+     "url": "https://www.reddit.com/r/esp32/comments/1ybw788/wireless_motion_gesture_capture_suit_using/",
+     "body": "Pair the <a href=\"https://www.reddit.com/r/esp32/comments/1ybw788/wireless_motion_gesture_capture_suit_using/\">ESP-NOW motion-capture suit</a> from today's Maker section with a <a href=\"https://github.com/TheRobotStudio/SO-ARM100\">SO-101 arm</a> and record demos straight into <a href=\"https://github.com/huggingface/lerobot\">LeRobot</a> format. It makes a good weekend build video and gives a cheap data-collection story for the community.",
+     "badges": [
+      [
+       "▲ 40 upvotes (source build)",
+       "https://www.reddit.com/r/esp32/comments/1ybw788/wireless_motion_gesture_capture_suit_using/",
+       "rd"
+      ]
+     ],
+     "byline": "Build idea",
+     "tags": [
+      "Project idea"
+     ],
+     "refs": [
+      [
+       "Suit build",
+       "https://www.reddit.com/r/esp32/comments/1ybw788/wireless_motion_gesture_capture_suit_using/"
+      ],
+      [
+       "SO-ARM100",
+       "https://github.com/TheRobotStudio/SO-ARM100"
+      ],
+      [
+       "LeRobot",
+       "https://github.com/huggingface/lerobot"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Viral in Tech",
+   "intro": "What blew up across tech in the last ~48 hours.",
+   "items": [
+    {
+     "title": "NSA urges an immediate move to post-quantum crypto, and eight tech giants back it in a joint statement",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+     "body": "The <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">NSA advisory</a> was the #1 story on <a href=\"https://news.ycombinator.com/item?id=50730738\">Hacker News</a>. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle then issued a <a href=\"https://openai.com/index/joint-statement-post-quantum-cryptography/\">joint statement</a> urging migration to NIST's PQC standards as soon as possible (<a href=\"https://x.com/AnthropicAI/status/2128328091781226844\">Anthropic's post</a>). Context: <a href=\"https://words.filippo.io/nsa-advisory/\">Filippo Valsorda's read</a>.",
+     "badges": [
+      [
+       "Y 2,726 points · 1,284 comments",
+       "https://news.ycombinator.com/item?id=50730738",
+       "hn"
+      ],
+      [
+       "♥ 84,565 likes · 45.7M views",
+       "https://x.com/AnthropicAI/status/2128328091781226844",
+       "x"
+      ],
+      [
+       "Y 466 points (statement)",
+       "https://news.ycombinator.com/item?id=50740554",
+       "hn"
+      ],
+      [
+       "read Dec 4, 12:15 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "Dec 2–3",
+     "tags": [
+      "HN",
+      "X"
+     ],
+     "refs": [
+      [
+       "NSA",
+       "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+      ],
+      [
+       "Joint statement",
+       "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+      ],
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=50730738"
+      ]
+     ]
+    },
+    {
+     "title": "Cloudflare pulls “fully post-quantum” forward to 2027, and devs start checking their SSH",
+     "url": "https://blog.cloudflare.com/project-quantum-leap/",
+     "body": "<a href=\"https://blog.cloudflare.com/project-quantum-leap/\">Cloudflare's blog</a> moves its full switch from 2029 to 2027; <a href=\"https://x.com/kimmonismus/status/2128475352137671006\">summaries on X</a> note the blog cites AI-accelerated research. A screenshot of CEO Matthew Prince's comments topped <a href=\"https://www.reddit.com/r/singularity/comments/1ybkgwp/ceo_of_cloudflare_on_joint_statement/\">r/singularity</a>. <a href=\"https://x.com/levelsio/status/2128543707595153603\">@levelsio</a> posted a one-liner to check whether your SSH key exchange is already post-quantum (look for <code>mlkem768x25519-sha256</code>).",
+     "badges": [
+      [
+       "Y 797 points · 416 comments",
+       "https://news.ycombinator.com/item?id=50744609",
+       "hn"
+      ],
+      [
+       "▲ 1,712 upvotes · 521 comments",
+       "https://www.reddit.com/r/singularity/comments/1ybkgwp/ceo_of_cloudflare_on_joint_statement/",
+       "rd"
+      ],
+      [
+       "♥ 1,897 likes (SSH tip)",
+       "https://x.com/levelsio/status/2128543707595153603",
+       "x"
+      ],
+      [
+       "♥ 3,471 likes",
+       "https://x.com/levelsio/status/2128542436276437407",
+       "x"
+      ]
+     ],
+     "byline": "Dec 3",
+     "tags": [
+      "HN",
+      "Reddit",
+      "X"
+     ],
+     "refs": [
+      [
+       "Cloudflare blog",
+       "https://blog.cloudflare.com/project-quantum-leap/"
+      ],
+      [
+       "HN",
+       "https://news.ycombinator.com/item?id=50744609"
+      ],
+      [
+       "r/singularity",
+       "https://www.reddit.com/r/singularity/comments/1ybkgwp/ceo_of_cloudflare_on_joint_statement/"
+      ],
+      [
+       "SSH check",
+       "https://x.com/levelsio/status/2128543707595153603"
+      ]
+     ],
+     "img": "https://pbs.twimg.com/media/HYoa7MKboAA16UD.jpg",
+     "img_alt": "SSH post-quantum key exchange check",
+     "caption": "Via <a href=\"https://x.com/levelsio/status/2128543707595153603\">@levelsio</a>"
+    },
+    {
+     "title": "Jensen Huang's Senate testimony on Nvidia chips and China dominates Reddit",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+     "body": "Coverage of the hearing (<a href=\"https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china\">The Guardian</a>) and of Huang conceding that Nvidia chips were smuggled into China (<a href=\"https://www.techspot.com/news/114792-jensen-huang-finally-admits-nvidia-chips-smuggled-china.html\">TechSpot</a>) produced the two biggest tech threads of the window. The top <a href=\"https://www.reddit.com/r/technology/comments/1yc05tg/president_crashes_out_over_nvidia_ceo_jensen/\">r/technology post</a> links a <a href=\"https://newrepublic.com/post/218573/donald-trump-nvidia-ceo-jensen-huang-disastrous-hearing\">New Republic</a> piece on the President's reaction.",
+     "badges": [
+      [
+       "▲ 27,925 upvotes · 2,337 comments",
+       "https://www.reddit.com/r/technology/comments/1yc05tg/president_crashes_out_over_nvidia_ceo_jensen/",
+       "rd"
+      ],
+      [
+       "▲ 23,650 upvotes · 734 comments",
+       "https://www.reddit.com/r/Futurology/comments/1yb2e5j/jensen_huang_finally_admits_nvidia_chips_were/",
+       "rd"
+      ],
+      [
+       "Reddit score via Arctic Shift, read Dec 4, 12:20 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "byline": "Dec 2–3",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "The Guardian",
+       "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china"
+      ],
+      [
+       "TechSpot",
+       "https://www.techspot.com/news/114792-jensen-huang-finally-admits-nvidia-chips-smuggled-china.html"
+      ],
+      [
+       "r/technology",
+       "https://www.reddit.com/r/technology/comments/1yc05tg/president_crashes_out_over_nvidia_ceo_jensen/"
+      ],
+      [
+       "r/Futurology",
+       "https://www.reddit.com/r/Futurology/comments/1yb2e5j/jensen_huang_finally_admits_nvidia_chips_were/"
+      ]
+     ]
+    },
+    {
+     "title": "Open weights night: Qwen4-35B-A3B drops, after MiniMax-M4",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "body": "<a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">Qwen4-35B-A3B</a> landed on Hugging Face late Dec 3 and immediately topped <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1ycc36w/qwenqwen435ba3b_hugging_face/\">r/LocalLLaMA</a>, and <a href=\"https://github.com/ggml-org/llama.cpp/pull/33626\">llama.cpp support</a> was already merged. Earlier the same day, <a href=\"https://github.com/MiniMax-AI/MiniMax-M4\">MiniMax-M4</a>, an open-weight multimodal MoE, hit the HN front page. Small active-parameter models are what robot onboard compute can actually run.",
+     "badges": [
+      [
+       "▲ 1,573 upvotes · 397 comments",
+       "https://www.reddit.com/r/LocalLLaMA/comments/1ycc36w/qwenqwen435ba3b_hugging_face/",
+       "rd"
+      ],
+      [
+       "Y 370 points (Qwen4)",
+       "https://news.ycombinator.com/item?id=50755448",
+       "hn"
+      ],
+      [
+       "Y 452 points (MiniMax-M4)",
+       "https://news.ycombinator.com/item?id=50747624",
+       "hn"
+      ]
+     ],
+     "byline": "Dec 3",
+     "tags": [
+      "Reddit",
+      "HN"
+     ],
+     "refs": [
+      [
+       "Qwen4 on HF",
+       "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      ],
+      [
+       "MiniMax-M4",
+       "https://github.com/MiniMax-AI/MiniMax-M4"
+      ],
+      [
+       "r/LocalLLaMA",
+       "https://www.reddit.com/r/LocalLLaMA/comments/1ycc36w/qwenqwen435ba3b_hugging_face/"
+      ]
+     ]
+    },
+    {
+     "title": "Neuralink's “This is Neuralink 2026” reel, and Musk: first Blindsight implant “coming soon”",
+     "url": "https://x.com/neuralink/status/2128202254297497908",
+     "body": "<a href=\"https://x.com/neuralink/status/2128202254297497908\">Neuralink's 45-second reel</a> and <a href=\"https://x.com/elonmusk/status/2128377390011191429\">Musk's Blindsight post</a> were among the most-viewed tech posts of the window. On the robotics side, <a href=\"https://x.com/CyberRobooo/status/2128514278106046808\">posts</a> are already imagining controlling Optimus through a Link implant (speculative).",
+     "badges": [
+      [
+       "♥ 29,330 likes · 8.47M views",
+       "https://x.com/neuralink/status/2128202254297497908",
+       "x"
+      ],
+      [
+       "♥ 50,330 likes · 4.07M views",
+       "https://x.com/elonmusk/status/2128377390011191429",
+       "x"
+      ]
+     ],
+     "byline": "X · Dec 2–3",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Neuralink on X",
+       "https://x.com/neuralink/status/2128202254297497908"
+      ],
+      [
+       "Musk on X",
+       "https://x.com/elonmusk/status/2128377390011191429"
+      ]
+     ]
+    },
+    {
+     "title": "OpenAI brings “Dots” to all paid ChatGPT plans, EU included",
+     "url": "https://x.com/OpenAI/status/2128136924430991456",
+     "body": "<a href=\"https://x.com/OpenAI/status/2128136924430991456\">OpenAI's announcement</a> plus a redesigned mobile app; <a href=\"https://x.com/sama/status/2128248766792618217\">Sam Altman</a> said he likes the redesign “much better.”",
+     "badges": [
+      [
+       "♥ 16,040 likes · 3.84M views",
+       "https://x.com/OpenAI/status/2128136924430991456",
+       "x"
+      ]
+     ],
+     "byline": "X · Dec 2",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "OpenAI on X",
+       "https://x.com/OpenAI/status/2128136924430991456"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Videos",
+   "items": [
+    {
+     "title": "Stretch celebrates 50 million with some “non-standard freight”",
+     "url": "https://www.youtube.com/watch?v=N91GvDYCJqo",
+     "body": "Boston Dynamics marks the milestone by having Stretch handle “non-standard freight” (<a href=\"https://x.com/BostonDynamics/status/2128143554799161616\">X post</a>).",
+     "stat": "",
+     "byline": "Dec 2 · 1:01",
+     "tags": [
+      "YouTube",
+      "X"
+     ],
+     "refs": [
+      [
+       "Watch on YouTube",
+       "https://www.youtube.com/watch?v=N91GvDYCJqo"
+      ],
+      [
+       "X post",
+       "https://x.com/BostonDynamics/status/2128143554799161616"
+      ]
+     ],
+     "img": "https://img.youtube.com/vi/N91GvDYCJqo/hqdefault.jpg",
+     "img_alt": "Stretch Celebrates 50 Million thumbnail",
+     "caption": "Boston Dynamics (YouTube)",
+     "badges": [
+      [
+       "▶ 126,805 views · 2,170 likes",
+       "https://www.youtube.com/watch?v=N91GvDYCJqo",
+       "yt"
+      ],
+      [
+       "♥ 363 likes on X",
+       "https://x.com/BostonDynamics/status/2128143554799161616",
+       "x"
+      ],
+      [
+       "read Dec 4, 12:21 AM ET",
+       "",
+       "read"
+      ]
+     ]
+    },
+    {
+     "title": "ShanghaiEye: China's humanoid robot soldier leads four-legged “robot wolves” in a drill",
+     "url": "https://www.youtube.com/watch?v=rX9ygTVoa2w",
+     "body": "A second cut of the NORINCO drill footage ahead of Airshow China (<a href=\"https://www.youtube.com/watch?v=rX9ygTVoa2w\">YouTube</a>), out-drawing the CCTV agency upload.",
+     "badges": [
+      [
+       "▶ 18,235 views · 279 likes",
+       "https://www.youtube.com/watch?v=rX9ygTVoa2w",
+       "yt"
+      ]
+     ],
+     "byline": "Dec 3",
+     "tags": [
+      "YouTube"
+     ],
+     "refs": [
+      [
+       "Watch on YouTube",
+       "https://www.youtube.com/watch?v=rX9ygTVoa2w"
+      ]
+     ],
+     "img": "https://img.youtube.com/vi/rX9ygTVoa2w/hqdefault.jpg",
+     "img_alt": "Robot soldier and robot wolves drill",
+     "caption": "ShanghaiEye (YouTube)"
+    },
+    {
+     "title": "CCTV: humanoid robot soldier and new attack drone debut ahead of Airshow China",
+     "url": "https://www.youtube.com/watch?v=G5cfd7ft-Us",
+     "body": "Raw agency footage of the NORINCO humanoid with “robot wolves” and the GJ-12 UAV (<a href=\"https://www.cctvplus.com/news/20261203/8511155.shtml\">CCTV+ storyline</a>).",
+     "stat": "Airshow China opens Dec 7",
+     "byline": "Dec 3 · 1:18",
+     "tags": [
+      "YouTube"
+     ],
+     "refs": [
+      [
+       "Watch on YouTube",
+       "https://www.youtube.com/watch?v=G5cfd7ft-Us"
+      ]
+     ],
+     "img": "https://img.youtube.com/vi/G5cfd7ft-Us/hqdefault.jpg",
+     "img_alt": "CCTV humanoid robot soldier video thumbnail",
+     "caption": "CCTV Video News Agency (YouTube)",
+     "badges": [
+      [
+       "▶ 9,579 views",
+       "https://www.youtube.com/watch?v=G5cfd7ft-Us",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "Serve's delivery robots roll into Chicago's South Side",
+     "url": "https://www.youtube.com/watch?v=PgSNRLwRgz4",
+     "body": "Serve's sidewalk robots now cover Greater Grand Crossing, Chatham and West Chesterfield, reaching more than 48,000 residents and 35 restaurants (<a href=\"https://www.cbsnews.com/chicago/news/serve-robotics-expands-south-side/\">CBS Chicago</a>).",
+     "stat": "48,000+ residents · 35 restaurants",
+     "byline": "Dec 2 · 2:07",
+     "tags": [
+      "YouTube"
+     ],
+     "refs": [
+      [
+       "Watch on YouTube",
+       "https://www.youtube.com/watch?v=PgSNRLwRgz4"
+      ],
+      [
+       "Read: CBS Chicago",
+       "https://www.cbsnews.com/chicago/news/serve-robotics-expands-south-side/"
+      ]
+     ],
+     "img": "https://img.youtube.com/vi/PgSNRLwRgz4/hqdefault.jpg",
+     "img_alt": "CBS Chicago Serve Robotics video thumbnail",
+     "caption": "CBS Chicago (YouTube)",
+     "badges": [
+      [
+       "▶ 7,380 views",
+       "https://www.youtube.com/watch?v=PgSNRLwRgz4",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "“What will it take for humanoid robots to actually work?”",
+     "url": "https://www.youtube.com/watch?v=Zkx0TifQsOQ",
+     "body": "A full-length physical-AI panel from Imagination in Action (<a href=\"https://www.youtube.com/watch?v=Zkx0TifQsOQ\">YouTube</a>).",
+     "stat": "22:37 runtime",
+     "byline": "Dec 2 · 22:37",
+     "tags": [
+      "YouTube"
+     ],
+     "refs": [
+      [
+       "Watch on YouTube",
+       "https://www.youtube.com/watch?v=Zkx0TifQsOQ"
+      ]
+     ],
+     "img": "https://img.youtube.com/vi/Zkx0TifQsOQ/hqdefault.jpg",
+     "img_alt": "Imagination in Action humanoid panel thumbnail",
+     "caption": "Imagination in Action (YouTube)",
+     "badges": [
+      [
+       "▶ 517 views",
+       "https://www.youtube.com/watch?v=Zkx0TifQsOQ",
+       "yt"
+      ]
+     ]
+    },
+    {
+     "title": "A day inside Hexagon's AEON humanoid workshop in Zurich",
+     "url": "https://x.com/lukas_m_ziegler/status/2128398846401052962",
+     "body": "<a href=\"https://x.com/lukas_m_ziegler\">Lukas Ziegler</a> tours HUG, the workshop where <a href=\"https://robotics.hexagon.com/\">Hexagon Robotics</a> assembles, tests and breaks AEON units (<a href=\"https://x.com/lukas_m_ziegler/status/2128398846401052962\">X video</a>).",
+     "stat": "1:49 video",
+     "byline": "Dec 3 · 1:49",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Watch on X",
+       "https://x.com/lukas_m_ziegler/status/2128398846401052962"
+      ]
+     ],
+     "badges": [
+      [
+       "♥ 42 likes · 3,368 views",
+       "https://x.com/lukas_m_ziegler/status/2128398846401052962",
+       "x"
+      ]
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2128157238061932544/img/ynoBq2WGwvW-RYRd.jpg",
+     "img_alt": "Hexagon AEON workshop",
+     "caption": "Video via <a href=\"https://x.com/lukas_m_ziegler/status/2128398846401052962\">@lukas_m_ziegler</a>"
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Dec 3, 2026 for Latent Worlds DevRel (counts read just after midnight, Dec 4 ET). X counts come from the X API (likes, reposts, views); Reddit scores come from the Arctic Shift archive; HN points come from the Algolia API; YouTube views come from the watch pages. LinkedIn couldn't be searched directly."
+}

@@ -5,12 +5,6 @@
  "title": "Physical AI Research Daily — Dec 2, 2026",
  "description": "Today's theme: world-action models. Top 3: Cléo (agent builds the sim, data and policy), Xiaomi-Robotics-U1 (open 34B robot-data editor), Motubrain 2.0 (open 20B world-action model). 25 papers and launches, by field.",
  "og_image": "https://www.junyi42.com/rats-enpire/blog-assets/v2/air-hockey-hero-start.jpg",
- "lede": "<strong>Papers and launches only.</strong> 25 papers and technical launches from Nov 29 – Dec 2, 2026 (a few strong Nov 26 papers that hadn't been covered yet), skipping items in the Nov 28, Nov 30 and Dec 1 editions. Ranked by HF upvotes, GitHub stars, X engagement and released code. Company specs and self-run evals are the company's own claims. <strong>Front-page read:</strong> world-action models (WAMs) are the theme of the day — Motubrain 2.0, LeanWAM, Kairos 3.2 and Contact-WAM all landed, while agent-built sims (Cléo, RoMA) are replacing human demos.",
- "hero": {
-  "img": "https://www.junyi42.com/rats-enpire/blog-assets/v2/air-hockey-hero-start.jpg",
-  "alt": "Cléo air hockey against a person",
-  "caption": "Lead story: Cléo's distilled policy playing air hockey against a person (image from cleo.blog)."
- },
  "top3": [
   {
    "title": "Cléo",
@@ -26,7 +20,19 @@
      "https://x.com/junyi42/status/2127845681163599947"
     ]
    ],
-   "meta": "Dec 1, 2026"
+   "meta": "Dec 1, 2026",
+   "badges": [
+    [
+     "♥ 577 likes on X · @junyi42",
+     "https://x.com/junyi42/status/2127845681163599947",
+     "x"
+    ],
+    [
+     "♥ 435 likes on X · @_wenlixiao",
+     "https://x.com/_wenlixiao/status/2127845916606660813",
+     "x"
+    ]
+   ]
   },
   {
    "title": "Xiaomi-Robotics-U1",
@@ -50,7 +56,14 @@
      "https://x.com/XiaomiTech_/status/2128096853220593905"
     ]
    ],
-   "meta": "Dec 2, 2026"
+   "meta": "Dec 2, 2026",
+   "badges": [
+    [
+     "♥ 36 likes on X · @XiaomiTech_",
+     "https://x.com/XiaomiTech_/status/2128096853220593905",
+     "x"
+    ]
+   ]
   },
   {
    "title": "Motubrain 2.0",
@@ -66,7 +79,8 @@
      "https://huggingface.co/collections/GensPI/motubrain-20"
     ]
    ],
-   "meta": "Dec 1, 2026"
+   "meta": "Dec 1, 2026",
+   "badges": []
   }
  ],
  "sections": [
@@ -100,6 +114,13 @@
       "arXiv",
       "HF Papers",
       "Project"
+     ],
+     "badges": [
+      [
+       "▲ 31 HF upvotes",
+       "https://huggingface.co/papers/2612.02452",
+       "hf"
+      ]
      ]
     },
     {
@@ -138,6 +159,23 @@
       "HF Papers",
       "GitHub",
       "X"
+     ],
+     "badges": [
+      [
+       "▲ 21 HF upvotes",
+       "https://huggingface.co/papers/2612.02403",
+       "hf"
+      ],
+      [
+       "♥ 30 likes on X · @_akhaliq",
+       "https://x.com/_akhaliq/status/2128038475824087484",
+       "x"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/inFaaa/DominoPlanner",
+       "code"
+      ]
      ]
     },
     {
@@ -171,6 +209,13 @@
       "arXiv",
       "HF Papers",
       "GitHub"
+     ],
+     "badges": [
+      [
+       "✓ Code released",
+       "https://github.com/Garfield-kh/ProxyVerse-15K",
+       "code"
+      ]
      ]
     },
     {
@@ -200,6 +245,23 @@
       "arXiv",
       "HF Papers",
       "GitHub"
+     ],
+     "badges": [
+      [
+       "▲ 11 HF upvotes",
+       "https://huggingface.co/papers/2611.41757",
+       "hf"
+      ],
+      [
+       "★ 67 GitHub stars",
+       "https://github.com/alibaba-damo-academy/WorldOlympiad",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/alibaba-damo-academy/WorldOlympiad",
+       "code"
+      ]
      ]
     },
     {
@@ -229,6 +291,18 @@
       "arXiv",
       "HF Papers",
       "GitHub"
+     ],
+     "badges": [
+      [
+       "★ 15 GitHub stars",
+       "https://github.com/venite-xjc/Stable3R",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/venite-xjc/Stable3R",
+       "code"
+      ]
      ]
     },
     {
@@ -248,6 +322,18 @@
      ],
      "tags": [
       "GitHub"
+     ],
+     "badges": [
+      [
+       "★ 188 GitHub stars",
+       "https://github.com/hinderling/splat-to-model",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/hinderling/splat-to-model",
+       "code"
+      ]
      ]
     }
    ]
@@ -281,6 +367,18 @@
      "tags": [
       "GitHub",
       "HF Models"
+     ],
+     "badges": [
+      [
+       "✓ Code released",
+       "https://github.com/shengshu-ai/Motubrain-2.0",
+       "code"
+      ],
+      [
+       "✓ Weights released",
+       "https://huggingface.co/collections/GensPI/motubrain-20",
+       "code"
+      ]
      ]
     },
     {
@@ -319,6 +417,28 @@
       "HF Papers",
       "GitHub",
       "X"
+     ],
+     "badges": [
+      [
+       "▲ 27 HF upvotes",
+       "https://huggingface.co/papers/2612.02077",
+       "hf"
+      ],
+      [
+       "★ 22 GitHub stars",
+       "https://github.com/Lexie-YU/LeanWAM",
+       "gh"
+      ],
+      [
+       "♥ 31 likes on X · @_akhaliq",
+       "https://x.com/_akhaliq/status/2128039595715825672",
+       "x"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/Lexie-YU/LeanWAM",
+       "code"
+      ]
      ]
     },
     {
@@ -335,7 +455,8 @@
      ],
      "tags": [
       "arXiv"
-     ]
+     ],
+     "badges": []
     },
     {
      "title": "Contact-WAM: Unifying Geometry and Touch in World Action Models",
@@ -359,7 +480,8 @@
      "tags": [
       "arXiv",
       "Project"
-     ]
+     ],
+     "badges": []
     },
     {
      "title": "Mem-TTT: Plug-in Memory for Pretrained VLAs",
@@ -392,7 +514,8 @@
       "arXiv",
       "HF Papers",
       "X"
-     ]
+     ],
+     "badges": []
     },
     {
      "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
@@ -425,6 +548,13 @@
       "arXiv",
       "HF Papers",
       "GitHub"
+     ],
+     "badges": [
+      [
+       "✓ Code released",
+       "https://github.com/vlm-as-policy/RoMA",
+       "code"
+      ]
      ]
     },
     {
@@ -441,7 +571,8 @@
      ],
      "tags": [
       "arXiv"
-     ]
+     ],
+     "badges": []
     },
     {
      "title": "MemJev: Hierarchical Action Policy with Recurrent Visual Memory",
@@ -474,6 +605,18 @@
       "arXiv",
       "HF Papers",
       "GitHub"
+     ],
+     "badges": [
+      [
+       "▲ 22 HF upvotes",
+       "https://huggingface.co/papers/2611.35688",
+       "hf"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/jhq1234/MemJev",
+       "code"
+      ]
      ]
     }
    ]
@@ -511,6 +654,18 @@
      "tags": [
       "Project",
       "X"
+     ],
+     "badges": [
+      [
+       "♥ 577 likes on X · @junyi42",
+       "https://x.com/junyi42/status/2127845681163599947",
+       "x"
+      ],
+      [
+       "♥ 435 likes on X · @_wenlixiao",
+       "https://x.com/_wenlixiao/status/2127845916606660813",
+       "x"
+      ]
      ]
     },
     {
@@ -553,6 +708,23 @@
       "GitHub",
       "HF Models",
       "X"
+     ],
+     "badges": [
+      [
+       "♥ 36 likes on X · @XiaomiTech_",
+       "https://x.com/XiaomiTech_/status/2128096853220593905",
+       "x"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/XiaomiRobotics/Xiaomi-Robotics-U1",
+       "code"
+      ],
+      [
+       "✓ Weights released",
+       "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-U1",
+       "code"
+      ]
      ]
     },
     {
@@ -586,6 +758,13 @@
       "arXiv",
       "HF Papers",
       "GitHub"
+     ],
+     "badges": [
+      [
+       "✓ Code released",
+       "https://github.com/FudanCVL/RoboEscape",
+       "code"
+      ]
      ]
     },
     {
@@ -602,7 +781,8 @@
      ],
      "tags": [
       "arXiv"
-     ]
+     ],
+     "badges": []
     },
     {
      "title": "SafeWorld × NVIDIA: public physical-AI safety benchmark on Isaac Lab-Arena",
@@ -631,7 +811,8 @@
      "tags": [
       "Web",
       "HN"
-     ]
+     ],
+     "badges": []
     },
     {
      "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
@@ -660,6 +841,13 @@
       "arXiv",
       "HF Papers",
       "GitHub"
+     ],
+     "badges": [
+      [
+       "✓ Code released",
+       "https://github.com/SHAILAB-IPEC/EZCAM",
+       "code"
+      ]
      ]
     }
    ]
@@ -702,6 +890,13 @@
       "Web",
       "X",
       "Reddit"
+     ],
+     "badges": [
+      [
+       "♥ 30 likes on X · @IlirAliu_",
+       "https://x.com/IlirAliu_/status/2127847851262722327",
+       "x"
+      ]
      ]
     },
     {
@@ -722,7 +917,8 @@
      ],
      "tags": [
       "Web"
-     ]
+     ],
+     "badges": []
     },
     {
      "title": "SwapBot In The Wild: Sensorized Tool-Centric End-Effectors",
@@ -738,7 +934,8 @@
      ],
      "tags": [
       "arXiv"
-     ]
+     ],
+     "badges": []
     },
     {
      "title": "Anchorless Robot SLAM with UWB Radar",
@@ -754,7 +951,8 @@
      ],
      "tags": [
       "arXiv"
-     ]
+     ],
+     "badges": []
     },
     {
      "title": "TickTac: Long-Context Tactile Diffusion Policy",
@@ -770,10 +968,12 @@
      ],
      "tags": [
       "arXiv"
-     ]
+     ],
+     "badges": []
     }
    ]
   }
  ],
- "footer": "Compiled Dec 2, 2026 for Latent Worlds DevRel. Sources: <a href=\"https://huggingface.co/papers\">Hugging Face Daily Papers</a>, arXiv cs.RO, <a href=\"https://github.com\">GitHub</a>, public posts on X, <a href=\"https://www.therobotreport.com/\">The Robot Report</a>, <a href=\"https://blogs.nvidia.com/\">NVIDIA blog</a>, <a href=\"https://www.roboticstomorrow.com/\">RoboticsTomorrow</a>, <a href=\"https://thenextweb.com/\">TNW</a>, lab project pages. GitHub stars and X engagement as checked on the morning of Dec 2, 2026 (ET). Reddit r/robotics and Hacker News were checked; YouTube and LinkedIn had no qualifying new items in this window."
+ "footer": "Compiled Dec 2, 2026 for Latent Worlds DevRel. Sources: <a href=\"https://huggingface.co/papers\">Hugging Face Daily Papers</a>, arXiv cs.RO, <a href=\"https://github.com\">GitHub</a>, public posts on X, <a href=\"https://www.therobotreport.com/\">The Robot Report</a>, <a href=\"https://blogs.nvidia.com/\">NVIDIA blog</a>, <a href=\"https://www.roboticstomorrow.com/\">RoboticsTomorrow</a>, <a href=\"https://thenextweb.com/\">TNW</a>, lab project pages. GitHub stars and X engagement as checked on the morning of Dec 2, 2026 (ET). Reddit r/robotics and Hacker News were checked; YouTube and LinkedIn had no qualifying new items in this window.",
+ "lede": "<strong>Papers and launches only:</strong> 25 papers and technical launches from Nov 29 – Dec 2, 2026, ranked by <a href=\"https://huggingface.co/papers\">HF Daily Papers</a> upvotes, GitHub stars, X engagement and released code. Company specs and self-run evals are the company's own claims."
 }
