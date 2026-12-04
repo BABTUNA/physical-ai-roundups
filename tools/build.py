@@ -128,7 +128,8 @@ def render(ed):
             body.append(f'<div class="t"><div class="n">{n}</div><h3><a href="{e(t["url"])}">{e(t["title"])}</a></h3>{badges(t.get("badges"))}<p>{t["body"]}</p><div class="tbyline">{refs_html(t.get("refs"))}{" · " + e(t["meta"]) if t.get("meta") else ""}</div></div>')
         body.append("</div>")
     for s in ed["sections"]:
-        body.append(f'<h2 class="section" id="{slug(s["heading"])}">{e(s["heading"])}<small>{len(s["items"])} items</small></h2>')
+        body.append(f'<h2 class="section" id="{slug(s["heading"])}">{e(s["heading"])}{f'<small>{len(s["items"])} items</small>' if s["items"] else ""}</h2>')
+        if s.get("notes"): body.append('<ul class="notes">' + "".join(f"<li>{n}</li>" for n in s["notes"]) + "</ul>")
         if s.get("intro"): body.append(f'<p class="intro">{s["intro"]}</p>')
         if s["items"]: body.append('<div class="grid">' + "".join(card(i) for i in s["items"]) + "</div>")
         if s.get("ledger"): body.append(ledger(s["ledger"]))

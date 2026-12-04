@@ -91,3 +91,5 @@ a.paper h3{font:700 20px/1.25 Georgia,serif;margin:8px 0}a.paper p{font-size:15p
 a.paper .pm{font:12.5px/1.4 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:var(--muted);margin-top:auto}
 ul.editions .pl{font:14px/1.6 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
 @media(max-width:760px){.papers{grid-template-columns:1fr}details.sources ul{columns:1}}
+
+ul.notes{font:15.5px/1.55 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#2b271f;margin:6px 0 20px;padding-left:20px}ul.notes li{margin:0 0 10px}
