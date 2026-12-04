@@ -389,7 +389,7 @@
     {
      "title": "InfiniDepth: Arbitrary-Resolution and Fine-Grained Depth Estimation with Neural Implicit Fields",
      "url": "https://zju3dv.github.io/InfiniDepth",
-     "body": "<a href=\"https://zju3dv.github.io/\">Zhejiang University</a>'s InfiniDepth treats depth as a neural implicit field, so you can query it at any resolution.",
+     "body": "<a href=\"https://github.com/zju3dv\">Zhejiang University</a>'s InfiniDepth treats depth as a neural implicit field, so you can query it at any resolution.",
      "badges": [
       [
        "104 HF upvotes",
@@ -512,8 +512,8 @@
     },
     {
      "title": "WildWorld: A Large-Scale Dataset for Dynamic World Modeling with Actions and Explicit State toward Generative ARPG",
-     "url": "https://shandaai.github.io/wildworld-project/",
-     "body": "<a href=\"https://huggingface.co/ShandaAI\">Alaya Lab</a> releases a large action-conditioned dataset with explicit game-state labels for training world models.",
+     "url": "https://huggingface.co/papers/2603.23497",
+     "body": "<a href=\"https://huggingface.co/papers/2603.23497\">Alaya Lab</a> releases a large action-conditioned dataset with explicit game-state labels for training world models.",
      "badges": [
       [
        "64 HF upvotes",
@@ -538,10 +538,6 @@
       [
        "Code",
        "https://github.com/ShandaAI/WildWorld"
-      ],
-      [
-       "Project page",
-       "https://shandaai.github.io/wildworld-project/"
       ]
      ],
      "byline": "Alaya Lab · arXiv 2603.23497 · on HF Daily Papers 2026-03-25",
@@ -964,7 +960,7 @@
     },
     {
      "title": "FASTER: Rethinking Real-Time Flow VLAs",
-     "url": "https://innovator-zero.github.io/FASTER",
+     "url": "https://huggingface.co/papers/2603.19199",
      "body": "<a href=\"https://www.hku.hk/\">HKU</a>'s FASTER reorders flow-matching sampling so the next action comes out first, cutting reaction latency.",
      "badges": [
       [
@@ -990,10 +986,6 @@
       [
        "Code",
        "https://github.com/innovator-zero/FASTER"
-      ],
-      [
-       "Project page",
-       "https://innovator-zero.github.io/FASTER"
       ]
      ],
      "byline": "The University of Hong Kong · arXiv 2603.19199 · on HF Daily Papers 2026-03-20",
@@ -1164,7 +1156,7 @@
     },
     {
      "title": "RISE: Self-Improving Robot Policy with Compositional World Model",
-     "url": "https://opendrivelab.com/kai0-rl/",
+     "url": "https://huggingface.co/papers/2602.11075",
      "body": "<a href=\"https://opendrivelab.com/\">OpenDriveLab</a> improves policies by imagining outcomes in a compositional world model instead of physical trials.",
      "badges": [
       [
@@ -1181,10 +1173,6 @@
       [
        "HF paper",
        "https://huggingface.co/papers/2602.11075"
-      ],
-      [
-       "Project page",
-       "https://opendrivelab.com/kai0-rl/"
       ]
      ],
      "byline": "OpenDriveLab · arXiv 2602.11075 · on HF Daily Papers 2026-02-13",
@@ -1363,7 +1351,7 @@
     },
     {
      "title": "SOP: A Scalable Online Post-Training System for Vision-Language-Action Models",
-     "url": "https://agibot.com/research/sop_en",
+     "url": "https://huggingface.co/papers/2601.03044",
      "body": "<a href=\"https://www.agibot.com/\">AgiBot</a>'s system for online post-training of VLAs across a distributed robot fleet.",
      "badges": [
       [
@@ -1380,10 +1368,6 @@
       [
        "HF paper",
        "https://huggingface.co/papers/2601.03044"
-      ],
-      [
-       "Project page",
-       "https://agibot.com/research/sop_en"
       ]
      ],
      "byline": "AGIBOT Finch · arXiv 2601.03044 · on HF Daily Papers 2026-01-07",

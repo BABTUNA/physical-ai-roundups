@@ -472,7 +472,7 @@
     },
     {
      "title": "Qwen-RobotWorld Technical Report: Unifying Embodied World Modeling through Language-Conditioned Video Generation",
-     "url": "https://pre.qwen.ai/blog?id=qwen-robotworld",
+     "url": "https://huggingface.co/papers/2606.17030",
      "body": "<a href=\"https://huggingface.co/Qwen\">Qwen</a> trains a language-conditioned video world model that predicts futures across many robot types.",
      "badges": [
       [
@@ -489,10 +489,6 @@
       [
        "HF paper",
        "https://huggingface.co/papers/2606.17030"
-      ],
-      [
-       "Project page",
-       "https://pre.qwen.ai/blog?id=qwen-robotworld"
       ]
      ],
      "byline": "Qwen · arXiv 2606.17030 · on HF Daily Papers 2026-06-16",
@@ -758,7 +754,7 @@
     },
     {
      "title": "RLDX-1",
-     "url": "http://rlwrld.ai/rldx-1",
+     "url": "https://huggingface.co/papers/2605.03269",
      "body": "<a href=\"https://huggingface.co/RLWRLD\">RLWRLD</a>'s dexterous-manipulation policy fuses many sensor streams in a multi-stream action transformer.",
      "badges": [
       [
@@ -784,10 +780,6 @@
       [
        "Code",
        "https://github.com/RLWRLD/RLDX-1"
-      ],
-      [
-       "Project page",
-       "http://rlwrld.ai/rldx-1"
       ]
      ],
      "byline": "RLWRLD · arXiv 2605.03269 · on HF Daily Papers 2026-05-07",
@@ -1097,7 +1089,7 @@
     },
     {
      "title": "ACE-Ego-0: Unifying Egocentric Human and Robotic Data for VLA Pretraining",
-     "url": "https://acerobotics-vla.github.io/ACE-Ego/",
+     "url": "https://huggingface.co/papers/2606.17200",
      "body": "<a href=\"https://huggingface.co/papers/2606.17200\">CUHK</a> mixes egocentric human video with robot trajectories for VLA pretraining.",
      "badges": [
       [
@@ -1123,10 +1115,6 @@
       [
        "Code",
        "https://github.com/ACERobotics-VLA/ACE-Ego-0"
-      ],
-      [
-       "Project page",
-       "https://acerobotics-vla.github.io/ACE-Ego/"
       ]
      ],
      "byline": "CUHK · arXiv 2606.17200 · on HF Daily Papers 2026-06-17",
