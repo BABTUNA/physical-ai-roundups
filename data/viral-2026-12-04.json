@@ -1,0 +1,883 @@
+{
+ "kind": "viral",
+ "date": "2026-12-04",
+ "date_label": "Friday, December 4, 2026",
+ "title": "Physical AI Viral & Project Ideas — Dec 4, 2026",
+ "description": "Two $4 ESP32s that blink in sync, a 1994 Jeep wired to ChatGPT, Qwen4 open weights, plus maker builds, DevRel project ideas and videos. Real engagement counts, every item linked.",
+ "og_image": "https://pbs.twimg.com/amplify_video_thumb/2128536865573572608/img/sD1ibXWoMQKSET6R.jpg",
+ "top3_heading": "Top 3 viral",
+ "top3": [
+  {
+   "title": "Two $4 ESP32 boards, two round screens, perfectly synced robot eyes with no wire between them",
+   "url": "https://x.com/fusehacks/status/2128536899983712330",
+   "body": "Unplug one board and it re-finds the other within a second. <a href=\"https://x.com/fusehacks/status/2128536899983712330\">@fusehacks</a> says you can build your own version with Claude.",
+   "badges": [
+    [
+     "♥ 521 likes · 91,327 views",
+     "https://x.com/fusehacks/status/2128536899983712330",
+     "x"
+    ]
+   ],
+   "refs": [
+    [
+     "Post",
+     "https://x.com/fusehacks/status/2128536899983712330"
+    ]
+   ],
+   "meta": "Dec 3"
+  },
+  {
+   "title": "A man hooked his 1994 Jeep Cherokee up to ChatGPT and Claude",
+   "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+   "body": "With no OBD port, the AI read the 348-page factory wiring diagram and an ESP32 plus relays took over ignition, windows and lights by voice. It hit the HN front page and spread across Chinese tech X (<a href=\"https://x.com/xurongxyz/status/2128694701784256752\">example</a>).",
+   "badges": [
+    [
+     "Y 209 HN points · 113 comments",
+     "https://news.ycombinator.com/item?id=50736151",
+     "hn"
+    ]
+   ],
+   "refs": [
+    [
+     "The Drive",
+     "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding"
+    ]
+   ],
+   "meta": "Dec 2–3"
+  },
+  {
+   "title": "Outside robotics: Qwen4-35B-A3B open weights land on Hugging Face",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "body": "The release came a day after Qwen4 showed up in Transformers and vLLM PRs (<a href=\"https://x.com/bebuu_ai/status/2128482563203412113\">the leak post</a>). It's a small MoE that runs locally, which makes it a candidate brain for on-device robot agents.",
+   "badges": [
+    [
+     "Y 541 HN points · 120 comments",
+     "https://news.ycombinator.com/item?id=50755448",
+     "hn"
+    ],
+    [
+     "♥ 247 likes · 14,758 views",
+     "https://x.com/bebuu_ai/status/2128482563203412113",
+     "x"
+    ]
+   ],
+   "refs": [
+    [
+     "Model card",
+     "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    ]
+   ],
+   "meta": "Dec 3–4"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Maker / Arduino / ESP32",
+   "intro": "The best hobby builds from r/arduino, r/esp32, r/raspberry_pi, r/robotics and X, Dec 3–4.",
+   "items": [
+    {
+     "title": "Two friends spent three years building an air quality monitor that looks good at home",
+     "url": "https://www.reddit.com/r/arduino/comments/1ybwa0h/my_friend_and_i_spent_three_years_building_an_air/",
+     "body": "u/Y9qSxf and a friend shared the finished Arduino-based monitor, the top new post on <a href=\"https://www.reddit.com/r/arduino/comments/1ybwa0h/my_friend_and_i_spent_three_years_building_an_air/\">r/arduino</a> this window.",
+     "badges": [
+      [
+       "▲ 161 upvotes · 14 comments (Arctic Shift)",
+       "https://www.reddit.com/r/arduino/comments/1ybwa0h/my_friend_and_i_spent_three_years_building_an_air/",
+       "rd"
+      ]
+     ],
+     "byline": "r/arduino · Dec 3",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/arduino/comments/1ybwa0h/my_friend_and_i_spent_three_years_building_an_air/"
+      ]
+     ]
+    },
+    {
+     "title": "A trio of ESP32-powered music accessories",
+     "url": "https://www.reddit.com/r/esp32/comments/1yc136j/trio_of_esp32powered_music_accessories/",
+     "body": "u/Canatee followed up their music-video snow globe with three more ESP32 music gadgets (<a href=\"https://www.reddit.com/r/esp32/comments/1yc136j/trio_of_esp32powered_music_accessories/\">video</a>).",
+     "badges": [
+      [
+       "▲ 64 upvotes · 7 comments (Arctic Shift)",
+       "https://www.reddit.com/r/esp32/comments/1yc136j/trio_of_esp32powered_music_accessories/",
+       "rd"
+      ]
+     ],
+     "byline": "r/esp32 · Dec 3",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/esp32/comments/1yc136j/trio_of_esp32powered_music_accessories/"
+      ]
+     ],
+     "img": "https://external-preview.redd.it/aWNrMzY2Z2tyZDVpMQbAOnkEoX3Lu9yzlPWesxTu_P5uU-oLVRerJiEuaoFG.png?auto=webp&s=b06882edd3b8c1aee8fde2d73ec9a91fc986b318",
+     "img_alt": "ESP32 music accessories",
+     "caption": "Via r/esp32"
+    },
+    {
+     "title": "Fugleramme update: a bird-ID photo frame on cheaper Pis, now with North American birds",
+     "url": "https://www.reddit.com/r/raspberry_pi/comments/1ybtsbg/fugleramme_update_cheaper_pis_north_american/",
+     "body": "u/arnegiacomo's Raspberry Pi bird identifier gets cheaper hardware support and a North American species pack.",
+     "badges": [
+      [
+       "▲ 74 upvotes · 2 comments (Arctic Shift)",
+       "https://www.reddit.com/r/raspberry_pi/comments/1ybtsbg/fugleramme_update_cheaper_pis_north_american/",
+       "rd"
+      ]
+     ],
+     "byline": "r/raspberry_pi · Dec 3",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/raspberry_pi/comments/1ybtsbg/fugleramme_update_cheaper_pis_north_american/"
+      ]
+     ]
+    },
+    {
+     "title": "Sonora: a lightweight Raspberry Pi hi-fi audio OS with a custom Rust engine",
+     "url": "https://www.reddit.com/r/raspberry_pi/comments/1ybuyvh/i_built_sonora_a_lightweight_raspberry_pi_hifi/",
+     "body": "u/Vegetable_Local_6168 built a dedicated audio OS for the Pi.",
+     "badges": [
+      [
+       "▲ 39 upvotes · 14 comments (Arctic Shift)",
+       "https://www.reddit.com/r/raspberry_pi/comments/1ybuyvh/i_built_sonora_a_lightweight_raspberry_pi_hifi/",
+       "rd"
+      ]
+     ],
+     "byline": "r/raspberry_pi · Dec 3",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/raspberry_pi/comments/1ybuyvh/i_built_sonora_a_lightweight_raspberry_pi_hifi/"
+      ]
+     ]
+    },
+    {
+     "title": "\"All bread, no board\": a breadboard build taken to the limit",
+     "url": "https://www.reddit.com/r/arduino/comments/1ycdrv6/all_bread_no_board/",
+     "body": "A photo post that got a laugh on <a href=\"https://www.reddit.com/r/arduino/comments/1ycdrv6/all_bread_no_board/\">r/arduino</a>.",
+     "badges": [
+      [
+       "▲ 38 upvotes · 3 comments (Arctic Shift)",
+       "https://www.reddit.com/r/arduino/comments/1ycdrv6/all_bread_no_board/",
+       "rd"
+      ]
+     ],
+     "byline": "r/arduino · Dec 4",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/arduino/comments/1ycdrv6/all_bread_no_board/"
+      ]
+     ],
+     "img": "https://preview.redd.it/eddp5qfsog5i1.jpeg?auto=webp&s=2b01ba8f40f38204ad4648426938ef81f449f181",
+     "img_alt": "Breadboard build",
+     "caption": "Via r/arduino"
+    },
+    {
+     "title": "Point at markers to steer a robot arm, using visual ROS 2 logic blocks",
+     "url": "https://www.reddit.com/r/robotics/comments/1ybqu2x/pointing_at_markers_to_control_a_robot_armwith/",
+     "body": "A no-code ROS 2 demo where the arm follows fiducial markers. Same team on <a href=\"https://www.reddit.com/r/ROS/comments/1ybqqaf/from_camera_to_robot_ros_2_with_visual_blocks/\">r/ROS</a>.",
+     "badges": [
+      [
+       "▲ 17 upvotes · 1 comments (Arctic Shift)",
+       "https://www.reddit.com/r/robotics/comments/1ybqu2x/pointing_at_markers_to_control_a_robot_armwith/",
+       "rd"
+      ]
+     ],
+     "byline": "r/robotics · Dec 3",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/robotics/comments/1ybqu2x/pointing_at_markers_to_control_a_robot_armwith/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Viral in Physical AI",
+   "intro": "Grouped by platform: X, Reddit, Hacker News. LinkedIn and YouTube search weren't reachable this run (see footer). Engagement counts read 2:30–2:40 AM ET, Dec 4.",
+   "items": [
+    {
+     "title": "X: \"Optimus needs a brain trained on a massive dataset\"",
+     "url": "https://x.com/JoeTegtmeyer/status/2128512082740215959",
+     "body": "<a href=\"https://x.com/JoeTegtmeyer/status/2128512082740215959\">@JoeTegtmeyer</a>'s clip on Optimus training data was the most-liked new Optimus post after Tesla's shareholder meeting.",
+     "badges": [
+      [
+       "♥ 509 likes · 13,592 views",
+       "https://x.com/JoeTegtmeyer/status/2128512082740215959",
+       "x"
+      ]
+     ],
+     "byline": "X · Dec 3",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/JoeTegtmeyer/status/2128512082740215959"
+      ]
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2128320068236763136/img/KDrXyd8L_nhpzScu.jpg",
+     "img_alt": "Optimus clip",
+     "caption": "Via @JoeTegtmeyer"
+    },
+    {
+     "title": "X: Musk says Optimus reaches homes in about a year",
+     "url": "https://x.com/XFreeze/status/2128612492645650486",
+     "body": "<a href=\"https://x.com/XFreeze/status/2128612492645650486\">@XFreeze</a>'s clip of Musk on the engineering challenge of a home humanoid.",
+     "badges": [
+      [
+       "♥ 291 likes · 11,734 views",
+       "https://x.com/XFreeze/status/2128612492645650486",
+       "x"
+      ]
+     ],
+     "byline": "X · Dec 3",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/XFreeze/status/2128612492645650486"
+      ]
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2128612214366248960/img/L-PeQUrirUKvBv-B.jpg",
+     "img_alt": "Musk on Optimus",
+     "caption": "Via @XFreeze"
+    },
+    {
+     "title": "X: Figure pays $26–30/hr to run humanoids, 1X pays $28–36 for VR data collection",
+     "url": "https://x.com/0x_meden/status/2128503829985456195",
+     "body": "<a href=\"https://x.com/0x_meden/status/2128503829985456195\">@0x_meden</a> compares teleop and data-collection job posts, a real-world look at what robot data costs.",
+     "badges": [
+      [
+       "♥ 31 likes · 2,138 views",
+       "https://x.com/0x_meden/status/2128503829985456195",
+       "x"
+      ]
+     ],
+     "byline": "X · Dec 3",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/0x_meden/status/2128503829985456195"
+      ]
+     ]
+    },
+    {
+     "title": "X: Unitree's Wang Xingxing says \"humans can no longer beat robots\"",
+     "url": "https://x.com/ZilanQian/status/2128572126542393619",
+     "body": "The Unitree founder quote, <a href=\"https://x.com/ZilanQian/status/2128572126542393619\">via @ZilanQian</a>. Also making the rounds: <a href=\"https://x.com/kyliebytes/status/2128536480721326436\">a cat vs a Unitree G1</a>.",
+     "badges": [
+      [
+       "♥ 15 likes · 899 views",
+       "https://x.com/ZilanQian/status/2128572126542393619",
+       "x"
+      ]
+     ],
+     "byline": "X · Dec 3",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/ZilanQian/status/2128572126542393619"
+      ]
+     ],
+     "img": "https://pbs.twimg.com/media/HYo0oYYXkAAU19Z.png",
+     "img_alt": "Wang Xingxing",
+     "caption": "Via @ZilanQian"
+    },
+    {
+     "title": "X: El Salvador deploys armed robot dogs against gangs in Haiti",
+     "url": "https://x.com/afriktimesint/status/2128583625444618329",
+     "body": "Footage of armed quadrupeds in the anti-gang offensive (<a href=\"https://www.telegraph.co.uk/world-news/2026/12/03/robot-gun-dogs-combat-first-time-haiti/\">The Telegraph</a>), described as the first combat use of robot gun dogs.",
+     "badges": [
+      [
+       "♥ 2 likes · 368 views",
+       "https://x.com/afriktimesint/status/2128583625444618329",
+       "x"
+      ],
+      [
+       "Y 4 HN points · 0 comments",
+       "https://news.ycombinator.com/item?id=50751923",
+       "hn"
+      ]
+     ],
+     "byline": "X / web · Dec 3",
+     "tags": [
+      "X",
+      "Hacker News"
+     ],
+     "refs": [
+      [
+       "Telegraph",
+       "https://www.telegraph.co.uk/world-news/2026/12/03/robot-gun-dogs-combat-first-time-haiti/"
+      ]
+     ]
+    },
+    {
+     "title": "Hacker News: China proposes rules to stop people falling in love with humanoid robots",
+     "url": "https://www.independent.co.uk/asia/china/china-rules-people-love-humanoid-robots-b3096103.html",
+     "body": "Draft rules on human–robot relationships (<a href=\"https://www.bbc.com/news/articles/ckpdwyxg0nn7o\">BBC</a>).",
+     "badges": [
+      [
+       "Y 9 HN points · 1 comments",
+       "https://news.ycombinator.com/item?id=50752450",
+       "hn"
+      ],
+      [
+       "Y 4 HN points · 0 comments",
+       "https://news.ycombinator.com/item?id=50751332",
+       "hn"
+      ]
+     ],
+     "byline": "Hacker News · Dec 3",
+     "tags": [
+      "Hacker News"
+     ],
+     "refs": [
+      [
+       "Independent",
+       "https://www.independent.co.uk/asia/china/china-rules-people-love-humanoid-robots-b3096103.html"
+      ],
+      [
+       "BBC",
+       "https://www.bbc.com/news/articles/ckpdwyxg0nn7o"
+      ]
+     ]
+    },
+    {
+     "title": "Reddit: comparing a robot's lip-sync V1.0 vs V2.0",
+     "url": "https://www.reddit.com/r/robotics/comments/1ycdhwt/same_words_new_mouth_comparing_our_robots_lipsync/",
+     "body": "\"Same words, new mouth\": u/Remarkable_Volume122's side-by-side of their humanoid face's lip-sync upgrade.",
+     "badges": [
+      [
+       "▲ 10 upvotes · 6 comments (Arctic Shift)",
+       "https://www.reddit.com/r/robotics/comments/1ycdhwt/same_words_new_mouth_comparing_our_robots_lipsync/",
+       "rd"
+      ]
+     ],
+     "byline": "r/robotics · Dec 4",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/robotics/comments/1ycdhwt/same_words_new_mouth_comparing_our_robots_lipsync/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Cool Ideas & Concepts",
+   "intro": "Project and content ideas for Latent Worlds DevRel, each built on something that surfaced this window.",
+   "items": [
+    {
+     "title": "Train a tiny world-action model in a Latent Worlds sim",
+     "url": "https://www.reddit.com/r/robotics/comments/1ybwr7z/i_built_a_small_opensource_worldaction_model_that/",
+     "body": "u/Primordial_Gamers's <a href=\"https://www.reddit.com/r/robotics/comments/1ybwr7z/i_built_a_small_opensource_worldaction_model_that/\">Cosmo</a> is a small world-action model trained from scratch on one RTX 3090 that controls an SO-101 arm. <b>Idea:</b> a \"one GPU, one weekend\" tutorial that trains the same kind of model on a simulated SO-101 world in Latent Worlds.",
+     "badges": [
+      [
+       "▲ 30 upvotes · 6 comments (Arctic Shift)",
+       "https://www.reddit.com/r/robotics/comments/1ybwr7z/i_built_a_small_opensource_worldaction_model_that/",
+       "rd"
+      ]
+     ],
+     "byline": "r/robotics · Dec 3",
+     "tags": [
+      "Idea",
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/robotics/comments/1ybwr7z/i_built_a_small_opensource_worldaction_model_that/"
+      ]
+     ],
+     "img": "https://cf.preview.redd.it/m51v1bww3d5i1.jpeg?auto=webp&s=b4b75e4668219abb365afd047968d15e123094e1",
+     "img_alt": "Cosmo world-action model",
+     "caption": "Via r/robotics"
+    },
+    {
+     "title": "Host a harder Push-T for JEPA world models",
+     "url": "https://haddyalchaer.com/pusht-pro",
+     "body": "<a href=\"https://haddyalchaer.com/pusht-pro\">Push-T Pro</a> argues Push-T can't tell whether a JEPA world model learned physics or memorized demos. <b>Idea:</b> ship a procedurally varied Push-T in Latent Worlds as an open benchmark.",
+     "badges": [
+      [
+       "Y 3 HN points · 0 comments",
+       "https://news.ycombinator.com/item?id=50748952",
+       "hn"
+      ]
+     ],
+     "byline": "Hacker News · Dec 3",
+     "tags": [
+      "Idea",
+      "Hacker News"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://haddyalchaer.com/pusht-pro"
+      ]
+     ]
+    },
+    {
+     "title": "\"The LLM read the wiring diagram\": agents that wire up hardware",
+     "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+     "body": "The <a href=\"https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding\">Jeep build</a> and the <a href=\"https://x.com/fusehacks/status/2128536899983712330\">synced ESP32 eyes</a> were both built with Claude. <b>Idea:</b> a video series where an agent writes firmware against a simulated twin first, then flashes the real board.",
+     "badges": [
+      [
+       "Y 209 HN points · 113 comments",
+       "https://news.ycombinator.com/item?id=50736151",
+       "hn"
+      ],
+      [
+       "♥ 521 likes · 91,327 views",
+       "https://x.com/fusehacks/status/2128536899983712330",
+       "x"
+      ]
+     ],
+     "byline": "HN / X · Dec 3",
+     "tags": [
+      "Idea"
+     ],
+     "refs": [
+      [
+       "The Drive",
+       "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding"
+      ]
+     ]
+    },
+    {
+     "title": "Sim data vs $30/hr teleop data, in numbers",
+     "url": "https://x.com/0x_meden/status/2128503829985456195",
+     "body": "<a href=\"https://x.com/0x_meden/status/2128503829985456195\">Figure and 1X job posts</a> put a price on human teleop hours. <b>Idea:</b> a cost explainer comparing hours of teleop with hours of simulated episodes in Latent Worlds.",
+     "badges": [
+      [
+       "♥ 31 likes · 2,138 views",
+       "https://x.com/0x_meden/status/2128503829985456195",
+       "x"
+      ]
+     ],
+     "byline": "X · Dec 3",
+     "tags": [
+      "Idea",
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/0x_meden/status/2128503829985456195"
+      ]
+     ]
+    },
+    {
+     "title": "Optimize the harness, not the weights, for robot agents",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1ybyb53/train_the_context_not_the_weights_optimizing_only/",
+     "body": "<a href=\"https://www.reddit.com/r/MachineLearning/comments/1ybyb53/train_the_context_not_the_weights_optimizing_only/\">This r/MachineLearning post</a> reports that optimizing only an agent's harness or context matched results from RL fine-tuning. <b>Idea:</b> run a prompt/harness search for an embodied agent in a Latent Worlds environment, with no training.",
+     "badges": [
+      [
+       "▲ 35 upvotes · 24 comments (Arctic Shift)",
+       "https://www.reddit.com/r/MachineLearning/comments/1ybyb53/train_the_context_not_the_weights_optimizing_only/",
+       "rd"
+      ]
+     ],
+     "byline": "r/MachineLearning · Dec 3",
+     "tags": [
+      "Idea",
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/MachineLearning/comments/1ybyb53/train_the_context_not_the_weights_optimizing_only/"
+      ]
+     ]
+    },
+    {
+     "title": "GPU plots for ROS 2 topics and bags",
+     "url": "https://www.reddit.com/r/ROS/comments/1ybwmus/spectraros_a_gpu_plotting_app_for_ros_2_topics/",
+     "body": "<a href=\"https://www.reddit.com/r/ROS/comments/1ybwmus/spectraros_a_gpu_plotting_app_for_ros_2_topics/\">spectra-ros</a> is a new open-source GPU plotting app for ROS 2. <b>Idea:</b> a short integration demo that streams Latent Worlds sim topics into it.",
+     "badges": [
+      [
+       "▲ 4 upvotes · 0 comments (Arctic Shift)",
+       "https://www.reddit.com/r/ROS/comments/1ybwmus/spectraros_a_gpu_plotting_app_for_ros_2_topics/",
+       "rd"
+      ]
+     ],
+     "byline": "r/ROS · Dec 3",
+     "tags": [
+      "Idea",
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/ROS/comments/1ybwmus/spectraros_a_gpu_plotting_app_for_ros_2_topics/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Viral in Tech",
+   "intro": "What blew up across tech since the last edition (Hacker News points).",
+   "items": [
+    {
+     "title": "I wish we’d stop talking about how we’re going to cure cancer",
+     "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+     "body": "<a href=\"https://news.ycombinator.com/item?id=50744748\">HN thread</a> with 789 comments.",
+     "badges": [
+      [
+       "Y 1,263 HN points · 789 comments",
+       "https://news.ycombinator.com/item?id=50744748",
+       "hn"
+      ]
+     ],
+     "byline": "Hacker News · Dec 3",
+     "tags": [
+      "Hacker News"
+     ],
+     "refs": [
+      [
+       "Source",
+       "https://www.science.org/content/blog-post/stop-it-just-stop-it"
+      ]
+     ]
+    },
+    {
+     "title": "Prelude 9B open European model",
+     "url": "https://openeurollm.eu/blog/prelude-announcement",
+     "body": "<a href=\"https://news.ycombinator.com/item?id=50749376\">HN thread</a> with 219 comments.",
+     "badges": [
+      [
+       "Y 863 HN points · 219 comments",
+       "https://news.ycombinator.com/item?id=50749376",
+       "hn"
+      ]
+     ],
+     "byline": "Hacker News · Dec 3",
+     "tags": [
+      "Hacker News"
+     ],
+     "refs": [
+      [
+       "Source",
+       "https://openeurollm.eu/blog/prelude-announcement"
+      ]
+     ]
+    },
+    {
+     "title": "Rex is now available to everyone",
+     "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+     "body": "<a href=\"https://news.ycombinator.com/item?id=50749139\">HN thread</a> with 273 comments.",
+     "badges": [
+      [
+       "Y 814 HN points · 273 comments",
+       "https://news.ycombinator.com/item?id=50749139",
+       "hn"
+      ]
+     ],
+     "byline": "Hacker News · Dec 3",
+     "tags": [
+      "Hacker News"
+     ],
+     "refs": [
+      [
+       "Source",
+       "https://www.superlogical.com/updates/rex-available-to-everyone"
+      ]
+     ]
+    },
+    {
+     "title": "How far behind are open-weight models?",
+     "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+     "body": "<a href=\"https://news.ycombinator.com/item?id=50748168\">HN thread</a> with 498 comments.",
+     "badges": [
+      [
+       "Y 625 HN points · 498 comments",
+       "https://news.ycombinator.com/item?id=50748168",
+       "hn"
+      ]
+     ],
+     "byline": "Hacker News · Dec 3",
+     "tags": [
+      "Hacker News"
+     ],
+     "refs": [
+      [
+       "Source",
+       "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+      ]
+     ]
+    },
+    {
+     "title": "A fictional, and simplified, account of an AI-enabled attack",
+     "url": "https://ai-killchain.airwars.org",
+     "body": "<a href=\"https://news.ycombinator.com/item?id=50742477\">HN thread</a> with 427 comments.",
+     "badges": [
+      [
+       "Y 539 HN points · 427 comments",
+       "https://news.ycombinator.com/item?id=50742477",
+       "hn"
+      ]
+     ],
+     "byline": "Hacker News · Dec 3",
+     "tags": [
+      "Hacker News"
+     ],
+     "refs": [
+      [
+       "Source",
+       "https://ai-killchain.airwars.org"
+      ]
+     ]
+    },
+    {
+     "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+     "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+     "body": "<a href=\"https://news.ycombinator.com/item?id=50747624\">HN thread</a> with 157 comments.",
+     "badges": [
+      [
+       "Y 475 HN points · 157 comments",
+       "https://news.ycombinator.com/item?id=50747624",
+       "hn"
+      ]
+     ],
+     "byline": "Hacker News · Dec 3",
+     "tags": [
+      "Hacker News"
+     ],
+     "refs": [
+      [
+       "Source",
+       "https://github.com/MiniMax-AI/MiniMax-M4"
+      ]
+     ]
+    },
+    {
+     "title": "NixOS 26.11",
+     "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+     "body": "<a href=\"https://news.ycombinator.com/item?id=50751083\">HN thread</a> with 190 comments.",
+     "badges": [
+      [
+       "Y 449 HN points · 190 comments",
+       "https://news.ycombinator.com/item?id=50751083",
+       "hn"
+      ]
+     ],
+     "byline": "Hacker News · Dec 3",
+     "tags": [
+      "Hacker News"
+     ],
+     "refs": [
+      [
+       "Source",
+       "https://nixos.org/blog/announcements/2026/nixos-2611/"
+      ]
+     ]
+    },
+    {
+     "title": "I quit big tech to build with AI",
+     "url": "https://drawsolve.com/blog/building-with-ai",
+     "body": "<a href=\"https://news.ycombinator.com/item?id=50754860\">HN thread</a> with 243 comments.",
+     "badges": [
+      [
+       "Y 443 HN points · 243 comments",
+       "https://news.ycombinator.com/item?id=50754860",
+       "hn"
+      ]
+     ],
+     "byline": "Hacker News · Dec 4",
+     "tags": [
+      "Hacker News"
+     ],
+     "refs": [
+      [
+       "Source",
+       "https://drawsolve.com/blog/building-with-ai"
+      ]
+     ]
+    },
+    {
+     "title": "Post-quantum key exchange in Tailscale v1.106",
+     "url": "https://tailscale.com/blog/pqc-key-exchange",
+     "body": "<a href=\"https://news.ycombinator.com/item?id=50750276\">HN thread</a> with 69 comments.",
+     "badges": [
+      [
+       "Y 400 HN points · 69 comments",
+       "https://news.ycombinator.com/item?id=50750276",
+       "hn"
+      ]
+     ],
+     "byline": "Hacker News · Dec 3",
+     "tags": [
+      "Hacker News"
+     ],
+     "refs": [
+      [
+       "Source",
+       "https://tailscale.com/blog/pqc-key-exchange"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Videos",
+   "items": [
+    {
+     "title": "Synced ESP32 robot eyes",
+     "url": "https://x.com/fusehacks/status/2128536899983712330",
+     "body": "Two boards, no wire, perfect blink sync.",
+     "stat": "91,327 views",
+     "byline": "@fusehacks · X · Dec 3",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/fusehacks/status/2128536899983712330"
+      ]
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2128536865573572608/img/sD1ibXWoMQKSET6R.jpg",
+     "img_alt": "ESP32 eyes",
+     "caption": "Via @fusehacks",
+     "badges": [
+      [
+       "♥ 521 likes · 91,327 views",
+       "https://x.com/fusehacks/status/2128536899983712330",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Musk on getting Optimus into homes",
+     "url": "https://x.com/XFreeze/status/2128612492645650486",
+     "body": "A clip from the shareholder meeting.",
+     "stat": "11,734 views",
+     "byline": "@XFreeze · X · Dec 3",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/XFreeze/status/2128612492645650486"
+      ]
+     ],
+     "badges": [
+      [
+       "♥ 291 likes · 11,734 views",
+       "https://x.com/XFreeze/status/2128612492645650486",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "Armed robot dogs in Haiti",
+     "url": "https://x.com/afriktimesint/status/2128583625444618329",
+     "body": "Field footage of the quadrupeds.",
+     "stat": "368 views",
+     "byline": "@afriktimesint · X · Dec 3",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/afriktimesint/status/2128583625444618329"
+      ]
+     ],
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2128583581672886272/img/-a3zBoOCQQexSPIP.jpg",
+     "img_alt": "Robot dog in Haiti",
+     "caption": "Via @afriktimesint",
+     "badges": [
+      [
+       "♥ 2 likes · 368 views",
+       "https://x.com/afriktimesint/status/2128583625444618329",
+       "x"
+      ]
+     ]
+    },
+    {
+     "title": "ESP32 music accessories",
+     "url": "https://www.reddit.com/r/esp32/comments/1yc136j/trio_of_esp32powered_music_accessories/",
+     "body": "Three ESP32 music gadgets in action.",
+     "byline": "r/esp32 · Dec 3",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/esp32/comments/1yc136j/trio_of_esp32powered_music_accessories/"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 64 upvotes · 7 comments (Arctic Shift)",
+       "https://www.reddit.com/r/esp32/comments/1yc136j/trio_of_esp32powered_music_accessories/",
+       "rd"
+      ]
+     ]
+    },
+    {
+     "title": "Robot lip-sync V1 vs V2",
+     "url": "https://www.reddit.com/r/robotics/comments/1ycdhwt/same_words_new_mouth_comparing_our_robots_lipsync/",
+     "body": "Side-by-side face animation upgrade.",
+     "byline": "r/robotics · Dec 4",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/robotics/comments/1ycdhwt/same_words_new_mouth_comparing_our_robots_lipsync/"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 10 upvotes · 6 comments (Arctic Shift)",
+       "https://www.reddit.com/r/robotics/comments/1ycdhwt/same_words_new_mouth_comparing_our_robots_lipsync/",
+       "rd"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Dec 4, 2026 for Latent Worlds DevRel (counts read 2:30–2:40 AM ET, Dec 4). X counts come from the X API (likes, views); Reddit scores come from the Arctic Shift archive; HN points come from the Algolia API. YouTube search couldn't be read and LinkedIn couldn't be searched this run, so neither platform is covered."
+}
