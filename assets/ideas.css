@@ -1,0 +1,8 @@
+/* Idea-vault pages only (linked from ideas/*.html) */
+ol.top10{list-style:none;counter-reset:t;margin:0 0 8px;padding:0;border-top:3px solid #16130e}
+ol.top10 li{counter-increment:t;position:relative;padding:14px 8px 14px 64px;border-bottom:1px solid #dddddd}
+ol.top10 li::before{content:counter(t);position:absolute;left:8px;top:8px;font:900 40px/1 Georgia,serif;color:#a3281d}
+ol.top10 h3{margin:0 0 4px;font:700 20px/1.25 Georgia,serif}
+ol.top10 p{margin:0;font-size:15.5px}
+.card code,ol.top10 code{font:13px/1.3 ui-monospace,Menlo,Consolas,monospace;background:#f1f1f1;padding:1px 4px;border-radius:3px}
+.card p{overflow-wrap:anywhere}

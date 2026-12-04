@@ -1,0 +1,1705 @@
+{
+ "kind": "ideas",
+ "slug": "2026-12-04-six-month-ideas",
+ "date": "2026-12-04",
+ "date_label": "Friday, December 4, 2026",
+ "title": "Ideas and content to steal: the past six months of Physical AI (Jun 4 – Dec 4, 2026)",
+ "description": "A DevRel idea vault: simulation environments, simple hardware builds and the most borrowable posts on X, YouTube, Reddit, HN and LinkedIn from Jun 4 to Dec 4, 2026. Real counts, every item linked.",
+ "og_image": "https://img.youtube.com/vi/sFfPkUJd_Jk/hqdefault.jpg",
+ "lede": "Made for Ben at Latent Worlds, ranked by how useful each idea is to you. Window: Jun 4 – Dec 4, 2026. <strong>Ranking rule:</strong> (1) uses or advertises simulated environments, (2) can be made in a week with public parts, (3) has proof the audience cares (counts below). Engagement counts are real, read Dec 4, 2026 between about 1:00 and 1:30 AM ET, and will have moved since.",
+ "top10_heading": "Top 10 ideas to steal",
+ "top10": [
+  {
+   "title": "Same task, three simulators: Isaac Lab 3.0 vs MuJoCo 4 vs Genesis 1.5",
+   "body": "Run one pick-and-place task in <a href=\"https://github.com/isaac-sim/IsaacLab/releases/tag/v3.0.0\">Isaac Lab 3.0</a> (now with Newton and PhysX backends), <a href=\"https://github.com/google-deepmind/mujoco/releases/tag/4.0.0\">MuJoCo 4.0</a> and <a href=\"https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.5.0\">Genesis 1.5</a>: install-to-first-rollout time, steps/s, how each handles thin objects. All three shipped in Oct–Nov, so the audience is primed. Put your own environment in as the fourth lane.",
+   "tag": "sim"
+  },
+  {
+   "title": "Train in a sim twin, deploy on a $399 Microduck",
+   "body": "Pollen's <a href=\"https://pollen-robotics.com/microduck/\">Microduck</a> ships with a MuJoCo twin and retrainable policies. Its keynote cameo with Jensen Huang hit <a href=\"https://x.com/pollenrobotics/status/2112892178535985356\">4.5M views on X</a> and the launch hit <a href=\"https://news.ycombinator.com/item?id=49462763\">784 points on HN</a>. Film \"I retrained the duck in a new world\".",
+   "tag": "hw"
+  },
+  {
+   "title": "Which can a robot actually train in: Genie 4, Atlas, Oasis 3 or a physics sim?",
+   "body": "World models went mainstream: <a href=\"https://x.com/GoogleDeepMind/status/2115114028338962672\">Genie 4</a> (3.59M views), <a href=\"https://x.com/theworldlabs/status/2094839756329041984\">World Labs Atlas</a> (10.9M views), <a href=\"https://decart.ai/publications/introducing-oasis-3-first-interactive-world-model-for-physical-ai\">Oasis 3</a> (built for robots). A fair, plain-English test of consistency, contact and action control, with your engine as the control, is the explainer nobody has made.",
+   "tag": "sim"
+  },
+  {
+   "title": "A $30 leader arm that drives a simulated follower",
+   "body": "The <a href=\"https://github.com/Matheshwaranpitchai/open-source-leader-arm\">ESP32 + AS5600 leader arm</a> (about $27 in parts) already teleoperates a MuJoCo follower. Swap in a Latent Worlds scene as the follower's world and you have a build-along tutorial anyone can finish in a weekend (<a href=\"https://x.com/Alacritic_Super/status/2092534045108572664\">the X post</a>: 211 likes).",
+   "tag": "hw"
+  },
+  {
+   "title": "Add your world as the 7th LeRobot benchmark",
+   "body": "<a href=\"https://huggingface.co/blog/lerobot-release-v060\">LeRobot v0.6.0</a> put six sim benchmarks behind one <code>lerobot-eval</code> command, and there is a public <a href=\"https://huggingface.co/docs/lerobot/en/adding_benchmarks\">guide to adding a benchmark</a>. Contribute a Latent Worlds suite and write the \"how I did it\" post.",
+   "tag": "sim"
+  },
+  {
+   "title": "Sim-to-real on a $300 SO-101 with MuJoCo Playground 1.0",
+   "body": "<a href=\"https://github.com/google-deepmind/mujoco_playground/discussions/383\">Playground 1.0</a> ships paired sim and real packages for SO-101 (and YAM Pro) with a deploy command. Do it in a world of your own and film the first real grasp. SO-101 content has an audience: <a href=\"https://www.youtube.com/watch?v=Q4p03s60MQQ\">one SO-101 tutorial</a> has 128,804 YouTube views.",
+   "tag": "hw"
+  },
+  {
+   "title": "A nature documentary starring SO-101 robots",
+   "body": "<a href=\"https://x.com/pbshgthm/status/2122679067065598015\">Three robots, one cannot see, one cannot think, one overthinks</a> got 214 likes, 59 reposts and 18K views on a tiny budget. Shoot the same narrative-first format inside simulated worlds, with the sim as the \"wildlife reserve\".",
+   "tag": "content"
+  },
+  {
+   "title": "A live physical mirror: real-world sensor data driving a sim twin",
+   "body": "A desk buoy that copies a real ocean buoy live hit <a href=\"https://www.reddit.com/r/arduino/comments/1xlvg1e/my_desk_buoy_copies_the_motion_of_a_real_buoy_at/\">2,677 upvotes on r/arduino</a>. A Latent Worlds scene mirroring a real data feed (weather, a robot, a buoy) is the same hook with a better screen.",
+   "tag": "content"
+  },
+  {
+   "title": "Walk a $400 BDX-style duck through ten terrains",
+   "body": "<a href=\"https://github.com/apirrone/Open_Duck_Mini\">Open Duck Mini v2</a> (MuJoCo, RL, ONNX policy on a Pi Zero 2 W) and <a href=\"https://github.com/reubenstr/ElectroPup\">ElectroPup</a> (MuJoCo sim, BOM and CAD included; <a href=\"https://x.com/Alacritic_Super/status/2096980347250757907\">1,311 likes, 53.6K views</a>) both come with simulators. Train the walker across ten generated worlds and show the failure reel.",
+   "tag": "hw"
+  },
+  {
+   "title": "Zero-install, shareable sim demos",
+   "body": "MuJoCo Studio streams to the browser, Pollen has a browser sim for Microduck, and World Labs' <a href=\"https://x.com/theworldlabs/status/2118424455873741028\">Frameboy</a> lets anyone explore in real time. A one-click link beats a screen recording; make every Latent Worlds demo a link.",
+   "tag": "content"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Robot simulation environments worth making content with",
+   "intro": "Sim platforms, world models and open benchmarks that launched or went viral in the window. Each card has what it is, the moment it got attention, and a content idea.",
+   "items": [
+    {
+     "title": "Genie 4 and Project Genie (Google DeepMind)",
+     "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+     "img": "https://img.youtube.com/vi/sFfPkUJd_Jk/hqdefault.jpg",
+     "img_alt": "Genie 4 launch video thumbnail",
+     "caption": "Genie 4 launch video, Google DeepMind (YouTube)",
+     "body": "<b>What it is.</b> DeepMind's real-time interactive world model. You steer a generated world and it responds with sound, moving people and edits. Genie 4 reached Project Genie on Nov 18 with native audio, real-time editing and an agent that helps build worlds.<br><b>The moment.</b> Oct 27: <a href=\"https://x.com/GoogleDeepMind/status/2115114028338962672\">launch post</a> got 23,792 likes and 3.59M views, the <a href=\"https://news.ycombinator.com/item?id=50261319\">HN thread</a> 1,044 points, the launch video 659,913 views. The <a href=\"https://www.youtube.com/watch?v=EDp4IoAUsXY\">Project Genie video</a> (Nov 18) has 3.15M. <a href=\"https://x.com/TheHumanoidHub/status/2115166607249142151\">@TheHumanoidHub</a> framed it as \"an infinite world to practice in\" (256 likes).<br><b>Content idea for Latent Worlds.</b> A \"can a robot train inside this?\" stress test: 60-second consistency, object permanence and contact, with the same prompt built as a Latent Worlds scene. Publish the scorecard.",
+     "badges": [
+      [
+       "X @GoogleDeepMind · 23,792 likes · 2,635 reposts · 3.59M views",
+       "https://x.com/GoogleDeepMind/status/2115114028338962672",
+       "x"
+      ],
+      [
+       "YouTube · 659,913 views · 12,294 likes",
+       "https://www.youtube.com/watch?v=sFfPkUJd_Jk",
+       "yt"
+      ],
+      [
+       "HN · 1,044 pts · 595 comments",
+       "https://news.ycombinator.com/item?id=50261319",
+       "hn"
+      ]
+     ],
+     "stat": "X counts read Dec 4, 2026 ~1:10 AM ET · HN/YouTube read ~1:10–1:15 AM ET",
+     "tags": [
+      "world model",
+      "Oct 27",
+      "video",
+      "comparison"
+     ]
+    },
+    {
+     "title": "Isaac Lab 3.0 (NVIDIA)",
+     "url": "https://github.com/isaac-sim/IsaacLab/releases/tag/v3.0.0",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2113406445874245632/img/m2sVj3rIi7U4P9yD.jpg",
+     "img_alt": "Isaac Lab 3.0 announcement video thumbnail",
+     "caption": "Isaac Lab 3.0 announcement (X, @NVIDIARobotics)",
+     "body": "<b>What it is.</b> NVIDIA's open robot-learning framework. Version 3.0 has a modular, lightweight architecture. The same asset code can resolve to PhysX, Newton (MJWarp) or OVPhysX backends via a preset flag, with multi-physics, multi-rendering and RL post-training.<br><b>The moment.</b> Oct 22: the <a href=\"https://x.com/NVIDIARobotics/status/2113407332747293131\">release post</a> drew 1,410 likes, 187 reposts and 103K views. The <a href=\"https://www.youtube.com/watch?v=LCYYrXsLdqY\">Office Hour walkthrough</a> has only 5,492 YouTube views, so the tutorial gap is open.<br><b>Content idea for Latent Worlds.</b> \"Swap physics backends with one flag\": the same task on PhysX vs Newton, with steps/s and policy-transfer notes, then an integration demo bringing a Latent Worlds scene in (if it exports USD/MJCF).",
+     "badges": [
+      [
+       "X @NVIDIARobotics · 1,410 likes · 187 reposts · 103.0K views",
+       "https://x.com/NVIDIARobotics/status/2113407332747293131",
+       "x"
+      ],
+      [
+       "Release v3.0.0",
+       "https://github.com/isaac-sim/IsaacLab/releases/tag/v3.0.0",
+       "gh"
+      ],
+      [
+       "Office hour · 5,492 views · 86 likes",
+       "https://www.youtube.com/watch?v=LCYYrXsLdqY",
+       "yt"
+      ]
+     ],
+     "stat": "X counts read Dec 4, 2026 ~1:10 AM ET",
+     "tags": [
+      "sim platform",
+      "Oct 22",
+      "tutorial"
+     ]
+    },
+    {
+     "title": "MuJoCo 4.0 and MuJoCo Studio (Google DeepMind)",
+     "url": "https://github.com/google-deepmind/mujoco/releases/tag/4.0.0",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2119540950770892800/img/_NsaNO5UZplHdi0O.jpg",
+     "img_alt": "MuJoCo 4.0 announcement video thumbnail",
+     "caption": "MuJoCo 4.0 post by @lukas_m_ziegler (X)",
+     "body": "<b>What it is.</b> First major MuJoCo release since 3.0 (released Nov 6). Adds speculative contacts so thin, fast objects stop passing through each other, better deformables (cloth, paper, cables), and MuJoCo Studio with a Filament PBR renderer, hot reload and browser streaming.<br><b>The moment.</b> <a href=\"https://x.com/lukas_m_ziegler/status/2119541229452964182\">@lukas_m_ziegler</a> got 535 likes and 29.6K views; <a href=\"https://x.com/_bbelousov/status/2119200725008024035\">@_bbelousov</a> 414 likes; on LinkedIn <a href=\"https://www.linkedin.com/posts/carolinaparada_mujoco-advanced-physics-simulation-activity-7524976661805780993-gA1R\">Carolina Parada</a> has 1,115 reactions and 15 comments. The <a href=\"https://github.com/google-deepmind/mujoco/discussions/3773\">release discussion</a> lists the features.<br><b>Content idea for Latent Worlds.</b> \"Break MuJoCo 3 vs MuJoCo 4\": a 30-second side-by-side of tunneling and crumpling paper, then rebuild the same thin-object scene in a Latent Worlds environment.",
+     "badges": [
+      [
+       "X @lukas_m_ziegler · 535 likes · 56 reposts · 29.6K views",
+       "https://x.com/lukas_m_ziegler/status/2119541229452964182",
+       "x"
+      ],
+      [
+       "LinkedIn · Carolina Parada · 1,115 reactions · 15 comments",
+       "https://www.linkedin.com/posts/carolinaparada_mujoco-advanced-physics-simulation-activity-7524976661805780993-gA1R",
+       "li"
+      ],
+      [
+       "Release 4.0.0",
+       "https://github.com/google-deepmind/mujoco/releases/tag/4.0.0",
+       "gh"
+      ]
+     ],
+     "stat": "X counts read Dec 4, 2026 ~1:10 AM ET; LinkedIn count via search snippet, ~1:25 AM ET",
+     "tags": [
+      "sim platform",
+      "Nov 6",
+      "comparison"
+     ]
+    },
+    {
+     "title": "MuJoCo Playground 1.0 (sim to real on SO-101 and YAM)",
+     "url": "https://github.com/google-deepmind/mujoco_playground/discussions/383",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "<b>What it is.</b> Released Nov 6 alongside MuJoCo 4. Paired sim and real packages for the SO-101 arm and i2rt YAM Pro, with shared joint ordering. Train <code>SO101PickCubeVision</code>, then run <code>playground deploy so101_pick_cube --mode=real</code> for zero-shot sim to real.<br><b>The moment.</b> Engagement is small so far: <a href=\"https://x.com/DynamicWebPaige/status/2119840060212167121\">@DynamicWebPaige</a> 35 likes and 2.6K views, <a href=\"https://x.com/AskZaratech/status/2120109863749480689\">@AskZaratech</a> 1 like. A cheap arm with an official sim-to-real path is the opening.<br><b>Content idea for Latent Worlds.</b> \"Sim to $300 arm in one afternoon\" build-along. Train in your own scene, deploy on a real SO-101, film the first real grasp.",
+     "badges": [
+      [
+       "Discussion #383",
+       "https://github.com/google-deepmind/mujoco_playground/discussions/383",
+       "gh"
+      ],
+      [
+       "X @DynamicWebPaige · 35 likes · 3 reposts · 2,566 views",
+       "https://x.com/DynamicWebPaige/status/2119840060212167121",
+       "x"
+      ]
+     ],
+     "stat": "X counts read Dec 4, 2026 ~1:10 AM ET",
+     "tags": [
+      "sim platform",
+      "Nov 6",
+      "build-along",
+      "SO-101"
+     ]
+    },
+    {
+     "title": "Genesis World 1.5 and Genesis AI's $500M round",
+     "url": "https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.5.0",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "<b>What it is.</b> Open physics and rendering platform. v1.5.0 (Nov 23) adds dynamic visual textures, better third-party renderer interop and cheaper setter calls between steps. <code>pip install genesis-world</code>.<br><b>The moment.</b> The money story moved faster than the code: Genesis AI said Nov 17 it raised $500M at a $3.5B valuation (<a href=\"https://x.com/zhou_xian_/status/2122752004783251871\">@zhou_xian</a>: 74 likes, 7.7K views; <a href=\"https://x.com/abxxai/status/2122758515613917554\">@abxxai</a>: 104 likes, 25.3K views). The company says it builds robot, model, data and simulator together.<br><b>Content idea for Latent Worlds.</b> Install-to-first-rollout race: Genesis vs MuJoCo vs Isaac Lab, timed on a clean machine, with a verdict on what to use for what.",
+     "badges": [
+      [
+       "Release v1.5.0",
+       "https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.5.0",
+       "gh"
+      ],
+      [
+       "X @abxxai · 104 likes · 13 reposts · 25.3K views",
+       "https://x.com/abxxai/status/2122758515613917554",
+       "x"
+      ]
+     ],
+     "stat": "X counts read Dec 4, 2026 ~1:10 AM ET",
+     "tags": [
+      "sim platform",
+      "Nov 23",
+      "comparison"
+     ]
+    },
+    {
+     "title": "World Labs Atlas and Frameboy",
+     "url": "https://x.com/theworldlabs/status/2094839756329041984",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2094829307273396230/img/6R12oZNwKyLuREue.jpg",
+     "img_alt": "Atlas launch video thumbnail",
+     "caption": "Atlas launch (X, @theworldlabs)",
+     "body": "<b>What it is.</b> A multimodal world model that generates image and video frames with pixel-accurate camera control and can reconstruct 3D (Gaussian splats). Frameboy (Nov 5) lets you explore in real time; Atlas opened to everyone on Nov 12 with apps and API endpoints.<br><b>The moment.</b> Sep 1 launch: <a href=\"https://x.com/theworldlabs/status/2094839756329041984\">32,319 likes, 3,471 reposts, 10.9M views</a>. Nov 12 \"open to everyone\": <a href=\"https://x.com/theworldlabs/status/2120942033401717108\">4,307 likes, 565K views</a>. Frameboy: <a href=\"https://x.com/theworldlabs/status/2118424455873741028\">1,423 likes</a>. Atlas ranked #1 in Rapidata's camera-movement benchmark (<a href=\"https://x.com/theworldlabs/status/2119853991261806721\">post</a>, 129 likes).<br><b>Content idea for Latent Worlds.</b> \"Photo to world to robot\": generate a world with Atlas, turn it into a sim scene, run a policy in it, and compare against a hand-built Latent Worlds scene.",
+     "badges": [
+      [
+       "X @theworldlabs · 32,319 likes · 3,471 reposts · 10.93M views",
+       "https://x.com/theworldlabs/status/2094839756329041984",
+       "x"
+      ],
+      [
+       "X open access · 4,307 likes · 495 reposts · 565.5K views",
+       "https://x.com/theworldlabs/status/2120942033401717108",
+       "x"
+      ],
+      [
+       "X Frameboy · 1,423 likes · 137 reposts · 236.0K views",
+       "https://x.com/theworldlabs/status/2118424455873741028",
+       "x"
+      ]
+     ],
+     "stat": "X counts read Dec 4, 2026 ~1:10 AM ET",
+     "tags": [
+      "world model",
+      "Sep 1",
+      "pipeline"
+     ]
+    },
+    {
+     "title": "Oasis 3 (Decart): interactive world model for physical AI",
+     "url": "https://decart.ai/publications/introducing-oasis-3-first-interactive-world-model-for-physical-ai",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2064697486715834368/img/q9geYAS8Jt5q7THQ.jpg",
+     "img_alt": "Oasis 3 launch video thumbnail",
+     "caption": "Oasis 3 launch (X, @DecartAI)",
+     "body": "<b>What it is.</b> A photorealistic, interactive robot and driving simulation from one text prompt. You send [throttle, steering] actions and get back synchronized front and side camera frames. <code>pip install decart-oasis</code>; there is a robotics repo.<br><b>The moment.</b> Jun 10: <a href=\"https://x.com/DecartAI/status/2064731840657637829\">launch post</a> got 62 likes and 8K views, but <a href=\"https://techcrunch.com/2026/06/10/decarts-new-world-model-can-simulate-hours-of-photorealistic-driving-with-some-caveats/\">TechCrunch covered it</a> (\"hours of photorealistic driving, with some caveats\"). Low social, real press: the demo is still under-told.<br><b>Content idea for Latent Worlds.</b> \"Drive a robot inside a prompt\": hook up a gamepad, show what breaks after 60 seconds, then repeat in a Latent Worlds scene where physics doesn't drift.",
+     "badges": [
+      [
+       "X @DecartAI · 62 likes · 8 reposts · 8,010 views",
+       "https://x.com/DecartAI/status/2064731840657637829",
+       "x"
+      ],
+      [
+       "decart-robotics",
+       "https://github.com/DecartAI/decart-robotics",
+       "gh"
+      ]
+     ],
+     "stat": "X counts read Dec 4, 2026 ~1:10 AM ET",
+     "tags": [
+      "world model",
+      "Jun 10",
+      "explainer"
+     ]
+    },
+    {
+     "title": "LeRobot v0.6.0: six sim benchmarks, one CLI",
+     "url": "https://huggingface.co/blog/lerobot-release-v060",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "<b>What it is.</b> Hugging Face's robot-learning library added six simulation benchmarks (LIBERO-plus, RoboTwin 2.0, RoboCasa365, RoboCerebra, RoboMME, VLABench), all runnable through <code>lerobot-eval</code>, plus LeLab (browser UI), depth cameras and more.<br><b>The moment.</b> Jul 7: <a href=\"https://x.com/LeRobotHF/status/2074372843819941936\">release post</a> got 626 likes and 60.5K views; the <a href=\"https://x.com/LeRobotHF/status/2077362794471858419\">“one CLI to evaluate every VLA benchmark”</a> follow-up, 191 likes. LinkedIn: <a href=\"https://www.linkedin.com/posts/asierarranz_nvidia-physicalai-isaaclab-activity-7480271800950587393-54E_\">Asier Arranz</a> on the v0.6.0 Isaac Teleop integration, 390 reactions.<br><b>Content idea for Latent Worlds.</b> Write the contributor guide: add a Latent Worlds benchmark via the official <a href=\"https://huggingface.co/docs/lerobot/en/adding_benchmarks\">Adding a Benchmark</a> doc and show the leaderboard run.",
+     "badges": [
+      [
+       "X @LeRobotHF · 626 likes · 90 reposts · 60.5K views",
+       "https://x.com/LeRobotHF/status/2074372843819941936",
+       "x"
+      ],
+      [
+       "Release v0.6.0",
+       "https://github.com/huggingface/lerobot/releases/tag/v0.6.0",
+       "gh"
+      ]
+     ],
+     "stat": "X counts read Dec 4, 2026 ~1:10 AM ET",
+     "tags": [
+      "benchmarks",
+      "Jul 7",
+      "integration"
+     ]
+    },
+    {
+     "title": "Isaac Lab-Arena (NVIDIA)",
+     "url": "https://github.com/isaac-sim/IsaacLab-Arena",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "<b>What it is.</b> Apache-2.0 framework for authoring robot-policy evaluations in sim, running them in parallel across GPUs and analyzing failures. Version 0.3 (alpha) shipped in September; a v0.4 developer preview adds agentic environment authoring and Newton workflows.<br><b>The moment.</b> No viral moment, but it is the natural home for benchmark scenes. See the <a href=\"https://github.com/isaac-sim/IsaacLab-Arena/discussions/1245\">0.3 announcement</a> and <a href=\"https://isaac-sim.github.io/IsaacLab-Arena/main/index.html\">docs</a>. The official v0.4 release was reported as expected around Dec 8 (check before you cite it).<br><b>Content idea for Latent Worlds.</b> A \"design an arena in 20 minutes\" tutorial, then a head-to-head with the LeRobot benchmark route.",
+     "badges": [
+      [
+       "IsaacLab-Arena",
+       "https://github.com/isaac-sim/IsaacLab-Arena",
+       "gh"
+      ],
+      [
+       "0.3 announcement",
+       "https://github.com/isaac-sim/IsaacLab-Arena/discussions/1245",
+       "gh"
+      ]
+     ],
+     "stat": "Engagement not measured (no social post found)",
+     "tags": [
+      "benchmarks",
+      "Sep",
+      "tutorial"
+     ]
+    },
+    {
+     "title": "Cosmos 3 Edge on Jetson (NVIDIA)",
+     "url": "https://x.com/NVIDIARobotics/status/2079298069036937397",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "<b>What it is.</b> NVIDIA's open world foundation model family. Cosmos 3 itself launched just before the window (about Jun 1), so what counts here is Cosmos 3 Edge: a model small enough for Jetson that reasons and acts at robot speed.<br><b>The moment.</b> Jun 24: Cosmos 3 ranked #1 on Ai2's MolmoSpaces robot-policy leaderboard (<a href=\"https://x.com/NVIDIARobotics/status/2069860852963143745\">164 likes, 36K views</a>). Jul 20: <a href=\"https://x.com/NVIDIARobotics/status/2079298069036937397\">Cosmos 3 Edge on Jetson</a> (201 likes, 17K views). Aug 19: <a href=\"https://x.com/NVIDIARobotics/status/2090107343279116648\">full workflow, Cosmos 3-DROID to Jetson Thor</a> (270 likes).<br><b>Content idea for Latent Worlds.</b> Synthetic data shootout: fine-tune on Latent Worlds renders vs generated Cosmos video and compare policy success.",
+     "badges": [
+      [
+       "X @NVIDIARobotics · 270 likes · 39 reposts · 17.1K views",
+       "https://x.com/NVIDIARobotics/status/2090107343279116648",
+       "x"
+      ],
+      [
+       "X Cosmos 3 Edge · 201 likes · 28 reposts · 17.4K views",
+       "https://x.com/NVIDIARobotics/status/2079298069036937397",
+       "x"
+      ],
+      [
+       "X MolmoSpaces #1 · 164 likes · 31 reposts · 36.0K views",
+       "https://x.com/NVIDIARobotics/status/2069860852963143745",
+       "x"
+      ]
+     ],
+     "stat": "X counts read Dec 4, 2026 ~1:10 AM ET",
+     "tags": [
+      "world model",
+      "Jul 20",
+      "data"
+     ]
+    },
+    {
+     "title": "Microduck's browser sim twin (Pollen Robotics)",
+     "url": "https://pollen-robotics.com/microduck/",
+     "img": "https://img.youtube.com/vi/szW7N_7B3tU/hqdefault.jpg",
+     "img_alt": "Microduck Sim 2 Real video thumbnail",
+     "caption": "\"Microduck Sim 2 Real\" (YouTube, Pollen Robotics)",
+     "body": "<b>What it is.</b> A 25 cm open-source biped ($399 pre-order from Aug 27). The page lets you launch the MuJoCo simulator twin in the browser; seven shipped policies are published and retrainable (locally or on HF Jobs) at 50 Hz onboard.<br><b>The moment.</b> <a href=\"https://x.com/pollenrobotics/status/2112892178535985356\">Microducks on stage at Jensen Huang’s keynote</a> (Oct 21): 3,377 likes, 4.52M views. <a href=\"https://www.youtube.com/watch?v=szW7N_7B3tU\">Sim 2 Real video</a>: 243,351 views. <a href=\"https://news.ycombinator.com/item?id=49462763\">HN</a>: 784 points. <a href=\"https://www.youtube.com/watch?v=ac6pspFbPsI\">REC Anything first look</a>: 2.17M views.<br><b>Content idea for Latent Worlds.</b> Re-skin the duck's training world: \"I trained Microduck in a world that doesn't exist\" with the sim-to-real clip as the payoff.",
+     "badges": [
+      [
+       "X @pollenrobotics · 3,377 likes · 361 reposts · 4.53M views",
+       "https://x.com/pollenrobotics/status/2112892178535985356",
+       "x"
+      ],
+      [
+       "YouTube Sim 2 Real · 243,351 views · 1,109 likes",
+       "https://www.youtube.com/watch?v=szW7N_7B3tU",
+       "yt"
+      ],
+      [
+       "HN · 784 pts · 251 comments",
+       "https://news.ycombinator.com/item?id=49462763",
+       "hn"
+      ],
+      [
+       "microduck repo",
+       "https://github.com/pollen-robotics/microduck",
+       "gh"
+      ]
+     ],
+     "stat": "X counts read Dec 4, 2026 ~1:10 AM ET · YouTube/HN ~1:10–1:15 AM ET",
+     "tags": [
+      "sim twin",
+      "Aug 27",
+      "hardware"
+     ]
+    },
+    {
+     "title": "42 Simulation Worlds for navigation and SLAM (r/ROS)",
+     "url": "https://www.reddit.com/r/ROS/comments/1x9hijy/42_simulation_worlds_for_navigation_exploration/",
+     "img": "https://preview.redd.it/b3p2qry36bwh1.png?auto=webp&s=f0176b68cf7e2018f9bcadb3f3d073410305735a",
+     "img_alt": "Preview of the 42 simulation worlds post",
+     "caption": "Preview image from the Reddit post",
+     "body": "<b>What it is.</b> A Reddit post sharing a pack of 42 ready-made simulation worlds for navigation, exploration and SLAM work. I only read the title and preview image, not the repo, so check the license before building on it.<br><b>The moment.</b> Oct 18: <a href=\"https://www.reddit.com/r/ROS/comments/1x9hijy/42_simulation_worlds_for_navigation_exploration/\">71 score, 12 comments on r/ROS</a> (score as archived by Arctic Shift a few days after posting).<br><b>Content idea for Latent Worlds.</b> \"Open world packs vs designed worlds\": run the same nav stack across the 42 worlds and across Latent Worlds scenes, then plot where each breaks.",
+     "badges": [
+      [
+       "Reddit r/ROS · 71 score · 12 comments",
+       "https://www.reddit.com/r/ROS/comments/1x9hijy/42_simulation_worlds_for_navigation_exploration/",
+       "rd"
+      ]
+     ],
+     "stat": "Reddit score from Arctic Shift archive; reddit.com blocks bots so the link wasn't fetched",
+     "tags": [
+      "open scenes",
+      "Oct 18",
+      "comparison"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Simple hardware projects to build and show off",
+   "intro": "Ben's 16 starred X posts first (all links verified, counts re-read), then extra builds. Difficulty is my own estimate; costs are only given where a post or page states one.",
+   "items": [
+    {
+     "title": "ElectroPup: 3D-printed Raspberry Pi 5 robot dog",
+     "url": "https://github.com/reubenstr/ElectroPup",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2096980314732306432/img/93irHK-zziblzykZ.jpg",
+     "img_alt": "ElectroPup video thumbnail",
+     "caption": "ElectroPup (X, @Alacritic_Super)",
+     "body": "12 BLDC actuators, CAN bus, 9-axis IMU, custom PCBs, a 6S Li-ion pack. Repo includes CAD, PCB designs, BOM, firmware and a MuJoCo sim (<a href=\"https://x.com/Alacritic_Super/status/2096980347250757907\">post</a>). <b>Why it's content:</b> a build with its own simulator is a ready-made sim-vs-real story. No license is stated in the repo, so ask before reusing files.",
+     "badges": [
+      [
+       "X @Alacritic_Super · 1,311 likes · 118 reposts · 53.6K views",
+       "https://x.com/Alacritic_Super/status/2096980347250757907",
+       "x"
+      ],
+      [
+       "ElectroPup repo",
+       "https://github.com/reubenstr/ElectroPup",
+       "gh"
+      ]
+     ],
+     "stat": "Cost: not stated in the post · Difficulty (my estimate): hard (custom PCBs, 12 motors)",
+     "tags": [
+      "quadruped",
+      "Sep 7",
+      "Pi 5",
+      "MuJoCo"
+     ]
+    },
+    {
+     "title": "Open Duck Mini v2: a BDX-style walker for under $400",
+     "url": "https://github.com/apirrone/Open_Duck_Mini",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2092681943875997696/img/0n9_bzj8cf6TJjw2.jpg",
+     "img_alt": "Open Duck Mini video thumbnail",
+     "caption": "Open Duck Mini v2 (X, @Alacritic_Super)",
+     "body": "About 42 cm tall, 3D-printed, low-cost actuators; MuJoCo, RL, actuator identification and an ONNX policy running on a Raspberry Pi Zero 2 W (<a href=\"https://x.com/Alacritic_Super/status/2092682040571539775\">post</a>). <b>Why it's content:</b> it teaches the whole sim-to-real chain in one project.",
+     "badges": [
+      [
+       "X @Alacritic_Super · 73 likes · 5 reposts · 4,560 views",
+       "https://x.com/Alacritic_Super/status/2092682040571539775",
+       "x"
+      ],
+      [
+       "Open_Duck_Mini",
+       "https://github.com/apirrone/Open_Duck_Mini",
+       "gh"
+      ]
+     ],
+     "stat": "Cost: under $400 (per the post) · Difficulty (my estimate): medium-hard",
+     "tags": [
+      "biped",
+      "Aug 26",
+      "MuJoCo",
+      "sim-to-real"
+     ]
+    },
+    {
+     "title": "Berkeley Humanoid Lite: a full humanoid for about $4.3K",
+     "url": "https://github.com/HybridRobotics/berkeley-humanoid-lite",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2105130334270767105/img/oXh0ii4XeTYrdiDL.jpg",
+     "img_alt": "Berkeley Humanoid Lite video thumbnail",
+     "caption": "Berkeley Humanoid Lite (X, @simplifyinAI)",
+     "body": "Modular 3D-printed gearboxes, hobby-grade parts, CAD, firmware and the RL training stack are public (<a href=\"https://x.com/simplifyinAI/status/2105130625808347511\">post</a>). The published US BOM totals $4,312, mostly 22 actuators (<a href=\"https://berkeley-humanoid-lite.gitbook.io/docs/getting-started-with-hardware/materials-and-parts-bom\">BOM page</a>). <b>Why it's content:</b> \"a humanoid on a weekend of printing\" is a headline by itself.",
+     "badges": [
+      [
+       "X @simplifyinAI · 786 likes · 124 reposts · 45.3K views",
+       "https://x.com/simplifyinAI/status/2105130625808347511",
+       "x"
+      ],
+      [
+       "berkeley-humanoid-lite",
+       "https://github.com/HybridRobotics/berkeley-humanoid-lite",
+       "gh"
+      ]
+     ],
+     "stat": "Cost: $4,312 BOM (published) + printer, tools, charger · Difficulty (my estimate): hard",
+     "tags": [
+      "humanoid",
+      "Sep 30",
+      "RL stack"
+     ]
+    },
+    {
+     "title": "$27 ESP32 leader arm for SO-ARM teleop",
+     "url": "https://github.com/Matheshwaranpitchai/open-source-leader-arm",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2092533998983798785/img/gHgt3kw1Pe0bsByC.jpg",
+     "img_alt": "Leader arm video thumbnail",
+     "caption": "ESP32 leader arm (X, @Alacritic_Super)",
+     "body": "3D-printed leader with six AS5600 encoders and a TCA9548A mux; the ESP32 streams six joints at 100 Hz, driving a MuJoCo follower or a real SO-ARM101 (<a href=\"https://x.com/Alacritic_Super/status/2092534045108572664\">post</a>). <b>Why it's content:</b> the cheapest path to teleop data, and the sim follower means no robot is required.",
+     "badges": [
+      [
+       "X @Alacritic_Super · 211 likes · 30 reposts · 11.7K views",
+       "https://x.com/Alacritic_Super/status/2092534045108572664",
+       "x"
+      ],
+      [
+       "open-source-leader-arm",
+       "https://github.com/Matheshwaranpitchai/open-source-leader-arm",
+       "gh"
+      ]
+     ],
+     "stat": "Cost: about $27.45 in parts, excluding printing · Difficulty (my estimate): easy-medium",
+     "tags": [
+      "teleop",
+      "Aug 26",
+      "ESP32",
+      "MuJoCo"
+     ]
+    },
+    {
+     "title": "LeRobot's open-source biped: 12 DoF for about $2.6K",
+     "url": "https://github.com/huggingface/lerobot-humanoid-hardware",
+     "img": "https://pbs.twimg.com/media/HVuTVBnWYAA5g22.jpg",
+     "img_alt": "LeRobot biped photo",
+     "caption": "LeRobot biped (X, @techniahqrobot)",
+     "body": "12 RobStride actuators over CAN FD, 75 printed parts, about 3.5 kg of filament, Raspberry Pi 5 with IMU; CAD, assembly guide and MuJoCo tools are public (<a href=\"https://x.com/techniahqrobot/status/2115446445377511752\">post</a>). The repo's April 2026 estimate is about $2,636 before shipping and taxes. <b>Why it's content:</b> test walking in sim first, then decide whether to print.",
+     "badges": [
+      [
+       "X @techniahqrobot · 132 likes · 14 reposts · 11.0K views",
+       "https://x.com/techniahqrobot/status/2115446445377511752",
+       "x"
+      ],
+      [
+       "lerobot-humanoid-hardware",
+       "https://github.com/huggingface/lerobot-humanoid-hardware",
+       "gh"
+      ]
+     ],
+     "stat": "Cost: about $2,600 (actuators about $1,900) · Difficulty (my estimate): hard · locomotion only, no arms",
+     "tags": [
+      "biped",
+      "Oct 28",
+      "MuJoCo",
+      "LeRobot"
+     ]
+    },
+    {
+     "title": "Mahdi Designs: a $300 robot hand with 18 motors",
+     "url": "https://www.youtube.com/watch?v=Sk0x-xMNQks",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "A single-creator build video that crossed 417,990 views with a 5,265-like ratio. <b>Why it's content:</b> clear price in the title, one object, one build arc. A sim of the hand is the obvious companion video.",
+     "badges": [
+      [
+       "YouTube · 417,990 views · 5,265 likes",
+       "https://www.youtube.com/watch?v=Sk0x-xMNQks",
+       "yt"
+      ]
+     ],
+     "stat": "Cost: $300 (per the title) · Difficulty (my estimate): medium-hard · read YouTube ~1:14 AM ET",
+     "tags": [
+      "hand",
+      "Nov 2",
+      "YouTube"
+     ]
+    },
+    {
+     "title": "Stringman: an $965 room-scale cable robot",
+     "url": "https://neufangled.com/",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "Four motors and ceiling-corner lines reach a whole room (about 2 kg average payload); open source and OSHWA-certified, with LeRobot control and a controller-in-the-loop MuJoCo sim. <a href=\"https://news.ycombinator.com/item?id=50354358\">HN: 844 points, 251 comments</a> on Nov 3. <b>Why it's content:</b> a robot that is unlike every arm demo, with a sim already.",
+     "badges": [
+      [
+       "HN · 844 pts · 251 comments",
+       "https://news.ycombinator.com/item?id=50354358",
+       "hn"
+      ],
+      [
+       "Neufangled",
+       "https://neufangled.com/",
+       "gh"
+      ]
+     ],
+     "stat": "Cost: $965 (site price; the HN title says $800) · Difficulty (my estimate): medium (drill, ladder, ceiling anchors)",
+     "tags": [
+      "cable robot",
+      "Nov 3",
+      "MuJoCo",
+      "HN"
+     ]
+    },
+    {
+     "title": "Microduck: a $399 retrainable biped",
+     "url": "https://pollen-robotics.com/microduck/",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "Pre-orders opened Aug 27 for a 25 cm, 15-motor biped with camera, LiDAR and two IMUs; Apache-2.0 SDK, MuJoCo sim and RL stack on <a href=\"https://github.com/pollen-robotics/microduck\">GitHub</a>. <b>Why it's content:</b> the simplest consumer-grade sim-to-real loop.",
+     "badges": [
+      [
+       "HN · 784 pts · 251 comments",
+       "https://news.ycombinator.com/item?id=49462763",
+       "hn"
+      ],
+      [
+       "X Jensen keynote · 3,377 likes · 361 reposts · 4.53M views",
+       "https://x.com/pollenrobotics/status/2112892178535985356",
+       "x"
+      ]
+     ],
+     "stat": "Cost: $399 before taxes and shipping · Difficulty (my estimate): easy to run, medium to retrain",
+     "tags": [
+      "biped",
+      "Aug 27",
+      "sim-to-real"
+     ]
+    },
+    {
+     "title": "eFlesh: a $5 3D-printed magnetic tactile sensor (NYU)",
+     "url": "https://github.com/notvenky/eFlesh",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2106667906448621569/img/6ESNLtXbh8Twtb2Z.jpg",
+     "img_alt": "eFlesh video thumbnail",
+     "caption": "eFlesh post by @lukas_m_ziegler (X)",
+     "body": "TPU 95A with embedded magnets and a magnetometer board measures force and slip; STLs, code and models are MIT-licensed. <a href=\"https://x.com/lukas_m_ziegler/status/2106668014670078000\">The post</a> says $5; the repo's magnets cost under $5 but you also need TPU, a printer and electronics. <b>Why it's content:</b> a $5 headline, a tactile-sim follow-up.",
+     "badges": [
+      [
+       "X @lukas_m_ziegler · 1,768 likes · 192 reposts · 124.6K views",
+       "https://x.com/lukas_m_ziegler/status/2106668014670078000",
+       "x"
+      ],
+      [
+       "eFlesh repo",
+       "https://github.com/notvenky/eFlesh",
+       "gh"
+      ]
+     ],
+     "stat": "Cost: magnets under $5; electronics extra · Difficulty (my estimate): medium",
+     "tags": [
+      "tactile",
+      "Oct 4",
+      "MIT"
+     ]
+    },
+    {
+     "title": "PanoTac: a dense 3D tactile sensor, claimed under $10",
+     "url": "https://panotac.github.io/",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "Open-source dense 3D tactile sensor; the demo racks a test tube and feels the stopper come free (<a href=\"https://x.com/jeffacce/status/2118099341084950720\">post</a>). The <a href=\"https://arxiv.org/abs/2611.03520\">paper</a> describes a three-axis fingertip under $50 each excluding readout boards, so the $10 figure may count something different. Code and hardware links were \"coming soon\" when I looked.",
+     "badges": [
+      [
+       "X @jeffacce · 112 likes · 15 reposts · 6,003 views",
+       "https://x.com/jeffacce/status/2118099341084950720",
+       "x"
+      ],
+      [
+       "Project page",
+       "https://panotac.github.io/",
+       "read"
+      ]
+     ],
+     "stat": "Cost: under $10 (post) vs under $50 per fingertip (paper) · Difficulty (my estimate): medium · repo not yet public",
+     "tags": [
+      "tactile",
+      "Nov 4",
+      "verify"
+     ]
+    },
+    {
+     "title": "Teleop with mocap gloves: 221 demos",
+     "url": "https://parsam.io/gloves/",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "A write-up of a glove-to-arm teleop stack used to collect 221 demonstrations; the hard parts were tracking in space, mapping to the robot and keeping data stable (<a href=\"https://x.com/pzrsaa/status/2095166105849401441\">post</a>). <b>Why it's content:</b> a \"how I collected data\" post with honest pain points.",
+     "badges": [
+      [
+       "X @pzrsaa · 86 likes · 3 reposts · 6,947 views",
+       "https://x.com/pzrsaa/status/2095166105849401441",
+       "x"
+      ],
+      [
+       "Write-up",
+       "https://parsam.io/gloves/",
+       "read"
+      ]
+     ],
+     "stat": "Cost: not stated · Difficulty (my estimate): hard",
+     "tags": [
+      "teleop",
+      "Sep 2",
+      "data"
+     ]
+    },
+    {
+     "title": "PAROL6 + LEAP Motion hand tracking",
+     "url": "https://github.com/PCrnjak/PAROL6-Desktop-robot-arm",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "Hand motion streamed at 100 Hz over UDP to a 3D-printed desktop arm; a pneumatic gripper follows fist gestures (<a href=\"https://x.com/IlirAliu_/status/2101733930688733661\">post</a>, credit @SourceRobotics). Fully open-source stack.",
+     "badges": [
+      [
+       "X @IlirAliu_ · 603 likes · 73 reposts · 33.4K views",
+       "https://x.com/IlirAliu_/status/2101733930688733661",
+       "x"
+      ],
+      [
+       "PAROL6 repo",
+       "https://github.com/PCrnjak/PAROL6-Desktop-robot-arm",
+       "gh"
+      ]
+     ],
+     "stat": "Cost: not stated · Difficulty (my estimate): medium-hard",
+     "tags": [
+      "arm",
+      "Sep 20",
+      "teleop"
+     ]
+    },
+    {
+     "title": "SO-ARM101 vs SO-ARM102 stiffness test",
+     "url": "https://x.com/robo_nine/status/2097611379838513216",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "A dial-indicator test: 300 g on the gripper deflects the SO-101 by 7.5 mm and the SO-102 by 3.9 mm (<a href=\"https://x.com/robo_nine/status/2097611379838513216\">post</a>). Printed servo dummies, 25% infill. <b>Why it's content:</b> small, repeatable, numbers-first; copy the format for any two sim engines.",
+     "badges": [
+      [
+       "X @robo_nine · 73 likes · 8 reposts · 4,832 views",
+       "https://x.com/robo_nine/status/2097611379838513216",
+       "x"
+      ]
+     ],
+     "stat": "Cost: printing only · Difficulty (my estimate): easy",
+     "tags": [
+      "SO-101",
+      "Sep 9",
+      "benchmark"
+     ]
+    },
+    {
+     "title": "Reachy Mini with a real-time motion harness",
+     "url": "https://x.com/pham_blnh/status/2106239250748555447",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "<a href=\"https://x.com/pham_blnh/status/2106239250748555447\">@pham_blnh</a> built an expressive motion harness for Pollen's Reachy Mini from a synthesized 10,000-sample motion dataset; 225 likes but 146.6K views, a good reach-per-follower ratio. Related: <a href=\"https://x.com/saurabh947/status/2123405312699048239\">a mini humanoid with Reachy Mini + two SO-101 arms</a> (45 likes) and its <a href=\"https://x.com/saurabh947/status/2128127158191284432\">architecture thread</a>.",
+     "badges": [
+      [
+       "X @pham_blnh · 225 likes · 24 reposts · 146.6K views",
+       "https://x.com/pham_blnh/status/2106239250748555447",
+       "x"
+      ],
+      [
+       "X mini humanoid · 45 likes · 4 reposts · 1,895 views",
+       "https://x.com/saurabh947/status/2123405312699048239",
+       "x"
+      ]
+     ],
+     "stat": "Cost: Reachy Mini price not checked · Difficulty (my estimate): medium (software)",
+     "tags": [
+      "Reachy Mini",
+      "Oct 3",
+      "software"
+     ]
+    },
+    {
+     "title": "Sesame Robot: ESP32 mini quadruped, about $50",
+     "url": "https://github.com/dorianborian/sesame-robot",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "Eight MG90 servos, a 128x64 OLED face, Wi-Fi control and a JSON API; CAD, wiring guide and firmware are Apache-2.0 (<a href=\"https://x.com/Alacritic_Super/status/2097506068578672898\">post</a>). The post's $50 is the headline; kits now use a pre-flashed board.",
+     "badges": [
+      [
+       "X @Alacritic_Super · 180 likes · 19 reposts · 9,054 views",
+       "https://x.com/Alacritic_Super/status/2097506068578672898",
+       "x"
+      ],
+      [
+       "sesame-robot",
+       "https://github.com/dorianborian/sesame-robot",
+       "gh"
+      ]
+     ],
+     "stat": "Cost: about $50 (per the post) · Difficulty (my estimate): easy-medium",
+     "tags": [
+      "quadruped",
+      "Sep 9",
+      "ESP32"
+     ]
+    },
+    {
+     "title": "MOSS: an open-source litter-picking rover",
+     "url": "https://x.com/metrox_eth/status/2101717707972587619",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "Jetson Orin Nano, ESP32-S3 with two motor drivers and a RealSense, mostly printed, reusing an SO-101 arm and a parallel gripper; built in a week at a public workshop (<a href=\"https://x.com/metrox_eth/status/2101717707972587619\">post</a>). It runs on the bench but did not roll yet when posted.",
+     "badges": [
+      [
+       "X @metrox_eth · 81 likes · 3 reposts · 14.2K views",
+       "https://x.com/metrox_eth/status/2101717707972587619",
+       "x"
+      ]
+     ],
+     "stat": "Cost: not stated · Difficulty (my estimate): hard",
+     "tags": [
+      "rover",
+      "Sep 20",
+      "Jetson",
+      "SO-101"
+     ]
+    },
+    {
+     "title": "Praxis-1 running on an SO-101 (Runway)",
+     "url": "https://github.com/runwayml/praxis-1-oss",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "A model built on LeRobot community datasets, running on one RTX 5090 with NVFP4; checkpoint and setup are public (<a href=\"https://x.com/runwayml/status/2121252482454335530\">post</a>). Needs a 5090-class GPU.",
+     "badges": [
+      [
+       "X @runwayml · 106 likes · 13 reposts · 17.7K views",
+       "https://x.com/runwayml/status/2121252482454335530",
+       "x"
+      ],
+      [
+       "praxis-1-oss",
+       "https://github.com/runwayml/praxis-1-oss",
+       "gh"
+      ]
+     ],
+     "stat": "Cost: SO-101 plus an RTX 5090 · Difficulty (my estimate): medium-hard",
+     "tags": [
+      "SO-101",
+      "Nov 13",
+      "VLA"
+     ]
+    },
+    {
+     "title": "Three robots, a nature documentary (SO-101 + LeRobot)",
+     "url": "https://x.com/pbshgthm/status/2122679067065598015",
+     "img": "https://pbs.twimg.com/media/HXVF5Qea0AA8ztC.jpg",
+     "img_alt": "Nature documentary of three robots",
+     "caption": "Three-robot nature documentary (X, @pbshgthm)",
+     "body": "One robot can't see, one can't think, one overthinks; together they act \"almost alive\" (<a href=\"https://x.com/pbshgthm/status/2122679067065598015\">post</a>). Built with Seeed's SO-101 and LeRobot. <b>Why it's content:</b> format over hardware; story and edit do the work.",
+     "badges": [
+      [
+       "X @pbshgthm · 214 likes · 59 reposts · 18.0K views",
+       "https://x.com/pbshgthm/status/2122679067065598015",
+       "x"
+      ]
+     ],
+     "stat": "Cost: three SO-101-class arms · Difficulty (my estimate): medium",
+     "tags": [
+      "SO-101",
+      "Nov 17",
+      "storytelling"
+     ]
+    },
+    {
+     "title": "DANIEL: monocular depth on Pi 5 + Hailo-8L, 27 FPS",
+     "url": "https://x.com/Alacritic_Super/status/2126293170619359307",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "A 24.5M-parameter depth network on the Hailo-8L, RealSense D435, SLAM and Hybrid A* planning, Traxxas rover, tested with hardware-in-the-loop simulation (<a href=\"https://x.com/Alacritic_Super/status/2126293170619359307\">post</a>). The post names the project but not the repo, so I couldn't link it.",
+     "badges": [
+      [
+       "X @Alacritic_Super · 95 likes · 8 reposts · 4,085 views",
+       "https://x.com/Alacritic_Super/status/2126293170619359307",
+       "x"
+      ]
+     ],
+     "stat": "Cost: not stated · Difficulty (my estimate): hard",
+     "tags": [
+      "rover",
+      "Nov 27",
+      "Hailo"
+     ]
+    },
+    {
+     "title": "π0.5 trimmed to run on a Jetson Orin Nano Super",
+     "url": "https://x.com/jia_jinda/status/2119125868052406444",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "About 350 ms per inference with RTC on after skipping layers (<a href=\"https://x.com/jia_jinda/status/2119125868052406444\">post</a>). Tiny reach (1 like, 53 views), but the idea of running a big VLA on a small board is the kind of tutorial people save.",
+     "badges": [
+      [
+       "X @jia_jinda · 1 likes · 0 reposts · 53 views",
+       "https://x.com/jia_jinda/status/2119125868052406444",
+       "x"
+      ]
+     ],
+     "stat": "Cost: Orin Nano Super · Difficulty (my estimate): hard",
+     "tags": [
+      "VLA",
+      "Nov 7",
+      "Jetson"
+     ]
+    },
+    {
+     "title": "Calabacita: a Halloween Reachy Mini on an Arduino VENTUNO Q",
+     "url": "https://x.com/jimenezcarrero_/status/2117167639453991248",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "A Reachy Mini look-alike whose whole AI runs on one Arduino VENTUNO Q with no cloud (<a href=\"https://x.com/jimenezcarrero_/status/2117167639453991248\">post</a>); the open-source project is in the first comment. Almost no engagement, but the seasonal costume angle is borrowable.",
+     "badges": [
+      [
+       "X @jimenezcarrero_ · 1 likes · 0 reposts · 88 views",
+       "https://x.com/jimenezcarrero_/status/2117167639453991248",
+       "x"
+      ]
+     ],
+     "stat": "Cost: not stated · Difficulty (my estimate): medium",
+     "tags": [
+      "Reachy Mini",
+      "Nov 2",
+      "on-device"
+     ]
+    },
+    {
+     "title": "XREAL AURA prototype: tap the ground, a Unitree Go2 walks there",
+     "url": "https://x.com/its_pretty_swel/status/2125693801008357676",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "AR glasses pick a floor point and a real Go2 navigates to it, demo via @XREAL_Global (<a href=\"https://x.com/its_pretty_swel/status/2125693801008357676\">post</a>). It's a prototype demo, not a BOM; steal the interaction.",
+     "badges": [
+      [
+       "X @its_pretty_swel · 2 likes · 1 reposts · 201 views",
+       "https://x.com/its_pretty_swel/status/2125693801008357676",
+       "x"
+      ]
+     ],
+     "stat": "Cost: needs a Go2 and the prototype glasses · Difficulty (my estimate): hard",
+     "tags": [
+      "AR",
+      "Nov 25",
+      "quadruped"
+     ]
+    },
+    {
+     "title": "Oomwoo: an open-source robot vacuum you build yourself",
+     "url": "https://makerspet.com/blog/building-an-open-source-robot-vacuum-meet-oomwoo/",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "<a href=\"https://news.ycombinator.com/item?id=48755005\">HN: 480 points, 98 comments</a> (Jul 2). Also shows up on Reddit as WIP posts. A household robot is a relatable build-in-public project.",
+     "badges": [
+      [
+       "HN · 480 pts · 98 comments",
+       "https://news.ycombinator.com/item?id=48755005",
+       "hn"
+      ]
+     ],
+     "stat": "Cost: not checked · Difficulty (my estimate): hard",
+     "tags": [
+      "vacuum",
+      "Jul 2",
+      "build in public"
+     ]
+    },
+    {
+     "title": "The $2,200 open-source robot arm (Nikodem Bartnik)",
+     "url": "https://www.youtube.com/watch?v=5r9cEZqyCss",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "A YouTube build video, 73,032 views and 1,048 likes since Nov 24. Pair with <a href=\"https://www.youtube.com/watch?v=Q4p03s60MQQ\">Kevin Wood’s “$300 SO-101 tutorial”</a> (128,804 views) for the cheap-vs-serious arm story.",
+     "badges": [
+      [
+       "YouTube · 73,032 views · 1,048 likes",
+       "https://www.youtube.com/watch?v=5r9cEZqyCss",
+       "yt"
+      ],
+      [
+       "YouTube SO-101 tutorial · 128,804 views · 1,174 likes",
+       "https://www.youtube.com/watch?v=Q4p03s60MQQ",
+       "yt"
+      ]
+     ],
+     "stat": "Cost: $2,200 (per the title) · Difficulty (my estimate): hard",
+     "tags": [
+      "arm",
+      "Nov 24",
+      "YouTube"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Standout posts: X",
+   "intro": "Most-engaged or most borrowable X posts. Format notes say what to copy.",
+   "items": [
+    {
+     "title": "Unitree H2-X Kung Fu Legend Guardian",
+     "url": "https://x.com/UnitreeRobotics/status/2112819774573179175",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "The biggest physical-AI post of the window: <a href=\"https://x.com/UnitreeRobotics/status/2112819774573179175\">28,700 likes, 3,812 reposts, 18.2M views</a> on Oct 21. Format: one launch clip with the spec line (about 8 hours of endurance). The same launch drew 3.5M views on <a href=\"https://www.youtube.com/watch?v=Y3zb4o47yqA\">YouTube</a> and <a href=\"https://www.reddit.com/r/singularity/comments/1xbidfc/unitrees_newest_robot_h2x_kung_fu_legend_guardian/\">2,780 on r/singularity</a>. <b>Borrow:</b> one hero clip, one number, no preamble.",
+     "badges": [
+      [
+       "X @UnitreeRobotics · 28,700 likes · 3,812 reposts · 18.17M views",
+       "https://x.com/UnitreeRobotics/status/2112819774573179175",
+       "x"
+      ],
+      [
+       "Reddit r/singularity · 2,780 score · 888 comments",
+       "https://www.reddit.com/r/singularity/comments/1xbidfc/unitrees_newest_robot_h2x_kung_fu_legend_guardian/",
+       "rd"
+      ]
+     ],
+     "stat": "X counts read Dec 4, 2026 ~1:10 AM ET",
+     "tags": [
+      "X",
+      "Oct 21",
+      "launch"
+     ]
+    },
+    {
+     "title": "\"F.02 Decommission\" (Figure)",
+     "url": "https://x.com/Figure_robot/status/2105316680251650555",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "Two words and a video, <a href=\"https://x.com/Figure_robot/status/2105316680251650555\">11,527 likes, 3.4M views</a>; the behind-the-scenes follow-up (<a href=\"https://x.com/Figure_robot/status/2105317708539830678\">1,349 likes</a>) explains the stunt. <b>Borrow:</b> cryptic hero post first, explanation in the next post.",
+     "badges": [
+      [
+       "X @Figure_robot · 11,527 likes · 1,448 reposts · 3.40M views",
+       "https://x.com/Figure_robot/status/2105316680251650555",
+       "x"
+      ],
+      [
+       "X follow-up · 1,349 likes · 97 reposts · 121.0K views",
+       "https://x.com/Figure_robot/status/2105317708539830678",
+       "x"
+      ]
+     ],
+     "stat": "X counts read Dec 4, 2026 ~1:10 AM ET",
+     "tags": [
+      "X",
+      "Sep 30",
+      "format"
+     ]
+    },
+    {
+     "title": "Microducks on Jensen Huang's keynote stage (Pollen)",
+     "url": "https://x.com/pollenrobotics/status/2112892178535985356",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2112891549897949184/img/qBt8XVGsfpT7I4-W.jpg",
+     "img_alt": "Microducks on stage video thumbnail",
+     "caption": "Microducks on stage (X, @pollenrobotics)",
+     "body": "<a href=\"https://x.com/pollenrobotics/status/2112892178535985356\">3,377 likes, 4.52M views</a> for a short proud-parent post. <b>Borrow:</b> small robot, huge stage, one emotion.",
+     "badges": [
+      [
+       "X @pollenrobotics · 3,377 likes · 361 reposts · 4.53M views",
+       "https://x.com/pollenrobotics/status/2112892178535985356",
+       "x"
+      ]
+     ],
+     "stat": "X counts read Dec 4, 2026 ~1:10 AM ET",
+     "tags": [
+      "X",
+      "Oct 21",
+      "small robot"
+     ]
+    },
+    {
+     "title": "Atlas gets hands built for sim-to-real RL (Boston Dynamics)",
+     "url": "https://x.com/BostonDynamics/status/2105659276425298012",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "<a href=\"https://x.com/BostonDynamics/status/2105659276425298012\">2,074 likes, 375K views</a>. The post says the 13-DoF directly actuated hands were built for high-fidelity simulation to enable sim-to-real RL: the clearest big-brand signal that sim fidelity is part of the product. <b>Borrow:</b> lead with the sim claim, not the hardware.",
+     "badges": [
+      [
+       "X @BostonDynamics · 2,074 likes · 363 reposts · 375.1K views",
+       "https://x.com/BostonDynamics/status/2105659276425298012",
+       "x"
+      ]
+     ],
+     "stat": "X counts read Dec 4, 2026 ~1:10 AM ET",
+     "tags": [
+      "X",
+      "Oct 1",
+      "sim-to-real"
+     ]
+    },
+    {
+     "title": "Reachy Mini motion harness",
+     "url": "https://x.com/pham_blnh/status/2106239250748555447",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "A solo builder's thread, 225 likes but 146.6K views. <b>Borrow:</b> \"I made the most expressive X for Y\" with a one-line recipe (dataset, fine-tune, runtime).",
+     "badges": [
+      [
+       "X @pham_blnh · 225 likes · 24 reposts · 146.6K views",
+       "https://x.com/pham_blnh/status/2106239250748555447",
+       "x"
+      ]
+     ],
+     "stat": "X counts read Dec 4, 2026 ~1:10 AM ET",
+     "tags": [
+      "X",
+      "Oct 3",
+      "build thread"
+     ]
+    },
+    {
+     "title": "\"This is Genie 4\" (Google DeepMind)",
+     "url": "https://x.com/GoogleDeepMind/status/2115114028338962672",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "<a href=\"https://x.com/GoogleDeepMind/status/2115114028338962672\">23,792 likes, 3.59M views</a>; one sentence, one clip, then the full demo on a blog. A follow-up for Project Genie (<a href=\"https://x.com/GoogleDeepMind/status/2123117733709586849\">2,558 likes, 267K views</a>) shows the second wave is a tenth of the first.",
+     "badges": [
+      [
+       "X @GoogleDeepMind · 23,792 likes · 2,635 reposts · 3.59M views",
+       "https://x.com/GoogleDeepMind/status/2115114028338962672",
+       "x"
+      ],
+      [
+       "X Project Genie · 2,558 likes · 249 reposts · 267.0K views",
+       "https://x.com/GoogleDeepMind/status/2123117733709586849",
+       "x"
+      ]
+     ],
+     "stat": "X counts read Dec 4, 2026 ~1:10 AM ET",
+     "tags": [
+      "X",
+      "Oct 27",
+      "launch"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Standout posts: YouTube",
+   "intro": "Views and likes read from each watch page; upload date in Pacific time as YouTube reports it.",
+   "items": [
+    {
+     "title": "Gemini Robotics 2 (Google DeepMind and Apptronik)",
+     "url": "https://www.youtube.com/watch?v=4lSQnrMC6nY",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "6,035,994 views, 9,709 likes (Jul 30). The <a href=\"https://news.ycombinator.com/item?id=49111237\">HN thread</a> drew 620 points and 558 comments. <b>Borrow:</b> a lab-quality robot demo with a plain-language title.",
+     "badges": [
+      [
+       "YouTube · 6,035,994 views · 9,709 likes",
+       "https://www.youtube.com/watch?v=4lSQnrMC6nY",
+       "yt"
+      ],
+      [
+       "HN · 620 pts · 558 comments",
+       "https://news.ycombinator.com/item?id=49111237",
+       "hn"
+      ]
+     ],
+     "stat": "YouTube/HN read ~1:10–1:15 AM ET",
+     "tags": [
+      "YouTube",
+      "Jul 30"
+     ]
+    },
+    {
+     "title": "Project Genie, powered by Genie 4",
+     "url": "https://www.youtube.com/watch?v=EDp4IoAUsXY",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "3,150,447 views but only 1,740 likes (Nov 18), against 659,913 views and 12,294 likes for the Oct 27 launch film; the product video reaches wider but is less loved. <b>Borrow:</b> a consumer-facing walkthrough.",
+     "badges": [
+      [
+       "YouTube · 3,150,447 views · 1,740 likes",
+       "https://www.youtube.com/watch?v=EDp4IoAUsXY",
+       "yt"
+      ],
+      [
+       "YouTube Genie 4 launch · 659,913 views · 12,294 likes",
+       "https://www.youtube.com/watch?v=sFfPkUJd_Jk",
+       "yt"
+      ]
+     ],
+     "stat": "YouTube read ~1:14 AM ET",
+     "tags": [
+      "YouTube",
+      "Nov 18"
+     ]
+    },
+    {
+     "title": "Microduck first look (REC Anything)",
+     "url": "https://www.youtube.com/watch?v=ac6pspFbPsI",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "2,167,261 views, 12,997 likes (Oct 22), the day after the keynote cameo. <b>Borrow:</b> premiere-day \"first look\" timing.",
+     "badges": [
+      [
+       "YouTube · 2,167,261 views · 12,997 likes",
+       "https://www.youtube.com/watch?v=ac6pspFbPsI",
+       "yt"
+      ]
+     ],
+     "stat": "YouTube read ~1:14 AM ET",
+     "tags": [
+      "YouTube",
+      "Oct 22",
+      "timing"
+     ]
+    },
+    {
+     "title": "I Trained a Robot in Simulation. Then I Made It Walk. (Kayden Knapik)",
+     "url": "https://www.youtube.com/watch?v=gEjg179fvmc",
+     "img": "https://img.youtube.com/vi/gEjg179fvmc/hqdefault.jpg",
+     "img_alt": "Kayden Knapik video thumbnail",
+     "caption": "Kayden Knapik (YouTube)",
+     "body": "183,308 views, 2,587 likes (Sep 1). A solo creator's title that states the whole arc. <b>Borrow:</b> the title formula for any sim-to-real piece.",
+     "badges": [
+      [
+       "YouTube · 183,308 views · 2,587 likes",
+       "https://www.youtube.com/watch?v=gEjg179fvmc",
+       "yt"
+      ]
+     ],
+     "stat": "YouTube read ~1:14 AM ET",
+     "tags": [
+      "YouTube",
+      "Sep 1",
+      "title formula"
+     ]
+    },
+    {
+     "title": "From Prompt to Walking Robot With NVIDIA RTX Spark",
+     "url": "https://www.youtube.com/watch?v=VvJai6HGfyE",
+     "img": "https://img.youtube.com/vi/VvJai6HGfyE/hqdefault.jpg",
+     "img_alt": "NVIDIA RTX Spark video thumbnail",
+     "caption": "NVIDIA (YouTube)",
+     "body": "316,988 views, 4,208 likes (Oct 21). \"Prompt to X\" as the hook. <b>Borrow:</b> prompt-to-physical in one cut.",
+     "badges": [
+      [
+       "YouTube · 316,988 views · 4,208 likes",
+       "https://www.youtube.com/watch?v=VvJai6HGfyE",
+       "yt"
+      ]
+     ],
+     "stat": "YouTube read ~1:14 AM ET",
+     "tags": [
+      "YouTube",
+      "Oct 21",
+      "hook"
+     ]
+    },
+    {
+     "title": "Fei-Fei Li's $8B World Model (Welch Labs)",
+     "url": "https://www.youtube.com/watch?v=hORDMRY_bZ0",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "323,901 views, 4,220 likes (Nov 20), a visual explainer of world models. <b>Borrow:</b> animated explainer format for the world-model-vs-physics-sim piece.",
+     "badges": [
+      [
+       "YouTube · 323,901 views · 4,220 likes",
+       "https://www.youtube.com/watch?v=hORDMRY_bZ0",
+       "yt"
+      ]
+     ],
+     "stat": "YouTube read ~1:14 AM ET",
+     "tags": [
+      "YouTube",
+      "Nov 20",
+      "explainer"
+     ]
+    },
+    {
+     "title": "The Rapid Progress of Realtime Simulations (2kliksphilip)",
+     "url": "https://www.youtube.com/watch?v=4CCF5aLFLp0",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "158,457 views, 3,367 likes (Oct 28). A game-sim creator covering realtime world models: a crossover audience for Latent Worlds.",
+     "badges": [
+      [
+       "YouTube · 158,457 views · 3,367 likes",
+       "https://www.youtube.com/watch?v=4CCF5aLFLp0",
+       "yt"
+      ]
+     ],
+     "stat": "YouTube read ~1:14 AM ET",
+     "tags": [
+      "YouTube",
+      "Oct 28",
+      "crossover"
+     ]
+    },
+    {
+     "title": "How I Built a $300 Robot Hand With 18 Motors",
+     "url": "https://www.youtube.com/watch?v=Sk0x-xMNQks",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "417,990 views, 5,265 likes (Nov 2). Price in the title, one object, one build arc.",
+     "badges": [
+      [
+       "YouTube · 417,990 views · 5,265 likes",
+       "https://www.youtube.com/watch?v=Sk0x-xMNQks",
+       "yt"
+      ]
+     ],
+     "stat": "YouTube read ~1:14 AM ET",
+     "tags": [
+      "YouTube",
+      "Nov 2",
+      "build"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Standout posts: Hacker News",
+   "intro": "Points and comments from the HN Algolia API, stories posted in the window.",
+   "items": [
+    {
+     "title": "Show HN: I replaced a $120k bowling center system with $1,600 in ESP32s",
+     "url": "https://news.ycombinator.com/item?id=48968606",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "The top Show HN of the window by points (2,935; Jul 19) and not a robot at all. <b>Borrow:</b> the \"$120k to $1,600\" story shape; a real-world system replaced with a cheap one.",
+     "badges": [
+      [
+       "HN · 2,935 pts · 359 comments",
+       "https://news.ycombinator.com/item?id=48968606",
+       "hn"
+      ]
+     ],
+     "stat": "HN points via Algolia API, read ~1:10 AM ET",
+     "tags": [
+      "HN",
+      "2026-07-19"
+     ]
+    },
+    {
+     "title": "Genie 4",
+     "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "The most-upvoted robotics-adjacent launch in the window (1,044 points, 595 comments; Oct 27).",
+     "badges": [
+      [
+       "HN · 1,044 pts · 595 comments",
+       "https://news.ycombinator.com/item?id=50261319",
+       "hn"
+      ]
+     ],
+     "stat": "HN points via Algolia API, read ~1:10 AM ET",
+     "tags": [
+      "HN",
+      "2026-10-27"
+     ]
+    },
+    {
+     "title": "Stringman, an $800 open-source room scale gripper robot",
+     "url": "https://neufangled.com/",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "844 points, 251 comments (Nov 3). Hardware with a real price, a real home and open files.",
+     "badges": [
+      [
+       "HN · 844 pts · 251 comments",
+       "https://news.ycombinator.com/item?id=50354358",
+       "hn"
+      ]
+     ],
+     "stat": "HN points via Algolia API, read ~1:10 AM ET",
+     "tags": [
+      "HN",
+      "2026-11-03"
+     ]
+    },
+    {
+     "title": "Microduck",
+     "url": "https://pollen-robotics.com/microduck/",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "784 points, 251 comments (Aug 27). A product page that includes the simulator.",
+     "badges": [
+      [
+       "HN · 784 pts · 251 comments",
+       "https://news.ycombinator.com/item?id=49462763",
+       "hn"
+      ]
+     ],
+     "stat": "HN points via Algolia API, read ~1:10 AM ET",
+     "tags": [
+      "HN",
+      "2026-08-27"
+     ]
+    },
+    {
+     "title": "WorldTUI: I trained a 360M model to pretend to be a terminal",
+     "url": "https://simedw.com/2026/10/21/world-model-terminal/",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "654 points, 195 comments (Oct 22). A tiny \"world model\" explained through a terminal. <b>Borrow:</b> make the abstract idea small enough to run on a laptop.",
+     "badges": [
+      [
+       "HN · 654 pts · 195 comments",
+       "https://news.ycombinator.com/item?id=50190363",
+       "hn"
+      ]
+     ],
+     "stat": "HN points via Algolia API, read ~1:10 AM ET",
+     "tags": [
+      "HN",
+      "2026-10-22"
+     ]
+    },
+    {
+     "title": "Gemini Robotics 2 brings whole body intelligence to robots",
+     "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "620 points, 558 comments (Jul 30); high comment count shows a skeptical audience.",
+     "badges": [
+      [
+       "HN · 620 pts · 558 comments",
+       "https://news.ycombinator.com/item?id=49111237",
+       "hn"
+      ]
+     ],
+     "stat": "HN points via Algolia API, read ~1:10 AM ET",
+     "tags": [
+      "HN",
+      "2026-07-30"
+     ]
+    },
+    {
+     "title": "Oomwoo, an open-source robot vacuum you build yourself",
+     "url": "https://makerspet.com/blog/building-an-open-source-robot-vacuum-meet-oomwoo/",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "480 points, 98 comments (Jul 2).",
+     "badges": [
+      [
+       "HN · 480 pts · 98 comments",
+       "https://news.ycombinator.com/item?id=48755005",
+       "hn"
+      ]
+     ],
+     "stat": "HN points via Algolia API, read ~1:10 AM ET",
+     "tags": [
+      "HN",
+      "2026-07-02"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Standout posts: Reddit",
+   "intro": "Scores come from the Arctic Shift archive (reddit.com blocks my fetches), captured a few days after each post, so live counts may be higher.",
+   "items": [
+    {
+     "title": "Xiaomi humanoids on their first 8-hour shift sorting EV parts (r/singularity)",
+     "url": "https://www.reddit.com/r/singularity/comments/1xn5g1f/xiaomis_humanoid_robots_spotted_doing_their_first/",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "Real-world work, a number (8 hours, about one part a minute) and a factory. <b>Borrow:</b> \"first shift\" framing for any deployed demo.",
+     "badges": [
+      [
+       "Reddit r/singularity · 3,293 score · 792 comments",
+       "https://www.reddit.com/r/singularity/comments/1xn5g1f/xiaomis_humanoid_robots_spotted_doing_their_first/",
+       "rd"
+      ]
+     ],
+     "stat": "Reddit score as archived by Arctic Shift a few days after posting (live count may be higher); reddit.com blocks bots, so links weren't fetched",
+     "tags": [
+      "Reddit",
+      "2026-11-03"
+     ]
+    },
+    {
+     "title": "Desk buoy that copies a real buoy at sea, live (r/arduino)",
+     "url": "https://www.reddit.com/r/arduino/comments/1xlvg1e/my_desk_buoy_copies_the_motion_of_a_real_buoy_at/",
+     "img": "https://external-preview.redd.it/MjV0cTA2d3h3NnpoMcwYu63sFrTYQkM4nRoOpCGE8z_YHvI9jSXH1qLFRciG.png?format=pjpg&auto=webp&s=aafac50941018d8d889f271ac607e6c29e678199",
+     "img_alt": "Desk buoy that copies a real buoy at sea, live (r/arduino)",
+     "caption": "Preview image from the Reddit post",
+     "body": "Eight steppers, eight lines, one ESP32-S3. A physical mirror of live real-world data; the idea my Top 10 suggests for a sim twin.",
+     "badges": [
+      [
+       "Reddit r/arduino · 2,677 score · 90 comments",
+       "https://www.reddit.com/r/arduino/comments/1xlvg1e/my_desk_buoy_copies_the_motion_of_a_real_buoy_at/",
+       "rd"
+      ]
+     ],
+     "stat": "Reddit score as archived by Arctic Shift a few days after posting (live count may be higher); reddit.com blocks bots, so links weren't fetched",
+     "tags": [
+      "Reddit",
+      "2026-11-02"
+     ]
+    },
+    {
+     "title": "Cute crab robot with claws (r/robotics)",
+     "url": "https://www.reddit.com/r/robotics/comments/1wxyycm/cute_crab_robot_with_claws/",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "Top r/robotics post of the window (1,459 score). Personality over specs.",
+     "badges": [
+      [
+       "Reddit r/robotics · 1,459 score · 57 comments",
+       "https://www.reddit.com/r/robotics/comments/1wxyycm/cute_crab_robot_with_claws/",
+       "rd"
+      ]
+     ],
+     "stat": "Reddit score as archived by Arctic Shift a few days after posting (live count may be higher); reddit.com blocks bots, so links weren't fetched",
+     "tags": [
+      "Reddit",
+      "2026-10-05"
+     ]
+    },
+    {
+     "title": "Keio's helium-filled soft flying robots (r/singularity)",
+     "url": "https://www.reddit.com/r/singularity/comments/1uwc0oi/keio_university_made_these_soft_heliumfilled/",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "1,716 score. A soft robot that follows you, wakes you up and reminds you; gentle, not scary.",
+     "badges": [
+      [
+       "Reddit r/singularity · 1,716 score · 144 comments",
+       "https://www.reddit.com/r/singularity/comments/1uwc0oi/keio_university_made_these_soft_heliumfilled/",
+       "rd"
+      ]
+     ],
+     "stat": "Reddit score as archived by Arctic Shift a few days after posting (live count may be higher); reddit.com blocks bots, so links weren't fetched",
+     "tags": [
+      "Reddit",
+      "2026-07-14"
+     ]
+    },
+    {
+     "title": "I built a balancing robot with reinforcement learning (r/robotics)",
+     "url": "https://www.reddit.com/r/robotics/comments/1wy8xlq/i_built_a_balancing_robot_with_reinforcement/",
+     "img": "https://external-preview.redd.it/NmU4dmtwZHZjbnRoMZ7nNya6s1E9o4-S4XTigQB-ySKtGJIIScHzOxasK95O.png?format=pjpg&auto=webp&s=2cc142e1efcec3527030057eb4f2e6f618ed22e2",
+     "img_alt": "I built a balancing robot with reinforcement learning (r/robotics)",
+     "caption": "Preview image from the Reddit post",
+     "body": "A solo RL build that landed 561 score. <b>Borrow:</b> the training reel before the real robot.",
+     "badges": [
+      [
+       "Reddit r/robotics · 561 score · 76 comments",
+       "https://www.reddit.com/r/robotics/comments/1wy8xlq/i_built_a_balancing_robot_with_reinforcement/",
+       "rd"
+      ]
+     ],
+     "stat": "Reddit score as archived by Arctic Shift a few days after posting (live count may be higher); reddit.com blocks bots, so links weren't fetched",
+     "tags": [
+      "Reddit",
+      "2026-10-05"
+     ]
+    },
+    {
+     "title": "ETH Zurich teaches a 5-ton John Deere loader to wheelie with RL (r/singularity)",
+     "url": "https://www.reddit.com/r/singularity/comments/1xz88ri/eth_zurich_researchers_use_reinforcement_learning/",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "1,364 score. Big machine, small video. Sim-trained control on a machine nobody expects to be agile.",
+     "badges": [
+      [
+       "Reddit r/singularity · 1,364 score · 109 comments",
+       "https://www.reddit.com/r/singularity/comments/1xz88ri/eth_zurich_researchers_use_reinforcement_learning/",
+       "rd"
+      ]
+     ],
+     "stat": "Reddit score as archived by Arctic Shift a few days after posting (live count may be higher); reddit.com blocks bots, so links weren't fetched",
+     "tags": [
+      "Reddit",
+      "2026-11-18"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Standout posts: LinkedIn",
+   "intro": "LinkedIn can't be searched directly. These came through a web search whose snippets include reaction counts.",
+   "items": [
+    {
+     "title": "MuJoCo 4.0 is out (Carolina Parada, Nov 7)",
+     "url": "https://www.linkedin.com/posts/carolinaparada_mujoco-advanced-physics-simulation-activity-7524976661805780993-gA1R",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "1,115 reactions and 15 comments by the search snippet's count. Short announcement from a DeepMind robotics leader; comments focus on speculative contacts and deformables.",
+     "badges": [
+      [
+       "LinkedIn · 1,115 reactions · 15 comments",
+       "https://www.linkedin.com/posts/carolinaparada_mujoco-advanced-physics-simulation-activity-7524976661805780993-gA1R",
+       "li"
+      ]
+     ],
+     "stat": "LinkedIn count from search snippet, ~1:25 AM ET",
+     "tags": [
+      "LinkedIn",
+      "Nov 7"
+     ]
+    },
+    {
+     "title": "From a fresh install to teleoperating SO-101 in 30 minutes (NVIDIA Robotics, Jul 22)",
+     "url": "https://www.linkedin.com/posts/nvidiarobotics_from-a-fresh-install-to-teleoperating-so-activity-7485725347192344576-TLkh",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "526 reactions, 10 comments. The \"time-to-first-result\" promise is the hook.",
+     "badges": [
+      [
+       "LinkedIn · 526 reactions · 10 comments",
+       "https://www.linkedin.com/posts/nvidiarobotics_from-a-fresh-install-to-teleoperating-so-activity-7485725347192344576-TLkh",
+       "li"
+      ]
+     ],
+     "stat": "LinkedIn count from search snippet, ~1:25 AM ET",
+     "tags": [
+      "LinkedIn",
+      "Jul 22"
+     ]
+    },
+    {
+     "title": "Isaac Teleop in LeRobot v0.6.0 (Asier Arranz, Jul 7)",
+     "url": "https://www.linkedin.com/posts/asierarranz_nvidia-physicalai-isaaclab-activity-7480271800950587393-54E_",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "390 reactions, 19 comments. Teleoperate an SO-101 with a VR controller through NVIDIA's stack, then fine-tune a model from 40 Quest 3 demos.",
+     "badges": [
+      [
+       "LinkedIn · 390 reactions · 19 comments",
+       "https://www.linkedin.com/posts/asierarranz_nvidia-physicalai-isaaclab-activity-7480271800950587393-54E_",
+       "li"
+      ]
+     ],
+     "stat": "LinkedIn count from search snippet, ~1:25 AM ET",
+     "tags": [
+      "LinkedIn",
+      "Jul 7"
+     ]
+    },
+    {
+     "title": "Genie 4 and robot digital twins (Nick Rosa, Oct 27)",
+     "url": "https://www.linkedin.com/posts/nicolarosa_worldmodels-digitaltwins-robotics-activity-7520947098393993216-4-3H",
+     "img": null,
+     "img_alt": "",
+     "caption": "",
+     "body": "Argues generated worlds only become useful once seeded with real plant scans and sensor data. I couldn't retrieve reaction counts for this one.",
+     "badges": [
+      [
+       "LinkedIn · Nick Rosa",
+       "https://www.linkedin.com/posts/nicolarosa_worldmodels-digitaltwins-robotics-activity-7520947098393993216-4-3H",
+       "li"
+      ]
+     ],
+     "stat": "Counts not available",
+     "tags": [
+      "LinkedIn",
+      "Oct 27"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Gaps and caveats",
+   "items": [],
+   "notes": [
+    "<b>Out-of-window items left out:</b> Cosmos 3 (launched ~Jun 1, before the window; only its in-window Edge and leaderboard news is used), Newton 1.0 (March), ManiSkill 3.0.1 (Apr 21), RoboCasa365 paper (Feb 18), MuJoCo Warp official (Feb 13), Project Genie's first launch (Jan 29). One LinkedIn post (Feb 25) was dropped for the same reason.",
+    "<b>No in-window release found for</b> Gazebo and ManiSkill. They may exist; I didn't find them.",
+    "<b>X search:</b> relevance sorting surfaces low-engagement posts, so the X lists are strong for named accounts and weaker for \"unknown big posts\". A few seed posts have almost no engagement (1–2 likes); I kept them because you picked them.",
+    "<b>Reddit scores</b> are archive-time scores. <b>LinkedIn counts</b> come from search snippets and may lag. LinkedIn and Reddit links couldn't be fetched from this machine because both block bots, so I couldn't confirm they load.",
+    "<b>Not covered:</b> TikTok, Instagram, Discord, Bilibili and Weibo. No private or logged-in content was used."
+   ]
+  }
+ ],
+ "footer": "Compiled Dec 4, 2026 for Latent Worlds DevRel, a one-off page outside the daily date folders. X counts: X API (likes, reposts, views). YouTube: watch pages. HN: Algolia API. Reddit: Arctic Shift archive. LinkedIn: web search snippets. Prices and BOMs come from the linked posts, repos and pages; where none was given, the card says so."
+}

@@ -6,6 +6,8 @@ Output: <YYYY-MM-DD>/<kind>.html         one page ("paper") per kind and date
         <YYYY-MM-DD>/index.html          date landing page with a card per paper that exists
         index.html                       home: dates newest first
         research/<date>.html, news/<date>.html   redirect stubs for the old URLs (LEGACY_DATES only)
+One-off "idea vault" pages (not part of any date folder): data/ideas/<slug>.json (kind "ideas") -> ideas/<slug>.html,
+linked from the home page under "Idea vaults". Kept in a subfolder so the data/*.json glob above never sees them.
 """
 import json, glob, os, re, html
 from urllib.parse import urlparse
@@ -139,6 +141,33 @@ def render(ed):
     os.makedirs(date, exist_ok=True)
     open(f"{date}/{kind}.html", "w", encoding="utf-8").write("\n".join(o))
 
+def render_ideas(ed):
+    """One-off idea-vault page: ideas/<slug>.html (kind "ideas"). Independent of date folders and landing pages."""
+    slg = ed["slug"]
+    url = f"{SITE}/ideas/{slg}.html"
+    o = [head(ed["title"], ed["description"], ed.get("og_image"), url, "../", extra='<link rel="stylesheet" href="../assets/ideas.css">'),
+         f'<div class="topbar"><span><a href="../index.html">Physical AI Roundups</a></span><span>Idea vault · Latent Worlds DevRel</span></div>']
+    o.append(f'<header class="masthead"><div class="kicker">Simulation · Hardware builds · Borrowable posts</div><h1><a href="{slg}.html">{e(ed["title"])}</a></h1><div class="dateline">{e(ed["date_label"])}</div></header>')
+    toc = ([(ed.get("top10_heading", "Top 10"), "top10")] if ed.get("top10") else []) + [(s["heading"], slug(s["heading"])) for s in ed["sections"]]
+    o.append('<nav class="toc">' + "".join(f'<a href="#{i}">{e(t)}</a>' for t, i in toc) + "</nav>")
+    body = []
+    if ed.get("lede"): body.append(f'<div class="lede">{ed["lede"]}</div>')
+    if ed.get("top10"):
+        body.append(f'<h2 class="section" id="top10">{e(ed.get("top10_heading", "Top 10"))}</h2><ol class="top10">')
+        for t in ed["top10"]:
+            body.append(f'<li><h3>{e(t["title"])}</h3><p>{t["body"]}</p></li>')
+        body.append("</ol>")
+    for s in ed["sections"]:
+        body.append(f'<h2 class="section" id="{slug(s["heading"])}">{e(s["heading"])}{f'<small>{len(s["items"])} items</small>' if s["items"] else ""}</h2>')
+        if s.get("intro"): body.append(f'<p class="intro">{s["intro"]}</p>')
+        if s.get("notes"): body.append('<ul class="notes">' + "".join(f"<li>{n}</li>" for n in s["notes"]) + "</ul>")
+        if s["items"]: body.append('<div class="grid">' + "".join(card(i) for i in s["items"]) + "</div>")
+    b = "\n".join(body)
+    o.append(b)
+    o.append(f'<footer><p>{ed["footer"]}</p>{sources(b)}<p><a href="../index.html">← All dates</a></p></footer></div></body></html>')
+    os.makedirs("ideas", exist_ok=True)
+    open(f"ideas/{slg}.html", "w", encoding="utf-8").write("\n".join(o))
+
 def count_items(ed): return sum(len(s["items"]) for s in ed["sections"])
 
 def landing(date, eds):
@@ -154,7 +183,7 @@ def landing(date, eds):
     o.append('</div><footer><a href="../index.html">← All dates</a></footer></div></body></html>')
     open(f"{date}/index.html", "w", encoding="utf-8").write("\n".join(o))
 
-def home(by_date):
+def home(by_date, vaults=()):
     dates = sorted(by_date, reverse=True)
     latest = sorted(by_date[dates[0]], key=lambda x: ORDER.index(x["kind"]))
     og = next((x.get("og_image") for x in latest if x.get("og_image")), None)
@@ -165,7 +194,13 @@ def home(by_date):
         eds = sorted(by_date[d], key=lambda x: ORDER.index(x["kind"]))
         links = " · ".join(f'<a href="{d}/{x["kind"]}.html">{e(KINDS[x["kind"]][0])}</a>' for x in eds)
         o.append(f'<li><div class="d">{e(eds[0]["date_label"])}</div><a class="t" href="{d}/index.html">{e(eds[0]["date_label"])} edition</a><div class="pl">{links}</div></li>')
-    o.append("</ul><footer>Static site on GitHub Pages. Every reference in each paper links to its source.</footer></div></body></html>")
+    o.append("</ul>")
+    if vaults:  # one-off idea vaults, listed under the dates
+        o.append('<h2 class="section" id="idea-vaults">Idea vaults</h2><ul class="editions">')
+        for v in vaults:
+            o.append(f'<li><div class="d">{e(v["date_label"])}</div><a class="t" href="ideas/{e(v["slug"])}.html">{e(v["title"])}</a><div class="pl">{e(v["description"])}</div></li>')
+        o.append("</ul>")
+    o.append("<footer>Static site on GitHub Pages. Every reference in each paper links to its source.</footer></div></body></html>")
     open("index.html", "w", encoding="utf-8").write("\n".join(o))
 
 def stub(ed):
@@ -185,6 +220,8 @@ if __name__ == "__main__":
         render(ed); by_date.setdefault(ed["date"], []).append(ed)
         if ed["kind"] in ("research", "news") and ed["date"] in LEGACY_DATES: stub(ed)
     for d, x in by_date.items(): landing(d, x)
-    home(by_date)
+    vaults = [json.load(open(p, encoding="utf-8")) for p in sorted(glob.glob("data/ideas/*.json"))]
+    for v in vaults: render_ideas(v)
+    home(by_date, vaults)
     open(".nojekyll", "w").close()
     print("built", len(eds), "papers across", len(by_date), "dates")
