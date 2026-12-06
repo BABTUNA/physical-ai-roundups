@@ -119,3 +119,20 @@ a.paper.weekly:hover{border-style:solid;border-top-color:#a3281d}
 .tl-month ul{margin:0;padding-left:18px;font-size:15.5px}
 .tl-month li{margin:0 0 5px}
 @media(max-width:760px){.top10{grid-template-columns:1fr}.top10 .t{border-right:0}}
+
+/* standing Sim Demos section */
+.simbadge{background:#16130e!important}
+.simbanner{background:#fff8f5;margin-top:10px}
+.startbox{border:2px solid var(--rule);background:#fffbea;padding:14px 18px;margin:18px 0}
+.startbox h2{font:900 18px/1.2 Georgia,serif;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
+.startbox p{margin:0 0 10px}
+.startbox p:last-child{margin:0}
+.startbox code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#f1f1f1;padding:1px 5px}
+.simtoc{border:1px solid var(--rule);padding:12px 16px;margin:16px 0 8px}
+.simtoc .cat{margin:4px 0;line-height:1.7}
+.simtoc .cat b{margin-right:8px;font:900 13px/1.2 Georgia,serif;text-transform:uppercase;letter-spacing:.05em}
+.simtoc .cat b a{color:var(--ink);text-decoration:none}
+.simtoc .cat a{margin-right:10px;white-space:nowrap}
+h3.subhead small{font:12px/1.4 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:var(--muted);letter-spacing:.02em;margin-left:8px;text-transform:none;font-weight:500}
+table.posts td.num,table.posts th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.posts td:nth-child(2){min-width:18em}

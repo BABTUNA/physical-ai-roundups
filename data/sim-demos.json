@@ -1,0 +1,4398 @@
+{
+  "kind": "sim-demos",
+  "title": "Physical AI Sim Demos on X",
+  "description": "357 real X posts showing Physical AI and robot demos in simulation, grouped by tool and sorted by views. Likes and views read December 6, 2026 (ET).",
+  "date_label": "December 6, 2026",
+  "engagement_note": "Likes and views were read on December 6, 2026 (ET).",
+  "og_image": "https://kingkong.tech/assets/products/robot/jumper-og-20261009.png",
+  "intro": "A hand-reviewed list of 357 real X posts showing Physical AI and robot demos in simulation — robot arms, humanoids, quadrupeds, drones, autonomous driving, dexterous hands and mobile manipulation. Each post is classified by its primary tool from the text of the post. Likes and views were read on December 6, 2026 (ET) and will keep moving.",
+  "start_building": {
+    "heading": "Where to start building",
+    "html": "<p>Start with <a href=\"https://github.com/google-deepmind/mujoco\">MuJoCo</a>: free, <code>pip install mujoco</code>, runs on a laptop, most demos on the list. Add <a href=\"https://github.com/mujocolab/mjlab\">mjlab</a> or <a href=\"https://github.com/google-deepmind/mujoco_playground\">MuJoCo Playground</a> to train policies with MuJoCo's GPU version and ready-made humanoid, quadruped and arm tasks.</p>\n<p><a href=\"https://github.com/isaac-sim/IsaacSim\">Isaac Sim</a> + <a href=\"https://github.com/isaac-sim/IsaacLab\">Isaac Lab</a> if you have a decent NVIDIA RTX GPU and want realistic visuals, simulated cameras/lidar or large-scale training; industry standard but heavy. <a href=\"https://github.com/Genesis-Embodied-AI/genesis-world\">Genesis</a> for eye-catching content: fast, soft/deformable objects, most-liked launch post. LeRobot sim environments if the bench gets a low-cost arm like the SO-100 (sim to real arm in one toolkit).</p>\n<p>Skip Drake, PyBullet, CoppeliaSim, Webots for now (few people posting); CARLA only for self-driving, PX4 + Gazebo only for drones.</p>"
+  },
+  "standouts": [
+    {
+      "id": "1869511650782658846",
+      "user": "zhou_xian_",
+      "date": "2024-12-18",
+      "likes": 15742,
+      "views": 3827005,
+      "tool": "Genesis",
+      "robot": "General / sim tool",
+      "desc": "Announcing Genesis: open generative physics engine / simulator with real physics, built over 24 months by 20+ labs",
+      "url": "https://x.com/zhou_xian_/status/1869511650782658846",
+      "why": "Hero launch reel: one clip, a bold generative-physics claim, 20 labs credited."
+    },
+    {
+      "id": "1876516972512559170",
+      "user": "DrJimFan",
+      "date": "2025-01-07",
+      "likes": 4062,
+      "views": 569030,
+      "tool": "NVIDIA Cosmos",
+      "robot": "Driving / AV",
+      "desc": "NVIDIA Cosmos launch: open-weight video world model trained on 20M hours of video, 4B–14B sizes, for physical AI",
+      "url": "https://x.com/DrJimFan/status/1876516972512559170",
+      "why": "Open-weights launch from a recognisable face; clear 'physical AI needs world models' pitch."
+    },
+    {
+      "id": "2110078384617464201",
+      "user": "GoogleDeepMind",
+      "date": "2026-10-13",
+      "likes": 3431,
+      "views": 285313,
+      "tool": "World-model sims",
+      "robot": "Humanoid",
+      "desc": "Gemini 4 Argon taught Apptronik's Apollo humanoid cornhole from a video: mapped the physics, coded its own simulation, trained the robot",
+      "url": "https://x.com/GoogleDeepMind/status/2110078384617464201",
+      "why": "Watch, simulate, deploy: a story arc that storyboards well for a sim-to-real explainer."
+    },
+    {
+      "id": "2122767521925230896",
+      "user": "GoogleDeepMind",
+      "date": "2026-11-17",
+      "likes": 1398,
+      "views": 206977,
+      "tool": "MuJoCo",
+      "robot": "Robot arm",
+      "desc": "Gemini + Antigravity robotics plugin: connect a supported arm, practice in MuJoCo simulation, then run the task on the real robot by chat",
+      "url": "https://x.com/GoogleDeepMind/status/2122767521925230896",
+      "why": "Chat to MuJoCo sim to real arm in one flow; the closest thing here to a dev tutorial."
+    },
+    {
+      "id": "2086724387261055463",
+      "user": "lukas_m_ziegler",
+      "date": "2026-08-10",
+      "likes": 651,
+      "views": 120718,
+      "tool": "Isaac Sim",
+      "robot": "Humanoid",
+      "desc": "Humanoid trained entirely inside a 3D scan of an office: zero real-world fine-tuning, walked in and worked",
+      "url": "https://x.com/lukas_m_ziegler/status/2086724387261055463",
+      "why": "Real2sim scan, RL, zero-shot deploy: a three-beat demo that is easy to recreate."
+    },
+    {
+      "id": "1915863695948939570",
+      "user": "TheHumanoidHub",
+      "date": "2025-04-25",
+      "likes": 754,
+      "views": 79806,
+      "tool": "Isaac Lab",
+      "robot": "Humanoid",
+      "desc": "Boston Dynamics + NVIDIA DextrAH-RGB: Atlas dexterous grasping from stereo RGB, trained entirely in Isaac Lab, zero-shot to real",
+      "url": "https://x.com/TheHumanoidHub/status/1915863695948939570",
+      "why": "Sim-only training with an unmistakable real-robot payoff on Atlas."
+    },
+    {
+      "id": "1915077091315302511",
+      "user": "GoogleDeepMind",
+      "date": "2025-04-23",
+      "likes": 822,
+      "views": 115625,
+      "tool": "MuJoCo",
+      "robot": "General / sim tool",
+      "desc": "Neural network trained on real fly-behavior video controls a fruit-fly body model in MuJoCo (DeepMind)",
+      "url": "https://x.com/GoogleDeepMind/status/1915077091315302511",
+      "why": "Non-robot hook (a fruit fly) that pulls a mainstream audience into MuJoCo."
+    },
+    {
+      "id": "2038923004487627214",
+      "user": "rubenfro",
+      "date": "2026-03-31",
+      "likes": 710,
+      "views": 51736,
+      "tool": "Gaussian-splat sims",
+      "robot": "General / sim tool",
+      "desc": "Pushing and squashing a Gaussian splat with simplified deformation and a lightweight physics layer",
+      "url": "https://x.com/rubenfro/status/2038923004487627214",
+      "why": "Short interactive clip with instantly legible physics; cheap to remix with splats."
+    },
+    {
+      "id": "2108946258081743097",
+      "user": "mkturkcan",
+      "date": "2026-10-10",
+      "likes": 854,
+      "views": 35241,
+      "tool": "Unity / Unreal",
+      "robot": "General / sim tool",
+      "desc": "Open-source New York City built with Unreal Engine 5, Blender and three.js renderers for games, visualization and simulation",
+      "url": "https://x.com/mkturkcan/status/2108946258081743097",
+      "why": "Solo open-source city-scale sim; strong impressions for a build-in-public post."
+    },
+    {
+      "id": "2073892540051276207",
+      "user": "aaronlemke",
+      "date": "2026-07-05",
+      "likes": 381,
+      "views": 42945,
+      "tool": "MuJoCo",
+      "robot": "General / sim tool",
+      "desc": "RL creature running in the browser (three.js, MediaPipe), trained on an A100 with JAX and MuJoCo",
+      "url": "https://x.com/aaronlemke/status/2073892540051276207",
+      "why": "Browser-run RL creature; shareable, remixable, and runs without a GPU for the viewer."
+    }
+  ],
+  "categories": [
+    {
+      "name": "Physics engines",
+      "id": "physics-engines",
+      "tools": [
+        {
+          "name": "MuJoCo",
+          "id": "mujoco",
+          "repos": [
+            {
+              "label": "github.com/google-deepmind/mujoco",
+              "url": "https://github.com/google-deepmind/mujoco"
+            },
+            {
+              "label": "MuJoCo Warp",
+              "url": "https://github.com/google-deepmind/mujoco_warp"
+            }
+          ],
+          "posts": [
+            {
+              "id": "2122767521925230896",
+              "user": "GoogleDeepMind",
+              "date": "2026-11-17",
+              "likes": 1398,
+              "views": 206977,
+              "tool": "MuJoCo",
+              "robot": "Robot arm",
+              "desc": "Gemini + Antigravity robotics plugin: connect a supported arm, practice in MuJoCo simulation, then run the task on the real robot by chat",
+              "url": "https://x.com/GoogleDeepMind/status/2122767521925230896"
+            },
+            {
+              "id": "2031252295867052073",
+              "user": "babybluecream",
+              "date": "2026-03-10",
+              "likes": 298,
+              "views": 133571,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "Fruit-fly connectome-based neural model drives a fly body in MuJoCo in real time (Korean post)",
+              "url": "https://x.com/babybluecream/status/2031252295867052073"
+            },
+            {
+              "id": "1915077091315302511",
+              "user": "GoogleDeepMind",
+              "date": "2025-04-23",
+              "likes": 822,
+              "views": 115625,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "Neural network trained on real fly-behavior video controls a fruit-fly body model in MuJoCo (DeepMind)",
+              "url": "https://x.com/GoogleDeepMind/status/1915077091315302511"
+            },
+            {
+              "id": "2010779138911846779",
+              "user": "xbpeng4",
+              "date": "2026-01-12",
+              "likes": 818,
+              "views": 54143,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "MimicKit now supports Newton / MuJoCo Warp: fast, lightweight MuJoCo physics with Warp",
+              "url": "https://x.com/xbpeng4/status/2010779138911846779"
+            },
+            {
+              "id": "1913204522945483170",
+              "user": "firasalhafez",
+              "date": "2025-04-18",
+              "likes": 466,
+              "views": 43885,
+              "tool": "MuJoCo",
+              "robot": "Humanoid",
+              "desc": "LocoMuJoCo 2: whole-body imitation and RL library for MuJoCo / MJX with JAX PPO, GAIL, AMP, DeepMimic and 22K+ trajectories per humanoid",
+              "url": "https://x.com/firasalhafez/status/1913204522945483170"
+            },
+            {
+              "id": "2073892540051276207",
+              "user": "aaronlemke",
+              "date": "2026-07-05",
+              "likes": 381,
+              "views": 42945,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "RL creature running in the browser (three.js, MediaPipe), trained on an A100 with JAX and MuJoCo",
+              "url": "https://x.com/aaronlemke/status/2073892540051276207"
+            },
+            {
+              "id": "2073536320526229537",
+              "user": "JMelzer1899",
+              "date": "2026-07-04",
+              "likes": 348,
+              "views": 40138,
+              "tool": "MuJoCo",
+              "robot": "Robot arm",
+              "desc": "Reinforcement learning arm trained in MuJoCo and deployed onto esp32 Inspo: @H0meMadeGarbage",
+              "url": "https://x.com/JMelzer1899/status/2073536320526229537"
+            },
+            {
+              "id": "1926200032845259168",
+              "user": "automo_emo",
+              "date": "2025-05-24",
+              "likes": 208,
+              "views": 37885,
+              "tool": "MuJoCo",
+              "robot": "Legged / quadruped",
+              "desc": "Asking Claude Sonnet 4 to 'make the robot walk' makes a virtual MuJoCo robot walk, then the real robot (Japanese post)",
+              "url": "https://x.com/automo_emo/status/1926200032845259168"
+            },
+            {
+              "id": "1937511525863879165",
+              "user": "GoogleDeepMind",
+              "date": "2025-06-24",
+              "likes": 218,
+              "views": 35535,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "We're also launching the Gemini Robotics software development kit (SDK) to help developers fine-tune the model for their own applications…",
+              "url": "https://x.com/GoogleDeepMind/status/1937511525863879165"
+            },
+            {
+              "id": "2033931693392830957",
+              "user": "jinwanxin",
+              "date": "2026-03-17",
+              "likes": 150,
+              "views": 31172,
+              "tool": "MuJoCo",
+              "robot": "Humanoid",
+              "desc": "This is a project we’ve been working on for a long time, and today we’re incredibly excited to share ComFree-Sim — a GPU-parallelized…",
+              "url": "https://x.com/jinwanxin/status/2033931693392830957"
+            },
+            {
+              "id": "1923606486003134692",
+              "user": "automo_emo",
+              "date": "2025-05-17",
+              "likes": 72,
+              "views": 29176,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "Digital twin: virtual MuJoCo robot (left) and real robot (right) move in sync from a remote-control input (Japanese post)",
+              "url": "https://x.com/automo_emo/status/1923606486003134692"
+            },
+            {
+              "id": "2068902504553918824",
+              "user": "kevin_zakka",
+              "date": "2026-06-22",
+              "likes": 220,
+              "views": 25949,
+              "tool": "MuJoCo",
+              "robot": "Robot arm",
+              "desc": "IK alone can take you pretty far. I put together a really cute demo to demonstrate this. Watch this Panda robot CNC engrave the MuJoCo logo…",
+              "url": "https://x.com/kevin_zakka/status/2068902504553918824"
+            },
+            {
+              "id": "1914354940782289030",
+              "user": "IlirAliu_",
+              "date": "2025-04-21",
+              "likes": 349,
+              "views": 23232,
+              "tool": "MuJoCo",
+              "robot": "Humanoid",
+              "desc": "New open-source library speeds up whole-body imitation learning. Train the policy below in under 20 minutes LocoMuJoCo2 brings biomechanics…",
+              "url": "https://x.com/IlirAliu_/status/1914354940782289030"
+            },
+            {
+              "id": "2037266041089212743",
+              "user": "kevin_zakka",
+              "date": "2026-03-26",
+              "likes": 319,
+              "views": 22992,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "Really excited to release mjviser, a web-based MuJoCo viewer, powered by Viser. It has almost all the features of the native MuJoCo viewer…",
+              "url": "https://x.com/kevin_zakka/status/2037266041089212743"
+            },
+            {
+              "id": "2119200725008024035",
+              "user": "_bbelousov",
+              "date": "2026-11-07",
+              "likes": 413,
+              "views": 21050,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "MuJoCo 4.0 explained: speculative contacts keep thin, fast objects from passing through each other, enabling larger timesteps",
+              "url": "https://x.com/_bbelousov/status/2119200725008024035"
+            },
+            {
+              "id": "2112051258635042823",
+              "user": "kevin_zakka",
+              "date": "2026-10-19",
+              "likes": 361,
+              "views": 19992,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "The @Tesla Roadster stunts, simulated in MuJoCo! Thrusters are site actuators, the ramp suction uses adhesion actuators, and the builtin…",
+              "url": "https://x.com/kevin_zakka/status/2112051258635042823"
+            },
+            {
+              "id": "2122767528933925363",
+              "user": "GoogleDeepMind",
+              "date": "2026-11-17",
+              "likes": 79,
+              "views": 19441,
+              "tool": "MuJoCo",
+              "robot": "Robot arm",
+              "desc": "You can even test ideas before touching hardware. Upload a photo or prompt to build a 3D scene in @MuJoCo, adjust objects and movements in…",
+              "url": "https://x.com/GoogleDeepMind/status/2122767528933925363"
+            },
+            {
+              "id": "2032601855549911374",
+              "user": "H0meMadeGarbage",
+              "date": "2026-03-13",
+              "likes": 337,
+              "views": 17029,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "Joystick-driven MuJoCo model on a PC mirrored over WiFi UDP to the real robot (Japanese post)",
+              "url": "https://x.com/H0meMadeGarbage/status/2032601855549911374"
+            },
+            {
+              "id": "2017284378532143448",
+              "user": "Ninagawa123",
+              "date": "2026-01-30",
+              "likes": 71,
+              "views": 16884,
+              "tool": "MuJoCo",
+              "robot": "Mobile manipulation",
+              "desc": "URDF kitchen Beta2: node-based URDF assembly GUI with collider settings (Japanese post)",
+              "url": "https://x.com/Ninagawa123/status/2017284378532143448"
+            },
+            {
+              "id": "2063771792494260561",
+              "user": "anatulya_n",
+              "date": "2026-06-07",
+              "likes": 173,
+              "views": 16270,
+              "tool": "MuJoCo",
+              "robot": "Robot arm",
+              "desc": "finally got manipulation to start working directly from human motion with RL most important lesson: mimicking affordance is key. without it…",
+              "url": "https://x.com/anatulya_n/status/2063771792494260561"
+            },
+            {
+              "id": "2043997256836399497",
+              "user": "automo_emo",
+              "date": "2026-04-14",
+              "likes": 51,
+              "views": 13111,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "Imitation-learning a gait tuned with Claude Code and a gait-control MCP server, using MuJoCo + rsl-rl (Japanese post)",
+              "url": "https://x.com/automo_emo/status/2043997256836399497"
+            },
+            {
+              "id": "2023055224848752816",
+              "user": "unmoyai",
+              "date": "2026-02-15",
+              "likes": 144,
+              "views": 12649,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "added support for multiple robots, thumbnails, and instancing for performance, and the ability to export the bundle for MuJoCo, working on…",
+              "url": "https://x.com/unmoyai/status/2023055224848752816"
+            },
+            {
+              "id": "1988448619230556422",
+              "user": "ChestnutRobotic",
+              "date": "2025-11-12",
+              "likes": 158,
+              "views": 10985,
+              "tool": "MuJoCo",
+              "robot": "Dexterous hand",
+              "desc": "We built a high-fidelity, cable-driven robotic hand in MuJoCo — accurately reproducing the full internal tendon system It’s now officially…",
+              "url": "https://x.com/ChestnutRobotic/status/1988448619230556422"
+            },
+            {
+              "id": "1943943465617736105",
+              "user": "IlirAliu_",
+              "date": "2025-07-12",
+              "likes": 154,
+              "views": 10146,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "A single neural net. Streaming dynamic martial arts in realtime. The team behind this MuJoCo/MJX project just took a leap in full-body…",
+              "url": "https://x.com/IlirAliu_/status/1943943465617736105"
+            },
+            {
+              "id": "1958057192571162855",
+              "user": "reborn_agi",
+              "date": "2025-08-20",
+              "likes": 133,
+              "views": 9706,
+              "tool": "MuJoCo",
+              "robot": "Humanoid",
+              "desc": "Reborn Demo Series: teach robots to walk in only 3 HOURS with 1 GPU! Watch our Booster T1 robot learn to walk by a super-efficient…",
+              "url": "https://x.com/reborn_agi/status/1958057192571162855"
+            },
+            {
+              "id": "2023233376908607559",
+              "user": "devemin",
+              "date": "2026-02-16",
+              "likes": 138,
+              "views": 9587,
+              "tool": "MuJoCo",
+              "robot": "Humanoid",
+              "desc": "Trying Unitree's MuJoCo sim — official sim2real code included (Japanese post)",
+              "url": "https://x.com/devemin/status/2023233376908607559"
+            },
+            {
+              "id": "1998779834026295351",
+              "user": "JerryHan_og",
+              "date": "2025-12-10",
+              "likes": 161,
+              "views": 9586,
+              "tool": "MuJoCo",
+              "robot": "Robot arm",
+              "desc": "Cloned my real LeRobot SO-ARM101 setup straight into a MuJoCo scene. same robot, same red/blue/yellow cubes, same place zone. Open the…",
+              "url": "https://x.com/JerryHan_og/status/1998779834026295351"
+            },
+            {
+              "id": "2125288712372170763",
+              "user": "AlloyRobotics",
+              "date": "2026-11-24",
+              "likes": 168,
+              "views": 7691,
+              "tool": "MuJoCo",
+              "robot": "Dexterous hand",
+              "desc": "MuJoCo 4 vs MuJoCo 3: 1. Speculative contacts The card falls through the robot hand. Then it gets caught. 2. IPC cloth The cloth falls…",
+              "url": "https://x.com/AlloyRobotics/status/2125288712372170763"
+            },
+            {
+              "id": "1983953394738827324",
+              "user": "sadernoheart",
+              "date": "2025-10-30",
+              "likes": 62,
+              "views": 6587,
+              "tool": "MuJoCo",
+              "robot": "Humanoid",
+              "desc": "Recently, I came across Unitree's RL Gym. Got a bad habit of not reading the docs(need to work on that) so I jumped right into Google Colab…",
+              "url": "https://x.com/sadernoheart/status/1983953394738827324"
+            },
+            {
+              "id": "1919440858786529310",
+              "user": "TheHumanoidHub",
+              "date": "2025-05-05",
+              "likes": 23,
+              "views": 6148,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "RoboVerse unifies scalable robot learning: ⦿ MetaSim – one config/API to swap simulators seamlessly ⦿ 500k‐trajectory synthetic dataset +…",
+              "url": "https://x.com/TheHumanoidHub/status/1919440858786529310"
+            },
+            {
+              "id": "1915288472513872024",
+              "user": "rowancheung",
+              "date": "2025-04-24",
+              "likes": 90,
+              "views": 6144,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "DeepMind built an AI that replicates how a fruit fly walks, flies, and behaves — using MuJoCo, its open physics simulator The work will…",
+              "url": "https://x.com/rowancheung/status/1915288472513872024"
+            },
+            {
+              "id": "2064726032834523240",
+              "user": "Yeq6X",
+              "date": "2026-06-10",
+              "likes": 124,
+              "views": 5965,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "Linked a real robot with MuJoCo, now calibrating (Japanese post)",
+              "url": "https://x.com/Yeq6X/status/2064726032834523240"
+            },
+            {
+              "id": "2105633962081333471",
+              "user": "ttktjmt",
+              "date": "2026-10-01",
+              "likes": 78,
+              "views": 5761,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "mjswan Cloud is now in open beta A physical AI platform built for interaction. RL simulations run entirely in your browser. No signup, no…",
+              "url": "https://x.com/ttktjmt/status/2105633962081333471"
+            },
+            {
+              "id": "2069647529847759210",
+              "user": "techniahqrobot",
+              "date": "2026-06-24",
+              "likes": 30,
+              "views": 5634,
+              "tool": "MuJoCo",
+              "robot": "Humanoid",
+              "desc": "The Unitree G1 executed kicks forward jumps and squats after ASAP trained policies from retargeted human motion and corrected the sim to…",
+              "url": "https://x.com/techniahqrobot/status/2069647529847759210"
+            },
+            {
+              "id": "2044192371244708150",
+              "user": "H0meMadeGarbage",
+              "date": "2026-04-14",
+              "likes": 120,
+              "views": 5566,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "Joystick drives the MuJoCo model and the real robot at once over UDP (Japanese post)",
+              "url": "https://x.com/H0meMadeGarbage/status/2044192371244708150"
+            },
+            {
+              "id": "2016194139491111364",
+              "user": "_Stocko_",
+              "date": "2026-01-27",
+              "likes": 54,
+              "views": 5554,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "Day 49: I've had a lot of distractions today, but I've still managed to get a mujoco simulation up and running for the simplified version…",
+              "url": "https://x.com/_Stocko_/status/2016194139491111364"
+            },
+            {
+              "id": "2082832537575985166",
+              "user": "Stryker_Eureka0",
+              "date": "2026-07-30",
+              "likes": 21,
+              "views": 5434,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "After with fighting with urdf for the most part of it, I've been able to synthesize something close to the bot in both mass distribution…",
+              "url": "https://x.com/Stryker_Eureka0/status/2082832537575985166"
+            },
+            {
+              "id": "2088529121269973475",
+              "user": "aicheye",
+              "date": "2026-08-15",
+              "likes": 64,
+              "views": 5058,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "working on mjx rl environments for a badminton receiving robot (stationary for now) rn just doing scripted ik, doing learning soon any…",
+              "url": "https://x.com/aicheye/status/2088529121269973475"
+            },
+            {
+              "id": "2069006629543227773",
+              "user": "H0meMadeGarbage",
+              "date": "2026-06-22",
+              "likes": 45,
+              "views": 4704,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "MuJoCo model now close to the real robot — ready for RL (Japanese post)",
+              "url": "https://x.com/H0meMadeGarbage/status/2069006629543227773"
+            },
+            {
+              "id": "2077221997478613144",
+              "user": "tarikkelestemur",
+              "date": "2026-07-15",
+              "likes": 68,
+              "views": 4544,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "Same robot, scene, camera, motion, materials, and lighting—rendered four ways: MuJoCo OpenGL, MuJoCo Warp, Blender Cycles, and NVIDIA…",
+              "url": "https://x.com/tarikkelestemur/status/2077221997478613144"
+            },
+            {
+              "id": "2074217899917778996",
+              "user": "jaskirat",
+              "date": "2026-07-06",
+              "likes": 69,
+              "views": 4323,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "Open-source musculoskeletal models in MuJoCo for biomechanics and movement analysis.",
+              "url": "https://x.com/jaskirat/status/2074217899917778996"
+            },
+            {
+              "id": "2043333615317348844",
+              "user": "automo_emo",
+              "date": "2026-04-12",
+              "likes": 21,
+              "views": 4310,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "Gait learning with MuJoCo + rsl-rl, after Genesis + rsl-rl (training footage) (Japanese post)",
+              "url": "https://x.com/automo_emo/status/2043333615317348844"
+            },
+            {
+              "id": "2057084424811168002",
+              "user": "aaronlemke",
+              "date": "2026-05-20",
+              "likes": 26,
+              "views": 3707,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "New Morphologies! RL creatures made with @threejs @webgl_webgpu, JAX and MuJoCo from @GoogleDeepMind",
+              "url": "https://x.com/aaronlemke/status/2057084424811168002"
+            },
+            {
+              "id": "2104577212708163968",
+              "user": "MovePlamoMaker",
+              "date": "2026-09-28",
+              "likes": 107,
+              "views": 3639,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "Walking motion built with Claude: RL exploration while tuning rewards, viewed in MuJoCo (Japanese post)",
+              "url": "https://x.com/MovePlamoMaker/status/2104577212708163968"
+            },
+            {
+              "id": "2013992943976407409",
+              "user": "lambda_robot",
+              "date": "2026-01-21",
+              "likes": 67,
+              "views": 3572,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "Turning working in sim; notes on how Genesis and MuJoCo differ (Japanese post)",
+              "url": "https://x.com/lambda_robot/status/2013992943976407409"
+            },
+            {
+              "id": "2127943992671113532",
+              "user": "jackvial89",
+              "date": "2026-12-02",
+              "likes": 55,
+              "views": 3381,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "Look at that recovery! This is PPO + OmniReset + SGS. Sim is Newton + MuJoCo Warp",
+              "url": "https://x.com/jackvial89/status/2127943992671113532"
+            },
+            {
+              "id": "1966803107532390654",
+              "user": "H0meMadeGarbage",
+              "date": "2025-09-13",
+              "likes": 40,
+              "views": 3195,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "ROBSTRIDE 05 motor sim2real from a MuJoCo setup",
+              "url": "https://x.com/H0meMadeGarbage/status/1966803107532390654"
+            },
+            {
+              "id": "2095834548462616873",
+              "user": "luwu_dynamics",
+              "date": "2026-09-04",
+              "likes": 48,
+              "views": 3130,
+              "tool": "MuJoCo",
+              "robot": "Legged / quadruped",
+              "desc": "Built with Microduck’s open-source web-based MuJoCo simulator: an XGO robot dog you can control directly in your browser, powered by our…",
+              "url": "https://x.com/luwu_dynamics/status/2095834548462616873"
+            },
+            {
+              "id": "2103914393717395691",
+              "user": "KingBootoshi",
+              "date": "2026-09-26",
+              "likes": 28,
+              "views": 3105,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "i had Opus 5.5 design a fidget toy, test it in MuJoCo, then 3d print it!",
+              "url": "https://x.com/KingBootoshi/status/2103914393717395691"
+            },
+            {
+              "id": "1938046760913670264",
+              "user": "H0meMadeGarbage",
+              "date": "2025-06-26",
+              "likes": 50,
+              "views": 2944,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "Sim vs real comparison of a MuJoCo-modelled robot",
+              "url": "https://x.com/H0meMadeGarbage/status/1938046760913670264"
+            },
+            {
+              "id": "2034026324411478325",
+              "user": "VincentMoens",
+              "date": "2026-03-17",
+              "likes": 49,
+              "views": 2565,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "Side quest release: mujoco-torch -- a full PyTorch port of MuJoCo MJX with torch.compile and torch.vmap support. Now on PyPI. `pip install…",
+              "url": "https://x.com/VincentMoens/status/2034026324411478325"
+            },
+            {
+              "id": "2106167635901837538",
+              "user": "PLC_PGMR",
+              "date": "2026-10-02",
+              "likes": 22,
+              "views": 1802,
+              "tool": "MuJoCo",
+              "robot": "Humanoid",
+              "desc": "KHR3 humanoid push-recovery RL in MuJoCo (10–12 N from the front, 9–11 N from behind) (Japanese post)",
+              "url": "https://x.com/PLC_PGMR/status/2106167635901837538"
+            },
+            {
+              "id": "1952703127674855688",
+              "user": "horromary",
+              "date": "2025-08-05",
+              "likes": 39,
+              "views": 1790,
+              "tool": "MuJoCo",
+              "robot": "Legged / quadruped",
+              "desc": "PPO for MuJoCo in progress — Go1 moves like a newborn fawn after a policy bug (Japanese post)",
+              "url": "https://x.com/horromary/status/1952703127674855688"
+            },
+            {
+              "id": "2015339901093568546",
+              "user": "automo_emo",
+              "date": "2026-01-25",
+              "likes": 25,
+              "views": 1758,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "MuJoCo viewer axis sliders drive the real robot's joints (Japanese post)",
+              "url": "https://x.com/automo_emo/status/2015339901093568546"
+            },
+            {
+              "id": "2090137217985634367",
+              "user": "GoDrift_ai",
+              "date": "2026-08-19",
+              "likes": 21,
+              "views": 1644,
+              "tool": "MuJoCo",
+              "robot": "Dexterous hand",
+              "desc": "We gave a five-finger robot hand one prompt and it ran through open, fist, point, thumbs up and back. The SharpaWave has 22 controllable…",
+              "url": "https://x.com/GoDrift_ai/status/2090137217985634367"
+            },
+            {
+              "id": "1952752714741379321",
+              "user": "NRNAgents",
+              "date": "2025-08-05",
+              "likes": 27,
+              "views": 1632,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "When deploying AI models to control robots in the browser, we ran into a challenge. We trained our models in a simulator called Genesis.…",
+              "url": "https://x.com/NRNAgents/status/1952752714741379321"
+            },
+            {
+              "id": "2049296376597782648",
+              "user": "kanetugu2020",
+              "date": "2026-04-29",
+              "likes": 23,
+              "views": 1414,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "XACRO → URDF → MJCF → GLB → Godot pipeline: MuJoCo physics, Godot visualisation (Japanese post)",
+              "url": "https://x.com/kanetugu2020/status/2049296376597782648"
+            },
+            {
+              "id": "2117689841618243948",
+              "user": "RangeshUs",
+              "date": "2026-11-03",
+              "likes": 26,
+              "views": 1180,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "MuJoCo physics engine running natively on a standalone Meta Quest 3. This is gonna be awesome...",
+              "url": "https://x.com/RangeshUs/status/2117689841618243948"
+            },
+            {
+              "id": "2126594306572214507",
+              "user": "LuvJain22",
+              "date": "2026-11-28",
+              "likes": 37,
+              "views": 943,
+              "tool": "MuJoCo",
+              "robot": "Dexterous hand",
+              "desc": "Meet AmazeDex, our take on OpenAI’s 2019 in hand manipulation paper. To see how much dexterity you can get from minimal hardware, we…",
+              "url": "https://x.com/LuvJain22/status/2126594306572214507"
+            },
+            {
+              "id": "2128770073284465145",
+              "user": "TheRobotSimGuy",
+              "date": "2026-12-04",
+              "likes": 13,
+              "views": 632,
+              "tool": "MuJoCo",
+              "robot": "General / sim tool",
+              "desc": "Newton Physics Engine is now available on Macbook with 14,000 simready assets The solvers include are 1. Mujoco Warp 2. VBD 3. Implicit MPM…",
+              "url": "https://x.com/TheRobotSimGuy/status/2128770073284465145"
+            }
+          ]
+        },
+        {
+          "name": "Newton",
+          "id": "newton",
+          "repos": [
+            {
+              "label": "github.com/newton-physics/newton",
+              "url": "https://github.com/newton-physics/newton"
+            }
+          ],
+          "posts": [
+            {
+              "id": "1972714400932061688",
+              "user": "NVIDIARobotics",
+              "date": "2025-09-29",
+              "likes": 775,
+              "views": 83256,
+              "tool": "Newton",
+              "robot": "General / sim tool",
+              "desc": "Newton Beta (NVIDIA, DeepMind, Disney Research) now runs with Isaac Lab and MuJoCo Warp",
+              "url": "https://x.com/NVIDIARobotics/status/1972714400932061688"
+            },
+            {
+              "id": "2033660835428463003",
+              "user": "NVIDIARobotics",
+              "date": "2026-03-16",
+              "likes": 1063,
+              "views": 83158,
+              "tool": "Newton",
+              "robot": "General / sim tool",
+              "desc": "Newton 1.0 generally available: stable articulated and complex-mechanism simulation for robot learning",
+              "url": "https://x.com/NVIDIARobotics/status/2033660835428463003"
+            },
+            {
+              "id": "2065816747954040996",
+              "user": "kstonekuan",
+              "date": "2026-06-13",
+              "likes": 241,
+              "views": 39823,
+              "tool": "Newton",
+              "robot": "Robot arm",
+              "desc": "NVIDIA showcased Newton at GTC again earlier this year. If you are familiar with MuJoCo or Isaac Sim, Newton is a new open-source…",
+              "url": "https://x.com/kstonekuan/status/2065816747954040996"
+            },
+            {
+              "id": "2036599698170196211",
+              "user": "rsasaki0109",
+              "date": "2026-03-25",
+              "likes": 278,
+              "views": 24198,
+              "tool": "Newton",
+              "robot": "Humanoid",
+              "desc": "SOMA Retargeter: SOMA BVH → humanoid robot motion retargeting library built on Newton and NVIDIA Warp",
+              "url": "https://x.com/rsasaki0109/status/2036599698170196211"
+            },
+            {
+              "id": "2066732939036266571",
+              "user": "kstonekuan",
+              "date": "2026-06-16",
+              "likes": 82,
+              "views": 20257,
+              "tool": "Newton",
+              "robot": "Robot arm",
+              "desc": "Newton RJ45-insertion example video from NVIDIA Robotics (MuJoCo Warp solver)",
+              "url": "https://x.com/kstonekuan/status/2066732939036266571"
+            },
+            {
+              "id": "2015402472181846483",
+              "user": "lukas_m_ziegler",
+              "date": "2026-01-25",
+              "likes": 284,
+              "views": 14008,
+              "tool": "Newton",
+              "robot": "Humanoid",
+              "desc": "Sim-to-real motion tracking repo! ProtoMotions just released v3.1, a HUGE upgrade focused on making it easier to train robot motion in…",
+              "url": "https://x.com/lukas_m_ziegler/status/2015402472181846483"
+            },
+            {
+              "id": "2115350320754700721",
+              "user": "lukas_m_ziegler",
+              "date": "2026-10-28",
+              "likes": 139,
+              "views": 11842,
+              "tool": "Newton",
+              "robot": "Legged / quadruped",
+              "desc": "A robot duck walking through simulated snow! MicroDuck from @huggingface walking through a snowy scenery simulated in NVIDIA Newton with a…",
+              "url": "https://x.com/lukas_m_ziegler/status/2115350320754700721"
+            },
+            {
+              "id": "1902138814497173707",
+              "user": "EvanKirstel",
+              "date": "2025-03-18",
+              "likes": 72,
+              "views": 8520,
+              "tool": "Newton",
+              "robot": "General / sim tool",
+              "desc": "Nvidia showcases Blue, a cute little robot powered by the Newton physics engine",
+              "url": "https://x.com/EvanKirstel/status/1902138814497173707"
+            },
+            {
+              "id": "2095858433602027706",
+              "user": "kabilankb2003",
+              "date": "2026-09-04",
+              "likes": 104,
+              "views": 4885,
+              "tool": "Newton",
+              "robot": "Legged / quadruped",
+              "desc": "MicroDuck is running! Training completed with NVIDIA Isaac Lab + Newton on a Dell Pro Precision workstation with RTX PRO 5000 Blackwell.…",
+              "url": "https://x.com/kabilankb2003/status/2095858433602027706"
+            },
+            {
+              "id": "2034947341858611276",
+              "user": "prefix_dev",
+              "date": "2026-03-20",
+              "likes": 71,
+              "views": 4207,
+              "tool": "Newton",
+              "robot": "Humanoid",
+              "desc": "Newton physics engine now installable with Pixi — full humanoid simulator setup",
+              "url": "https://x.com/prefix_dev/status/2034947341858611276"
+            },
+            {
+              "id": "2105009911470117315",
+              "user": "chloepilonv",
+              "date": "2026-09-29",
+              "likes": 36,
+              "views": 3259,
+              "tool": "Newton",
+              "robot": "Robot arm",
+              "desc": "Sim-to-Real fail : With a UFACTORY Lite6 arm and its vacuum gripper trying to move a thin plastic film. Two potential forces that are not…",
+              "url": "https://x.com/chloepilonv/status/2105009911470117315"
+            },
+            {
+              "id": "2113407339596566935",
+              "user": "NVIDIARobotics",
+              "date": "2026-10-22",
+              "likes": 20,
+              "views": 2811,
+              "tool": "Newton",
+              "robot": "General / sim tool",
+              "desc": "From high-throughput observations to photorealistic environments, new rendering options in Isaac Lab 3.0 give you more control over what…",
+              "url": "https://x.com/NVIDIARobotics/status/2113407339596566935"
+            },
+            {
+              "id": "2099204430772203788",
+              "user": "kabilankb2003",
+              "date": "2026-09-13",
+              "likes": 33,
+              "views": 2431,
+              "tool": "Newton",
+              "robot": "Legged / quadruped",
+              "desc": "Training MicroDuck with Hermes Agent + Gemma 4 12B on a Dell Pro Precision workstation with RTX PRO 5000 Blackwell. Isaac Lab + Newton →…",
+              "url": "https://x.com/kabilankb2003/status/2099204430772203788"
+            },
+            {
+              "id": "2125227143592595728",
+              "user": "Alacritic_Super",
+              "date": "2026-11-24",
+              "likes": 12,
+              "views": 921,
+              "tool": "Newton",
+              "robot": "General / sim tool",
+              "desc": "Alloy: GPU physics + RL + multi-material worlds, built on Newton, MuJoCo Warp and NVIDIA Warp",
+              "url": "https://x.com/Alacritic_Super/status/2125227143592595728"
+            },
+            {
+              "id": "2114387818764001747",
+              "user": "kursormaxx",
+              "date": "2026-10-25",
+              "likes": 9,
+              "views": 549,
+              "tool": "Newton",
+              "robot": "Legged / quadruped",
+              "desc": "this is how a robot learns to walk before it ever touches the floor. thousands of copies of it fall over, inside a simulation. every fall…",
+              "url": "https://x.com/kursormaxx/status/2114387818764001747"
+            }
+          ]
+        },
+        {
+          "name": "PyBullet",
+          "id": "pybullet",
+          "repos": [
+            {
+              "label": "github.com/bulletphysics/bullet3",
+              "url": "https://github.com/bulletphysics/bullet3"
+            }
+          ],
+          "posts": [
+            {
+              "id": "1976366509577380078",
+              "user": "UseRobora",
+              "date": "2025-10-09",
+              "likes": 151,
+              "views": 23576,
+              "tool": "PyBullet",
+              "robot": "General / sim tool",
+              "desc": "Robora Sim: A PyBullet-Powered Environment for Learning Robotic Physical Intelligence We are currently building our Robora simulation…",
+              "url": "https://x.com/UseRobora/status/1976366509577380078"
+            },
+            {
+              "id": "2097210012766724190",
+              "user": "Alacritic_Super",
+              "date": "2026-09-08",
+              "likes": 21,
+              "views": 1316,
+              "tool": "PyBullet",
+              "robot": "Legged / quadruped",
+              "desc": "OpenQuadruped Spot Mini Mini: open-source quadruped with a PyBullet simulator and OpenAI Gym env",
+              "url": "https://x.com/Alacritic_Super/status/2097210012766724190"
+            }
+          ]
+        },
+        {
+          "name": "Drake",
+          "id": "drake",
+          "repos": [
+            {
+              "label": "github.com/RobotLocomotion/drake",
+              "url": "https://github.com/RobotLocomotion/drake"
+            }
+          ],
+          "posts": [
+            {
+              "id": "1926579947474174086",
+              "user": "jinbeizame007",
+              "date": "2025-05-25",
+              "likes": 5,
+              "views": 409,
+              "tool": "Drake",
+              "robot": "General / sim tool",
+              "desc": "Re-implementing MIT's Drake in Rust as a hobby — Diagram done (not a demo) (Japanese post)",
+              "url": "https://x.com/jinbeizame007/status/1926579947474174086"
+            },
+            {
+              "id": "2123629678137127041",
+              "user": "rosclaw_io",
+              "date": "2026-11-20",
+              "likes": 0,
+              "views": 45,
+              "tool": "Drake",
+              "robot": "Mobile robot",
+              "desc": "Drake v1.59.0 release note: MultibodyPlant default change affects robots with closed chains (not a demo)",
+              "url": "https://x.com/rosclaw_io/status/2123629678137127041"
+            }
+          ]
+        },
+        {
+          "name": "PhysX",
+          "id": "physx",
+          "repos": [
+            {
+              "label": "github.com/NVIDIA-Omniverse/PhysX",
+              "url": "https://github.com/NVIDIA-Omniverse/PhysX"
+            }
+          ],
+          "posts": [
+            {
+              "id": "1908589049822298523",
+              "user": "Pirat_Nation",
+              "date": "2025-04-05",
+              "likes": 1560,
+              "views": 67942,
+              "tool": "PhysX",
+              "robot": "General / sim tool",
+              "desc": "News: NVIDIA PhysX and Flow are now fully open source (not a robot demo)",
+              "url": "https://x.com/Pirat_Nation/status/1908589049822298523"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Simulation platforms",
+      "id": "simulation-platforms",
+      "tools": [
+        {
+          "name": "Isaac Sim",
+          "id": "isaac-sim",
+          "repos": [
+            {
+              "label": "github.com/isaac-sim/IsaacSim",
+              "url": "https://github.com/isaac-sim/IsaacSim"
+            }
+          ],
+          "posts": [
+            {
+              "id": "1943716056075268335",
+              "user": "wayne_wu_0503",
+              "date": "2025-07-11",
+              "likes": 461,
+              "views": 347201,
+              "tool": "Isaac Sim",
+              "robot": "Mobile robot",
+              "desc": "URBAN-SIM released: large-scale robot-learning platform for urban spaces on NVIDIA Omniverse / Isaac Sim",
+              "url": "https://x.com/wayne_wu_0503/status/1943716056075268335"
+            },
+            {
+              "id": "2001341008320004100",
+              "user": "NVIDIARobotics",
+              "date": "2025-12-17",
+              "likes": 642,
+              "views": 159315,
+              "tool": "Isaac Sim",
+              "robot": "General / sim tool",
+              "desc": "World Labs + Isaac Sim: describe a world and start testing robots in it the same day",
+              "url": "https://x.com/NVIDIARobotics/status/2001341008320004100"
+            },
+            {
+              "id": "2086724387261055463",
+              "user": "lukas_m_ziegler",
+              "date": "2026-08-10",
+              "likes": 651,
+              "views": 120718,
+              "tool": "Isaac Sim",
+              "robot": "Humanoid",
+              "desc": "Humanoid trained entirely inside a 3D scan of an office: zero real-world fine-tuning, walked in and worked",
+              "url": "https://x.com/lukas_m_ziegler/status/2086724387261055463"
+            },
+            {
+              "id": "2087589435185459460",
+              "user": "NianticSpatial",
+              "date": "2026-08-12",
+              "likes": 520,
+              "views": 54334,
+              "tool": "Isaac Sim",
+              "robot": "General / sim tool",
+              "desc": "Niantic Spatial: Gaussian splats with aligned collision meshes as digital twins for Isaac Sim",
+              "url": "https://x.com/NianticSpatial/status/2087589435185459460"
+            },
+            {
+              "id": "2070820899712880930",
+              "user": "ZiyunClaudeWang",
+              "date": "2026-06-27",
+              "likes": 231,
+              "views": 26335,
+              "tool": "Isaac Sim",
+              "robot": "General / sim tool",
+              "desc": "Want to try event cameras for low-latency, high-speed robotics, but don’t have a physical sensor? We’re open-sourcing an event camera…",
+              "url": "https://x.com/ZiyunClaudeWang/status/2070820899712880930"
+            },
+            {
+              "id": "1998929916352508192",
+              "user": "NVIDIARobotics",
+              "date": "2025-12-11",
+              "likes": 258,
+              "views": 25527,
+              "tool": "Isaac Sim",
+              "robot": "Humanoid",
+              "desc": "Dex is ready for the factory floor. Learn how @RichtechRobots built this mobile humanoid robot, powered by NVIDIA Jetson AGX Thor and…",
+              "url": "https://x.com/NVIDIARobotics/status/1998929916352508192"
+            },
+            {
+              "id": "1963687216477319333",
+              "user": "TheHumanoidHub",
+              "date": "2025-09-04",
+              "likes": 248,
+              "views": 18523,
+              "tool": "Isaac Sim",
+              "robot": "Humanoid",
+              "desc": "Agility Robotics has developed a whole-body control foundation model for their humanoid robot, Digit, acting like a \"motor cortex\" to…",
+              "url": "https://x.com/TheHumanoidHub/status/1963687216477319333"
+            },
+            {
+              "id": "1932541514950787409",
+              "user": "zhoubolei",
+              "date": "2025-06-10",
+              "likes": 244,
+              "views": 18303,
+              "tool": "Isaac Sim",
+              "robot": "Mobile robot",
+              "desc": "Urban-Sim: fast urban-scene robot-learning simulator with an Isaac Sim backend (CVPR highlight)",
+              "url": "https://x.com/zhoubolei/status/1932541514950787409"
+            },
+            {
+              "id": "2115924565817786666",
+              "user": "NVIDIARobotics",
+              "date": "2026-10-29",
+              "likes": 475,
+              "views": 17026,
+              "tool": "Isaac Sim",
+              "robot": "General / sim tool",
+              "desc": "Robot skills start with the worlds they learn in. Watch frontier AI agents use NVIDIA Isaac tools to build simulation worlds and train and…",
+              "url": "https://x.com/NVIDIARobotics/status/2115924565817786666"
+            },
+            {
+              "id": "2044603102989300044",
+              "user": "OfficialNathanY",
+              "date": "2026-04-16",
+              "likes": 152,
+              "views": 11309,
+              "tool": "Isaac Sim",
+              "robot": "Drone",
+              "desc": "Drone VLA that navigates from natural-language commands, PaliGemma head + Pegasus drone in Isaac Sim",
+              "url": "https://x.com/OfficialNathanY/status/2044603102989300044"
+            },
+            {
+              "id": "1938523332988772476",
+              "user": "Tokyo_Robotics",
+              "date": "2025-06-27",
+              "likes": 92,
+              "views": 10976,
+              "tool": "Isaac Sim",
+              "robot": "Dexterous hand",
+              "desc": "This is a demonstration video of in-hand object rotation with new Torobo Hand. By leveraging large-scale parallel reinforcement learning in…",
+              "url": "https://x.com/Tokyo_Robotics/status/1938523332988772476"
+            },
+            {
+              "id": "2009091415893299316",
+              "user": "NVIDIARobotics",
+              "date": "2026-01-08",
+              "likes": 82,
+              "views": 10812,
+              "tool": "Isaac Sim",
+              "robot": "General / sim tool",
+              "desc": "Stop by our demo for an end-to-end teleoperation experience with Isaac Sim and Cosmos. See you tomorrow at our NVIDIA Showcase.",
+              "url": "https://x.com/NVIDIARobotics/status/2009091415893299316"
+            },
+            {
+              "id": "2042742765629456463",
+              "user": "NVIDIARobotics",
+              "date": "2026-04-10",
+              "likes": 184,
+              "views": 10451,
+              "tool": "Isaac Sim",
+              "robot": "General / sim tool",
+              "desc": "From words to motion @nvidiaomniverse developer Umang Chudasama integrated NVIDIA NemoClaw with Isaac Sim, enabling robots in simulation to…",
+              "url": "https://x.com/NVIDIARobotics/status/2042742765629456463"
+            },
+            {
+              "id": "2027066175566250015",
+              "user": "NVIDIARobotics",
+              "date": "2026-02-26",
+              "likes": 104,
+              "views": 9236,
+              "tool": "Isaac Sim",
+              "robot": "Mobile robot",
+              "desc": ".@ServeRobotics is redefining last-mile delivery on city sidewalks. By simulating in NVIDIA Isaac Sim and running on NVIDIA Jetson Orin…",
+              "url": "https://x.com/NVIDIARobotics/status/2027066175566250015"
+            },
+            {
+              "id": "2053940046357791191",
+              "user": "jonstephens85",
+              "date": "2026-05-11",
+              "likes": 109,
+              "views": 9065,
+              "tool": "Isaac Sim",
+              "robot": "General / sim tool",
+              "desc": "I'm having way too much fun playing with physics in 3DGS scenes. The only problem, the cube only collides when dropped. I obviously pulled…",
+              "url": "https://x.com/jonstephens85/status/2053940046357791191"
+            },
+            {
+              "id": "2042695002451534313",
+              "user": "NVIDIARobotics",
+              "date": "2026-04-10",
+              "likes": 103,
+              "views": 6412,
+              "tool": "Isaac Sim",
+              "robot": "General / sim tool",
+              "desc": "How do you teach robots to “see” underwater? OceanSim is a GPU‐accelerated, high‐fidelity underwater simulator from the @UMich that uses…",
+              "url": "https://x.com/NVIDIARobotics/status/2042695002451534313"
+            },
+            {
+              "id": "2100586203238072703",
+              "user": "marsoapp",
+              "date": "2026-09-17",
+              "likes": 64,
+              "views": 6130,
+              "tool": "Isaac Sim",
+              "robot": "General / sim tool",
+              "desc": "Any room you can photograph is now a room you can simulate. Here is ours, built in Marso Studio from one picture and dropped into Isaac Sim.",
+              "url": "https://x.com/marsoapp/status/2100586203238072703"
+            },
+            {
+              "id": "1956696579483521492",
+              "user": "kabilankb2003",
+              "date": "2025-08-16",
+              "likes": 99,
+              "views": 5497,
+              "tool": "Isaac Sim",
+              "robot": "Mobile manipulation",
+              "desc": "XLeRobot + NVIDIA Isaac Sim in a kitchen env, operated with a real robot arm",
+              "url": "https://x.com/kabilankb2003/status/1956696579483521492"
+            },
+            {
+              "id": "2058918885991338213",
+              "user": "codecopenflow",
+              "date": "2026-05-25",
+              "likes": 44,
+              "views": 5442,
+              "tool": "Isaac Sim",
+              "robot": "General / sim tool",
+              "desc": "SimArena replaces all of that with one tab. Build a scene, drive a robot, capture training data, and export to LeRobot, MuJoCo, or Isaac…",
+              "url": "https://x.com/codecopenflow/status/2058918885991338213"
+            },
+            {
+              "id": "2121956193794924681",
+              "user": "desmond_zee",
+              "date": "2026-11-15",
+              "likes": 63,
+              "views": 4415,
+              "tool": "Isaac Sim",
+              "robot": "Robot arm",
+              "desc": "End2End: manipulation pipeline for adaptive inspection — 1000+ teleop episodes, MolmoAct VLA, Isaac Sim digital twin (Junction 2026…",
+              "url": "https://x.com/desmond_zee/status/2121956193794924681"
+            },
+            {
+              "id": "2012891858167271425",
+              "user": "_toshizo",
+              "date": "2026-01-18",
+              "likes": 48,
+              "views": 4248,
+              "tool": "Isaac Sim",
+              "robot": "General / sim tool",
+              "desc": "Updated a ROS simulation-interface package for Isaac Sim 5.1.0 with Claude Code / Copilot help (Japanese post)",
+              "url": "https://x.com/_toshizo/status/2012891858167271425"
+            },
+            {
+              "id": "2107944116835500206",
+              "user": "NVIDIARobotics",
+              "date": "2026-10-07",
+              "likes": 33,
+              "views": 3642,
+              "tool": "Isaac Sim",
+              "robot": "Robot arm",
+              "desc": "Robotic assembly requires more than just precision. Specialized pose estimation trained using Isaac Sim and Neural Reconstruction helps…",
+              "url": "https://x.com/NVIDIARobotics/status/2107944116835500206"
+            },
+            {
+              "id": "2099506962459406653",
+              "user": "kabilankb2003",
+              "date": "2026-09-14",
+              "likes": 50,
+              "views": 3050,
+              "tool": "Isaac Sim",
+              "robot": "Robot arm",
+              "desc": "Real → Sim → VLA Seeed Studio reBot leader arm → NVIDIA Isaac Sim for teleoperation, data collection, and VLA training. Tutorial: GitHub:",
+              "url": "https://x.com/kabilankb2003/status/2099506962459406653"
+            },
+            {
+              "id": "1999424090759671905",
+              "user": "XGRIDS_OFFICIAL",
+              "date": "2025-12-12",
+              "likes": 30,
+              "views": 2850,
+              "tool": "Isaac Sim",
+              "robot": "General / sim tool",
+              "desc": "XGRIDS turns real-world spaces directly into NVIDIA Isaac Sim–ready environments where robots can learn, navigate, and interact with high…",
+              "url": "https://x.com/XGRIDS_OFFICIAL/status/1999424090759671905"
+            },
+            {
+              "id": "2128124777969656025",
+              "user": "bcrllp",
+              "date": "2026-12-02",
+              "likes": 54,
+              "views": 2688,
+              "tool": "Isaac Sim",
+              "robot": "Driving / AV",
+              "desc": "Real2Sim: a simple walkthrough video of a real site → a sim-ready digital twin. No LiDAR or drawings. SfM + 3D Gaussian splatting rebuild…",
+              "url": "https://x.com/bcrllp/status/2128124777969656025"
+            },
+            {
+              "id": "2008954921425752484",
+              "user": "LEMSurgical",
+              "date": "2026-01-07",
+              "likes": 27,
+              "views": 2588,
+              "tool": "Isaac Sim",
+              "robot": "General / sim tool",
+              "desc": "One of the enabling AI technologies that NVIDIA provides is the NVIDIA Isaac Sim. While at CES 2026, we are showcasing how it will be put…",
+              "url": "https://x.com/LEMSurgical/status/2008954921425752484"
+            },
+            {
+              "id": "2053856605654143078",
+              "user": "RobolabsAI",
+              "date": "2026-05-11",
+              "likes": 38,
+              "views": 2288,
+              "tool": "Isaac Sim",
+              "robot": "Mobile robot",
+              "desc": "rbot: open-source AMR simulation stack for ROS 2 Jazzy, Gazebo Harmonic and Isaac Sim",
+              "url": "https://x.com/RobolabsAI/status/2053856605654143078"
+            },
+            {
+              "id": "1905923133884019150",
+              "user": "YukiIkeda0810",
+              "date": "2025-03-29",
+              "likes": 47,
+              "views": 2167,
+              "tool": "Isaac Sim",
+              "robot": "General / sim tool",
+              "desc": "Joy-Con-controlled body in a space-environment sim; asks for hold-position control (Japanese post)",
+              "url": "https://x.com/YukiIkeda0810/status/1905923133884019150"
+            },
+            {
+              "id": "2121196375451037825",
+              "user": "ShadnamK",
+              "date": "2026-11-13",
+              "likes": 57,
+              "views": 2037,
+              "tool": "Isaac Sim",
+              "robot": "Drone",
+              "desc": "Drone flying low over a real town scan in Isaac Sim, camera rays to recognised objects",
+              "url": "https://x.com/ShadnamK/status/2121196375451037825"
+            },
+            {
+              "id": "1953561950207828167",
+              "user": "TimUkwueze",
+              "date": "2025-08-07",
+              "likes": 46,
+              "views": 2001,
+              "tool": "Isaac Sim",
+              "robot": "Driving / AV",
+              "desc": "First Sprint in Isaac Sim: Import pipelines for robot/assets (URDF, Onshape, Blender, Unreal Engine) Setting up joints and rigid body…",
+              "url": "https://x.com/TimUkwueze/status/1953561950207828167"
+            },
+            {
+              "id": "2129045492474556703",
+              "user": "thegynaralegend",
+              "date": "2026-12-05",
+              "likes": 64,
+              "views": 1483,
+              "tool": "Isaac Sim",
+              "robot": "General / sim tool",
+              "desc": "AGS training log: I attempted a dance. Gravity requested a duet. The floor and I are now on excellent terms. Ufufu~ Alex finally got a…",
+              "url": "https://x.com/thegynaralegend/status/2129045492474556703"
+            },
+            {
+              "id": "1942544091914334613",
+              "user": "bcrllp",
+              "date": "2025-07-08",
+              "likes": 22,
+              "views": 1330,
+              "tool": "Isaac Sim",
+              "robot": "Robot arm",
+              "desc": "Simulation should not be this hard! Meet bcr_arm, a 7DOF open-source arm platform built for ROS2, Gazebo, and Isaac Sim: GitHub:",
+              "url": "https://x.com/bcrllp/status/1942544091914334613"
+            },
+            {
+              "id": "2123370154964746734",
+              "user": "Pizzy_lee__",
+              "date": "2026-11-19",
+              "likes": 126,
+              "views": 774,
+              "tool": "Isaac Sim",
+              "robot": "Humanoid",
+              "desc": "if you load a standard generative 3d cabinet into pybullet, mujoco, or isaac sim, a robot arm cannot open the drawer. the handle, drawer…",
+              "url": "https://x.com/Pizzy_lee__/status/2123370154964746734"
+            },
+            {
+              "id": "2060048475153408203",
+              "user": "balveersinghyt",
+              "date": "2026-05-28",
+              "likes": 0,
+              "views": 85,
+              "tool": "Isaac Sim",
+              "robot": "Robot arm",
+              "desc": "Real-to-sim streaming: SO-101 → laptop → TCP socket → remote machine running Isaac Sim",
+              "url": "https://x.com/balveersinghyt/status/2060048475153408203"
+            }
+          ]
+        },
+        {
+          "name": "Genesis",
+          "id": "genesis",
+          "repos": [
+            {
+              "label": "github.com/Genesis-Embodied-AI/Genesis",
+              "url": "https://github.com/Genesis-Embodied-AI/Genesis"
+            }
+          ],
+          "posts": [
+            {
+              "id": "1869511650782658846",
+              "user": "zhou_xian_",
+              "date": "2024-12-18",
+              "likes": 15742,
+              "views": 3827005,
+              "tool": "Genesis",
+              "robot": "General / sim tool",
+              "desc": "Announcing Genesis: open generative physics engine / simulator with real physics, built over 24 months by 20+ labs",
+              "url": "https://x.com/zhou_xian_/status/1869511650782658846"
+            },
+            {
+              "id": "2059690796266491946",
+              "user": "gs_ai_",
+              "date": "2026-05-27",
+              "likes": 997,
+              "views": 330429,
+              "tool": "Genesis",
+              "robot": "Dexterous hand",
+              "desc": "Genesis World 1.0 open-sourced: Genesis AI's simulation platform for testing robot models faster than real time",
+              "url": "https://x.com/gs_ai_/status/2059690796266491946"
+            },
+            {
+              "id": "1869639246434246966",
+              "user": "_philschmid",
+              "date": "2024-12-19",
+              "likes": 1546,
+              "views": 146076,
+              "tool": "Genesis",
+              "robot": "General / sim tool",
+              "desc": "Genesis explained: new open-source physics engine combining ultra-fast simulation with generative 4D scenes",
+              "url": "https://x.com/_philschmid/status/1869639246434246966"
+            },
+            {
+              "id": "1883338236833198156",
+              "user": "takuya_fukatsu",
+              "date": "2025-01-26",
+              "likes": 319,
+              "views": 61876,
+              "tool": "Genesis",
+              "robot": "Mobile robot",
+              "desc": "First Genesis sim2real success: RL policy trained under disturbances balances an inverted pendulum (Japanese post)",
+              "url": "https://x.com/takuya_fukatsu/status/1883338236833198156"
+            },
+            {
+              "id": "2059720980050923916",
+              "user": "lukas_m_ziegler",
+              "date": "2026-05-27",
+              "likes": 401,
+              "views": 57507,
+              "tool": "Genesis",
+              "robot": "General / sim tool",
+              "desc": "That's sick! Genesis AI simulates robots playing yo-yo! @gs_ai_ just open-sourced Genesis World 1.0, and it might be one of the most…",
+              "url": "https://x.com/lukas_m_ziegler/status/2059720980050923916"
+            },
+            {
+              "id": "2004758990060913000",
+              "user": "viksat98",
+              "date": "2025-12-27",
+              "likes": 26,
+              "views": 52452,
+              "tool": "Genesis",
+              "robot": "Robot arm",
+              "desc": "Sim env for a LeRobot SO-101 in Genesis with real2sim teleoperation",
+              "url": "https://x.com/viksat98/status/2004758990060913000"
+            },
+            {
+              "id": "1869589338872545371",
+              "user": "BrianRoemmele",
+              "date": "2024-12-19",
+              "likes": 649,
+              "views": 43342,
+              "tool": "Genesis",
+              "robot": "General / sim tool",
+              "desc": "Genesis open-source generative physics engine from a 20-lab collaboration",
+              "url": "https://x.com/BrianRoemmele/status/1869589338872545371"
+            },
+            {
+              "id": "2060037367118086278",
+              "user": "minchen_li_",
+              "date": "2026-05-28",
+              "likes": 299,
+              "views": 29648,
+              "tool": "Genesis",
+              "robot": "General / sim tool",
+              "desc": "Want to know more about our new elastodynamic contact simulator inside Genesis World? See our 2026 paper at In 2020, IPC enabled…",
+              "url": "https://x.com/minchen_li_/status/2060037367118086278"
+            },
+            {
+              "id": "1874855945425334480",
+              "user": "WatakoLab",
+              "date": "2025-01-02",
+              "likes": 192,
+              "views": 19028,
+              "tool": "Genesis",
+              "robot": "General / sim tool",
+              "desc": "Genesis doesn't support closed-link structures yet — trying a MuJoCo MJCF closed-link robot description (Japanese post)",
+              "url": "https://x.com/WatakoLab/status/1874855945425334480"
+            },
+            {
+              "id": "2059697075449675801",
+              "user": "humanoidsdaily",
+              "date": "2026-05-27",
+              "likes": 248,
+              "views": 17408,
+              "tool": "Genesis",
+              "robot": "Humanoid",
+              "desc": "Robotics has a massive, silent bottleneck. It isn’t just data collection—it’s the brutal 1x speed of the physical world. Genesis AI @gs_ai_…",
+              "url": "https://x.com/humanoidsdaily/status/2059697075449675801"
+            },
+            {
+              "id": "1869638834579030229",
+              "user": "TheHumanoidHub",
+              "date": "2024-12-19",
+              "likes": 181,
+              "views": 14439,
+              "tool": "Genesis",
+              "robot": "General / sim tool",
+              "desc": "Genesis: fast, universal physics engine for robotics and AI — diverse materials, generated dynamic 4D scenes",
+              "url": "https://x.com/TheHumanoidHub/status/1869638834579030229"
+            },
+            {
+              "id": "1869549963342196775",
+              "user": "kimmonismus",
+              "date": "2024-12-19",
+              "likes": 95,
+              "views": 11516,
+              "tool": "Genesis",
+              "robot": "General / sim tool",
+              "desc": "Genesis universal physics engine for robotics and AI — launch-day demo reel",
+              "url": "https://x.com/kimmonismus/status/1869549963342196775"
+            },
+            {
+              "id": "2069774458873589840",
+              "user": "shreyasgite",
+              "date": "2026-06-24",
+              "likes": 61,
+              "views": 10310,
+              "tool": "Genesis",
+              "robot": "Robot arm",
+              "desc": "Getting Genesis World working with a MolmoAct 2 checkpoint on a bimanual YAM setup, zero-shot",
+              "url": "https://x.com/shreyasgite/status/2069774458873589840"
+            },
+            {
+              "id": "1932670837548855387",
+              "user": "8U_H8",
+              "date": "2025-06-11",
+              "likes": 50,
+              "views": 4713,
+              "tool": "Genesis",
+              "robot": "Legged / quadruped",
+              "desc": "Go2 backflip policy trained in Genesis, replayed via inference (sim2real untested) (Japanese post)",
+              "url": "https://x.com/8U_H8/status/1932670837548855387"
+            },
+            {
+              "id": "1890785483187257713",
+              "user": "lambda_robot",
+              "date": "2025-02-15",
+              "likes": 58,
+              "views": 4492,
+              "tool": "Genesis",
+              "robot": "General / sim tool",
+              "desc": "Closed-link robot now working (genesis-world installed in the env) (Japanese post)",
+              "url": "https://x.com/lambda_robot/status/1890785483187257713"
+            },
+            {
+              "id": "2057608773808873707",
+              "user": "fu_s_nail",
+              "date": "2026-05-21",
+              "likes": 92,
+              "views": 4397,
+              "tool": "Genesis",
+              "robot": "Legged / quadruped",
+              "desc": "Real robot starts walking from a Genesis sim2real policy (Japanese post)",
+              "url": "https://x.com/fu_s_nail/status/2057608773808873707"
+            },
+            {
+              "id": "1906221310176542832",
+              "user": "devemin",
+              "date": "2025-03-30",
+              "likes": 30,
+              "views": 4176,
+              "tool": "Genesis",
+              "robot": "Legged / quadruped",
+              "desc": "Genesis × sim2real: IMU and full observations working, three robot dogs gathered (Japanese post)",
+              "url": "https://x.com/devemin/status/1906221310176542832"
+            },
+            {
+              "id": "1912056066285965573",
+              "user": "devemin",
+              "date": "2025-04-15",
+              "likes": 58,
+              "views": 3940,
+              "tool": "Genesis",
+              "robot": "General / sim tool",
+              "desc": "Using Genesis like RViz as a monitor for sim2real real-value checks (Japanese post)",
+              "url": "https://x.com/devemin/status/1912056066285965573"
+            },
+            {
+              "id": "2014512750735851623",
+              "user": "LightwheelAI",
+              "date": "2026-01-23",
+              "likes": 46,
+              "views": 3892,
+              "tool": "Genesis",
+              "robot": "Robot arm",
+              "desc": "Advancing Deformable Simulation with the Genesis AI At @LightwheelAI , we turn deformable simulation from demos into infrastructure—built…",
+              "url": "https://x.com/LightwheelAI/status/2014512750735851623"
+            },
+            {
+              "id": "2077301186646946020",
+              "user": "IlirAliu_",
+              "date": "2026-07-15",
+              "likes": 17,
+              "views": 2936,
+              "tool": "Genesis",
+              "robot": "Dexterous hand",
+              "desc": "Simulate realistic touch at massive scale​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​! { with open code & sim integration released} A…",
+              "url": "https://x.com/IlirAliu_/status/2077301186646946020"
+            },
+            {
+              "id": "1883630380227440760",
+              "user": "Ryansikorski10",
+              "date": "2025-01-26",
+              "likes": 37,
+              "views": 1896,
+              "tool": "Genesis",
+              "robot": "General / sim tool",
+              "desc": "Genesis project: A generative physics engine able to generate 4D dynamical worlds powered by a physics simulation platform designed for…",
+              "url": "https://x.com/Ryansikorski10/status/1883630380227440760"
+            },
+            {
+              "id": "1929893179396108568",
+              "user": "eternalfriend17",
+              "date": "2025-06-03",
+              "likes": 18,
+              "views": 1200,
+              "tool": "Genesis",
+              "robot": "Legged / quadruped",
+              "desc": "Unitree Go2: RL in Genesis, sim2real on the real robot with real observations (Japanese post)",
+              "url": "https://x.com/eternalfriend17/status/1929893179396108568"
+            }
+          ]
+        },
+        {
+          "name": "Gazebo",
+          "id": "gazebo",
+          "repos": [
+            {
+              "label": "github.com/gazebosim/gz-sim",
+              "url": "https://github.com/gazebosim/gz-sim"
+            }
+          ],
+          "posts": [
+            {
+              "id": "2021295538075992315",
+              "user": "irvinxyz",
+              "date": "2026-02-10",
+              "likes": 233,
+              "views": 17500,
+              "tool": "Gazebo",
+              "robot": "Mobile robot",
+              "desc": "Mini Turtlebot: ESP32 ROS 2 desk robot, differential drive, IMU, autonomous nav, 'Gazebo Sim ready'",
+              "url": "https://x.com/irvinxyz/status/2021295538075992315"
+            },
+            {
+              "id": "2016870194665144669",
+              "user": "bcrllp",
+              "date": "2026-01-29",
+              "likes": 224,
+              "views": 7632,
+              "tool": "Gazebo",
+              "robot": "Mobile robot",
+              "desc": "BCR Bot binaries for ROS2 Jazzy + Gazebo Harmonic are now live. One shot installation! Checkout the open-source repo for simulation…",
+              "url": "https://x.com/bcrllp/status/2016870194665144669"
+            },
+            {
+              "id": "1932058143330312315",
+              "user": "4310sy",
+              "date": "2025-06-09",
+              "likes": 131,
+              "views": 5155,
+              "tool": "Gazebo",
+              "robot": "General / sim tool",
+              "desc": "Simulation of Robotnik Automation robots in ROS2 This package will combine the different Robotnik packages in ROS2 to simulate the robots…",
+              "url": "https://x.com/4310sy/status/1932058143330312315"
+            },
+            {
+              "id": "2057481571570262444",
+              "user": "chrismatthieu",
+              "date": "2026-05-21",
+              "likes": 59,
+              "views": 2941,
+              "tool": "Gazebo",
+              "robot": "Humanoid",
+              "desc": "I built a real-world-to-simulation demo using a @RealSenseai stereo camera mounted on a little robot to feed my skeletal pose into a…",
+              "url": "https://x.com/chrismatthieu/status/2057481571570262444"
+            },
+            {
+              "id": "1930233860446437764",
+              "user": "k_n_mcguire",
+              "date": "2025-06-04",
+              "likes": 50,
+              "views": 2704,
+              "tool": "Gazebo",
+              "robot": "Drone",
+              "desc": "In 2 hours on Twitch I'll show nanoquadcopters fly in Gazebo Ionic and ROS 2 Kilted, on Windows 11 with WSL2, and Pixi for the native ROS2…",
+              "url": "https://x.com/k_n_mcguire/status/1930233860446437764"
+            },
+            {
+              "id": "1973144748203647467",
+              "user": "GazeboSim",
+              "date": "2025-09-30",
+              "likes": 24,
+              "views": 2596,
+              "tool": "Gazebo",
+              "robot": "General / sim tool",
+              "desc": "Gazebo Jetty is here! Jetty is our latest long term support release of the Gazebo simulator. Jetty comes with a suite of developer-focused…",
+              "url": "https://x.com/GazeboSim/status/1973144748203647467"
+            },
+            {
+              "id": "1913662161424888288",
+              "user": "TimUkwueze",
+              "date": "2025-04-19",
+              "likes": 47,
+              "views": 2476,
+              "tool": "Gazebo",
+              "robot": "Mobile robot",
+              "desc": "SLAM... Finally migrated from Gazebo classic to Gazebo Harmonic. It wasn't that painful",
+              "url": "https://x.com/TimUkwueze/status/1913662161424888288"
+            },
+            {
+              "id": "2117684747040178460",
+              "user": "OpenRoboticsOrg",
+              "date": "2026-11-03",
+              "likes": 25,
+              "views": 1755,
+              "tool": "Gazebo",
+              "robot": "General / sim tool",
+              "desc": "Thanks to the work of Jiayi Cai, now has improved support for multi-robot , including auto discovery & creation of bridges for matching…",
+              "url": "https://x.com/OpenRoboticsOrg/status/2117684747040178460"
+            },
+            {
+              "id": "1887199013306572985",
+              "user": "GazeboSim",
+              "date": "2025-02-05",
+              "likes": 29,
+              "views": 1537,
+              "tool": "Gazebo",
+              "robot": "General / sim tool",
+              "desc": "New feature alert! View the camera frustrum automatically!",
+              "url": "https://x.com/GazeboSim/status/1887199013306572985"
+            },
+            {
+              "id": "2124940304105066793",
+              "user": "OpenRoboticsOrg",
+              "date": "2026-11-23",
+              "likes": 15,
+              "views": 1445,
+              "tool": "Gazebo",
+              "robot": "General / sim tool",
+              "desc": "We're pleased to see so many entries in the 2026 Maritime RobotX Challenge run and , but we're not surprised. Robust, battle-tested…",
+              "url": "https://x.com/OpenRoboticsOrg/status/2124940304105066793"
+            },
+            {
+              "id": "2067326845570453755",
+              "user": "ArjunKHaridas1",
+              "date": "2026-06-17",
+              "likes": 15,
+              "views": 1226,
+              "tool": "Gazebo",
+              "robot": "General / sim tool",
+              "desc": "To all my fellow ROS and Gazebo devs working on robotic spray painting applications : I present to you gz_sim_spray_painting_plugin.…",
+              "url": "https://x.com/ArjunKHaridas1/status/2067326845570453755"
+            },
+            {
+              "id": "2120965860718264515",
+              "user": "OpenRoboticsOrg",
+              "date": "2026-11-12",
+              "likes": 15,
+              "views": 1179,
+              "tool": "Gazebo",
+              "robot": "Mobile robot",
+              "desc": "Want to learn how @OttoMotors uses the Gazebo simulator to validate their AMR deployments? Join us next Wednesday, Nov. 18th at 9am PT for…",
+              "url": "https://x.com/OpenRoboticsOrg/status/2120965860718264515"
+            },
+            {
+              "id": "2081445164040769945",
+              "user": "fumifumi_2001",
+              "date": "2026-07-26",
+              "likes": 8,
+              "views": 1140,
+              "tool": "Gazebo",
+              "robot": "Mobile robot",
+              "desc": "土日返上(?)した上でこの時間になってしまったけど、、前々から作りたかったGazeboでエレベーターを作った! つよつよPCさえあればここでNavigationとかも夢じゃないかも やってみたいな 大元はSOBITSのオープンソースのGazebo環境をお借りしました…",
+              "url": "https://x.com/fumifumi_2001/status/2081445164040769945"
+            },
+            {
+              "id": "2093941793469394970",
+              "user": "ebokify",
+              "date": "2026-08-30",
+              "likes": 9,
+              "views": 513,
+              "tool": "Gazebo",
+              "robot": "Robot arm",
+              "desc": "Built a PUMA 560 Robot Arm Motion Simulator with Python & PyBullet Recently, I worked on a robotics assignment focused on simulating a…",
+              "url": "https://x.com/ebokify/status/2093941793469394970"
+            }
+          ]
+        },
+        {
+          "name": "Webots",
+          "id": "webots",
+          "repos": [
+            {
+              "label": "github.com/cyberbotics/webots",
+              "url": "https://github.com/cyberbotics/webots"
+            }
+          ],
+          "posts": [
+            {
+              "id": "2045666776243908722",
+              "user": "draker_dg",
+              "date": "2026-04-19",
+              "likes": 57,
+              "views": 3033,
+              "tool": "Webots",
+              "robot": "General / sim tool",
+              "desc": "New @webots simulation of the RMC-TRACER robot by @takumi_fc3s with adaptive PID, using filtered alpha curvature (LPF). I've also added a…",
+              "url": "https://x.com/draker_dg/status/2045666776243908722"
+            },
+            {
+              "id": "1913931019897422033",
+              "user": "draker_dg",
+              "date": "2025-04-20",
+              "likes": 20,
+              "views": 1595,
+              "tool": "Webots",
+              "robot": "General / sim tool",
+              "desc": "Downforce Test (Two Propellers) Robot: Raptor V1 Net Weight: 0.140 kg Maximum Omega: 150 rad/s (1432.4 RPM) Maximum Force: 4.7287 kg…",
+              "url": "https://x.com/draker_dg/status/1913931019897422033"
+            },
+            {
+              "id": "1906106920680800692",
+              "user": "draker_dg",
+              "date": "2025-03-29",
+              "likes": 12,
+              "views": 1403,
+              "tool": "Webots",
+              "robot": "Mobile robot",
+              "desc": "This is a simulation of a Mecanum-wheeled robot in Webots. I use 3D OBJ models from Tinkercad. The controls are in Python, and I use an…",
+              "url": "https://x.com/draker_dg/status/1906106920680800692"
+            },
+            {
+              "id": "1897660969301471632",
+              "user": "webots",
+              "date": "2025-03-06",
+              "likes": 23,
+              "views": 1304,
+              "tool": "Webots",
+              "robot": "Legged / quadruped",
+              "desc": "Check out this great project integrating Boston Dynamics' Spot with ROS 2 and Webots. We are glad to see Webots being used for advanced…",
+              "url": "https://x.com/webots/status/1897660969301471632"
+            },
+            {
+              "id": "1805418315424084146",
+              "user": "draker_dg",
+              "date": "2024-06-25",
+              "likes": 19,
+              "views": 1064,
+              "tool": "Webots",
+              "robot": "General / sim tool",
+              "desc": "Webots simulation of a 4WD robot, testing Ackermann steering and using OpenCV to recognize the line.",
+              "url": "https://x.com/draker_dg/status/1805418315424084146"
+            },
+            {
+              "id": "2029855531095982343",
+              "user": "I_BadaSZ",
+              "date": "2026-03-06",
+              "likes": 8,
+              "views": 188,
+              "tool": "Webots",
+              "robot": "Mobile robot",
+              "desc": "I wrote a controller for line following and obstacle avoidance for the e-puck model in the Webots simulator. It was an iterative process.…",
+              "url": "https://x.com/I_BadaSZ/status/2029855531095982343"
+            }
+          ]
+        },
+        {
+          "name": "CoppeliaSim",
+          "id": "coppeliasim",
+          "repos": [
+            {
+              "label": "coppeliarobotics.com",
+              "url": "https://www.coppeliarobotics.com"
+            }
+          ],
+          "posts": [
+            {
+              "id": "1865295667603689867",
+              "user": "RShamshiri",
+              "date": "2024-12-07",
+              "likes": 19,
+              "views": 1287,
+              "tool": "CoppeliaSim",
+              "robot": "General / sim tool",
+              "desc": "Demonstrating some of the algorithms and methods behind the \"Mobile Robot Simulation Framework (AgBotSim)\", developed , , , .",
+              "url": "https://x.com/RShamshiri/status/1865295667603689867"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Robot-learning frameworks",
+      "id": "robot-learning-frameworks",
+      "tools": [
+        {
+          "name": "Isaac Lab",
+          "id": "isaac-lab",
+          "repos": [
+            {
+              "label": "github.com/isaac-sim/IsaacLab",
+              "url": "https://github.com/isaac-sim/IsaacLab"
+            }
+          ],
+          "posts": [
+            {
+              "id": "2119794454190006428",
+              "user": "NVIDIARobotics",
+              "date": "2026-11-09",
+              "likes": 621,
+              "views": 109668,
+              "tool": "Isaac Lab",
+              "robot": "Humanoid",
+              "desc": "NVIDIA GR00T 2 open world action model for humanoids, plus industrial benchmarks on Isaac Lab-Arena (CoRL 2026)",
+              "url": "https://x.com/NVIDIARobotics/status/2119794454190006428"
+            },
+            {
+              "id": "1902088204561649730",
+              "user": "TheSanctuaryAI",
+              "date": "2025-03-18",
+              "likes": 1241,
+              "views": 105869,
+              "tool": "Isaac Lab",
+              "robot": "Humanoid",
+              "desc": "Sanctuary AI trains its hydraulic robot hands with NVIDIA Isaac Lab (blog post)",
+              "url": "https://x.com/TheSanctuaryAI/status/1902088204561649730"
+            },
+            {
+              "id": "2113407332747293131",
+              "user": "NVIDIARobotics",
+              "date": "2026-10-22",
+              "likes": 1408,
+              "views": 103094,
+              "tool": "Isaac Lab",
+              "robot": "General / sim tool",
+              "desc": "NVIDIA announces Isaac Lab 3.0: modular lightweight architecture, multi-physics and multi-rendering, training at scale",
+              "url": "https://x.com/NVIDIARobotics/status/2113407332747293131"
+            },
+            {
+              "id": "1915863695948939570",
+              "user": "TheHumanoidHub",
+              "date": "2025-04-25",
+              "likes": 754,
+              "views": 79806,
+              "tool": "Isaac Lab",
+              "robot": "Humanoid",
+              "desc": "Boston Dynamics + NVIDIA DextrAH-RGB: Atlas dexterous grasping from stereo RGB, trained entirely in Isaac Lab, zero-shot to real",
+              "url": "https://x.com/TheHumanoidHub/status/1915863695948939570"
+            },
+            {
+              "id": "2079225860486496318",
+              "user": "NianticSpatial",
+              "date": "2026-07-20",
+              "likes": 91,
+              "views": 52707,
+              "tool": "Isaac Lab",
+              "robot": "Humanoid",
+              "desc": "Zero-shot real2sim2real navigation – demonstrated end to end on a real humanoid. Niantic Spatial and @FlexionAI are partnering to close the…",
+              "url": "https://x.com/NianticSpatial/status/2079225860486496318"
+            },
+            {
+              "id": "1995158246521176429",
+              "user": "lukas_m_ziegler",
+              "date": "2025-11-30",
+              "likes": 504,
+              "views": 39178,
+              "tool": "Isaac Lab",
+              "robot": "General / sim tool",
+              "desc": "Isaac Lab extended to train heterogeneous multi-agent robot policies at scale with GPU-accelerated physics",
+              "url": "https://x.com/lukas_m_ziegler/status/1995158246521176429"
+            },
+            {
+              "id": "1955015308189843718",
+              "user": "NVIDIARobotics",
+              "date": "2025-08-11",
+              "likes": 612,
+              "views": 35822,
+              "tool": "Isaac Lab",
+              "robot": "General / sim tool",
+              "desc": "Isaac Sim 5.0 and Isaac Lab 2.2 generally available",
+              "url": "https://x.com/NVIDIARobotics/status/1955015308189843718"
+            },
+            {
+              "id": "1993051747087253526",
+              "user": "xbpeng4",
+              "date": "2025-11-24",
+              "likes": 273,
+              "views": 35388,
+              "tool": "Isaac Lab",
+              "robot": "General / sim tool",
+              "desc": "MimicKit now supports ! After many years with IsaacGym, it's time to upgrade. MimicKit has a simple Engine API that allows you to easily…",
+              "url": "https://x.com/xbpeng4/status/1993051747087253526"
+            },
+            {
+              "id": "2044354308150530333",
+              "user": "RealAntar1",
+              "date": "2026-04-15",
+              "likes": 90,
+              "views": 25796,
+              "tool": "Isaac Lab",
+              "robot": "Humanoid",
+              "desc": "Good evening Locomotion training at @StrikeRobot_ai is getting interesting. They’re running PPO reinforcement learning on the Unitree G1…",
+              "url": "https://x.com/RealAntar1/status/2044354308150530333"
+            },
+            {
+              "id": "1884371433209618841",
+              "user": "ZerothBot",
+              "date": "2025-01-28",
+              "likes": 498,
+              "views": 24227,
+              "tool": "Isaac Lab",
+              "robot": "General / sim tool",
+              "desc": "Zeroth Bot in Isaac Lab, Genesis, and MuJoCo simulations for locomotion training and evaluation",
+              "url": "https://x.com/ZerothBot/status/1884371433209618841"
+            },
+            {
+              "id": "1910030454926778744",
+              "user": "NVIDIARobotics",
+              "date": "2025-04-09",
+              "likes": 300,
+              "views": 21931,
+              "tool": "Isaac Lab",
+              "robot": "Mobile robot",
+              "desc": "Celebrating the community during . @UW's Wheeled Lab project is bringing sim-2-real to low-cost, open-source platforms using NVIDIA Isaac…",
+              "url": "https://x.com/NVIDIARobotics/status/1910030454926778744"
+            },
+            {
+              "id": "1998884393524539462",
+              "user": "YuXiang_IRVL",
+              "date": "2025-12-10",
+              "likes": 146,
+              "views": 20670,
+              "tool": "Isaac Lab",
+              "robot": "Mobile manipulation",
+              "desc": "Here’s another cool project! Our students designed a non-actuated mobile base for the SO-101, so the arm has to push against the floor to…",
+              "url": "https://x.com/YuXiang_IRVL/status/1998884393524539462"
+            },
+            {
+              "id": "2008335841135849923",
+              "user": "NVIDIARobotics",
+              "date": "2026-01-06",
+              "likes": 274,
+              "views": 19757,
+              "tool": "Isaac Lab",
+              "robot": "Mobile robot",
+              "desc": "Developers need scalable, repeatable ways to test skills across tasks, robots, and environments. Introducing NVIDIA Isaac Lab-Arena, the…",
+              "url": "https://x.com/NVIDIARobotics/status/2008335841135849923"
+            },
+            {
+              "id": "2001291664044982475",
+              "user": "automo_emo",
+              "date": "2025-12-17",
+              "likes": 85,
+              "views": 16062,
+              "tool": "Isaac Lab",
+              "robot": "Humanoid",
+              "desc": "Running Isaac Lab's three biped scripts on Isaac Sim 4.5.0 — robots land softly (Japanese post)",
+              "url": "https://x.com/automo_emo/status/2001291664044982475"
+            },
+            {
+              "id": "2001318879843226072",
+              "user": "automo_emo",
+              "date": "2025-12-17",
+              "likes": 57,
+              "views": 15907,
+              "tool": "Isaac Lab",
+              "robot": "Humanoid",
+              "desc": "Swapping Unitree G1 for a custom humanoid model in Isaac Lab scripts on Isaac Sim (Japanese post)",
+              "url": "https://x.com/automo_emo/status/2001318879843226072"
+            },
+            {
+              "id": "2118751657169187110",
+              "user": "NVIDIARobotics",
+              "date": "2026-11-06",
+              "likes": 320,
+              "views": 15263,
+              "tool": "Isaac Lab",
+              "robot": "Robot arm",
+              "desc": "Scale up testing for complex robot manipulation. RoboDojo is now available on NVIDIA Isaac Lab-Arena, bringing challenging bimanual tasks…",
+              "url": "https://x.com/NVIDIARobotics/status/2118751657169187110"
+            },
+            {
+              "id": "1984227689885311080",
+              "user": "neka_nat",
+              "date": "2025-10-31",
+              "likes": 239,
+              "views": 12948,
+              "tool": "Isaac Lab",
+              "robot": "General / sim tool",
+              "desc": "MuJoCo-based robot-training simulator with an Isaac Lab-style API, installs with one uv command (Japanese post)",
+              "url": "https://x.com/neka_nat/status/1984227689885311080"
+            },
+            {
+              "id": "2010750653983859009",
+              "user": "rerundotio",
+              "date": "2026-01-12",
+              "likes": 125,
+              "views": 11334,
+              "tool": "Isaac Lab",
+              "robot": "General / sim tool",
+              "desc": "Did you know that @nvidia's Isaac Lab comes with a Rerun viewer?",
+              "url": "https://x.com/rerundotio/status/2010750653983859009"
+            },
+            {
+              "id": "2019696799091704199",
+              "user": "npaka123",
+              "date": "2026-02-06",
+              "likes": 72,
+              "views": 10867,
+              "tool": "Isaac Lab",
+              "robot": "General / sim tool",
+              "desc": "Trying Isaac Sim x Isaac Lab reinforcement learning on a DGX Spark (Japanese post)",
+              "url": "https://x.com/npaka123/status/2019696799091704199"
+            },
+            {
+              "id": "1931743949577711616",
+              "user": "adcock_brett",
+              "date": "2025-06-08",
+              "likes": 77,
+              "views": 9831,
+              "tool": "Isaac Lab",
+              "robot": "Humanoid",
+              "desc": "UCR Robotics shared new clips showcasing its 'Moby' humanoid's locomotion, including side stepping, ramp climbing, and backward walking…",
+              "url": "https://x.com/adcock_brett/status/1931743949577711616"
+            },
+            {
+              "id": "1885456801375703371",
+              "user": "NVIDIARobotics",
+              "date": "2025-01-31",
+              "likes": 158,
+              "views": 8843,
+              "tool": "Isaac Lab",
+              "robot": "General / sim tool",
+              "desc": "The newest releases to Sim and Isaac Lab help developers and researchers develop powered robots of all types. Learn how to get started with…",
+              "url": "https://x.com/NVIDIARobotics/status/1885456801375703371"
+            },
+            {
+              "id": "1948783983405224283",
+              "user": "kenny__shaw",
+              "date": "2025-07-25",
+              "likes": 131,
+              "views": 8696,
+              "tool": "Isaac Lab",
+              "robot": "Dexterous hand",
+              "desc": "LEAP Hand now supports Isaac Lab! (adding to Gym, Mujoco, Pybullet) This 1-axis reorientation uses purely the proprioception of the LEAP…",
+              "url": "https://x.com/kenny__shaw/status/1948783983405224283"
+            },
+            {
+              "id": "2118691293232603568",
+              "user": "LeoKharon",
+              "date": "2026-11-06",
+              "likes": 146,
+              "views": 7957,
+              "tool": "Isaac Lab",
+              "robot": "Humanoid",
+              "desc": "NEW HUMANOID CONTROL: Humanoids can now catch an object without falling! Called Reflex, for Visually Grounded Reactive Humanoid Control, it…",
+              "url": "https://x.com/LeoKharon/status/2118691293232603568"
+            },
+            {
+              "id": "1918565083073941602",
+              "user": "IlirAliu_",
+              "date": "2025-05-03",
+              "likes": 175,
+              "views": 7449,
+              "tool": "Isaac Lab",
+              "robot": "Robot arm",
+              "desc": "Making Sim2Real smoother for roboticists. [GitHub link in post ] This minimal toolkit lets you train a reinforcement learning policy in…",
+              "url": "https://x.com/IlirAliu_/status/1918565083073941602"
+            },
+            {
+              "id": "2039537311306703358",
+              "user": "YuXiang_IRVL",
+              "date": "2026-04-02",
+              "likes": 95,
+              "views": 7283,
+              "tool": "Isaac Lab",
+              "robot": "Dexterous hand",
+              "desc": "Training a policy across four different hands in NVIDIA Isaac Lab: Leap, Allegro, Shadow, and MANO (human hand). Very cool work from…",
+              "url": "https://x.com/YuXiang_IRVL/status/2039537311306703358"
+            },
+            {
+              "id": "2108730739743461536",
+              "user": "neka_nat",
+              "date": "2026-10-10",
+              "likes": 109,
+              "views": 7166,
+              "tool": "Isaac Lab",
+              "robot": "General / sim tool",
+              "desc": "Converter that turns a sim environment into MuJoCo / Isaac Lab formats (Japanese post)",
+              "url": "https://x.com/neka_nat/status/2108730739743461536"
+            },
+            {
+              "id": "1916570512328716468",
+              "user": "WevolverApp",
+              "date": "2025-04-27",
+              "likes": 116,
+              "views": 6614,
+              "tool": "Isaac Lab",
+              "robot": "Humanoid",
+              "desc": "Watch @BostonDynamics eAtlas robot successfully grasping industrial objects using DextrAH-RGB. The robot was trained completely in Isaac…",
+              "url": "https://x.com/WevolverApp/status/1916570512328716468"
+            },
+            {
+              "id": "2031266365349175452",
+              "user": "ManusMeta",
+              "date": "2026-03-10",
+              "likes": 15,
+              "views": 6158,
+              "tool": "Isaac Lab",
+              "robot": "Dexterous hand",
+              "desc": "Put on MANUS gloves, and teleoperate a 1:1 anthropomorphic 22-DoF Sharpa Wave hand inside NVIDIA Isaac Lab in real time. What this…",
+              "url": "https://x.com/ManusMeta/status/2031266365349175452"
+            },
+            {
+              "id": "1991546948118278560",
+              "user": "TairanHe99",
+              "date": "2025-11-20",
+              "likes": 40,
+              "views": 5766,
+              "tool": "Isaac Lab",
+              "robot": "General / sim tool",
+              "desc": "Data is the bottleneck of robot learning. The community relies heavily on expensive, slow, human-collected data. We flipped the script.…",
+              "url": "https://x.com/TairanHe99/status/1991546948118278560"
+            },
+            {
+              "id": "1899648413593125294",
+              "user": "8U_H8",
+              "date": "2025-03-12",
+              "likes": 84,
+              "views": 5696,
+              "tool": "Isaac Lab",
+              "robot": "Legged / quadruped",
+              "desc": "Spot-style quadruped trained in Isaac Lab for omnidirectional walking and turning, deployed sim2real (Japanese post)",
+              "url": "https://x.com/8U_H8/status/1899648413593125294"
+            },
+            {
+              "id": "2083357049803735294",
+              "user": "BlueBiped",
+              "date": "2026-08-01",
+              "likes": 61,
+              "views": 5051,
+              "tool": "Isaac Lab",
+              "robot": "General / sim tool",
+              "desc": "Starting sim2real with Isaac Lab + PPO, after MuJoCo + Dreamer (Japanese post)",
+              "url": "https://x.com/BlueBiped/status/2083357049803735294"
+            },
+            {
+              "id": "1896348824589000797",
+              "user": "8U_H8",
+              "date": "2025-03-02",
+              "likes": 19,
+              "views": 4993,
+              "tool": "Isaac Lab",
+              "robot": "Legged / quadruped",
+              "desc": "Spot walking RL in Isaac Lab — walks in many directions, unlike the earlier Genesis run (Japanese post)",
+              "url": "https://x.com/8U_H8/status/1896348824589000797"
+            },
+            {
+              "id": "2028127074121355527",
+              "user": "kabilankb2003",
+              "date": "2026-03-01",
+              "likes": 84,
+              "views": 4950,
+              "tool": "Isaac Lab",
+              "robot": "Mobile manipulation",
+              "desc": "Built XLeRobot IsaacLab a dual-arm mobile manipulator in NVIDIA Isaac Lab, powered by Dell Pro Max T2 Tower + NVIDIA RTX PRO 6000…",
+              "url": "https://x.com/kabilankb2003/status/2028127074121355527"
+            },
+            {
+              "id": "1961000807630794870",
+              "user": "Kufusha_Inc",
+              "date": "2025-08-28",
+              "likes": 27,
+              "views": 4787,
+              "tool": "Isaac Lab",
+              "robot": "Humanoid",
+              "desc": "Kufusha: Unitree G1 walking demo trained with RL in NVIDIA Isaac Lab (Japanese post)",
+              "url": "https://x.com/Kufusha_Inc/status/1961000807630794870"
+            },
+            {
+              "id": "2113407337314795961",
+              "user": "NVIDIARobotics",
+              "date": "2026-10-22",
+              "likes": 71,
+              "views": 4687,
+              "tool": "Isaac Lab",
+              "robot": "General / sim tool",
+              "desc": "Isaac Lab 3.0 lets you choose the physics and rendering backends that best fit your robot learning workload, as well as different…",
+              "url": "https://x.com/NVIDIARobotics/status/2113407337314795961"
+            },
+            {
+              "id": "2115463517381841139",
+              "user": "SediBY571",
+              "date": "2026-10-28",
+              "likes": 62,
+              "views": 4014,
+              "tool": "Isaac Lab",
+              "robot": "Robot arm",
+              "desc": "The @NVIDIARobotics Isaac Lab release last week is huge! We moved our pick-and-place environment to Isaac Lab 3.0 and measured the…",
+              "url": "https://x.com/SediBY571/status/2115463517381841139"
+            },
+            {
+              "id": "2120548620738929078",
+              "user": "robotensor_ai",
+              "date": "2026-11-11",
+              "likes": 30,
+              "views": 3191,
+              "tool": "Isaac Lab",
+              "robot": "General / sim tool",
+              "desc": "Skild AI's Steel: 8× More Parallel Industrial Robot Cells in Our Benchmark We integrated @SkildAI's newly open-sourced Steel physics solver…",
+              "url": "https://x.com/robotensor_ai/status/2120548620738929078"
+            },
+            {
+              "id": "2070492114660569502",
+              "user": "0xaiwhisperer",
+              "date": "2026-06-26",
+              "likes": 67,
+              "views": 3114,
+              "tool": "Isaac Lab",
+              "robot": "Humanoid",
+              "desc": "I spent days teaching a 3D-printed robot duck to walk. Most of that time, it was falling over. It's my own build of the Open Duck Mini. The…",
+              "url": "https://x.com/0xaiwhisperer/status/2070492114660569502"
+            },
+            {
+              "id": "2076321409396244716",
+              "user": "kabilankb2003",
+              "date": "2026-07-12",
+              "likes": 29,
+              "views": 3078,
+              "tool": "Isaac Lab",
+              "robot": "General / sim tool",
+              "desc": "Building an open-source GR00T N1.7 fine-tuning & benchmarking framework with Isaac Lab. One pipeline. One command. End-to-end training…",
+              "url": "https://x.com/kabilankb2003/status/2076321409396244716"
+            },
+            {
+              "id": "2015937868603011087",
+              "user": "DecartAI",
+              "date": "2026-01-27",
+              "likes": 22,
+              "views": 3000,
+              "tool": "Isaac Lab",
+              "robot": "General / sim tool",
+              "desc": "Use Lucy 2.0 to train robotic Visual-Language-Action (VLA) policies inside Nvidia Isaac Lab simulations.",
+              "url": "https://x.com/DecartAI/status/2015937868603011087"
+            },
+            {
+              "id": "2093979301809164519",
+              "user": "kabilankb2003",
+              "date": "2026-08-30",
+              "likes": 45,
+              "views": 2586,
+              "tool": "Isaac Lab",
+              "robot": "General / sim tool",
+              "desc": "Playing in Isaac Lab RL locomotion: MuJoCo → Isaac Lab + Newton Ball-kick RL training Github: @huggingface @pollenrobotics @NVIDIARobotics",
+              "url": "https://x.com/kabilankb2003/status/2093979301809164519"
+            },
+            {
+              "id": "1895344729702981646",
+              "user": "AresPjt2022",
+              "date": "2025-02-28",
+              "likes": 36,
+              "views": 2282,
+              "tool": "Isaac Lab",
+              "robot": "Mobile robot",
+              "desc": "RL training of ARES8 rover on Tharsis area. Nvidia Isaac Lab is used for simulation. (Tharsis 3d model is from NASA 3D resource) *scale is…",
+              "url": "https://x.com/AresPjt2022/status/1895344729702981646"
+            }
+          ]
+        },
+        {
+          "name": "mjlab",
+          "id": "mjlab",
+          "repos": [
+            {
+              "label": "github.com/mujocolab/mjlab",
+              "url": "https://github.com/mujocolab/mjlab"
+            }
+          ],
+          "posts": [
+            {
+              "id": "1972779153478107179",
+              "user": "kevin_zakka",
+              "date": "2025-09-29",
+              "likes": 461,
+              "views": 32522,
+              "tool": "mjlab",
+              "robot": "General / sim tool",
+              "desc": "Of course mjlab supports the native MuJoCo viewer. Makes it a breeze to pause, slow down, inspect contacts, perturb the robot, etc. There's…",
+              "url": "https://x.com/kevin_zakka/status/1972779153478107179"
+            },
+            {
+              "id": "2040285857605959816",
+              "user": "kevin_zakka",
+              "date": "2026-04-04",
+              "likes": 137,
+              "views": 25347,
+              "tool": "mjlab",
+              "robot": "General / sim tool",
+              "desc": "Ported over the getup tasks from playground to mjlab for my thesis defense. Will make them available in a separate repo so others can repro…",
+              "url": "https://x.com/kevin_zakka/status/2040285857605959816"
+            },
+            {
+              "id": "2049285189331992778",
+              "user": "kevin_zakka",
+              "date": "2026-04-29",
+              "likes": 203,
+              "views": 21427,
+              "tool": "mjlab",
+              "robot": "Robot arm",
+              "desc": "I trained a grasping policy on objects of various shapes and sizes using the new mjlab feature and this really cool pivot grasp strategy…",
+              "url": "https://x.com/kevin_zakka/status/2049285189331992778"
+            },
+            {
+              "id": "2120719474445955276",
+              "user": "kevin_zakka",
+              "date": "2026-11-12",
+              "likes": 523,
+              "views": 20698,
+              "tool": "mjlab",
+              "robot": "General / sim tool",
+              "desc": "mjlab adds tactile sensing",
+              "url": "https://x.com/kevin_zakka/status/2120719474445955276"
+            },
+            {
+              "id": "2008158453957624009",
+              "user": "kevin_zakka",
+              "date": "2026-01-05",
+              "likes": 205,
+              "views": 20157,
+              "tool": "mjlab",
+              "robot": "General / sim tool",
+              "desc": "Happy Monday! We just added raycast sensors to mjlab. They let a robot sample the scene with virtual rays, returning distances and surface…",
+              "url": "https://x.com/kevin_zakka/status/2008158453957624009"
+            },
+            {
+              "id": "2033026556453597538",
+              "user": "kevin_zakka",
+              "date": "2026-03-15",
+              "likes": 274,
+              "views": 20150,
+              "tool": "mjlab",
+              "robot": "General / sim tool",
+              "desc": "Coming soon to mjlab: heterogeneous worlds, aka every world gets its own object",
+              "url": "https://x.com/kevin_zakka/status/2033026556453597538"
+            },
+            {
+              "id": "2109046160564584696",
+              "user": "rohanpaul_ai",
+              "date": "2026-10-10",
+              "likes": 106,
+              "views": 19579,
+              "tool": "mjlab",
+              "robot": "Dexterous hand",
+              "desc": "Another beautiful robotic hand. WUJI trained its 20-joint robot hand, WUJI Hand 2, to spin a pen inside a physics simulator, then ran that…",
+              "url": "https://x.com/rohanpaul_ai/status/2109046160564584696"
+            },
+            {
+              "id": "1996990866154729829",
+              "user": "kevin_zakka",
+              "date": "2025-12-05",
+              "likes": 359,
+              "views": 18369,
+              "tool": "mjlab",
+              "robot": "Robot arm",
+              "desc": "mjlab RGB-D camera rendering: YAM arm solves cube lifting from 32×32 RGB frames in minutes",
+              "url": "https://x.com/kevin_zakka/status/1996990866154729829"
+            },
+            {
+              "id": "2021977598042288489",
+              "user": "kevin_zakka",
+              "date": "2026-02-12",
+              "likes": 157,
+              "views": 17238,
+              "tool": "mjlab",
+              "robot": "General / sim tool",
+              "desc": "New in mjlab from the amazing @ki_ki_ki1: 8 new terrains and a viser-based terrain visualizer",
+              "url": "https://x.com/kevin_zakka/status/2021977598042288489"
+            },
+            {
+              "id": "2017458015176429772",
+              "user": "kevin_zakka",
+              "date": "2026-01-31",
+              "likes": 311,
+              "views": 16671,
+              "tool": "mjlab",
+              "robot": "General / sim tool",
+              "desc": "A lot of people have been asking so I made a repo to show how easy it is to setup a custom robot in mjlab. You don't need to clone and copy…",
+              "url": "https://x.com/kevin_zakka/status/2017458015176429772"
+            },
+            {
+              "id": "2093230391243235350",
+              "user": "ttktjmt",
+              "date": "2026-08-28",
+              "likes": 108,
+              "views": 13102,
+              "tool": "mjlab",
+              "robot": "General / sim tool",
+              "desc": "Since it's powered by mjlab, I could quickly create an interactive web demo with mjswan.",
+              "url": "https://x.com/ttktjmt/status/2093230391243235350"
+            },
+            {
+              "id": "2065596379158986819",
+              "user": "luwu_dynamics",
+              "date": "2026-06-13",
+              "likes": 44,
+              "views": 12151,
+              "tool": "mjlab",
+              "robot": "Legged / quadruped",
+              "desc": "We just open-sourced luwu_mjlab: an RL training environment for Luwu Dynamics quadruped robots. Built on mjlab + MuJoCo Warp, it lets us…",
+              "url": "https://x.com/luwu_dynamics/status/2065596379158986819"
+            },
+            {
+              "id": "2120709296904458727",
+              "user": "Gorden_Sun",
+              "date": "2026-11-12",
+              "likes": 122,
+              "views": 11522,
+              "tool": "mjlab",
+              "robot": "Humanoid",
+              "desc": "SuperMimic: whole-body humanoid motion training with a single differentiable world model (Chinese post)",
+              "url": "https://x.com/Gorden_Sun/status/2120709296904458727"
+            },
+            {
+              "id": "1995648955133427905",
+              "user": "alescontrela",
+              "date": "2025-12-02",
+              "likes": 70,
+              "views": 10494,
+              "tool": "mjlab",
+              "robot": "Humanoid",
+              "desc": "Introducing Holosoma (Greek for “whole body”): an easy-to-use and unified control stack that runs across humanoids (G1, T1), quadrupeds…",
+              "url": "https://x.com/alescontrela/status/1995648955133427905"
+            },
+            {
+              "id": "2124240079208272330",
+              "user": "_ruoyiqiao",
+              "date": "2026-11-21",
+              "likes": 176,
+              "views": 9457,
+              "tool": "mjlab",
+              "robot": "Dexterous hand",
+              "desc": "Open-sourcing mjlab_hand: dexterous manipulation tasks in mjlab. From grasping and in-hand rotation to handovers, plate spinning, Baoding…",
+              "url": "https://x.com/_ruoyiqiao/status/2124240079208272330"
+            },
+            {
+              "id": "2073978574860874124",
+              "user": "_gijsdj",
+              "date": "2026-07-06",
+              "likes": 57,
+              "views": 9183,
+              "tool": "mjlab",
+              "robot": "Humanoid",
+              "desc": "this is not booster’s inhouse goalkeeper! this is a policy we trained using mjlab!",
+              "url": "https://x.com/_gijsdj/status/2073978574860874124"
+            },
+            {
+              "id": "2087797749076926845",
+              "user": "telekinesis_ai",
+              "date": "2026-08-13",
+              "likes": 162,
+              "views": 9035,
+              "tool": "mjlab",
+              "robot": "General / sim tool",
+              "desc": "Introducing RLbotics: our open-source Reinforcement Learning library for robotics. It's a GPU-accelerated RL library for robotics with…",
+              "url": "https://x.com/telekinesis_ai/status/2087797749076926845"
+            },
+            {
+              "id": "2110648178848469133",
+              "user": "observie",
+              "date": "2026-10-15",
+              "likes": 219,
+              "views": 8774,
+              "tool": "mjlab",
+              "robot": "General / sim tool",
+              "desc": "Agentic CAD: Simulate before you begin Train walking policies on a simple model built from your robot spec before you start detailed CAD.…",
+              "url": "https://x.com/observie/status/2110648178848469133"
+            },
+            {
+              "id": "2104714279152984151",
+              "user": "Sentdex",
+              "date": "2026-09-28",
+              "likes": 31,
+              "views": 7380,
+              "tool": "mjlab",
+              "robot": "General / sim tool",
+              "desc": "some improvement on the gait. mjlab is just too fast to iterate with",
+              "url": "https://x.com/Sentdex/status/2104714279152984151"
+            },
+            {
+              "id": "2076624680518111637",
+              "user": "simeon_ned",
+              "date": "2026-07-13",
+              "likes": 23,
+              "views": 7099,
+              "tool": "mjlab",
+              "robot": "Humanoid",
+              "desc": "We open-sourced WBC-Mjlab! One unified policy → get-up, dance, fight, sprint, sideflip on @UnitreeRobotics G1. Code: Try it in your browser:",
+              "url": "https://x.com/simeon_ned/status/2076624680518111637"
+            },
+            {
+              "id": "2121804851277451656",
+              "user": "LouisLeLay4",
+              "date": "2026-11-15",
+              "likes": 103,
+              "views": 6693,
+              "tool": "mjlab",
+              "robot": "Humanoid",
+              "desc": "CoRL was a blast, met a ton of great people! To celebrate, I taught a G1 to ride a mechanical bull the Texan way Inspired by…",
+              "url": "https://x.com/LouisLeLay4/status/2121804851277451656"
+            },
+            {
+              "id": "2090726676187783576",
+              "user": "ttktjmt",
+              "date": "2026-08-21",
+              "likes": 40,
+              "views": 5919,
+              "tool": "mjlab",
+              "robot": "General / sim tool",
+              "desc": "WBC-Mjlab is ported to mjswan Cloud Thank you @simeon_ned for this work! Give it a try",
+              "url": "https://x.com/ttktjmt/status/2090726676187783576"
+            },
+            {
+              "id": "2101093552738738416",
+              "user": "_gijsdj",
+              "date": "2026-09-18",
+              "likes": 64,
+              "views": 5608,
+              "tool": "mjlab",
+              "robot": "Humanoid",
+              "desc": "Introducing booster_mjlab! This is our Booster K1 mjlab setup! Including a velocity tracking task, motion tracking, an AMP implementation…",
+              "url": "https://x.com/_gijsdj/status/2101093552738738416"
+            },
+            {
+              "id": "2038417693624439070",
+              "user": "kevin_zakka",
+              "date": "2026-03-30",
+              "likes": 76,
+              "views": 5354,
+              "tool": "mjlab",
+              "robot": "General / sim tool",
+              "desc": "Another viser banger coming to mjlab. Scrub through the reference motion in the play script to find a desired \"start\" index. Nifty use of…",
+              "url": "https://x.com/kevin_zakka/status/2038417693624439070"
+            },
+            {
+              "id": "2120273734061932750",
+              "user": "kushalk_",
+              "date": "2026-11-10",
+              "likes": 56,
+              "views": 5032,
+              "tool": "mjlab",
+              "robot": "General / sim tool",
+              "desc": "@tylerlum23 and I have been busy bringing Play2Perfect to new robots and simulators! Here’s a sneak peek at two robot setups in IsaacLab…",
+              "url": "https://x.com/kushalk_/status/2120273734061932750"
+            },
+            {
+              "id": "2066784891488932006",
+              "user": "AliaHumanoid",
+              "date": "2026-06-16",
+              "likes": 87,
+              "views": 4632,
+              "tool": "mjlab",
+              "robot": "Humanoid",
+              "desc": "This is what happens when you stop telling a humanoid how to walk — and start showing it one motion to imitate. Left: a hand-crafted reward…",
+              "url": "https://x.com/AliaHumanoid/status/2066784891488932006"
+            },
+            {
+              "id": "2121596598459449359",
+              "user": "ZhiSu22",
+              "date": "2026-11-14",
+              "likes": 56,
+              "views": 2889,
+              "tool": "mjlab",
+              "robot": "Humanoid",
+              "desc": "I recently found that the equivariant PPO (PPOeqic) from our IROS'24 paper \"Leveraging Symmetry in RL-based Legged Locomotion Control\" is…",
+              "url": "https://x.com/ZhiSu22/status/2121596598459449359"
+            },
+            {
+              "id": "2127025562942124533",
+              "user": "LeoKharon",
+              "date": "2026-11-29",
+              "likes": 62,
+              "views": 2881,
+              "tool": "mjlab",
+              "robot": "Humanoid",
+              "desc": "NEW ROBOT MODEL: One model to control all humanoids! MorphMimic is a motion-tracking system that drives three different humanoid robots…",
+              "url": "https://x.com/LeoKharon/status/2127025562942124533"
+            },
+            {
+              "id": "2117073066983637424",
+              "user": "_gijsdj",
+              "date": "2026-11-02",
+              "likes": 29,
+              "views": 1209,
+              "tool": "mjlab",
+              "robot": "General / sim tool",
+              "desc": "new sim2sim target. this is running actual policies trained using mjlab in minecraft!",
+              "url": "https://x.com/_gijsdj/status/2117073066983637424"
+            }
+          ]
+        },
+        {
+          "name": "ManiSkill",
+          "id": "maniskill",
+          "repos": [
+            {
+              "label": "github.com/haosulab/ManiSkill",
+              "url": "https://github.com/haosulab/ManiSkill"
+            }
+          ],
+          "posts": [
+            {
+              "id": "2028606801193951684",
+              "user": "aalmuzairee",
+              "date": "2026-03-02",
+              "likes": 323,
+              "views": 45847,
+              "tool": "ManiSkill",
+              "robot": "Robot arm",
+              "desc": "crazy that you can train a visual RL policy in simulation, in only a few minutes, and deploy zero shot to the real robot to do these tasks…",
+              "url": "https://x.com/aalmuzairee/status/2028606801193951684"
+            },
+            {
+              "id": "2077435178394554822",
+              "user": "pham_blnh",
+              "date": "2026-07-15",
+              "likes": 67,
+              "views": 26451,
+              "tool": "ManiSkill",
+              "robot": "Robot arm",
+              "desc": "so-frame now supports maniskill you can try training a pick-and-place task using nothing but vision thanks @PrathamJainAI for the lead on…",
+              "url": "https://x.com/pham_blnh/status/2077435178394554822"
+            },
+            {
+              "id": "1933658984256581741",
+              "user": "Stone_Tao",
+              "date": "2025-06-13",
+              "likes": 221,
+              "views": 23811,
+              "tool": "ManiSkill",
+              "robot": "Robot arm",
+              "desc": "Code/tutorial released forLeRobot zero-shot visual sim2real Reinforcement Learning! Train your SO100 robot in ManiSkill's fast…",
+              "url": "https://x.com/Stone_Tao/status/1933658984256581741"
+            },
+            {
+              "id": "1945934661642801582",
+              "user": "VectorWang2",
+              "date": "2025-07-17",
+              "likes": 275,
+              "views": 20142,
+              "tool": "ManiSkill",
+              "robot": "Mobile manipulation",
+              "desc": "XLeRobot Sim2real RL: Only 1hr RL training in pure simulation (Maniskill) with a 4090 GPU and then we got this. Faster and smoother than…",
+              "url": "https://x.com/VectorWang2/status/1945934661642801582"
+            },
+            {
+              "id": "1894541706269544524",
+              "user": "Stone_Tao",
+              "date": "2025-02-26",
+              "likes": 200,
+              "views": 20124,
+              "tool": "ManiSkill",
+              "robot": "Robot arm",
+              "desc": "diffusion policy learning to draw triangles on a canvas from vision, code for this was just released! Not too hard in fact, and I think…",
+              "url": "https://x.com/Stone_Tao/status/1894541706269544524"
+            },
+            {
+              "id": "1932858173008032113",
+              "user": "Stone_Tao",
+              "date": "2025-06-11",
+              "likes": 170,
+              "views": 18842,
+              "tool": "ManiSkill",
+              "robot": "Robot arm",
+              "desc": "sneak peek of what @Xander_Hin and I will show next week at RSS 2025 for the maniskill demo session: Zero shot visual sim2real (basic)…",
+              "url": "https://x.com/Stone_Tao/status/1932858173008032113"
+            },
+            {
+              "id": "1910101218241978537",
+              "user": "Stone_Tao",
+              "date": "2025-04-09",
+              "likes": 233,
+              "views": 13525,
+              "tool": "ManiSkill",
+              "robot": "Robot arm",
+              "desc": "as someone who started in rl, I check if manipulation robots are modelled well and run fine in sim by checking if they can learn to pick up…",
+              "url": "https://x.com/Stone_Tao/status/1910101218241978537"
+            },
+            {
+              "id": "2029903049175748733",
+              "user": "tirth_gada",
+              "date": "2026-03-06",
+              "likes": 108,
+              "views": 12548,
+              "tool": "ManiSkill",
+              "robot": "Robot arm",
+              "desc": "We all have seen flow policies perform amazingly in generative modeling. But what about pure robotics? Introducing Flow-Skill: FPO++…",
+              "url": "https://x.com/tirth_gada/status/2029903049175748733"
+            },
+            {
+              "id": "1940988924232695899",
+              "user": "Stone_Tao",
+              "date": "2025-07-04",
+              "likes": 176,
+              "views": 12374,
+              "tool": "ManiSkill",
+              "robot": "General / sim tool",
+              "desc": "Awesome to see people reproducing the accessible @LeRobotHF zero-shot sim2real project! Trained for just 90 min in ManiSkill and deployed…",
+              "url": "https://x.com/Stone_Tao/status/1940988924232695899"
+            },
+            {
+              "id": "2064939331316584489",
+              "user": "DJiafei",
+              "date": "2026-06-11",
+              "likes": 45,
+              "views": 7120,
+              "tool": "ManiSkill",
+              "robot": "Robot arm",
+              "desc": "Code for sim eval can be ran from here: Cool thing is that MolmoAct2 works out-of-the-box on Franka too in Maniskill.",
+              "url": "https://x.com/DJiafei/status/2064939331316584489"
+            },
+            {
+              "id": "1902753198739456169",
+              "user": "Stone_Tao",
+              "date": "2025-03-20",
+              "likes": 142,
+              "views": 6829,
+              "tool": "ManiSkill",
+              "robot": "General / sim tool",
+              "desc": "some exciting news, ManiSkill/SAPIEN now has experimental support for MacOS w/ CPU simulation and rendering. You can now do your local…",
+              "url": "https://x.com/Stone_Tao/status/1902753198739456169"
+            },
+            {
+              "id": "1949785319743881234",
+              "user": "seeedstudio",
+              "date": "2025-07-28",
+              "likes": 23,
+              "views": 4307,
+              "tool": "ManiSkill",
+              "robot": "Mobile manipulation",
+              "desc": "Train in Sim. Deploy in Reality. In 1 Hour. Excited to share this community project: lerobot-, trained a policy in (PPO, only RGB input) on…",
+              "url": "https://x.com/seeedstudio/status/1949785319743881234"
+            },
+            {
+              "id": "2119879526348095545",
+              "user": "RudraNares37151",
+              "date": "2026-11-09",
+              "likes": 25,
+              "views": 1501,
+              "tool": "ManiSkill",
+              "robot": "Robot arm",
+              "desc": "Been working with Squint ( fast visual RL for the SO-101 arm. Added my own task to the ManiSkill env: a red cube and a blue can on every…",
+              "url": "https://x.com/RudraNares37151/status/2119879526348095545"
+            },
+            {
+              "id": "2028811603085529384",
+              "user": "robotsdigest",
+              "date": "2026-03-03",
+              "likes": 15,
+              "views": 1131,
+              "tool": "ManiSkill",
+              "robot": "Robot arm",
+              "desc": "Results on the SO-101 task set in ManiSkill3: 96.1% sim success 91.3% real-world success All trained in 15 minutes on a single RTX 3090…",
+              "url": "https://x.com/robotsdigest/status/2028811603085529384"
+            }
+          ]
+        },
+        {
+          "name": "robosuite / RoboCasa / LIBERO",
+          "id": "robosuite-robocasa-libero",
+          "repos": [
+            {
+              "label": "robosuite",
+              "url": "https://github.com/ARISE-Initiative/robosuite"
+            },
+            {
+              "label": "RoboCasa",
+              "url": "https://github.com/robocasa/robocasa"
+            },
+            {
+              "label": "LIBERO",
+              "url": "https://github.com/Lifelong-Robot-Learning/LIBERO"
+            }
+          ],
+          "posts": [
+            {
+              "id": "2015113423831630241",
+              "user": "moo_jin_kim",
+              "date": "2026-01-24",
+              "likes": 867,
+              "views": 153120,
+              "tool": "robosuite / RoboCasa / LIBERO",
+              "robot": "General / sim tool",
+              "desc": "Cosmos Policy: robot policy on a video-diffusion backbone, SOTA on LIBERO (98.5%), RoboCasa (67.1%) and ALOHA (93.6%)",
+              "url": "https://x.com/moo_jin_kim/status/2015113423831630241"
+            },
+            {
+              "id": "1895496427406872881",
+              "user": "moo_jin_kim",
+              "date": "2025-02-28",
+              "likes": 396,
+              "views": 84675,
+              "tool": "robosuite / RoboCasa / LIBERO",
+              "robot": "General / sim tool",
+              "desc": "Introducing OFT—an Optimized Fine-Tuning recipe for VLAs! Fine-tuning OpenVLA w/ OFT, we see: -25-50x faster inference -SOTA 97.1% avg SR…",
+              "url": "https://x.com/moo_jin_kim/status/1895496427406872881"
+            },
+            {
+              "id": "2111127089428701366",
+              "user": "guanzhi_wang",
+              "date": "2026-10-16",
+              "likes": 312,
+              "views": 30139,
+              "tool": "robosuite / RoboCasa / LIBERO",
+              "robot": "Robot arm",
+              "desc": "ASPIRE open-sourced: self-improving robot-coding agent framework, tested on LIBERO / robosuite-style sim benchmarks",
+              "url": "https://x.com/guanzhi_wang/status/2111127089428701366"
+            },
+            {
+              "id": "2028546069500699075",
+              "user": "yukez",
+              "date": "2026-03-02",
+              "likes": 338,
+              "views": 25070,
+              "tool": "robosuite / RoboCasa / LIBERO",
+              "robot": "Mobile manipulation",
+              "desc": "Today, we publicly released RoboCasa365, a large-scale simulation benchmark for training and systematically evaluating generalist robot…",
+              "url": "https://x.com/yukez/status/2028546069500699075"
+            },
+            {
+              "id": "2028564042437255571",
+              "user": "snasiriany",
+              "date": "2026-03-02",
+              "likes": 165,
+              "views": 12327,
+              "tool": "robosuite / RoboCasa / LIBERO",
+              "robot": "Legged / quadruped",
+              "desc": "Proud to share the final project of my PhD, RoboCasa365! There has been so much progress in robot learning in the last couple of years but…",
+              "url": "https://x.com/snasiriany/status/2028564042437255571"
+            },
+            {
+              "id": "2073772226592068036",
+              "user": "HuggingPapers",
+              "date": "2026-07-05",
+              "likes": 153,
+              "views": 9691,
+              "tool": "robosuite / RoboCasa / LIBERO",
+              "robot": "Robot arm",
+              "desc": "NVIDIA just released a finetuned GR00T N1.7 robot policy on Hugging Face Trained on the LIBERO benchmark for Panda arm manipulation Ready…",
+              "url": "https://x.com/HuggingPapers/status/2073772226592068036"
+            },
+            {
+              "id": "2036754438803824967",
+              "user": "JunweiLiangCMU",
+              "date": "2026-03-25",
+              "likes": 66,
+              "views": 8733,
+              "tool": "robosuite / RoboCasa / LIBERO",
+              "robot": "Humanoid",
+              "desc": "Meet DiT4DiT, the FIRST video generation architecture for humanoid robot control. By treating video generation as a world model, we give…",
+              "url": "https://x.com/JunweiLiangCMU/status/2036754438803824967"
+            },
+            {
+              "id": "1970881073883353313",
+              "user": "jadechoghari",
+              "date": "2025-09-24",
+              "likes": 60,
+              "views": 6010,
+              "tool": "robosuite / RoboCasa / LIBERO",
+              "robot": "General / sim tool",
+              "desc": "Excited to announce: LIBERO is now merged into @LeRobotHF with multi-task evaluation support, train on LIBERO datasets, evaluate across…",
+              "url": "https://x.com/jadechoghari/status/1970881073883353313"
+            },
+            {
+              "id": "1978868597243216251",
+              "user": "imankitgoyal",
+              "date": "2025-10-16",
+              "likes": 43,
+              "views": 3831,
+              "tool": "robosuite / RoboCasa / LIBERO",
+              "robot": "General / sim tool",
+              "desc": "Introducing VLA-0 The entire architecture: Prompt a VLM to output actions as text. That's it. No new components. No change to VLM…",
+              "url": "https://x.com/imankitgoyal/status/1978868597243216251"
+            },
+            {
+              "id": "2039342184445698382",
+              "user": "letian_fu",
+              "date": "2026-04-01",
+              "likes": 14,
+              "views": 3778,
+              "tool": "robosuite / RoboCasa / LIBERO",
+              "robot": "General / sim tool",
+              "desc": "At the core of CaP-X is CaP-Gym: an open-source simulation playground for robot agents spanning 187 community standard tasks: robosuite…",
+              "url": "https://x.com/letian_fu/status/2039342184445698382"
+            },
+            {
+              "id": "2122406878726775168",
+              "user": "robotsdigest",
+              "date": "2026-11-16",
+              "likes": 50,
+              "views": 2081,
+              "tool": "robosuite / RoboCasa / LIBERO",
+              "robot": "General / sim tool",
+              "desc": "What if a robot could practice inside a learned simulator, then perform better in a standard physics simulator? PrimeSim does exactly that.…",
+              "url": "https://x.com/robotsdigest/status/2122406878726775168"
+            },
+            {
+              "id": "2110256743880020118",
+              "user": "sarthak215s",
+              "date": "2026-10-14",
+              "likes": 8,
+              "views": 342,
+              "tool": "robosuite / RoboCasa / LIBERO",
+              "robot": "Mobile manipulation",
+              "desc": "SmolWAM scores 95.5% on Libero. I dropped it into RoboCasa kitchens with zero fine-tuning. It went 0 for 30. It still works in…",
+              "url": "https://x.com/sarthak215s/status/2110256743880020118"
+            }
+          ]
+        },
+        {
+          "name": "MuJoCo Playground",
+          "id": "mujoco-playground",
+          "repos": [
+            {
+              "label": "github.com/google-deepmind/mujoco_playground",
+              "url": "https://github.com/google-deepmind/mujoco_playground"
+            }
+          ],
+          "posts": [
+            {
+              "id": "2064707737410322587",
+              "user": "yacineMTB",
+              "date": "2026-06-10",
+              "likes": 309,
+              "views": 30301,
+              "tool": "MuJoCo Playground",
+              "robot": "General / sim tool",
+              "desc": "I've gotten a mujoco sim RL training loop for a unitree robot at 200k SPS. I'm looking into the physics for friction, contact dynamics. My…",
+              "url": "https://x.com/yacineMTB/status/2064707737410322587"
+            },
+            {
+              "id": "1889787990718779793",
+              "user": "kevin_zakka",
+              "date": "2025-02-12",
+              "likes": 438,
+              "views": 30073,
+              "tool": "MuJoCo Playground",
+              "robot": "Humanoid",
+              "desc": "We've just added the @boosterobotics T1 Humanoid to MuJoCo Playground, with code to train a joystick controller as well as a deployable…",
+              "url": "https://x.com/kevin_zakka/status/1889787990718779793"
+            },
+            {
+              "id": "1992005969644249229",
+              "user": "YuXiang_IRVL",
+              "date": "2025-11-21",
+              "likes": 211,
+              "views": 24773,
+              "tool": "MuJoCo Playground",
+              "robot": "Dexterous hand",
+              "desc": "Sim-to-real gap is not easy in dexterous manipulation. It’s hard to make sim and real match. We’re struggling to transfer a well-trained…",
+              "url": "https://x.com/YuXiang_IRVL/status/1992005969644249229"
+            },
+            {
+              "id": "2120503678574506150",
+              "user": "albacnt",
+              "date": "2026-11-11",
+              "likes": 61,
+              "views": 18355,
+              "tool": "MuJoCo Playground",
+              "robot": "Humanoid",
+              "desc": "GOOGLE DEEPMIND HAS OPEN-SOURCED A ROBOT SIMULATOR MuJoCo Playground lets you train robots inside a physics simulator before deploying them…",
+              "url": "https://x.com/albacnt/status/2120503678574506150"
+            },
+            {
+              "id": "1936461987225161801",
+              "user": "carlo_sferrazza",
+              "date": "2025-06-21",
+              "likes": 127,
+              "views": 16278,
+              "tool": "MuJoCo Playground",
+              "robot": "General / sim tool",
+              "desc": "Sim2real is getting so mature that with great hardware (thanks @clemens_chr @katzschmann), you can get things running in just days We are…",
+              "url": "https://x.com/carlo_sferrazza/status/1936461987225161801"
+            },
+            {
+              "id": "1880267186461106183",
+              "user": "samianholt",
+              "date": "2025-01-17",
+              "likes": 73,
+              "views": 8652,
+              "tool": "MuJoCo Playground",
+              "robot": "General / sim tool",
+              "desc": "Thanks for the shout-out, @m_wulfmeier! Thrilled to open-source the non-prehensile block reorientation setup from my @GoogleDeepMind…",
+              "url": "https://x.com/samianholt/status/1880267186461106183"
+            },
+            {
+              "id": "1972872069085106412",
+              "user": "H0meMadeGarbage",
+              "date": "2025-09-30",
+              "likes": 23,
+              "views": 4668,
+              "tool": "MuJoCo Playground",
+              "robot": "Humanoid",
+              "desc": "Getting Berkeley Humanoid training running in MuJoCo Playground — it started walking (Japanese post)",
+              "url": "https://x.com/H0meMadeGarbage/status/1972872069085106412"
+            },
+            {
+              "id": "2119840060212167121",
+              "user": "DynamicWebPaige",
+              "date": "2026-11-09",
+              "likes": 35,
+              "views": 2567,
+              "tool": "MuJoCo Playground",
+              "robot": "General / sim tool",
+              "desc": "robotics simulation just leveled up massively. MuJoCo 4.0 + MuJoCo Playground 1.0 are here! Zero-install web viewer ( + Filament PBR and…",
+              "url": "https://x.com/DynamicWebPaige/status/2119840060212167121"
+            },
+            {
+              "id": "1928127715888222657",
+              "user": "younggyoseo",
+              "date": "2025-05-29",
+              "likes": 20,
+              "views": 2414,
+              "tool": "MuJoCo Playground",
+              "robot": "Humanoid",
+              "desc": "N] FastTD3 isn’t just fast -- it’s capable. It solves challenging HumanoidBench tasks with dexterous hands in under 3 hours, and solves…",
+              "url": "https://x.com/younggyoseo/status/1928127715888222657"
+            },
+            {
+              "id": "1928127717670543459",
+              "user": "younggyoseo",
+              "date": "2025-05-29",
+              "likes": 21,
+              "views": 2227,
+              "tool": "MuJoCo Playground",
+              "robot": "Humanoid",
+              "desc": "N] We even did zero-shot sim-to-real transfer to the Booster T1 humanoid -- directly from the amazingly easy-to-use MuJoCo Playground!…",
+              "url": "https://x.com/younggyoseo/status/1928127717670543459"
+            },
+            {
+              "id": "1899333797331517505",
+              "user": "yarden_as",
+              "date": "2025-03-11",
+              "likes": 20,
+              "views": 643,
+              "tool": "MuJoCo Playground",
+              "robot": "Legged / quadruped",
+              "desc": "Behind the scenes/in the making @eastskykang and myself running SAC, on Go1. (trained with MuJoCo Playground) fun times :)",
+              "url": "https://x.com/yarden_as/status/1899333797331517505"
+            }
+          ]
+        },
+        {
+          "name": "Habitat",
+          "id": "habitat",
+          "repos": [
+            {
+              "label": "github.com/facebookresearch/habitat-lab",
+              "url": "https://github.com/facebookresearch/habitat-lab"
+            }
+          ],
+          "posts": [
+            {
+              "id": "2049855928414118208",
+              "user": "pengsida",
+              "date": "2026-04-30",
+              "likes": 190,
+              "views": 12431,
+              "tool": "Habitat",
+              "robot": "Mobile robot",
+              "desc": "Happy to introduce Habitat-GS, a non-intrusive extension of Habitat-Sim that brings dynamic Gaussian Splatting for photorealistic rendering…",
+              "url": "https://x.com/pengsida/status/2049855928414118208"
+            },
+            {
+              "id": "2044446412033675457",
+              "user": "_akhaliq",
+              "date": "2026-04-15",
+              "likes": 98,
+              "views": 11058,
+              "tool": "Habitat",
+              "robot": "Mobile robot",
+              "desc": "Habitat-GS A High-Fidelity Navigation Simulator with Dynamic Gaussian Splatting paper:",
+              "url": "https://x.com/_akhaliq/status/2044446412033675457"
+            },
+            {
+              "id": "2102274312178905237",
+              "user": "broodsugar",
+              "date": "2026-09-22",
+              "likes": 90,
+              "views": 8820,
+              "tool": "Habitat",
+              "robot": "General / sim tool",
+              "desc": "Some cool wip at @Auki's lab in HK: Combining Han Ruihua (@HKUniversity)'s IR-SIM with @Meta's Habitat, allowing a simulated robot to…",
+              "url": "https://x.com/broodsugar/status/2102274312178905237"
+            },
+            {
+              "id": "2073965160558145851",
+              "user": "rsasaki0109",
+              "date": "2026-07-06",
+              "likes": 137,
+              "views": 8490,
+              "tool": "Habitat",
+              "robot": "Mobile robot",
+              "desc": "[ECCV 2026] Habitat-GS: A High-Fidelity Navigation Simulator with Dynamic Gaussian Splatting",
+              "url": "https://x.com/rsasaki0109/status/2073965160558145851"
+            },
+            {
+              "id": "2109828545744916614",
+              "user": "pengsida",
+              "date": "2026-10-13",
+              "likes": 63,
+              "views": 3622,
+              "tool": "Habitat",
+              "robot": "Mobile robot",
+              "desc": "Excited to introduce SuperNav — bringing CodeX-like agents into the physical world! Can accomplish any task in any scene. Thousands of…",
+              "url": "https://x.com/pengsida/status/2109828545744916614"
+            },
+            {
+              "id": "1896658902818926889",
+              "user": "YuncongYY",
+              "date": "2025-03-03",
+              "likes": 9,
+              "views": 1231,
+              "tool": "Habitat",
+              "robot": "General / sim tool",
+              "desc": "Check out our demo on the Habitat-sim, where 3D-Mem tackles a lifelong Embodied Q&A episode, sequentially answering 6–8 questions about the…",
+              "url": "https://x.com/YuncongYY/status/1896658902818926889"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Specialized simulation",
+      "id": "specialized-simulation",
+      "tools": [
+        {
+          "name": "CARLA",
+          "id": "carla",
+          "repos": [
+            {
+              "label": "github.com/carla-simulator/carla",
+              "url": "https://github.com/carla-simulator/carla"
+            }
+          ],
+          "posts": [
+            {
+              "id": "2050264374653456724",
+              "user": "droneforge",
+              "date": "2026-05-01",
+              "likes": 320,
+              "views": 21723,
+              "tool": "CARLA",
+              "robot": "Drone",
+              "desc": "New Drone Sim: 4.22.26 CARLA-Air: Unified Simulation for Aerial-Ground Embodied Intelligence Researchers built a single simulator where…",
+              "url": "https://x.com/droneforge/status/2050264374653456724"
+            },
+            {
+              "id": "2122630826152104202",
+              "user": "carlasimulator",
+              "date": "2026-11-17",
+              "likes": 292,
+              "views": 18339,
+              "tool": "CARLA",
+              "robot": "Driving / AV",
+              "desc": "CARLA 1.0 is out!!! Unreal Engine 5.8, agentic CARLA (64 skills + MCP), NVIDIA NuRec, Cosmos and DLSS 4.5, ray-traced lens cameras…",
+              "url": "https://x.com/carlasimulator/status/2122630826152104202"
+            },
+            {
+              "id": "2077053102805377460",
+              "user": "AutowareFdn",
+              "date": "2026-07-14",
+              "likes": 211,
+              "views": 16902,
+              "tool": "CARLA",
+              "robot": "Driving / AV",
+              "desc": "Open-source L2 ADAS for automotive OEMs Introducing Vision Pilot with CARLA - you can now run the open-source Vision Pilot L2 ADAS system…",
+              "url": "https://x.com/AutowareFdn/status/2077053102805377460"
+            },
+            {
+              "id": "2098323112290865470",
+              "user": "RT_Visual_on_X",
+              "date": "2026-09-11",
+              "likes": 33,
+              "views": 14149,
+              "tool": "CARLA",
+              "robot": "Driving / AV",
+              "desc": "DEAD FLY’S BRAIN learns to drive a car The same fly-brain model that played Beat Saber is now behind the wheel in the CARLA driving…",
+              "url": "https://x.com/RT_Visual_on_X/status/2098323112290865470"
+            },
+            {
+              "id": "2014248991819813148",
+              "user": "longyikim",
+              "date": "2026-01-22",
+              "likes": 103,
+              "views": 7231,
+              "tool": "CARLA",
+              "robot": "Driving / AV",
+              "desc": "GS renderer integrate with Carla. All the physics work in simulation software, the renderer only do fast rendering things.",
+              "url": "https://x.com/longyikim/status/2014248991819813148"
+            },
+            {
+              "id": "1906319130635985202",
+              "user": "4310sy",
+              "date": "2025-03-30",
+              "likes": 97,
+              "views": 5969,
+              "tool": "CARLA",
+              "robot": "Driving / AV",
+              "desc": "Carla E2E AV Stack This repository contains the code for an end-to-end autonomous vehicle stack, including perception, planning, and…",
+              "url": "https://x.com/4310sy/status/1906319130635985202"
+            },
+            {
+              "id": "2128759303494586592",
+              "user": "lossfunk",
+              "date": "2026-12-04",
+              "likes": 87,
+              "views": 3825,
+              "tool": "CARLA",
+              "robot": "Driving / AV",
+              "desc": "We are building a self-driving testbed in CARLA: 200 cars, 200 pedestrians, traffic lights, potholes, and an ego car seeing through six…",
+              "url": "https://x.com/lossfunk/status/2128759303494586592"
+            },
+            {
+              "id": "1944754757618540791",
+              "user": "OpenCVUniverse",
+              "date": "2025-07-14",
+              "likes": 72,
+              "views": 3654,
+              "tool": "CARLA",
+              "robot": "Driving / AV",
+              "desc": "SimLingo: Vision-Only Closed-Loop Autonomous Driving with Language-Action Alignment SimLingo unifies autonomous driving, vision-language…",
+              "url": "https://x.com/OpenCVUniverse/status/1944754757618540791"
+            },
+            {
+              "id": "2122721429565120840",
+              "user": "carlasimulator",
+              "date": "2026-11-17",
+              "likes": 45,
+              "views": 2054,
+              "tool": "CARLA",
+              "robot": "Driving / AV",
+              "desc": "CARLA 1.0 sensors • Cameras path traced through real lens models • Profiles calibrated against real datasets • DLSS 4.5 • Hybrid…",
+              "url": "https://x.com/carlasimulator/status/2122721429565120840"
+            },
+            {
+              "id": "2123008321221185653",
+              "user": "carlasimulator",
+              "date": "2026-11-18",
+              "likes": 45,
+              "views": 2003,
+              "tool": "CARLA",
+              "robot": "Driving / AV",
+              "desc": "NVIDIA Alpamayo 2 Super drives a NuRec reconstruction of a real road, in closed loop, inside CARLA 1.0. CARLA does the physics and control…",
+              "url": "https://x.com/carlasimulator/status/2123008321221185653"
+            },
+            {
+              "id": "2123083819196502116",
+              "user": "carlasimulator",
+              "date": "2026-11-18",
+              "likes": 29,
+              "views": 1530,
+              "tool": "CARLA",
+              "robot": "Driving / AV",
+              "desc": "A Scenic cut-in, with a CARLA car, inside a NuRec reconstruction of a real highway. Path traced through the real camera's lens, with ground…",
+              "url": "https://x.com/carlasimulator/status/2123083819196502116"
+            },
+            {
+              "id": "2122676126749450705",
+              "user": "carlasimulator",
+              "date": "2026-11-17",
+              "likes": 25,
+              "views": 1119,
+              "tool": "CARLA",
+              "robot": "Driving / AV",
+              "desc": "\"Spawn heavy traffic and make it rain at dusk.\" In CARLA 1.0 your AI agent does it for you, following 64 procedures vetted by the CARLA…",
+              "url": "https://x.com/carlasimulator/status/2122676126749450705"
+            },
+            {
+              "id": "2124805162569015747",
+              "user": "carlasimulator",
+              "date": "2026-11-23",
+              "likes": 24,
+              "views": 952,
+              "tool": "CARLA",
+              "robot": "Driving / AV",
+              "desc": "Town12, about 10 x 10 km, streams through World Partition in CARLA 1.0. From the Python API it is a map like any other. AdditionalMaps adds…",
+              "url": "https://x.com/carlasimulator/status/2124805162569015747"
+            },
+            {
+              "id": "2099192075241791805",
+              "user": "enginee81449067",
+              "date": "2026-09-13",
+              "likes": 31,
+              "views": 931,
+              "tool": "CARLA",
+              "robot": "Driving / AV",
+              "desc": "Been working on a bunch of things lately One of them is my GSoC project bringing LiDAR perception from CARLA into an Automotive Grade Linux…",
+              "url": "https://x.com/enginee81449067/status/2099192075241791805"
+            }
+          ]
+        },
+        {
+          "name": "PX4 + Gazebo",
+          "id": "px4-gazebo",
+          "repos": [
+            {
+              "label": "github.com/PX4/PX4-Autopilot",
+              "url": "https://github.com/PX4/PX4-Autopilot"
+            }
+          ],
+          "posts": [
+            {
+              "id": "2048109805194092768",
+              "user": "raysan5",
+              "date": "2026-04-25",
+              "likes": 249,
+              "views": 12615,
+              "tool": "PX4 + Gazebo",
+              "robot": "Drone",
+              "desc": "Another amazing project made with : Hawkeye A real-time 3D multi-drone flight visualizer for PX4, the open-source autopilot stack for…",
+              "url": "https://x.com/raysan5/status/2048109805194092768"
+            },
+            {
+              "id": "2105004831178096795",
+              "user": "Alacritic_Super",
+              "date": "2026-09-29",
+              "likes": 188,
+              "views": 8523,
+              "tool": "PX4 + Gazebo",
+              "robot": "Drone",
+              "desc": "What If a Drone Could Navigate Without GPS? This open-source project builds a PX4 and ROS 2 navigation stack for drones flying indoors or…",
+              "url": "https://x.com/Alacritic_Super/status/2105004831178096795"
+            },
+            {
+              "id": "2128535076287721582",
+              "user": "foxglove",
+              "date": "2026-12-03",
+              "likes": 60,
+              "views": 2680,
+              "tool": "PX4 + Gazebo",
+              "robot": "Drone",
+              "desc": "PteroSim by @PteroLabsAI in numbers: - 8 X500s in one forest, on one laptop - 8 PX4 SITL instances - 240 Hz flight dynamics from JSBSim …",
+              "url": "https://x.com/foxglove/status/2128535076287721582"
+            },
+            {
+              "id": "2063596685771845753",
+              "user": "ayushagarwal027",
+              "date": "2026-06-07",
+              "likes": 20,
+              "views": 1443,
+              "tool": "PX4 + Gazebo",
+              "robot": "Drone",
+              "desc": "Thanks to @yehor_smoliakov for the heads up mavsim : is a Rust-native rewrite of a drone flight simulator with MAVLink/PX4 SITL…",
+              "url": "https://x.com/ayushagarwal027/status/2063596685771845753"
+            },
+            {
+              "id": "2074770878836216178",
+              "user": "kanetugu2020",
+              "date": "2026-07-08",
+              "likes": 14,
+              "views": 1254,
+              "tool": "PX4 + Gazebo",
+              "robot": "Drone",
+              "desc": "PID params tuned in Hakoniwa Drone PRO with PX4 + EKF carried 'as is' to PX4 SITL — worked perfectly (Japanese post)",
+              "url": "https://x.com/kanetugu2020/status/2074770878836216178"
+            }
+          ]
+        },
+        {
+          "name": "MetaDrive",
+          "id": "metadrive",
+          "repos": [
+            {
+              "label": "github.com/metadriverse/metadrive",
+              "url": "https://github.com/metadriverse/metadrive"
+            }
+          ],
+          "posts": [
+            {
+              "id": "1886568374471418371",
+              "user": "zhoubolei",
+              "date": "2025-02-04",
+              "likes": 280,
+              "views": 30372,
+              "tool": "MetaDrive",
+              "robot": "Mobile robot",
+              "desc": "MetaUrban (from the MetaDrive team): urban simulator for micromobility AI agents",
+              "url": "https://x.com/zhoubolei/status/1886568374471418371"
+            },
+            {
+              "id": "2038773974637953518",
+              "user": "zhoubolei",
+              "date": "2026-03-31",
+              "likes": 390,
+              "views": 25438,
+              "tool": "MetaDrive",
+              "robot": "General / sim tool",
+              "desc": "MetaDrive Arena: UCLA RL class mini-project with 94 agents, 2K submissions and 130K matches on a live leaderboard",
+              "url": "https://x.com/zhoubolei/status/2038773974637953518"
+            },
+            {
+              "id": "1886886656516743530",
+              "user": "wayne_wu_0503",
+              "date": "2025-02-04",
+              "likes": 62,
+              "views": 4194,
+              "tool": "MetaDrive",
+              "robot": "Mobile robot",
+              "desc": "MetaUrban: compositional urban simulation platform for embodied AI (ICLR 2025) — infinite urban scene generation",
+              "url": "https://x.com/wayne_wu_0503/status/1886886656516743530"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Other tools",
+      "id": "other-tools",
+      "tools": [
+        {
+          "name": "NVIDIA Cosmos",
+          "id": "nvidia-cosmos",
+          "repos": [],
+          "posts": [
+            {
+              "id": "1876516972512559170",
+              "user": "DrJimFan",
+              "date": "2025-01-07",
+              "likes": 4062,
+              "views": 569030,
+              "tool": "NVIDIA Cosmos",
+              "robot": "Driving / AV",
+              "desc": "NVIDIA Cosmos launch: open-weight video world model trained on 20M hours of video, 4B–14B sizes, for physical AI",
+              "url": "https://x.com/DrJimFan/status/1876516972512559170"
+            },
+            {
+              "id": "2061512207738012093",
+              "user": "IlirAliu_",
+              "date": "2026-06-01",
+              "likes": 81,
+              "views": 36247,
+              "tool": "NVIDIA Cosmos",
+              "robot": "Robot arm",
+              "desc": ".@NVIDIA’s Cosmos 3 launched today... and guess who had early access? Agile Robots SE! They’ve been running it across their full portfolio…",
+              "url": "https://x.com/IlirAliu_/status/2061512207738012093"
+            },
+            {
+              "id": "1945569893048619201",
+              "user": "TheHumanoidHub",
+              "date": "2025-07-16",
+              "likes": 214,
+              "views": 21103,
+              "tool": "NVIDIA Cosmos",
+              "robot": "Humanoid",
+              "desc": "A humanoid robot policy trained solely on synthetic data generated by a world model. Research Scientist Joel Jang presents NVIDIA's…",
+              "url": "https://x.com/TheHumanoidHub/status/1945569893048619201"
+            },
+            {
+              "id": "1996366492984905984",
+              "user": "arnie_hacker",
+              "date": "2025-12-03",
+              "likes": 110,
+              "views": 8771,
+              "tool": "NVIDIA Cosmos",
+              "robot": "General / sim tool",
+              "desc": "Data augmentation is a big step forward towards generalizable robotics. Record a few data samples on your robot, then use e.g. @nvidia…",
+              "url": "https://x.com/arnie_hacker/status/1996366492984905984"
+            },
+            {
+              "id": "2127451345502589285",
+              "user": "NVIDIARobotics",
+              "date": "2026-11-30",
+              "likes": 88,
+              "views": 7065,
+              "tool": "NVIDIA Cosmos",
+              "robot": "Mobile robot",
+              "desc": "Move the block or block the sidewalk. @CocoRobotics, @RLWRLD_ai, and @viamrobotics explore robot learning with NVIDIA Cosmos, from…",
+              "url": "https://x.com/NVIDIARobotics/status/2127451345502589285"
+            },
+            {
+              "id": "1877826156533322178",
+              "user": "EthanHe_42",
+              "date": "2025-01-10",
+              "likes": 72,
+              "views": 6105,
+              "tool": "NVIDIA Cosmos",
+              "robot": "Humanoid",
+              "desc": "We open-sourced our world model finetuning pipeline, showing how to adapt the video generation model on a humanoid robot! After finetuning…",
+              "url": "https://x.com/EthanHe_42/status/1877826156533322178"
+            }
+          ]
+        },
+        {
+          "name": "World-model sims",
+          "id": "world-model-sims",
+          "repos": [],
+          "posts": [
+            {
+              "id": "2110078384617464201",
+              "user": "GoogleDeepMind",
+              "date": "2026-10-13",
+              "likes": 3431,
+              "views": 285313,
+              "tool": "World-model sims",
+              "robot": "Humanoid",
+              "desc": "Gemini 4 Argon taught Apptronik's Apollo humanoid cornhole from a video: mapped the physics, coded its own simulation, trained the robot",
+              "url": "https://x.com/GoogleDeepMind/status/2110078384617464201"
+            },
+            {
+              "id": "2060588813462733067",
+              "user": "BenGeskin",
+              "date": "2026-05-30",
+              "likes": 220,
+              "views": 65790,
+              "tool": "World-model sims",
+              "robot": "Humanoid",
+              "desc": "AGIBOT’s new world model just ranked No. 1 on the latest WorldArena Track 1 leaderboard Their Genie Envisioner-Sim 2.0 is focused on one of…",
+              "url": "https://x.com/BenGeskin/status/2060588813462733067"
+            },
+            {
+              "id": "1999543266245857470",
+              "user": "tkipf",
+              "date": "2025-12-12",
+              "likes": 223,
+              "views": 44637,
+              "tool": "World-model sims",
+              "robot": "General / sim tool",
+              "desc": "So excited to finally talk about this work! Veo is a surprisingly strong world simulator. We fine-tuned Veo on action-conditioned…",
+              "url": "https://x.com/tkipf/status/1999543266245857470"
+            },
+            {
+              "id": "2042506473180401914",
+              "user": "AGIBOTofficial",
+              "date": "2026-04-10",
+              "likes": 47,
+              "views": 28794,
+              "tool": "World-model sims",
+              "robot": "Robot arm",
+              "desc": "Day4: Introducing GE-Sim 2.0 (Genie Envisioner World Simulator 2.0) , a comprehensive embodied world simulator for robotic manipulation. By…",
+              "url": "https://x.com/AGIBOTofficial/status/2042506473180401914"
+            },
+            {
+              "id": "2033676651532275788",
+              "user": "zianwang97",
+              "date": "2026-03-16",
+              "likes": 61,
+              "views": 17086,
+              "tool": "World-model sims",
+              "robot": "Driving / AV",
+              "desc": "At we are showing AlpaDreams — generative, interactive closed-loop simulation for autonomous driving. World models generate environments in…",
+              "url": "https://x.com/zianwang97/status/2033676651532275788"
+            },
+            {
+              "id": "2125875337934581937",
+              "user": "frankzydou",
+              "date": "2026-11-26",
+              "likes": 179,
+              "views": 7510,
+              "tool": "World-model sims",
+              "robot": "General / sim tool",
+              "desc": "An update to Neural Dynamics Modeling Gym (), our library of neural world models for controlling physical agents: it now covers 39 tasks in…",
+              "url": "https://x.com/frankzydou/status/2125875337934581937"
+            },
+            {
+              "id": "1981802545594216845",
+              "user": "TheHumanoidHub",
+              "date": "2025-10-24",
+              "likes": 53,
+              "views": 6456,
+              "tool": "World-model sims",
+              "robot": "Humanoid",
+              "desc": "Tesla’s learned world simulator, a neural network-based system, tackles the challenge of evaluating autonomous driving and Optimus robot…",
+              "url": "https://x.com/TheHumanoidHub/status/1981802545594216845"
+            },
+            {
+              "id": "1937557883698487320",
+              "user": "itsdanielho",
+              "date": "2025-06-24",
+              "likes": 95,
+              "views": 4570,
+              "tool": "World-model sims",
+              "robot": "General / sim tool",
+              "desc": "Last week we shared the @1x_tech World Model, a neural simulator that predicts the outcomes of our robot's actions before they're taken in…",
+              "url": "https://x.com/itsdanielho/status/1937557883698487320"
+            },
+            {
+              "id": "2019811529739362781",
+              "user": "scaling01",
+              "date": "2026-02-06",
+              "likes": 68,
+              "views": 4091,
+              "tool": "World-model sims",
+              "robot": "Driving / AV",
+              "desc": "Waymo built a world model for autonomous driving which is based on Google's Genie 3. This means it benefits from Genie 3's world knowledge…",
+              "url": "https://x.com/scaling01/status/2019811529739362781"
+            },
+            {
+              "id": "2031054617770078677",
+              "user": "robotsdigest",
+              "date": "2026-03-09",
+              "likes": 42,
+              "views": 2016,
+              "tool": "World-model sims",
+              "robot": "General / sim tool",
+              "desc": "Interactive World Simulator trains robot policies inside a learned world model instead of a physics engine. They train an action…",
+              "url": "https://x.com/robotsdigest/status/2031054617770078677"
+            }
+          ]
+        },
+        {
+          "name": "Gaussian-splat sims",
+          "id": "gaussian-splat-sims",
+          "repos": [],
+          "posts": [
+            {
+              "id": "1986539263555440950",
+              "user": "kaiwynd",
+              "date": "2025-11-06",
+              "likes": 158,
+              "views": 69902,
+              "tool": "Gaussian-splat sims",
+              "robot": "General / sim tool",
+              "desc": "Evaluating robot policies in the real world is slow, expensive, and hard to scale. During my internship at @SceniXai this summer, we had…",
+              "url": "https://x.com/kaiwynd/status/1986539263555440950"
+            },
+            {
+              "id": "2127076906780532782",
+              "user": "lhinderling",
+              "date": "2026-11-29",
+              "likes": 571,
+              "views": 51968,
+              "tool": "Gaussian-splat sims",
+              "robot": "General / sim tool",
+              "desc": "Automated real2sim for a whole microscopy room: phone video → Gaussian splat → agents build the 3D model",
+              "url": "https://x.com/lhinderling/status/2127076906780532782"
+            },
+            {
+              "id": "2038923004487627214",
+              "user": "rubenfro",
+              "date": "2026-03-31",
+              "likes": 710,
+              "views": 51736,
+              "tool": "Gaussian-splat sims",
+              "robot": "General / sim tool",
+              "desc": "Pushing and squashing a Gaussian splat with simplified deformation and a lightweight physics layer",
+              "url": "https://x.com/rubenfro/status/2038923004487627214"
+            },
+            {
+              "id": "2100993496077205840",
+              "user": "NianticSpatial",
+              "date": "2026-09-18",
+              "likes": 210,
+              "views": 31968,
+              "tool": "Gaussian-splat sims",
+              "robot": "Mobile robot",
+              "desc": "Introducing Gaussian Splat Relighting, now in beta. Train embodied AI for changing real-world conditions. Using aligned meshes, we simulate…",
+              "url": "https://x.com/NianticSpatial/status/2100993496077205840"
+            },
+            {
+              "id": "1904605127400452361",
+              "user": "YunzhuLiYZ",
+              "date": "2025-03-25",
+              "likes": 247,
+              "views": 25855,
+              "tool": "Gaussian-splat sims",
+              "robot": "General / sim tool",
+              "desc": "Our lab has been exploring 3D world models for years — and we’re thrilled to share **PhysTwin**: a milestone that reconstructs object…",
+              "url": "https://x.com/YunzhuLiYZ/status/1904605127400452361"
+            },
+            {
+              "id": "2059282904396738689",
+              "user": "wjwang2003",
+              "date": "2026-05-26",
+              "likes": 200,
+              "views": 19237,
+              "tool": "Gaussian-splat sims",
+              "robot": "General / sim tool",
+              "desc": "TriSplat: sparse pose-free images → simulation-ready triangle mesh in 0.57 s, drop into Unity / Isaac Sim",
+              "url": "https://x.com/wjwang2003/status/2059282904396738689"
+            },
+            {
+              "id": "2122657138853958090",
+              "user": "lukas_m_ziegler",
+              "date": "2026-11-17",
+              "likes": 273,
+              "views": 15164,
+              "tool": "Gaussian-splat sims",
+              "robot": "Robot arm",
+              "desc": "Gaussian splats just got movable objects! Gaussian splatting gives you a near-perfect visual capture of a real place. The catch is that the…",
+              "url": "https://x.com/lukas_m_ziegler/status/2122657138853958090"
+            },
+            {
+              "id": "2120202832192459127",
+              "user": "asimahmed",
+              "date": "2026-11-10",
+              "likes": 73,
+              "views": 8733,
+              "tool": "Gaussian-splat sims",
+              "robot": "General / sim tool",
+              "desc": "today at @nianticspatial we're introducing object interaction (beta) in gaussian splats for teams working on embodied AI. this opens up new…",
+              "url": "https://x.com/asimahmed/status/2120202832192459127"
+            },
+            {
+              "id": "1983601626834153704",
+              "user": "NaveenManwani17",
+              "date": "2025-10-29",
+              "likes": 4,
+              "views": 3786,
+              "tool": "Gaussian-splat sims",
+              "robot": "Robot arm",
+              "desc": "Paper Alert Paper Title: GSWorld: Closed-Loop Photo-Realistic Simulation Suite for Robotic Manipulation Few pointers from the paper Author…",
+              "url": "https://x.com/NaveenManwani17/status/1983601626834153704"
+            }
+          ]
+        },
+        {
+          "name": "LeRobot sim",
+          "id": "lerobot-sim",
+          "repos": [],
+          "posts": [
+            {
+              "id": "1986482455235469710",
+              "user": "jadechoghari",
+              "date": "2025-11-06",
+              "likes": 173,
+              "views": 43450,
+              "tool": "LeRobot sim",
+              "robot": "General / sim tool",
+              "desc": "We're introducing EnvHub to LeRobot! Upload simulation environments to the @hugginigface hub, and load them in lerobot, with one line of…",
+              "url": "https://x.com/jadechoghari/status/1986482455235469710"
+            },
+            {
+              "id": "2076232338447724623",
+              "user": "PrathamJainAI",
+              "date": "2026-07-12",
+              "likes": 73,
+              "views": 32126,
+              "tool": "LeRobot sim",
+              "robot": "Robot arm",
+              "desc": "Teach robot arm to find unseen objects Most tabletop visual RL papers assume the object stays in the camera FOV. The policy skips search…",
+              "url": "https://x.com/PrathamJainAI/status/2076232338447724623"
+            },
+            {
+              "id": "2077362794471858419",
+              "user": "LeRobotHF",
+              "date": "2026-07-15",
+              "likes": 191,
+              "views": 11642,
+              "tool": "LeRobot sim",
+              "robot": "Mobile manipulation",
+              "desc": "One CLI to evaluate every VLA benchmark Evaluating a robot policy used to mean wrangling six different repos, six different setups. Not…",
+              "url": "https://x.com/LeRobotHF/status/2077362794471858419"
+            },
+            {
+              "id": "2074866213818429882",
+              "user": "TheHumanoidHub",
+              "date": "2026-07-08",
+              "likes": 40,
+              "views": 5529,
+              "tool": "LeRobot sim",
+              "robot": "Humanoid",
+              "desc": "NVIDIA and Hugging Face are bringing NVIDIA's Isaac stack to LeRobot, Hugging Face's open robotics library. Available now: - Isaac GR00T…",
+              "url": "https://x.com/TheHumanoidHub/status/2074866213818429882"
+            },
+            {
+              "id": "1905454295660761320",
+              "user": "dfrobotcn",
+              "date": "2025-03-28",
+              "likes": 54,
+              "views": 4309,
+              "tool": "LeRobot sim",
+              "robot": "Robot arm",
+              "desc": "Two LeRobot SO-100 ARMs trained for collaborative pick-and-place tasks using NVIDIA Isaac-GR00T N1. Vision-Language-Action models enabling…",
+              "url": "https://x.com/dfrobotcn/status/1905454295660761320"
+            }
+          ]
+        },
+        {
+          "name": "RoboVerse / Isaac Gym",
+          "id": "roboverse-isaac-gym",
+          "repos": [],
+          "posts": [
+            {
+              "id": "2110340893412585905",
+              "user": "LeoKharon",
+              "date": "2026-10-14",
+              "likes": 153,
+              "views": 18580,
+              "tool": "RoboVerse / Isaac Gym",
+              "robot": "Humanoid",
+              "desc": "NEW SIM RESEARCH: Humanoid learns basketball skills! Called Learning to Ball, it involves a physics-simulated humanoid character that plays…",
+              "url": "https://x.com/LeoKharon/status/2110340893412585905"
+            },
+            {
+              "id": "1949827920547201413",
+              "user": "reborn_agi",
+              "date": "2025-07-28",
+              "likes": 52,
+              "views": 5640,
+              "tool": "RoboVerse / Isaac Gym",
+              "robot": "Humanoid",
+              "desc": "Reborn Demo Series | Ep1: Isaac Gym RL Training We’re kicking off a new series: how humanoid robots learn to walk. In Ep1, our humanoid…",
+              "url": "https://x.com/reborn_agi/status/1949827920547201413"
+            },
+            {
+              "id": "1949984512475091203",
+              "user": "reborn_agi",
+              "date": "2025-07-29",
+              "likes": 8,
+              "views": 1898,
+              "tool": "RoboVerse / Isaac Gym",
+              "robot": "Humanoid",
+              "desc": "Reborn Demo Series | Ep2: Isaac Gym RL Evaluation Time to stress-test our walking policy. In Ep2, we throw everything at our humanoid…",
+              "url": "https://x.com/reborn_agi/status/1949984512475091203"
+            }
+          ]
+        },
+        {
+          "name": "Omniverse",
+          "id": "omniverse",
+          "repos": [],
+          "posts": [
+            {
+              "id": "2042407241773461942",
+              "user": "NVIDIARobotics",
+              "date": "2026-04-10",
+              "likes": 257,
+              "views": 24149,
+              "tool": "Omniverse",
+              "robot": "General / sim tool",
+              "desc": "Generalist robot policies need a benchmark that works across any robot and any policy. Introducing RoboLab, a high‐fidelity simulation…",
+              "url": "https://x.com/NVIDIARobotics/status/2042407241773461942"
+            },
+            {
+              "id": "2115482766833848478",
+              "user": "nvidiaomniverse",
+              "date": "2026-10-28",
+              "likes": 78,
+              "views": 7445,
+              "tool": "Omniverse",
+              "robot": "General / sim tool",
+              "desc": "More power for AI starts with a connected digital twin. @AVEVAGroup, part of @SchneiderElec, is bringing its industrial engineering…",
+              "url": "https://x.com/nvidiaomniverse/status/2115482766833848478"
+            },
+            {
+              "id": "2127282977642033330",
+              "user": "NVIDIAAP",
+              "date": "2026-11-30",
+              "likes": 64,
+              "views": 2583,
+              "tool": "Omniverse",
+              "robot": "General / sim tool",
+              "desc": "Test the next production plan before changing the factory floor. At @Siemens’ Erlangen electronics factory, AI agents generate production…",
+              "url": "https://x.com/NVIDIAAP/status/2127282977642033330"
+            }
+          ]
+        },
+        {
+          "name": "Unity / Unreal",
+          "id": "unity-unreal",
+          "repos": [],
+          "posts": [
+            {
+              "id": "2077249317082218945",
+              "user": "StrikeRobot_ai",
+              "date": "2026-07-15",
+              "likes": 75,
+              "views": 48728,
+              "tool": "Unity / Unreal",
+              "robot": "General / sim tool",
+              "desc": "We're excited to share this milestone. Our team has optimized the pipeline to generate a simulation-ready articulated asset for under $1.…",
+              "url": "https://x.com/StrikeRobot_ai/status/2077249317082218945"
+            },
+            {
+              "id": "2108946258081743097",
+              "user": "mkturkcan",
+              "date": "2026-10-10",
+              "likes": 854,
+              "views": 35241,
+              "tool": "Unity / Unreal",
+              "robot": "General / sim tool",
+              "desc": "Open-source New York City built with Unreal Engine 5, Blender and three.js renderers for games, visualization and simulation",
+              "url": "https://x.com/mkturkcan/status/2108946258081743097"
+            },
+            {
+              "id": "1899551439195902334",
+              "user": "HrishbhDalal",
+              "date": "2025-03-11",
+              "likes": 9,
+              "views": 374,
+              "tool": "Unity / Unreal",
+              "robot": "Drone",
+              "desc": "Excited to share my latest synthetic drone footage project! I simulated an entire metropolitan city in Blender - complete with vehicles…",
+              "url": "https://x.com/HrishbhDalal/status/1899551439195902334"
+            }
+          ]
+        },
+        {
+          "name": "Sim2real (other)",
+          "id": "sim2real-other",
+          "repos": [],
+          "posts": [
+            {
+              "id": "1995903819964899498",
+              "user": "HaoruXue",
+              "date": "2025-12-02",
+              "likes": 509,
+              "views": 378893,
+              "tool": "Sim2real (other)",
+              "robot": "Humanoid",
+              "desc": "NVIDIA GEAR DoorMan: humanoid opens doors from RGB only, trained on 100% sim data, sim2real",
+              "url": "https://x.com/HaoruXue/status/1995903819964899498"
+            },
+            {
+              "id": "2072697990402170906",
+              "user": "yukez",
+              "date": "2026-07-02",
+              "likes": 549,
+              "views": 83878,
+              "tool": "Sim2real (other)",
+              "robot": "General / sim tool",
+              "desc": "SimFoundry (NVIDIA GEAR): real2sim2real framework that turns real scenes into simulation-ready worlds",
+              "url": "https://x.com/yukez/status/2072697990402170906"
+            },
+            {
+              "id": "2113288638775935479",
+              "user": "Jiahui_Yang6709",
+              "date": "2026-10-22",
+              "likes": 197,
+              "views": 67225,
+              "tool": "Sim2real (other)",
+              "robot": "Dexterous hand",
+              "desc": "Context isn’t just what you put in a prompt. It’s also what stands between a robot and its goal. Robot policies in everyday environments…",
+              "url": "https://x.com/Jiahui_Yang6709/status/2113288638775935479"
+            },
+            {
+              "id": "1919775078742405477",
+              "user": "CyberRobooo",
+              "date": "2025-05-06",
+              "likes": 278,
+              "views": 60539,
+              "tool": "Sim2real (other)",
+              "robot": "Humanoid",
+              "desc": "Check out the UCSD AMO Humanoid project! It introduces Adaptive Motion Optimization (AMO) for hyper-dexterous humanoid control, enabling…",
+              "url": "https://x.com/CyberRobooo/status/1919775078742405477"
+            },
+            {
+              "id": "1896371407774449921",
+              "user": "arankomatsuzaki",
+              "date": "2025-03-03",
+              "likes": 321,
+              "views": 27069,
+              "tool": "Sim2real (other)",
+              "robot": "Humanoid",
+              "desc": "Nvidia presents: Sim-to-Real Reinforcement Learning for Vision-Based Dexterous Manipulation on Humanoids Learning humanoid dexterous…",
+              "url": "https://x.com/arankomatsuzaki/status/1896371407774449921"
+            },
+            {
+              "id": "1978154439597769160",
+              "user": "TheHumanoidHub",
+              "date": "2025-10-14",
+              "likes": 377,
+              "views": 26261,
+              "tool": "Sim2real (other)",
+              "robot": "Humanoid",
+              "desc": "PhysHSI enables humanoid robots to perform diverse, natural humanoid-scene interactions and loco-manipulation. Trained in simulation with…",
+              "url": "https://x.com/TheHumanoidHub/status/1978154439597769160"
+            },
+            {
+              "id": "2126051050906108394",
+              "user": "davidxulixin",
+              "date": "2026-11-26",
+              "likes": 147,
+              "views": 8299,
+              "tool": "Sim2real (other)",
+              "robot": "Dexterous hand",
+              "desc": ") Most dexterous RL policies are locked to one arm + one hand. New hand? Retrain from scratch. Introducing DexFormer 2.0: one RL policy…",
+              "url": "https://x.com/davidxulixin/status/2126051050906108394"
+            },
+            {
+              "id": "2115677288239149464",
+              "user": "erwincoumans",
+              "date": "2026-10-29",
+              "likes": 90,
+              "views": 7111,
+              "tool": "Sim2real (other)",
+              "robot": "Robot arm",
+              "desc": "Working on sim-to-real for Piper-NIST, fun!",
+              "url": "https://x.com/erwincoumans/status/2115677288239149464"
+            },
+            {
+              "id": "2109554501497803098",
+              "user": "PrathamJainAI",
+              "date": "2026-10-12",
+              "likes": 67,
+              "views": 3415,
+              "tool": "Sim2real (other)",
+              "robot": "General / sim tool",
+              "desc": "Finally got sim-to-real transfer working with SQUINT! After all the setup, debugging, and tuning, I trained a policy to lift a cube in just…",
+              "url": "https://x.com/PrathamJainAI/status/2109554501497803098"
+            }
+          ]
+        },
+        {
+          "name": "Other sims & stacks",
+          "id": "other-sims-stacks",
+          "repos": [],
+          "posts": [
+            {
+              "id": "1976000345307496537",
+              "user": "xbpeng4",
+              "date": "2025-10-08",
+              "likes": 768,
+              "views": 174464,
+              "tool": "Other sims & stacks",
+              "robot": "Humanoid",
+              "desc": "MimicKit: framework for motion-imitation methods with a swappable Engine API (Isaac Lab, Newton, ...)",
+              "url": "https://x.com/xbpeng4/status/1976000345307496537"
+            },
+            {
+              "id": "1969310771604832587",
+              "user": "XRoboHub",
+              "date": "2025-09-20",
+              "likes": 262,
+              "views": 68757,
+              "tool": "Other sims & stacks",
+              "robot": "Humanoid",
+              "desc": "Meet Any2Track, a new two-stage RL framework designed to address a core challenge for humanoid robots: reliably tracking diverse, dynamic…",
+              "url": "https://x.com/XRoboHub/status/1969310771604832587"
+            },
+            {
+              "id": "2092945900238729429",
+              "user": "lukas_m_ziegler",
+              "date": "2026-08-27",
+              "likes": 612,
+              "views": 61356,
+              "tool": "Other sims & stacks",
+              "robot": "Dexterous hand",
+              "desc": "Meta just open-sourced its dexterity stack! Most physics simulators were built for things that move through space. Walking robots, drones…",
+              "url": "https://x.com/lukas_m_ziegler/status/2092945900238729429"
+            },
+            {
+              "id": "1986883468643737689",
+              "user": "xbpeng4",
+              "date": "2025-11-07",
+              "likes": 419,
+              "views": 38135,
+              "tool": "Other sims & stacks",
+              "robot": "Humanoid",
+              "desc": "MimicKit adds GMR motion retargeting + parkour motions from a pro athlete",
+              "url": "https://x.com/xbpeng4/status/1986883468643737689"
+            },
+            {
+              "id": "1907194290545029272",
+              "user": "yukez",
+              "date": "2025-04-01",
+              "likes": 274,
+              "views": 30550,
+              "tool": "Other sims & stacks",
+              "robot": "Robot arm",
+              "desc": "Sim-and-real co-training is the key technique behind GR00T's ability to learn across the data pyramid. Our latest study shows how synthetic…",
+              "url": "https://x.com/yukez/status/1907194290545029272"
+            },
+            {
+              "id": "1909280352855601478",
+              "user": "_FelixHeide_",
+              "date": "2025-04-07",
+              "likes": 50,
+              "views": 30414,
+              "tool": "Other sims & stacks",
+              "robot": "Driving / AV",
+              "desc": "Vectorized Diffusion without Rasterized Encodings! Scenario Dreamer (CVPR 2025) directly operates on vectorized scene elements to generate…",
+              "url": "https://x.com/_FelixHeide_/status/1909280352855601478"
+            },
+            {
+              "id": "2067322788839616872",
+              "user": "GoDrift_ai",
+              "date": "2026-06-17",
+              "likes": 199,
+              "views": 24481,
+              "tool": "Other sims & stacks",
+              "robot": "General / sim tool",
+              "desc": "Which simulator for which job — Gazebo, Webots, Isaac Sim, CoppeliaSim, PyBullet, MuJoCo compared (guide)",
+              "url": "https://x.com/GoDrift_ai/status/2067322788839616872"
+            },
+            {
+              "id": "2121815339256398247",
+              "user": "Abuudiii7",
+              "date": "2026-11-15",
+              "likes": 115,
+              "views": 11334,
+              "tool": "Other sims & stacks",
+              "robot": "Drone",
+              "desc": "i used RL and Imitation Learning to train a CNN that flies an FPV racing drone through gates using only the camera feed learning to fly…",
+              "url": "https://x.com/Abuudiii7/status/2121815339256398247"
+            },
+            {
+              "id": "2032801109375356948",
+              "user": "lukas_m_ziegler",
+              "date": "2026-03-14",
+              "likes": 87,
+              "views": 8784,
+              "tool": "Other sims & stacks",
+              "robot": "Mobile robot",
+              "desc": "Lightwheel: simulation-first evaluation stack for cable-handling robots (NVIDIA GTC)",
+              "url": "https://x.com/lukas_m_ziegler/status/2032801109375356948"
+            },
+            {
+              "id": "2126436336081228115",
+              "user": "erwincoumans",
+              "date": "2026-11-27",
+              "likes": 92,
+              "views": 6273,
+              "tool": "Other sims & stacks",
+              "robot": "General / sim tool",
+              "desc": "The fact that Astra can re-create this video running in my own CUDA physics engine within 10 minutes is wild (I didn't optimize for this…",
+              "url": "https://x.com/erwincoumans/status/2126436336081228115"
+            },
+            {
+              "id": "2128496540377587791",
+              "user": "who_s_yuan",
+              "date": "2026-12-03",
+              "likes": 90,
+              "views": 6168,
+              "tool": "Other sims & stacks",
+              "robot": "Robot arm",
+              "desc": "Most robot policies overfit their world. Our VLM learns to do the math, in 5,000 sims. Now it transfers zero-shot to the real world. Meet…",
+              "url": "https://x.com/who_s_yuan/status/2128496540377587791"
+            },
+            {
+              "id": "2062196992432820311",
+              "user": "NVIDIADRIVE",
+              "date": "2026-06-03",
+              "likes": 22,
+              "views": 3180,
+              "tool": "Other sims & stacks",
+              "robot": "Driving / AV",
+              "desc": "NVIDIA DRIVE: new AV agent skills turn fleet data into editable 3D scenes for sim",
+              "url": "https://x.com/NVIDIADRIVE/status/2062196992432820311"
+            },
+            {
+              "id": "2075789972964299172",
+              "user": "karolina_dubiel",
+              "date": "2026-07-11",
+              "likes": 31,
+              "views": 2359,
+              "tool": "Other sims & stacks",
+              "robot": "Drone",
+              "desc": "Day 40: building an RL octocopter as my first hardware project > Tried speeding up training with a hand-rolled JAX physics core for GPU.…",
+              "url": "https://x.com/karolina_dubiel/status/2075789972964299172"
+            },
+            {
+              "id": "2118335022952579532",
+              "user": "dextune",
+              "date": "2026-11-05",
+              "likes": 48,
+              "views": 2318,
+              "tool": "Other sims & stacks",
+              "robot": "Driving / AV",
+              "desc": "Valdrada New York City as a live digital twin for driving and vision training data Valdrada builds all five boroughs from public city…",
+              "url": "https://x.com/dextune/status/2118335022952579532"
+            },
+            {
+              "id": "2118816935458865310",
+              "user": "zhoubolei",
+              "date": "2026-11-06",
+              "likes": 24,
+              "views": 2032,
+              "tool": "Other sims & stacks",
+              "robot": "Mobile robot",
+              "desc": "Excited that SidewalkBench will be presented as a Spotlight Paper at the upcoming @corl_conf by Zhizheng! A scalable simulation benchmark…",
+              "url": "https://x.com/zhoubolei/status/2118816935458865310"
+            },
+            {
+              "id": "2042163016272154829",
+              "user": "robo_nine",
+              "date": "2026-04-09",
+              "likes": 3,
+              "views": 356,
+              "tool": "Other sims & stacks",
+              "robot": "Robot arm",
+              "desc": "Multi-simulator support for a parallel gripper on the SO-ARM 100/101: one URDF, one launch file, five physics engines incl. Gazebo and…",
+              "url": "https://x.com/robo_nine/status/2042163016272154829"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": "Compiled December 6, 2026 for Latent Worlds DevRel. Engagement figures were read from X on that date (America/New_York). A few entries are news or tooling posts rather than robot videos and say so in their description. Japanese, Chinese or Korean posts have an English one-line description and are labelled."
+}

@@ -12,6 +12,7 @@ Physical AI papers for Latent Worlds DevRel, published as a static GitHub Pages 
 | `viral-recap` | Viral & Project Ideas Weekly Recap: Top 5 viral, best maker builds, best ideas, viral in tech, top videos | Fridays |
 
 - Site: https://babtuna.github.io/physical-ai-roundups/
+- Sim Demos: https://babtuna.github.io/physical-ai-roundups/sim-demos/
 - Date landing page: `https://babtuna.github.io/physical-ai-roundups/<YYYY-MM-DD>/`
 - Paper URL: `https://babtuna.github.io/physical-ai-roundups/<YYYY-MM-DD>/<kind>.html`
 - On Fridays the landing page shows the daily papers first, then a dashed "Weekly recaps" tear-off divider, then the weekly recap cards with a Weekly badge (done in `build.py`, so every Friday gets it).
@@ -30,6 +31,8 @@ archive/index.html            archive index: quarters and months, newest first (
 archive/<YYYY-Qn>/            quarterly archive: index.html + research.html, news.html, viral.html (generated)
 archive/<YYYY-MM>/            monthly archive: same three papers for one month (generated)
 data/archive/<kind>-<YYYY-Qn|YYYY-MM>.json   source content for each archive paper
+data/sim-demos.json           source for the standing Sim Demos section
+sim-demos/index.html          Physical AI Sim Demos on X (generated)
 tools/build.py                renders data/*.json -> HTML (stdlib only)
 .nojekyll                     tells Pages to serve files as-is
 ```
@@ -75,5 +78,19 @@ The archive at `https://babtuna.github.io/physical-ai-roundups/archive/` holds l
 2. Run `python3 tools/build.py`. It writes `archive/<period>/<kind>.html`, `archive/<period>/index.html`, `archive/index.html` and the home banner.
 3. `git add -A && git commit -m "Archive <period>" && git push origin main`.
 4. Verify that `curl -s -o /dev/null -w "%{http_code}" https://babtuna.github.io/physical-ai-roundups/archive/<period>/<kind>.html` returns `200` for each paper and for `archive/` and `archive/<period>/`.
+
+
+## Recipe: refresh the Sim Demos section
+
+The standing page at `https://babtuna.github.io/physical-ai-roundups/sim-demos/` is a curated list of real X posts showing Physical AI demos in simulation. It is not a dated edition. The home page links it in a banner under the Archive one, and every page's topbar includes a Sim Demos link next to Archive.
+
+1. Edit `data/sim-demos.json`. Keep `kind` as `sim-demos`. The file holds the intro, the "Where to start building" box (`start_building` HTML, with repo links), the 10 standouts (`why` plus post fields), and `categories` → `tools` → `posts`.
+   - Post fields: `id`, `user`, `date` (YYYY-MM-DD), `likes`, `views` (use `-1` if a view count was not returned), `tool`, `robot`, `desc`, `url` (`https://x.com/<user>/status/<id>`).
+   - Optional `repos` on a tool: `[{label, url}, ...]`, shown in the table caption with the post count.
+   - Use only real posts and real like/view counts, read on the compile date. Update `engagement_note`, `date_label` and `footer` when you refresh counts.
+   - `tools/build.py` skips this file in the daily-paper loop (`data/*.json` still loads it, but a `kind` of `sim-demos` is handled separately), so existing paper kinds are unchanged.
+2. Run `python3 tools/build.py` from the repo root. It writes `sim-demos/index.html` and updates the home banner and shared topbar. Each tool table is sorted by views (highest first; posts with no view count last, then by likes).
+3. `git add -A && git commit -m "Refresh sim-demos" && git push origin main`.
+4. Verify: `curl -s -o /dev/null -w "%{http_code}" https://babtuna.github.io/physical-ai-roundups/sim-demos/` returns `200`, and the home page HTML includes `href="sim-demos/index.html"`.
 
 Pages setup (one time): Settings → Pages → Deploy from a branch → `main` / `(root)`.

@@ -11,6 +11,9 @@ linked from the home page under "Idea vaults". Kept in a subfolder so the data/*
 Archive papers (quarterly and monthly summaries): data/archive/<kind>-<period>.json, kind in research/news/viral,
 period "YYYY-Qn" (quarter) or "YYYY-MM" (month) -> archive/<period>/<kind>.html, archive/<period>/index.html, archive/index.html.
 Linked from a banner at the top of the home page. See README "Recipe: archive papers".
+Standing section (not a dated paper): data/sim-demos.json (kind "sim-demos") -> sim-demos/index.html.
+Skipped by the data/*.json daily-paper loop so existing kinds stay unchanged. Linked from a home-page banner
+next to the Archive one and from the shared topbar (home, papers, archive, idea vaults).
 """
 import json, glob, os, re, html
 from urllib.parse import urlparse
@@ -43,9 +46,15 @@ def head(title, desc, og_image, url, root, og_type="article", extra=""):
 {img}<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}">
 <link rel="canonical" href="{e(url)}"><link rel="stylesheet" href="{root}assets/style.css"></head><body><div class="wrap">'''
 
+def nav_left(root):
+    """Shared masthead nav: home, archive, sim demos. `root` is the relative prefix ('' on home, '../' one level down, '../../' under archive/<period>/)."""
+    return (f'<a href="{root}index.html">Physical AI Roundups</a> · '
+            f'<a href="{root}archive/index.html">Archive</a> · '
+            f'<a href="{root}sim-demos/index.html">Sim Demos</a>')
+
 def topbar(root, date=None, label=None):
     mid = f'<a href="{root}{date}/index.html">{e(label)} edition</a>' if date else "Latent Worlds DevRel"
-    return f'<div class="topbar"><span><a href="{root}index.html">Physical AI Roundups</a></span><span>{mid}</span></div>'
+    return f'<div class="topbar"><span>{nav_left(root)}</span><span>{mid}</span></div>'
 
 def img(src, alt, cap, cls=""):
     if not src: return ""
@@ -153,7 +162,7 @@ def render_ideas(ed):
     slg = ed["slug"]
     url = f"{SITE}/ideas/{slg}.html"
     o = [head(ed["title"], ed["description"], ed.get("og_image"), url, "../", extra='<link rel="stylesheet" href="../assets/ideas.css">'),
-         f'<div class="topbar"><span><a href="../index.html">Physical AI Roundups</a></span><span>Idea vault · Latent Worlds DevRel</span></div>']
+         f'<div class="topbar"><span>{nav_left("../")}</span><span>Idea vault · Latent Worlds DevRel</span></div>']
     o.append(f'<header class="masthead"><div class="kicker">Simulation · Hardware builds · Borrowable posts</div><h1><a href="{slg}.html">{e(ed["title"])}</a></h1><div class="dateline">{e(ed["date_label"])}</div></header>')
     toc = ([(ed.get("top10_heading", "Top 10"), "top10")] if ed.get("top10") else []) + [(s["heading"], slug(s["heading"])) for s in ed["sections"]]
     o.append('<nav class="toc">' + "".join(f'<a href="#{i}">{e(t)}</a>' for t, i in toc) + "</nav>")
@@ -201,7 +210,7 @@ def landing(date, eds):
     o.append('<footer><a href="../index.html">← All dates</a></footer></div></body></html>')
     open(f"{date}/index.html", "w", encoding="utf-8").write("\n".join(o))
 
-def home(by_date, vaults=(), by_period=None):
+def home(by_date, vaults=(), by_period=None, sim_demos=None):
     dates = sorted(by_date, reverse=True)
     latest = sorted(by_date[dates[0]], key=lambda x: ORDER.index(x["kind"]))
     og = next((x.get("og_image") for x in latest if x.get("og_image")), None)
@@ -211,6 +220,9 @@ def home(by_date, vaults=(), by_period=None):
     if by_period:   # prominent archive banner
         ps = sorted(by_period, reverse=True)
         o.append('<a class="archbanner" href="archive/index.html"><span class="wkbadge archbadge">Archive</span> <b>The Archive: every quarter and month of 2026, summarized</b><span>' + str(len(by_period)) + (' period' if len(by_period) == 1 else ' periods') + ' · Research, News and Viral &amp; Project Ideas →</span></a>')
+    if sim_demos:
+        n = sum(len(t["posts"]) for c in sim_demos["categories"] for t in c["tools"])
+        o.append('<a class="archbanner simbanner" href="sim-demos/index.html"><span class="wkbadge simbadge">Sim Demos</span> <b>' + e(sim_demos["title"]) + '</b><span>' + str(n) + ' real X posts, grouped by simulator, sorted by views →</span></a>')
     o.append('<ul class="editions">')
     for d in dates:
         eds = sorted(by_date[d], key=lambda x: ORDER.index(x["kind"]))
@@ -303,7 +315,7 @@ def render_archive(ed, by_date):
     url = f"{SITE}/archive/{period}/{kind}.html"
     tag = "Quarterly" if ptype == "quarter" else "Monthly"
     o = [head(ed["title"], ed["description"], ed.get("og_image"), url, "../../"),
-         f'<div class="topbar"><span><a href="../../index.html">Physical AI Roundups</a></span><span><a href="../index.html">Archive</a> · <a href="index.html">{e(plabel)}</a></span></div>']
+         f'<div class="topbar"><span>{nav_left("../../")}</span><span><a href="../index.html">Archive</a> · <a href="index.html">{e(plabel)}</a></span></div>']
     o.append(f'<header class="masthead"><div class="kicker"><span class="wkbadge archbadge">{tag} archive</span> {e(kicker)}</div><h1><a href="index.html">Physical AI {e(name)} · {e(plabel)}</a></h1><div class="dateline">{e(ed.get("period_label", prange))}</div></header>')
     if ed.get("status_note"): o.append(f'<div class="archnote">{ed["status_note"]}</div>')
     th = ed.get("top10_heading", f"Top 10 of the {ptype}")
@@ -338,7 +350,7 @@ def arch_landing(period, eds, by_date):
     lead = next((x for x in eds if x.get("og_image")), eds[0])
     tag = "Quarterly" if ptype == "quarter" else "Monthly"
     o = [head(f"Physical AI Archive · {plabel}", f"Physical AI Roundups {tag.lower()} archive for {prange}: " + ", ".join(ARCH[x["kind"]][0] for x in eds) + ".", lead.get("og_image"), f"{SITE}/archive/{period}/", "../../", "website"),
-         f'<div class="topbar"><span><a href="../../index.html">Physical AI Roundups</a></span><span><a href="../index.html">Archive</a></span></div>']
+         f'<div class="topbar"><span>{nav_left("../../")}</span><span><a href="../index.html">Archive</a></span></div>']
     o.append(f'<header class="masthead"><div class="kicker"><span class="wkbadge archbadge">{tag} archive</span> {len(eds)} papers</div><h1><a href="index.html">{e(plabel)}</a></h1><div class="dateline">{e(eds[0].get("period_label", prange))}</div></header>')
     note = next((x.get("status_note") for x in eds if x.get("status_note")), "")
     if note: o.append(f'<div class="archnote">{note}</div>')
@@ -366,11 +378,103 @@ def arch_index(by_period):
     o.append('<footer><a href="../index.html">← All dates</a></footer></div></body></html>')
     open("archive/index.html", "w", encoding="utf-8").write("\n".join(o))
 
+
+def fmt_num(n):
+    if n is None or n < 0: return "—"
+    return f"{n:,}"
+
+def fmt_day(s):
+    y, m, d = (int(x) for x in s.split("-"))
+    return f"{MONTHS[m-1][:3]} {d}, {y}"
+
+def sort_posts(posts):
+    """Views descending; posts with no view count last, then by likes, then date."""
+    def key(p):
+        v, likes, d = p.get("views"), p.get("likes") or 0, p.get("date") or ""
+        if v is None or v < 0: return (1, -likes, d)
+        return (0, -v, -likes, d)
+    return sorted(posts, key=key)
+
+def render_sim_demos(ed):
+    """Standing section: sim-demos/index.html from data/sim-demos.json (kind sim-demos)."""
+    url = f"{SITE}/sim-demos/"
+    o = [head(ed["title"], ed["description"], ed.get("og_image"), url, "../", "website"), topbar("../")]
+    o.append(f'<header class="masthead"><div class="kicker">X posts · Simulation demos</div><h1><a href="index.html">{e(ed["title"])}</a></h1><div class="dateline">{e(ed.get("date_label", ""))}</div></header>')
+    if ed.get("intro"): o.append(f'<div class="lede">{e(ed["intro"])}</div>')
+    sb = ed.get("start_building") or {}
+    if sb:
+        o.append('<div class="startbox">')
+        if sb.get("heading"): o.append(f'<h2>{e(sb["heading"])}</h2>')
+        o.append(sb["html"])
+        o.append("</div>")
+    if ed.get("standouts"):
+        o.append('<h2 class="section" id="standouts">Standouts to copy</h2>')
+        o.append('<div class="top3 top10">')
+        for n, t in enumerate(ed["standouts"], 1):
+            href = e(t.get("url") or f"https://x.com/{t['user']}/status/{t['id']}")
+            who = f'<a href="https://x.com/{e(t["user"])}">@{e(t["user"])}</a>'
+            o.append(
+                f'<div class="t"><div class="n">{n}</div>'
+                f'<h3>{who}: {e(t["desc"])}</h3>'
+                f'{badges([[fmt_num(t["likes"]) + " likes", t.get("url") or "", "x"], [fmt_num(t["views"]) + " views", t.get("url") or "", "x"]])}'
+                f'<p>{e(t.get("why", ""))}</p>'
+                f'<div class="tbyline">{e(t["tool"])} · {e(fmt_day(t["date"]))} · <a href="{href}">Open post</a></div></div>'
+            )
+        o.append("</div>")
+    # jump-to TOC, then one table per tool, grouped by category
+    toc = ['<nav class="toc simtoc">']
+    body = []
+    for cat in ed["categories"]:
+        toc.append(f'<div class="cat"><b><a href="#{e(cat["id"])}">{e(cat["name"])}</a></b> ')
+        toc.append(" ".join(f'<a href="#{e(t["id"])}">{e(t["name"])} ({len(t["posts"])})</a>' for t in cat["tools"]))
+        toc.append("</div>")
+        body.append(f'<h2 class="section" id="{e(cat["id"])}">{e(cat["name"])}</h2>')
+        for t in cat["tools"]:
+            posts = sort_posts(t["posts"])
+            cap_bits = [f"{len(posts)} post{'s' if len(posts) != 1 else ''}"]
+            if t.get("repos"):
+                cap_bits.append(" · ".join(f'<a href="{e(r["url"])}">{e(r["label"])}</a>' for r in t["repos"]))
+            body.append(f'<h3 class="subhead" id="{e(t["id"])}">{e(t["name"])}<small>{ " · ".join(cap_bits) }</small></h3>')
+            body.append('<div class="table-wrap"><table class="ledger posts"><thead><tr>')
+            body.append("".join(f'<th{c[1]}>{c[0]}</th>' for c in (
+                ("Creator", ""), ("What it shows", ""), ("Robot", ""), ("Date", ""),
+                ("Likes", ' class="num"'), ("Views", ' class="num"'), ("Link", ""),
+            )))
+            body.append("</tr></thead><tbody>")
+            for p in posts:
+                href = e(p.get("url") or f"https://x.com/{p['user']}/status/{p['id']}")
+                views = fmt_num(p.get("views"))
+                body.append(
+                    "<tr>"
+                    f'<td><a href="https://x.com/{e(p["user"])}">@{e(p["user"])}</a></td>'
+                    f'<td>{e(p["desc"])}</td>'
+                    f'<td>{e(p.get("robot", ""))}</td>'
+                    f'<td>{e(fmt_day(p["date"]))}</td>'
+                    f'<td class="num">{fmt_num(p.get("likes"))}</td>'
+                    f'<td class="num">{views}</td>'
+                    f'<td><a href="{href}">Open</a></td>'
+                    "</tr>"
+                )
+            body.append("</tbody></table></div>")
+    toc.append("</nav>")
+    o.append("".join(toc))
+    b = "\n".join(body)
+    o.append(b)
+    o.append(f'<footer><p>{ed["footer"]}</p>{sources(b + (ed.get("start_building") or {}).get("html", "") + "".join(toc))}<p><a href="../index.html">← All dates</a></p></footer></div></body></html>')
+    os.makedirs("sim-demos", exist_ok=True)
+    open("sim-demos/index.html", "w", encoding="utf-8").write("\n".join(o))
+
 if __name__ == "__main__":
-    eds = [json.load(open(p, encoding="utf-8")) for p in sorted(glob.glob("data/*.json"))]
+    eds, sim_demos = [], None
+    for pth in sorted(glob.glob("data/*.json")):
+        ed = json.load(open(pth, encoding="utf-8"))
+        if ed.get("kind") == "sim-demos":   # standing section, not a dated paper
+            sim_demos = ed
+            continue
+        assert ed["kind"] in KINDS, ed["kind"]
+        eds.append(ed)
     by_date = {}
     for ed in eds:
-        assert ed["kind"] in KINDS, ed["kind"]
         render(ed); by_date.setdefault(ed["date"], []).append(ed)
         if ed["kind"] in ("research", "news") and ed["date"] in LEGACY_DATES: stub(ed)
     for d, x in by_date.items(): landing(d, x)
@@ -382,8 +486,10 @@ if __name__ == "__main__":
     for a in archive:
         assert a["kind"] in ARCH and re.fullmatch(r"\d{4}-(Q[1-4]|0[1-9]|1[0-2])", a["period"]), (a["kind"], a["period"])
         render_archive(a, by_date); by_period.setdefault(a["period"], []).append(a)
-    for p, x in by_period.items(): arch_landing(p, x, by_date)
+    for pth, x in by_period.items(): arch_landing(pth, x, by_date)
     if by_period: arch_index(by_period)
-    home(by_date, vaults, by_period)
+    if sim_demos: render_sim_demos(sim_demos)
+    home(by_date, vaults, by_period, sim_demos)
     open(".nojekyll", "w").close()
-    print("built", len(eds), "papers across", len(by_date), "dates")
+    extra = f", plus sim-demos ({sum(len(t['posts']) for c in sim_demos['categories'] for t in c['tools'])} posts)" if sim_demos else ""
+    print("built", len(eds), "papers across", len(by_date), "dates" + extra)
