@@ -1,0 +1,619 @@
+{
+ "kind": "news",
+ "date": "2026-12-07",
+ "date_label": "Monday, December 7, 2026",
+ "title": "Physical AI News Daily — Dec 7, 2026",
+ "description": "Tesla gets 'partial approval' to sell FSD in China, the Air Force and DIU pick seven companies for cheap modular drones, XPeng dates IRON mass production, and Covenant raises $500M. Dec 4–7, 2026. Every item links to its source.",
+ "og_image": "https://xpev.net/share/xpeng-yoyo-public-opening.jpg?v=84f97fde37",
+ "top3": [
+  {
+   "title": "Tesla starts selling FSD in China as “Tesla Assisted Driving” after a “partial approval”",
+   "url": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/",
+   "body": "<a href=\"https://www.tesla.com/\">Tesla</a> began pushing its FSD-based driver assistance to owners in China on Dec 4, priced at a one-time ¥64,000 (about $9,600) with no subscription, for 10 AI4-equipped configurations (<a href=\"https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/\">Electrek</a>, <a href=\"https://cnevpost.com/2026/12/04/tesla-updates-driver-assistance-options-china-imminent-fsd-roll-out/\">CnEVPost</a>, <a href=\"https://www.tesla.cn/support/tesla-assisted-driving\">Tesla China support page</a>). A Tesla representative told Bloomberg the company has “partial approval”; neither Tesla nor regulators have said what was approved. Tesla China labels it a hands-on, Level 2 system, and it can't drive through highway toll booths yet. Tesla also took the ¥32,000 Enhanced Autopilot package off its Chinese site (<a href=\"https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/\">Electrek</a>). The news spread through <a href=\"https://x.com/SawyerMerritt/status/2128874129462001938\">Sawyer Merritt on X</a> and <a href=\"https://www.reddit.com/r/SelfDrivingCars/comments/1yclkew/\">r/SelfDrivingCars</a>.",
+   "refs": [
+    [
+     "Electrek",
+     "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/"
+    ],
+    [
+     "CnEVPost",
+     "https://cnevpost.com/2026/12/04/tesla-updates-driver-assistance-options-china-imminent-fsd-roll-out/"
+    ],
+    [
+     "Tesla China",
+     "https://www.tesla.cn/support/tesla-assisted-driving"
+    ],
+    [
+     "Sawyer Merritt on X",
+     "https://x.com/SawyerMerritt/status/2128874129462001938"
+    ],
+    [
+     "r/SelfDrivingCars",
+     "https://www.reddit.com/r/SelfDrivingCars/comments/1yclkew/"
+    ]
+   ],
+   "badges": [
+    [
+     "3.2K likes",
+     "https://x.com/SawyerMerritt/status/2128874129462001938",
+     "x"
+    ]
+   ],
+   "meta": "Dec 4"
+  },
+  {
+   "title": "Air Force and DIU pick seven companies to design cheap, mass-producible drone aircraft",
+   "url": "https://www.afrc.af.mil/News/Article/4669523/usaf-diu-award-vendors-for-massed-modular-aircraft-initial-design/",
+   "body": "The U.S. Air Force and the Defense Innovation Unit chose <a href=\"https://www.anduril.com/\">Anduril</a>, Chaos Industries, <a href=\"https://www.ga.com/\">General Atomics</a>, Grid Aero, Otto Aerospace, <a href=\"https://shield.ai/\">Shield AI</a> and Swarm Aero to take their designs toward prototypes in the Massed Modular Aircraft program. It calls for uncrewed aircraft that can carry a 2,800-pound payload over long range, flying ISR and strike missions with swappable sensors and munitions such as JASSM-ER and LRASM (<a href=\"https://www.afrc.af.mil/News/Article/4669523/usaf-diu-award-vendors-for-massed-modular-aircraft-initial-design/\">Air Force release</a>). The Air Force didn't release contract values.",
+   "refs": [
+    [
+     "Air Force release",
+     "https://www.afrc.af.mil/News/Article/4669523/usaf-diu-award-vendors-for-massed-modular-aircraft-initial-design/"
+    ]
+   ],
+   "meta": "Dec 5"
+  },
+  {
+   "title": "XPeng puts a date on IRON humanoid mass production and opens its YOYO robotaxi to the public",
+   "url": "https://atomlog.ai/flash/AL-F-261206-30",
+   "body": "At its 12th-anniversary event in Guangzhou on Dec 5, <a href=\"https://www.xpeng.com/\">XPeng</a> said hardware mass production of its IRON humanoid should start in January 2027. IRON will first work as a sales guide in some stores in Q1, launch externally in Q2 and go global in the second half of 2027 (<a href=\"https://atomlog.ai/flash/AL-F-261206-30\">AtomLog</a>). CEO He Xiaopeng also named the robotaxi service YOYO and said it opens to the public this month. Guangzhou rides have been invitation-only since Oct 8 (<a href=\"https://xpev.net/china/2026-12-05-cn-robotaxi-december-public-opening/\">XPulse</a>, <a href=\"https://evconduit.com/blog/xpeng-s-12th-anniversary-carnival-iron-greets-families-as-robotaxi\">EVConduit</a>, <a href=\"https://finance.eastmoney.com/a/202612063948551833.html\">Eastmoney</a>). XPeng gave no operating area, fleet size or fares.",
+   "refs": [
+    [
+     "AtomLog",
+     "https://atomlog.ai/flash/AL-F-261206-30"
+    ],
+    [
+     "XPulse",
+     "https://xpev.net/china/2026-12-05-cn-robotaxi-december-public-opening/"
+    ],
+    [
+     "EVConduit",
+     "https://evconduit.com/blog/xpeng-s-12th-anniversary-carnival-iron-greets-families-as-robotaxi"
+    ],
+    [
+     "Eastmoney",
+     "https://finance.eastmoney.com/a/202612063948551833.html"
+    ]
+   ],
+   "meta": "Dec 5"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Funding",
+   "items": [
+    {
+     "title": "Covenant raises a $500M Series C at a $4B valuation to mass-produce Anthem strike missiles",
+     "url": "https://www.businesswire.com/news/home/20261204257926/en/Covenant-Raises-$500M-Series-C-at-$4B-Valuation-to-Deliver-Anthem-Its-Deep-Precision-Strike-System-by-the-Thousands",
+     "body": "<a href=\"https://www.covenant.com/\">Covenant</a>, an Israeli-American defense startup, closed a $500M Series C led by <a href=\"https://a16z.com/\">Andreessen Horowitz</a>, with D1 Capital, Washington Harbour Partners, Lightspeed, Altimeter, Lux and 8VC also investing (<a href=\"https://www.businesswire.com/news/home/20261204257926/en/Covenant-Raises-$500M-Series-C-at-$4B-Valuation-to-Deliver-Anthem-Its-Deep-Precision-Strike-System-by-the-Thousands\">Business Wire</a>, <a href=\"https://www.calcalistech.com/ctechnews/article/bjkpyvgemg\">Calcalist</a>). Anthem is a low-cost, long-range cruise missile. Covenant makes it in Dallas and Leipzig, aims for 10,000 a year, and says thousands of deliveries start in early 2027. Total raised is now $750M (<a href=\"https://www.calcalistech.com/ctechnews/article/bjkpyvgemg\">Calcalist</a>).",
+     "stat": "$500M Series C · $4B val.",
+     "byline": "Dec 4",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Business Wire",
+       "https://www.businesswire.com/news/home/20261204257926/en/Covenant-Raises-$500M-Series-C-at-$4B-Valuation-to-Deliver-Anthem-Its-Deep-Precision-Strike-System-by-the-Thousands"
+      ],
+      [
+       "Calcalist",
+       "https://www.calcalistech.com/ctechnews/article/bjkpyvgemg"
+      ]
+     ],
+     "img": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/04/H14OmPgeme/H14OmPgeme_278_278_2487_1400_0_large.jpg",
+     "img_alt": "Covenant Anthem missile",
+     "caption": "Anthem (Covenant via Calcalist)"
+    },
+    {
+     "title": "Luming Robotics closes a Series A+ of “hundreds of millions of yuan” to mass-produce robot skills",
+     "url": "https://eu.36kr.com/en/p/4097714827166729",
+     "body": "Luming (Lumos) Robotics is a Tsinghua-backed embodied-AI company founded in 2024. It closed a Series A+ jointly led by Zhongtai Capital, Xizhou International, Keli Sensing, Shengkun Investment and the Xiong'an Future Industrial Fund. The money goes to its Lumos NexCore skill engine, mass production of robot bodies and industrial deployments (<a href=\"https://eu.36kr.com/en/p/4097714827166729\">36Kr</a>). There's no exact amount: <a href=\"https://dealroom.co/news/179149-china-s-luming-raises-30m-series-a-to-mass-produce-robot-skills/\">Dealroom</a> puts it at “at least RMB 200M (about $30M)”, a figure we couldn't confirm in a primary source.",
+     "stat": "“Hundreds of millions of yuan”",
+     "byline": "Dec 6",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "36Kr",
+       "https://eu.36kr.com/en/p/4097714827166729"
+      ],
+      [
+       "Dealroom",
+       "https://dealroom.co/news/179149-china-s-luming-raises-30m-series-a-to-mass-produce-robot-skills/"
+      ]
+     ],
+     "img": "https://img.36krcdn.com/hsossms/20261204/v2_568666d882ca45c19b5ade2df6add7bd@6022551_oswg813539oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center",
+     "img_alt": "Lumos NexCore",
+     "caption": "Lumos NexCore (36Kr)"
+    },
+    {
+     "title": "Flexoo wins €2.4M from SPRIND to give robot grippers a sense of touch",
+     "url": "https://roboticsandautomationnews.com/2026/12/04/flexoo-secures-e2-4-million-to-advance-tactile-intelligence-for-robots/108101/",
+     "body": "German startup <a href=\"https://flexoo.com/\">Flexoo</a> was picked for Stage 1 of SPRIND's Next Frontier Robotics Challenge, which gives it about €2.4M in non-dilutive funding. Later stages could take that to €7.2M. Its REFLEX stack pairs ultra-thin printed contact sensors with edge electronics to detect slip and pressure in real time (<a href=\"https://roboticsandautomationnews.com/2026/12/04/flexoo-secures-e2-4-million-to-advance-tactile-intelligence-for-robots/108101/\">Robotics & Automation News</a>, <a href=\"https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/\">Flexoo</a>).",
+     "stat": "€2.4M non-dilutive",
+     "byline": "Dec 4",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Robotics & Automation News",
+       "https://roboticsandautomationnews.com/2026/12/04/flexoo-secures-e2-4-million-to-advance-tactile-intelligence-for-robots/108101/"
+      ],
+      [
+       "Flexoo",
+       "https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/"
+      ]
+     ],
+     "img": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/FLEXOO-gripper-soft-ball.png",
+     "img_alt": "Flexoo gripper",
+     "caption": "Flexoo tactile gripper (R&A News)"
+    },
+    {
+     "title": "Caddis closes a $1M seed for MANTA, an autonomous drone boat that treats algae with UV light",
+     "url": "https://www.ohiotechnews.com/hilliard-startup-caddis-technology-closes-1m-seed-round/",
+     "body": "Caddis Technology (Hilliard, Ohio) closed a $1M seed, mostly from investors in CEO Kendall Byrd's hometown of Rome, Georgia. It is redesigning MANTA for manufacturing, with new units going to seven clients from March 1. At Cleveland Metroparks' Garfield Pond, the company says MANTA cut chemical use by more than 80% (<a href=\"https://www.ohiotechnews.com/hilliard-startup-caddis-technology-closes-1m-seed-round/\">Ohio Tech News</a>, <a href=\"https://dealroom.co/news/178945-caddis-closes-1m-seed-to-scale-its-chemical-free-algae-drone/\">Dealroom</a>, <a href=\"https://x.com/AmHardtech/status/2129680844000493919\">hardtech roundup on X</a>).",
+     "stat": "$1M seed",
+     "byline": "Dec 4",
+     "tags": [
+      "News",
+      "X"
+     ],
+     "refs": [
+      [
+       "Ohio Tech News",
+       "https://www.ohiotechnews.com/hilliard-startup-caddis-technology-closes-1m-seed-round/"
+      ],
+      [
+       "Dealroom",
+       "https://dealroom.co/news/178945-caddis-closes-1m-seed-to-scale-its-chemical-free-algae-drone/"
+      ]
+     ],
+     "img": "https://sg-imgs.dealroom.co/1d163b38299ef7e6fcbc37a49b1eaebc.jpeg?cs=origin&w=1200&h=630&fit=crop&crop=faces%2Ccenter&q=",
+     "img_alt": "Caddis MANTA",
+     "caption": "Caddis (Dealroom)"
+    },
+    {
+     "title": "Carvolix raises €20M to take its TAVIPILOT heart-valve robot to the US",
+     "url": "https://www.eqs-news.com/news/fr-regulatory/carvolix-successfully-raises-e20-million-in-private-placement-backed-by-its-strategic-shareholders-and-new-institutional-investors/2d983bf3-fafb-4305-8221-b5b248eda616_en",
+     "body": "French medtech company <a href=\"https://www.eqs-news.com/news/fr-regulatory/carvolix-successfully-raises-e20-million-in-private-placement-backed-by-its-strategic-shareholders-and-new-institutional-investors/2d983bf3-fafb-4305-8221-b5b248eda616_en\">Carvolix</a> raised €20M in a private placement backed by its strategic shareholders and new institutional investors. Roughly 40–45% of net proceeds go to the commercial rollout and development of its TAVIPILOT software and robot for transcatheter aortic valve implantation, with FDA 510(k) clearance for the robot as a key milestone (<a href=\"https://www.eqs-news.com/news/fr-regulatory/carvolix-successfully-raises-e20-million-in-private-placement-backed-by-its-strategic-shareholders-and-new-institutional-investors/2d983bf3-fafb-4305-8221-b5b248eda616_en\">EQS regulatory release</a>, <a href=\"https://www.lejournaldesentreprises.com/article/carvolix-boucle-une-levee-de-fonds-de-20-millions-deuros-2148881\">Le Journal des Entreprises</a>).",
+     "stat": "€20M private placement",
+     "byline": "Dec 4",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "EQS",
+       "https://www.eqs-news.com/news/fr-regulatory/carvolix-successfully-raises-e20-million-in-private-placement-backed-by-its-strategic-shareholders-and-new-institutional-investors/2d983bf3-fafb-4305-8221-b5b248eda616_en"
+      ],
+      [
+       "Le Journal des Entreprises",
+       "https://www.lejournaldesentreprises.com/article/carvolix-boucle-une-levee-de-fonds-de-20-millions-deuros-2148881"
+      ]
+     ]
+    },
+    {
+     "title": "Swarm Defense raises $9M in debt to scale Kiwi attack-drone production",
+     "url": "https://theroboticsmedia.com/article/swarm-defense-technologies-raises-9m-kiwi-attack-drones",
+     "body": "Swarm Defense Technologies (Auburn Hills, Michigan) has raised $9M of a $12.5M debt, options-and-warrants offering to expand its 40,000-sq-ft plant (<a href=\"https://theroboticsmedia.com/article/swarm-defense-technologies-raises-9m-kiwi-attack-drones\">The Robotics Media</a>). The plant will build at least $25M of Kiwi one-way attack drones (4,000 units) under the Pentagon's Drone Dominance program (<a href=\"https://www.prnewswire.com/news-releases/swarm-defense-receives-minimum-25-million-drone-dominance-order-for-4-000-kiwi-attack-drones-302885005.html\">company release</a>).",
+     "stat": "$9M of $12.5M (debt)",
+     "byline": "Dec 5",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "The Robotics Media",
+       "https://theroboticsmedia.com/article/swarm-defense-technologies-raises-9m-kiwi-attack-drones"
+      ],
+      [
+       "PR Newswire",
+       "https://www.prnewswire.com/news-releases/swarm-defense-receives-minimum-25-million-drone-dominance-order-for-4-000-kiwi-attack-drones-302885005.html"
+      ]
+     ]
+    },
+    {
+     "title": "Robot-joint maker ZeroErr closes a C++++ round worth “several hundred million yuan”",
+     "url": "https://www.36kr.com/newsflashes/4101506437055746",
+     "body": "Chinese robot-joint and encoder maker ZeroErr (零差云控) completed another round, with Luxin Venture Capital, Haihui Investment, Guoyuan Innovation and Tangxing Capital. The money funds R&D for joints, hollow absolute encoders and high-power micro servo drives, plus capacity expansion and overseas channels (<a href=\"https://www.36kr.com/newsflashes/4101506437055746\">36Kr</a>, <a href=\"https://www.donews.com/news/detail/8/6792415.html\">DoNews</a>). No exact amount was disclosed.",
+     "stat": "“Several hundred million yuan”",
+     "byline": "Dec 6–7",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "36Kr",
+       "https://www.36kr.com/newsflashes/4101506437055746"
+      ],
+      [
+       "DoNews",
+       "https://www.donews.com/news/detail/8/6792415.html"
+      ]
+     ]
+    }
+   ],
+   "ledger": {
+    "heading": "Funding ledger, Dec 4–7",
+    "rows": [
+     {
+      "company": "Covenant",
+      "company_url": "https://www.covenant.com/",
+      "location": "Dallas, US / Israel",
+      "location_url": "https://www.calcalistech.com/ctechnews/article/bjkpyvgemg",
+      "what": "Low-cost, mass-produced long-range strike missiles (Anthem)",
+      "amount": "$500M",
+      "stage": "Series C ($4B val.)",
+      "status": "Closed · Dec 4",
+      "counted": "Yes",
+      "investors": "Andreessen Horowitz (lead), D1 Capital, Washington Harbour, Lightspeed, Altimeter, Lux, 8VC",
+      "source": "Business Wire",
+      "source_url": "https://www.businesswire.com/news/home/20261204257926/en/Covenant-Raises-$500M-Series-C-at-$4B-Valuation-to-Deliver-Anthem-Its-Deep-Precision-Strike-System-by-the-Thousands"
+     },
+     {
+      "company": "Caddis Technology",
+      "company_url": "https://www.ohiotechnews.com/hilliard-startup-caddis-technology-closes-1m-seed-round/",
+      "location": "Hilliard, Ohio, US",
+      "location_url": "https://www.ohiotechnews.com/hilliard-startup-caddis-technology-closes-1m-seed-round/",
+      "what": "Autonomous UV drone boat that treats harmful algae",
+      "amount": "$1M",
+      "stage": "Seed",
+      "status": "Closed · Dec 4",
+      "counted": "Yes",
+      "investors": "Angel investors from Rome, Georgia (lead: CEO's childhood pediatrician)",
+      "source": "Ohio Tech News",
+      "source_url": "https://www.ohiotechnews.com/hilliard-startup-caddis-technology-closes-1m-seed-round/"
+     },
+     {
+      "company": "Swarm Defense Technologies",
+      "company_url": "https://www.prnewswire.com/news-releases/swarm-defense-receives-minimum-25-million-drone-dominance-order-for-4-000-kiwi-attack-drones-302885005.html",
+      "location": "Auburn Hills, Michigan, US",
+      "location_url": "https://theroboticsmedia.com/article/swarm-defense-technologies-raises-9m-kiwi-attack-drones",
+      "what": "Kiwi one-way attack drones",
+      "amount": "$9M (of $12.5M offering)",
+      "stage": "Debt + options/warrants",
+      "status": "Partially raised · Dec 5",
+      "counted": "No (debt; offering not complete)",
+      "investors": "Not disclosed",
+      "source": "The Robotics Media",
+      "source_url": "https://theroboticsmedia.com/article/swarm-defense-technologies-raises-9m-kiwi-attack-drones"
+     },
+     {
+      "company": "Luming (Lumos) Robotics",
+      "company_url": "https://eu.36kr.com/en/p/4097714827166729",
+      "location": "China",
+      "location_url": "https://eu.36kr.com/en/p/4097714827166729",
+      "what": "Industrial embodied AI: skill engine plus robot bodies",
+      "amount": "“Hundreds of millions of yuan”",
+      "stage": "Series A+",
+      "status": "Closed · Dec 6",
+      "counted": "No (undisclosed RMB amount)",
+      "investors": "Zhongtai Capital, Xizhou International, Keli Sensing, Shengkun Investment, Xiong'an Future Industrial Fund",
+      "source": "36Kr",
+      "source_url": "https://eu.36kr.com/en/p/4097714827166729"
+     },
+     {
+      "company": "ZeroErr",
+      "company_url": "https://www.36kr.com/newsflashes/4101506437055746",
+      "location": "China",
+      "location_url": "https://www.36kr.com/newsflashes/4101506437055746",
+      "what": "Robot joints, encoders and servo drives",
+      "amount": "“Several hundred million yuan”",
+      "stage": "C++++",
+      "status": "Closed · Dec 6–7",
+      "counted": "No (undisclosed RMB amount)",
+      "investors": "Luxin VC, Haihui Investment, Guoyuan Innovation, Tangxing Capital",
+      "source": "36Kr",
+      "source_url": "https://www.36kr.com/newsflashes/4101506437055746"
+     },
+     {
+      "company": "Carvolix",
+      "company_url": "https://www.eqs-news.com/news/fr-regulatory/carvolix-successfully-raises-e20-million-in-private-placement-backed-by-its-strategic-shareholders-and-new-institutional-investors/2d983bf3-fafb-4305-8221-b5b248eda616_en",
+      "location": "France",
+      "location_url": "https://www.lejournaldesentreprises.com/article/carvolix-boucle-une-levee-de-fonds-de-20-millions-deuros-2148881",
+      "what": "Robot-assisted heart-valve (TAVI) procedures",
+      "amount": "€20M",
+      "stage": "Private placement (listed company)",
+      "status": "Closed · Dec 4",
+      "counted": "No (EUR; listed-company placement)",
+      "investors": "Strategic shareholders and new institutional investors",
+      "source": "EQS",
+      "source_url": "https://www.eqs-news.com/news/fr-regulatory/carvolix-successfully-raises-e20-million-in-private-placement-backed-by-its-strategic-shareholders-and-new-institutional-investors/2d983bf3-fafb-4305-8221-b5b248eda616_en"
+     },
+     {
+      "company": "Flexoo",
+      "company_url": "https://flexoo.com/",
+      "location": "Germany",
+      "location_url": "https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/",
+      "what": "Printed tactile sensors for robot grippers",
+      "amount": "€2.4M",
+      "stage": "Non-dilutive challenge award (SPRIND)",
+      "status": "Awarded · Dec 4",
+      "counted": "No (EUR; grant, not equity)",
+      "investors": "SPRIND (German federal innovation agency)",
+      "source": "Robotics & Automation News",
+      "source_url": "https://roboticsandautomationnews.com/2026/12/04/flexoo-secures-e2-4-million-to-advance-tactile-intelligence-for-robots/108101/"
+     }
+    ],
+    "total": "Period total: $501M = Covenant $500M + Caddis $1M (2 closed rounds with disclosed USD amounts, announced Dec 4–7). Not counted: Swarm Defense (partial debt), Luming and ZeroErr (undisclosed RMB amounts), Carvolix and Flexoo (EUR; placement and grant). Covenant is a defense-munitions maker and accounts for nearly all of the total."
+   }
+  },
+  {
+   "heading": "Autonomous Vehicles",
+   "items": [
+    {
+     "title": "WSJ: Waymo's robotaxi rollout is losing momentum",
+     "url": "https://www.wsj.com/business/autos/waymos-robotaxi-rollout-is-losing-momentum-df25e809",
+     "body": "The Wall Street Journal says recent setbacks have slowed <a href=\"https://waymo.com/\">Waymo</a>: it paused highway service nationwide after California restricted its freeway operations over construction-zone incidents, NHTSA is looking into reports of its cars passing stopped school buses, and its Washington, D.C. plans stalled after a 3–3 council vote (<a href=\"https://www.wsj.com/business/autos/waymos-robotaxi-rollout-is-losing-momentum-df25e809\">WSJ</a>, syndicated via <a href=\"https://www.itiger.com/news/2689578388\">Dow Jones / Tiger Brokers</a>). Separately, <a href=\"https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/\">TechCrunch Mobility</a> reports that an SPV offering indirect exposure to Waymo stock is circulating, which its sources say is a first for the company. The WSJ piece is being debated on <a href=\"https://www.reddit.com/r/SelfDrivingCars/comments/1yerchu/\">r/SelfDrivingCars</a>.",
+     "byline": "Dec 6–7",
+     "tags": [
+      "News",
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "WSJ",
+       "https://www.wsj.com/business/autos/waymos-robotaxi-rollout-is-losing-momentum-df25e809"
+      ],
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/"
+      ],
+      [
+       "r/SelfDrivingCars",
+       "https://www.reddit.com/r/SelfDrivingCars/comments/1yerchu/"
+      ]
+     ],
+     "badges": [
+      [
+       "63 comments",
+       "https://www.reddit.com/r/SelfDrivingCars/comments/1yerchu/",
+       "rd"
+      ]
+     ]
+    },
+    {
+     "title": "Baidu's Apollo Go expands driverless rides in Dubai to JLT, Dubai Hills and Al Barsha",
+     "url": "https://supercrzy.com/news/baidu-extends-dubai-robotaxi-service-to-three-more-areas-2",
+     "body": "<a href=\"https://x.com/Baidu_Inc\">Apollo Go</a> added Jumeirah Lakes Towers, Dubai Hills and Al Barsha to its Dubai driverless ride-hailing area, following Al Quoz last month, and now runs rides from 7 am to 11 pm (<a href=\"https://supercrzy.com/news/baidu-extends-dubai-robotaxi-service-to-three-more-areas-2\">SUPERCRZY</a>, <a href=\"https://avwhere.com/updates/\">AVwhere tracker, citing @Baidu_Inc on X</a>).",
+     "byline": "Dec 4",
+     "tags": [
+      "News",
+      "X"
+     ],
+     "refs": [
+      [
+       "SUPERCRZY",
+       "https://supercrzy.com/news/baidu-extends-dubai-robotaxi-service-to-three-more-areas-2"
+      ],
+      [
+       "AVwhere",
+       "https://avwhere.com/updates/"
+      ]
+     ],
+     "img": "https://supercrzy.com/uploads/1796449987296-889968854.webp",
+     "img_alt": "Apollo Go Dubai",
+     "caption": "Apollo Go in Dubai (SUPERCRZY)"
+    },
+    {
+     "title": "Singapore's first AV Pulse report: 189,300 autonomous km, seven incidents, no injuries",
+     "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/12/news-releases/launch-of-autonomous-vehicle-pulse-report-to--track-deployment-a.html",
+     "body": "Singapore's <a href=\"https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/12/news-releases/launch-of-autonomous-vehicle-pulse-report-to--track-deployment-a.html\">Land Transport Authority</a> published its first quarterly Autonomous Vehicle Pulse report. Its 30 approved AVs drove about 189,300 km autonomously from January to September, with no injuries or deaths. LTA reviewed seven incidents, found the AV not at fault in two, and has had some operators pause testing at affected locations (<a href=\"https://www.straitstimes.com/singapore/transport/30-self-driving-vehicles-logged-nearly-190000km-on-spore-roads-from-jan-to-sept-caused-no-accidents\">The Straits Times</a>). The next report is due by February 2027.",
+     "byline": "Dec 4",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "LTA",
+       "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/12/news-releases/launch-of-autonomous-vehicle-pulse-report-to--track-deployment-a.html"
+      ],
+      [
+       "The Straits Times",
+       "https://www.straitstimes.com/singapore/transport/30-self-driving-vehicles-logged-nearly-190000km-on-spore-roads-from-jan-to-sept-caused-no-accidents"
+      ]
+     ],
+     "img": "https://cassette.sphdigital.com.sg/image/straitstimes/7a9808c83cc5bbf186f9984641f898bb3a4bc8c165ad083167c5e1775d84f86e?t=og",
+     "img_alt": "Autonomous shuttle in Singapore",
+     "caption": "Singapore AVs (The Straits Times)"
+    },
+    {
+     "title": "Einride's software drives an electric tracked vehicle through Swedish snow",
+     "url": "https://www.einride.tech/press/3415383",
+     "body": "<a href=\"https://www.einride.tech/\">Einride</a> ran its Level 4 Einride Driver on an electrified Hägglunds BV 206 tracked vehicle in Hällnäs and Vindeln, northern Sweden, from Dec 1–3. The vehicle carried a parcel locker that residents could open with a code. The VTI-led project looks at deliveries in sparsely populated areas and at civil and military preparedness (<a href=\"https://www.einride.tech/press/3415383\">Einride</a>, <a href=\"https://www.vti.se/en/archives/news/archives/2026-12-04-self-driving-tracked-vehicle-tested-in-northern-sweden\">VTI</a>, <a href=\"https://electrek.co/2026/12/06/e-quipment-highlight-einride-reveals-level-4-autonomous-snow-tank/\">Electrek</a>).",
+     "byline": "Dec 4–6",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Einride",
+       "https://www.einride.tech/press/3415383"
+      ],
+      [
+       "VTI",
+       "https://www.vti.se/en/archives/news/archives/2026-12-04-self-driving-tracked-vehicle-tested-in-northern-sweden"
+      ],
+      [
+       "Electrek",
+       "https://electrek.co/2026/12/06/e-quipment-highlight-einride-reveals-level-4-autonomous-snow-tank/"
+      ]
+     ],
+     "img": "https://electrek.co/wp-content/uploads/sites/3/2026/12/einride_snow_MAIN.jpg?quality=82&strip=all&resize=1200,628",
+     "img_alt": "Einride tracked vehicle in snow",
+     "caption": "Einride tracked vehicle (Electrek)"
+    },
+    {
+     "title": "Korea's carmakers' association urges a homegrown robotaxi ecosystem before operator rules are set",
+     "url": "https://biz.chosun.com/en/en-industry/2026/12/06/QVWMGIRVEFDLTMWA4RS6B6QL4U/",
+     "body": "The Korea Automobile & Mobility Association (KAMA) published a report arguing that Korea should bring in domestic carmakers, self-driving companies, platforms and transport operators before robotaxi operator rules are finalized. It proposes incentives for local vehicles and parts, common operating interfaces, and a standard “Korean model” tested in the Gwangju pilot (<a href=\"https://biz.chosun.com/en/en-industry/2026/12/06/QVWMGIRVEFDLTMWA4RS6B6QL4U/\">Chosun Biz</a>, <a href=\"https://view.asiae.co.kr/en/article/2026120612510207868\">Asia Business Daily</a>).",
+     "byline": "Dec 6",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Chosun Biz",
+       "https://biz.chosun.com/en/en-industry/2026/12/06/QVWMGIRVEFDLTMWA4RS6B6QL4U/"
+      ],
+      [
+       "Asia Business Daily",
+       "https://view.asiae.co.kr/en/article/2026120612510207868"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Robotics Labs",
+   "items": [
+    {
+     "title": "Foundation, the Eric Trump-backed “robo-soldier” humanoid startup, is imploding",
+     "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+     "body": "Foundation Future Industries (Los Angeles) CEO Sankaet Pathak fired co-founder Mike LeBlanc and four other employees on Nov 25, after LeBlanc reportedly asked about a company loan Pathak used to buy a $4.6M home (<a href=\"https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html\">CNBC</a>). LeBlanc filed a wrongful-termination suit on Dec 3 that calls Pathak a “serial fraudster.” The company has missed payroll periods and cut employee health coverage, and is counting on a possible $150M lifeline from Korea's Base Group (<a href=\"https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/\">Ars Technica</a>). The story drew a <a href=\"https://news.ycombinator.com/item?id=50790856\">Hacker News thread</a> (<a href=\"https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246\">Inc.</a>).",
+     "byline": "Dec 4–7",
+     "tags": [
+      "News",
+      "HN"
+     ],
+     "refs": [
+      [
+       "Ars Technica",
+       "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
+      ],
+      [
+       "CNBC",
+       "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html"
+      ],
+      [
+       "Inc.",
+       "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246"
+      ],
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=50790856"
+      ]
+     ],
+     "badges": [
+      [
+       "93 points",
+       "https://news.ycombinator.com/item?id=50790856",
+       "hn"
+      ]
+     ],
+     "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg",
+     "img_alt": "Foundation CEO with humanoid robot",
+     "caption": "Foundation's Phantom (Ars Technica)"
+    },
+    {
+     "title": "Caixin: after a funding frenzy, China's humanoid-robot makers face a freeze",
+     "url": "https://www.caixinglobal.com/2026-12-04/in-depth-after-a-funding-frenzy-chinas-humanoid-robot-makers-face-a-freeze-102511669.html",
+     "body": "<a href=\"https://www.caixinglobal.com/2026-12-04/in-depth-after-a-funding-frenzy-chinas-humanoid-robot-makers-face-a-freeze-102511669.html\">Caixin</a> reports that no humanoid maker has listed on the mainland or in Hong Kong since Unitree's August IPO. Leju suspended its listing process on Sept 30 and Fine Motion withdrew its Shanghai IPO on Sept 21. Citing IT Juzi, Caixin says embodied-AI investment fell from RMB 35.4B in June to RMB 8.7B in October, and to RMB 2.9B in the first 10 days of November. Sources expect the slump to last into 2027.",
+     "byline": "Dec 4",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "Caixin Global",
+       "https://www.caixinglobal.com/2026-12-04/in-depth-after-a-funding-frenzy-chinas-humanoid-robot-makers-face-a-freeze-102511669.html"
+      ]
+     ],
+     "img": "https://img.caixin.com/2026-12-04/179636139847165_560_373.jpg",
+     "img_alt": "Humanoid robots",
+     "caption": "Caixin Global"
+    },
+    {
+     "title": "Geek+ ships its first batches of Gino 1 wheeled humanoids for warehouse trials",
+     "url": "https://humanoidrobots.com/blog/geekplus-gino-1-warehouse-trials",
+     "body": "Warehouse-robot maker <a href=\"https://www.geekplus.com/\">Geek+</a> has started shipping batches of Gino 1, a two-armed wheeled humanoid for picking, packing, moving boxes and inspections, to customer warehouses for trials, Gasgoo reported on Dec 4 (<a href=\"https://humanoidrobots.com/blog/geekplus-gino-1-warehouse-trials\">HumanoidRobots.com</a>). Unit counts, customers and prices weren't disclosed.",
+     "byline": "Dec 4–6",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "HumanoidRobots.com",
+       "https://humanoidrobots.com/blog/geekplus-gino-1-warehouse-trials"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Policy, Defense & Security",
+   "items": [
+    {
+     "title": "Ukrainian brigade uses a ground robot to tow a US-made howitzer into position",
+     "url": "https://united24media.com/war-in-ukraine/ukraine-deploys-ground-robots-to-tow-american-howitzer-into-battle-for-first-time-24982",
+     "body": "Ukraine's 3rd Separate Assault Brigade released footage on Dec 5 of an uncrewed ground vehicle towing a US-made 105mm M119 howitzer to a firing position along a route under constant Russian FPV-drone threat. A remote operator drove it, and soldiers fabricated a custom towing hitch (<a href=\"https://united24media.com/war-in-ukraine/ukraine-deploys-ground-robots-to-tow-american-howitzer-into-battle-for-first-time-24982\">UNITED24 Media</a>, <a href=\"https://thedefensepost.com/2026/12/06/ukrainian-brigade-uses-ground-robot-to-tow-us-made-howitzer/\">The Defense Post</a>). The brigade says it was the first time the unit moved an artillery piece with a ground robot.",
+     "byline": "Dec 5–6",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "UNITED24 Media",
+       "https://united24media.com/war-in-ukraine/ukraine-deploys-ground-robots-to-tow-american-howitzer-into-battle-for-first-time-24982"
+      ],
+      [
+       "The Defense Post",
+       "https://thedefensepost.com/2026/12/06/ukrainian-brigade-uses-ground-robot-to-tow-us-made-howitzer/"
+      ]
+     ],
+     "img": "https://storage.united24media.com/og/c/c4/53eadf4afe476f95a50042218245dc4c.png",
+     "img_alt": "Ukrainian ground robot towing howitzer",
+     "caption": "UGV towing an M119 (UNITED24)"
+    },
+    {
+     "title": "X-Bow's sub-$100,000 Buckler drone interceptor completes three test flights",
+     "url": "https://thedefensepost.com/2026/12/06/x-bows-sub-100000-drone-interceptor-completes-three-test-flights/",
+     "body": "Rocket-motor maker <a href=\"https://xbowsystems.com/\">X-Bow Systems</a> says Buckler, a low-cost missile designed to shoot down mid-size Group 3 attack drones at supersonic speed for under $100,000 per shot, has completed three successful test flights. It released no dates, locations or intercept results (<a href=\"https://thedefensepost.com/2026/12/06/x-bows-sub-100000-drone-interceptor-completes-three-test-flights/\">The Defense Post</a>).",
+     "byline": "Dec 6",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "The Defense Post",
+       "https://thedefensepost.com/2026/12/06/x-bows-sub-100000-drone-interceptor-completes-three-test-flights/"
+      ]
+     ],
+     "img": "https://thedefensepost.com/wp-content/uploads/2026/12/xbow-drone-interceptor-tests.jpg",
+     "img_alt": "Buckler interceptor test",
+     "caption": "Buckler test (X-Bow via The Defense Post)"
+    },
+    {
+     "title": "Colorado and Missouri lawmakers line up driverless-car bills",
+     "url": "https://www.kunc.org/news/2026-12-04/colorado-lawmakers-seek-new-rules-for-driverless-cars",
+     "body": "In Colorado, state Reps. Chad Clifford and Jenny Willford are drafting 2027 legislation to let police ticket cars with no driver and to address access for riders with disabilities, after Waymo began service in Denver (<a href=\"https://www.kunc.org/news/2026-12-04/colorado-lawmakers-seek-new-rules-for-driverless-cars\">KUNC</a>). In Missouri, Rep. Adrian Plank pre-filed <a href=\"https://documents.house.mo.gov/billtracking/bills271/hlrbillspdf/0836H.01I.pdf\">HB 211</a>, which would require a licensed operator in an autonomous vehicle carrying passengers or goods for pay. That could block the driverless service Waymo is preparing in St. Louis (<a href=\"https://www.firstalert4.com/2026/12/05/waymo-tests-continue-stl-lawmakers-researchers-weigh-potential-benefits-risks-self-driving-cars/\">First Alert 4</a>).",
+     "byline": "Dec 4–5",
+     "tags": [
+      "News"
+     ],
+     "refs": [
+      [
+       "KUNC",
+       "https://www.kunc.org/news/2026-12-04/colorado-lawmakers-seek-new-rules-for-driverless-cars"
+      ],
+      [
+       "First Alert 4",
+       "https://www.firstalert4.com/2026/12/05/waymo-tests-continue-stl-lawmakers-researchers-weigh-potential-benefits-risks-self-driving-cars/"
+      ],
+      [
+       "Missouri HB 211",
+       "https://documents.house.mo.gov/billtracking/bills271/hlrbillspdf/0836H.01I.pdf"
+      ]
+     ],
+     "img": "https://npr.brightspotcdn.com/dims4/default/1370345/2147483647/strip/true/crop/5712x2999+0+643/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fdb%2Ffb%2Faf2ef09c4cc5970cc18d8abd732e%2Fimg-2922.jpeg",
+     "img_alt": "Waymo in Denver",
+     "caption": "Waymo in Denver (KUNC)"
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Dec 7, 2026 (about 2:15 AM ET) for Latent Worlds DevRel, covering Fri Dec 4 to Mon Dec 7. Figures are as reported by the linked sources; company claims are labeled. Research papers live in the Research paper; maker builds, viral posts and videos live in the Viral & Project Ideas paper."
+}
