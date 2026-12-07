@@ -1,0 +1,1030 @@
+{
+ "kind": "research",
+ "date": "2026-12-07",
+ "date_label": "Monday, December 7, 2026",
+ "title": "Physical AI Research Daily — Dec 7, 2026",
+ "description": "Top 3: Agentic Geometric Perception (NVIDIA, 84 HF upvotes), SageVLA-A2 (open zero-shot VLA, 584 GitHub stars), a tiny open GTA-6 world model (270 X likes, code + data). 23 papers and launches since Friday, by field.",
+ "og_image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06322.png",
+ "lede": "<strong>Papers and launches only:</strong> 23 releases since Friday's edition (plus a few Dec 1–3 items earlier editions missed, like <a href=\"https://github.com/google-deepmind/mujoco/releases/tag/4.1.0\">MuJoCo 4.1</a>), ranked by <a href=\"https://huggingface.co/papers\">HF Daily Papers</a> upvotes, GitHub stars and X engagement. A quiet weekend; vendor specs and self-run evals are their own claims.",
+ "top3_heading": "Top 3 today",
+ "top3": [
+  {
+   "title": "Agentic Geometric Perception: a coding agent writes a custom 3D pipeline per input",
+   "url": "https://agentic-geometric-perception.github.io/",
+   "body": "The window's top-voted 3D paper: instead of one fixed pipeline, a coding agent composes existing geometry tools per input and wins 15 of 16 benchmark settings. A strong pattern for agentic perception demos.",
+   "refs": [
+    [
+     "Paper",
+     "https://arxiv.org/abs/2612.06322"
+    ],
+    [
+     "HF",
+     "https://huggingface.co/papers/2612.06322"
+    ],
+    [
+     "Project",
+     "https://agentic-geometric-perception.github.io/"
+    ]
+   ],
+   "meta": "paper Dec 3, 2026",
+   "badges": [
+    [
+     "▲ 84 HF upvotes",
+     "https://huggingface.co/papers/2612.06322",
+     "hf"
+    ]
+   ]
+  },
+  {
+   "title": "SageVLA-A2: open VLA that follows new instructions zero-shot",
+   "url": "https://sage-physicalai.github.io/sagevla-a2",
+   "body": "An open VLA trained on ~18,000 hours of robot demos that does unseen manipulation tasks zero-shot from one checkpoint, with weights and code in a repo already at 584 stars.",
+   "refs": [
+    [
+     "Paper",
+     "https://arxiv.org/abs/2612.06090"
+    ],
+    [
+     "HF",
+     "https://huggingface.co/papers/2612.06090"
+    ],
+    [
+     "Project",
+     "https://sage-physicalai.github.io/sagevla-a2"
+    ],
+    [
+     "GitHub",
+     "https://github.com/Sage-PhysicalAI/SageVLA-A-series"
+    ]
+   ],
+   "meta": "paper Dec 3, 2026",
+   "badges": [
+    [
+     "★ 584 GitHub stars",
+     "https://github.com/Sage-PhysicalAI/SageVLA-A-series",
+     "gh"
+    ],
+    [
+     "▲ 6 HF upvotes",
+     "https://huggingface.co/papers/2612.06090",
+     "hf"
+    ],
+    [
+     "✓ Weights & code released",
+     "https://github.com/Sage-PhysicalAI/SageVLA-A-series",
+     "code"
+    ]
+   ]
+  },
+  {
+   "title": "A tiny GTA-6 world model, trained from scratch on 45 minutes of gameplay",
+   "url": "https://github.com/avbiswas/diffusion-world-models",
+   "body": "The weekend's most-liked technical build: a from-scratch, action-conditioned world model with code, data, weights and a YouTube walkthrough. Easy to reproduce and great demo material.",
+   "refs": [
+    [
+     "X thread",
+     "https://x.com/neural_avb/status/2129511740732068057"
+    ],
+    [
+     "GitHub",
+     "https://github.com/avbiswas/diffusion-world-models"
+    ],
+    [
+     "Dataset",
+     "https://huggingface.co/datasets/avbiswas/gta-6-driving-84K"
+    ],
+    [
+     "YouTube",
+     "https://www.youtube.com/watch?v=dw0XFQ4SPc8"
+    ]
+   ],
+   "meta": "Dec 6, 2026",
+   "badges": [
+    [
+     "♥ 270 likes · 15,566 views on X",
+     "https://x.com/neural_avb/status/2129511740732068057",
+     "x"
+    ],
+    [
+     "★ 15 GitHub stars",
+     "https://github.com/avbiswas/diffusion-world-models",
+     "gh"
+    ],
+    [
+     "✓ Code, data & weights",
+     "https://huggingface.co/avbiswas/diffusion-world-models",
+     "code"
+    ]
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "heading": "World Models / 3D / SLAM",
+   "items": [
+    {
+     "img_alt": "Agentic Geometric Perception",
+     "tags": [
+      "HF",
+      "3D",
+      "Project"
+     ],
+     "title": "Agentic Geometric Perception: a coding agent writes a custom 3D pipeline per input",
+     "url": "https://agentic-geometric-perception.github.io/",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06322.png",
+     "caption": "Agentic Geometric Perception (Hugging Face paper thumbnail)",
+     "body": "NVIDIA researchers hand an off-the-shelf coding agent existing pose, tracking and reconstruction methods as tools and let it write and run a program for each image or video, with no task-specific training. Per the <a href=\"https://huggingface.co/papers/2612.06322\">paper</a>, it beats the strongest existing method in 15 of 16 benchmark settings across 12 tasks (camera/object pose, point tracking, view synthesis), with up to 5.8× accuracy gains. Top-voted robotics-adjacent paper on <a href=\"https://huggingface.co/papers/date/2026-12-04\">HF Daily Papers</a> this window.",
+     "stat": "Wins 15 of 16 settings · up to 5.8× more accurate (authors' evals)",
+     "byline": "NVIDIA · paper Dec 3, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.06322"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.06322"
+      ],
+      [
+       "Project",
+       "https://agentic-geometric-perception.github.io/"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 84 HF upvotes",
+       "https://huggingface.co/papers/2612.06322",
+       "hf"
+      ]
+     ]
+    },
+    {
+     "img_alt": "A tiny GTA-6 world model, trained from scratch on 45 minutes of gameplay",
+     "tags": [
+      "X",
+      "YouTube",
+      "GitHub"
+     ],
+     "title": "A tiny GTA-6 world model, trained from scratch on 45 minutes of gameplay",
+     "url": "https://github.com/avbiswas/diffusion-world-models",
+     "img": "https://i.ytimg.com/vi/dw0XFQ4SPc8/hqdefault.jpg",
+     "caption": "Neural Breakdown with AVB on YouTube",
+     "body": "A fully open walkthrough of building an action-conditioned world model: an 8.5M-param conv VAE, a 20M-param diffusion transformer trained from scratch, then fine-tuned to follow controller inputs, generating 4-frame blocks with 20 flow-matching steps (<a href=\"https://x.com/neural_avb/status/2129511740732068057\">X thread</a>). <a href=\"https://github.com/avbiswas/diffusion-world-models\">Code</a>, the <a href=\"https://huggingface.co/datasets/avbiswas/gta-6-driving-84K\">84K-frame dataset</a>, <a href=\"https://huggingface.co/avbiswas/diffusion-world-models\">weights</a> and a <a href=\"https://www.youtube.com/watch?v=dw0XFQ4SPc8\">YouTube video</a> are all out. A great template for a small, explainable world-model demo.",
+     "stat": "20M-param DiT · 84K frames · ~45 min of data",
+     "byline": "Neural Breakdown with AVB · Dec 6, 2026",
+     "refs": [
+      [
+       "X thread",
+       "https://x.com/neural_avb/status/2129511740732068057"
+      ],
+      [
+       "GitHub",
+       "https://github.com/avbiswas/diffusion-world-models"
+      ],
+      [
+       "Dataset",
+       "https://huggingface.co/datasets/avbiswas/gta-6-driving-84K"
+      ],
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=dw0XFQ4SPc8"
+      ]
+     ],
+     "badges": [
+      [
+       "♥ 270 likes · 15,566 views on X",
+       "https://x.com/neural_avb/status/2129511740732068057",
+       "x"
+      ],
+      [
+       "★ 15 GitHub stars",
+       "https://github.com/avbiswas/diffusion-world-models",
+       "gh"
+      ],
+      [
+       "✓ Code, data & weights",
+       "https://huggingface.co/avbiswas/diffusion-world-models",
+       "code"
+      ]
+     ]
+    },
+    {
+     "img_alt": "unrender",
+     "tags": [
+      "X",
+      "GitHub"
+     ],
+     "title": "unrender: photo in, editable Blender Python out, new views rendered in Cycles",
+     "url": "https://github.com/chingswy/unrender",
+     "body": "An agent skill for Claude Code or Codex that rebuilds a photo as Blender code (every mesh, material and light) and renders new views photorealistically, with no 3D reconstruction or world model (<a href=\"https://x.com/chingswy/status/2129598778407551175\">X demo</a>, <a href=\"https://github.com/chingswy/unrender\">repo</a>). Useful for turning a reference photo into an editable sim-ready scene starting point.",
+     "stat": "Scene as readable code, not a learned representation",
+     "byline": "@chingswy · Dec 6, 2026",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/chingswy/status/2129598778407551175"
+      ],
+      [
+       "GitHub",
+       "https://github.com/chingswy/unrender"
+      ]
+     ],
+     "badges": [
+      [
+       "♥ 270 likes · 16,616 views on X",
+       "https://x.com/chingswy/status/2129598778407551175",
+       "x"
+      ],
+      [
+       "★ 66 GitHub stars",
+       "https://github.com/chingswy/unrender",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/chingswy/unrender",
+       "code"
+      ]
+     ]
+    },
+    {
+     "img_alt": "ABot-World-0.5",
+     "tags": [
+      "HF",
+      "World model"
+     ],
+     "title": "ABot-World-0.5: scaling interactive world models for physical reliability",
+     "url": "https://amap-cvlab.github.io/ABot-World/",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05986.png",
+     "caption": "ABot-World-0.5 (Hugging Face paper thumbnail)",
+     "body": "Alibaba AMAP's CV Lab pairs Iris-5B (action-conditioned video) with Halo-30B (native audio-visual generation) and studies how \"physical reliability\" scales. Going from 150K to 1.2M interaction samples more than doubles reliability and makes failing dynamics like gravity consistent; Halo streams at 720p/24 FPS with synced audio (the <a href=\"https://huggingface.co/papers/2612.05986\">abstract</a>). No code link yet.",
+     "stat": "150K → 1.2M samples more than doubles physical reliability",
+     "byline": "Alibaba AMAP CV Lab · paper Dec 3, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.05986"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.05986"
+      ],
+      [
+       "Project",
+       "https://amap-cvlab.github.io/ABot-World/"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 24 HF upvotes",
+       "https://huggingface.co/papers/2612.05986",
+       "hf"
+      ]
+     ]
+    },
+    {
+     "img_alt": "TTT-Drive",
+     "tags": [
+      "HF",
+      "GitHub",
+      "3DGS"
+     ],
+     "title": "TTT-Drive: test-time scene memory for long feed-forward driving reconstruction",
+     "url": "https://aim-uofa.github.io/TTT-Drive/",
+     "img": "https://aim-uofa.github.io/TTT-Drive/assets/fig-1.webp",
+     "caption": "TTT-Drive overview (project page)",
+     "body": "Swaps global cross-view attention for a test-time-training fast-weight memory, with separate static and dynamic Gaussians for moving traffic, so long multi-camera clips fit in memory. It beats evaluated baselines on long-horizon nuScenes and zero-shot Waymo / Argoverse 2 (the <a href=\"https://huggingface.co/papers/2612.04347\">paper</a>); <a href=\"https://github.com/aim-uofa/TTT-Drive\">MIT code</a> is up.",
+     "stat": "Runs at horizons where attention baselines run out of memory",
+     "byline": "Zhejiang University (aim-uofa) · paper Dec 2, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.04347"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.04347"
+      ],
+      [
+       "GitHub",
+       "https://github.com/aim-uofa/TTT-Drive"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 18 HF upvotes",
+       "https://huggingface.co/papers/2612.04347",
+       "hf"
+      ],
+      [
+       "★ 11 GitHub stars",
+       "https://github.com/aim-uofa/TTT-Drive",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/aim-uofa/TTT-Drive",
+       "code"
+      ]
+     ]
+    },
+    {
+     "img_alt": "ViewNeXt",
+     "tags": [
+      "HF",
+      "GitHub"
+     ],
+     "title": "ViewNeXt: novel view synthesis by training only what a frozen video model lacks",
+     "url": "https://phai-lab.github.io/ViewNext/",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06207.png",
+     "caption": "ViewNeXt (Hugging Face paper thumbnail)",
+     "body": "Keeps a pretrained video diffusion backbone frozen and adds precise camera-control routing, so one model handles both sparse-view and continuous-trajectory view synthesis. Reports the best perceptual quality across benchmarks and a full training curriculum of only 650 GPU hours (<a href=\"https://huggingface.co/papers/2612.06207\">paper</a>); <a href=\"https://github.com/phai-lab/ViewNext\">Apache-2.0 repo</a>.",
+     "stat": "650 GPU hours for the full curriculum",
+     "byline": "Physical Automation Intelligence Lab · paper Dec 3, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.06207"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.06207"
+      ],
+      [
+       "Project",
+       "https://phai-lab.github.io/ViewNext/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/phai-lab/ViewNext"
+      ]
+     ],
+     "badges": [
+      [
+       "★ 104 GitHub stars",
+       "https://github.com/phai-lab/ViewNext",
+       "gh"
+      ],
+      [
+       "▲ 8 HF upvotes",
+       "https://huggingface.co/papers/2612.06207",
+       "hf"
+      ]
+     ]
+    },
+    {
+     "img_alt": "WDDQ",
+     "tags": [
+      "HF",
+      "GitHub",
+      "World model"
+     ],
+     "title": "WDDQ: an expressive video world model trained from scratch in under 50 GPU hours",
+     "url": "https://plan-lab.github.io/projects/wddq",
+     "img": "https://plan-lab.github.io/projects/wddq/static/images/og.png",
+     "caption": "WDDQ (project page)",
+     "body": "UIUC's PLAN Lab recipe for a Minecraft world model: a highly compressed autoencoder, a causal diffusion decoder and a masked predictor feeding a latent diffusion model. It outperforms existing open-source models while training from scratch in under 50 GPU hours, with no distilled encoders or privileged 3D info (<a href=\"https://huggingface.co/papers/2612.06312\">paper</a>, <a href=\"https://github.com/PLAN-Lab/WDDQ\">code</a>).",
+     "stat": "< 50 GPU hours from scratch",
+     "byline": "PLAN Lab, UIUC · paper Dec 3, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.06312"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.06312"
+      ],
+      [
+       "GitHub",
+       "https://github.com/PLAN-Lab/WDDQ"
+      ]
+     ],
+     "badges": [
+      [
+       "★ 14 GitHub stars",
+       "https://github.com/PLAN-Lab/WDDQ",
+       "gh"
+      ],
+      [
+       "▲ 6 HF upvotes",
+       "https://huggingface.co/papers/2612.06312",
+       "hf"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/PLAN-Lab/WDDQ",
+       "code"
+      ]
+     ]
+    },
+    {
+     "img_alt": "OrthoSLAM",
+     "tags": [
+      "GitHub",
+      "SLAM"
+     ],
+     "title": "OrthoSLAM: drone localization and mapping from an orthophoto alone",
+     "url": "https://tum-vision.github.io/OrthoSLAM/",
+     "body": "TUM (Cremers group) drops the digital surface model: a sliding-window bundle adjuster jointly estimates georeferenced poses and landmark heights, constrained by inertial and relative-altitude data. Near-meter horizontal accuracy and better pose recall than all DSM-free baselines across 10 synthetic and 26 real flights (<a href=\"https://tum-vision.github.io/OrthoSLAM/\">project page</a>, <a href=\"https://github.com/tum-vision/OrthoSLAM\">repo</a>).",
+     "stat": "36 flights evaluated · GPS-denied aerial SLAM",
+     "byline": "TUM Computer Vision Group · Dec 2, 2026",
+     "refs": [
+      [
+       "Project",
+       "https://tum-vision.github.io/OrthoSLAM/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/tum-vision/OrthoSLAM"
+      ]
+     ],
+     "badges": [
+      [
+       "★ 43 GitHub stars",
+       "https://github.com/tum-vision/OrthoSLAM",
+       "gh"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "VLAs & Robot Policies",
+   "items": [
+    {
+     "img_alt": "SageVLA-A2",
+     "tags": [
+      "HF",
+      "GitHub",
+      "VLA"
+     ],
+     "title": "SageVLA-A2: open VLA that follows new instructions zero-shot",
+     "url": "https://sage-physicalai.github.io/sagevla-a2",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06090.png",
+     "caption": "SageVLA-A2 (Hugging Face paper thumbnail)",
+     "body": "One autoregressive backbone models visual history, text reasoning over completed steps and subtasks, and discrete actions, with a flow-matching decoder for low-latency control. Trained on ~18,000 hours of robot demos plus 3M multimodal QA pairs, a single checkpoint does unseen manipulation tasks zero-shot on ARX robots and recovers from failed grasps (<a href=\"https://huggingface.co/papers/2612.06090\">paper</a>). Model and code are open in the <a href=\"https://github.com/Sage-PhysicalAI/SageVLA-A-series\">SageVLA-A-series repo</a> (stars cover the whole series, incl. InternVLA-A1/A1.5).",
+     "stat": "~18,000 h robot demos + 3M QA pairs",
+     "byline": "Sage Physical AI · paper Dec 3, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.06090"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.06090"
+      ],
+      [
+       "Project",
+       "https://sage-physicalai.github.io/sagevla-a2"
+      ],
+      [
+       "GitHub",
+       "https://github.com/Sage-PhysicalAI/SageVLA-A-series"
+      ]
+     ],
+     "badges": [
+      [
+       "★ 584 GitHub stars",
+       "https://github.com/Sage-PhysicalAI/SageVLA-A-series",
+       "gh"
+      ],
+      [
+       "▲ 6 HF upvotes",
+       "https://huggingface.co/papers/2612.06090",
+       "hf"
+      ],
+      [
+       "✓ Weights & code released",
+       "https://github.com/Sage-PhysicalAI/SageVLA-A-series",
+       "code"
+      ]
+     ]
+    },
+    {
+     "img_alt": "X-Harness",
+     "tags": [
+      "HF",
+      "GitHub",
+      "Agents"
+     ],
+     "title": "X-Harness: 470,000 rollouts on how to wire VLMs to VLA/WAM policies",
+     "url": "https://google-research.github.io/x-as-policies/",
+     "img": "https://google-research.github.io/x-as-policies/assets/figures/fig1_overview.png",
+     "caption": "X-Harness overview (project page)",
+     "body": "Google Research and collaborators test policy-harness designs across eight sim benchmarks, six VLMs and 15 VLA/WAM checkpoints. The reference recipe lifts base policies by up to +42.8 points on memory, reasoning and domain-shift tasks with no weight updates (<a href=\"https://huggingface.co/papers/2611.34778\">paper</a>). The <a href=\"https://github.com/google-research/x-as-policies\">Apache-2.0 codebase</a> is still being updated this week.",
+     "stat": "Up to +42.8 points with no weight updates",
+     "byline": "Google Research · paper Nov 25, 2026 (on HF Daily Dec 4)",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2611.34778"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2611.34778"
+      ],
+      [
+       "Project",
+       "https://google-research.github.io/x-as-policies/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/google-research/x-as-policies"
+      ]
+     ],
+     "badges": [
+      [
+       "★ 79 GitHub stars",
+       "https://github.com/google-research/x-as-policies",
+       "gh"
+      ],
+      [
+       "▲ 9 HF upvotes",
+       "https://huggingface.co/papers/2611.34778",
+       "hf"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/google-research/x-as-policies",
+       "code"
+      ]
+     ]
+    },
+    {
+     "img_alt": "EviPilot",
+     "tags": [
+      "HF",
+      "Agents"
+     ],
+     "title": "EviPilot: an embodied VLM post-trained to use tools through a Python workspace",
+     "url": "https://xpeng-robotics.github.io/EviPilot",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05163.png",
+     "caption": "EviPilot (Hugging Face paper thumbnail)",
+     "body": "XPeng Robotics trains a VLM with SFT plus agentic RL on verifiable answers, inside a persistent Python workspace where it composes perception and spatial tools. It transfers to VIGIL and EmbodiedBench without simulator rollouts during post-training and improves on the base VLM across 12 visual benchmarks and closed-loop embodied evals (<a href=\"https://huggingface.co/papers/2612.05163\">paper</a>).",
+     "stat": "No simulator rollouts needed in post-training",
+     "byline": "XPeng Robotics · paper Dec 3, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.05163"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.05163"
+      ],
+      [
+       "Project",
+       "https://xpeng-robotics.github.io/EviPilot"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 42 HF upvotes",
+       "https://huggingface.co/papers/2612.05163",
+       "hf"
+      ]
+     ]
+    },
+    {
+     "img_alt": "SpecWAM",
+     "tags": [
+      "HF",
+      "WAM"
+     ],
+     "title": "SpecWAM: real-time world action models with draft-and-correct decoding",
+     "url": "https://huggingface.co/papers/2612.05210",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05210.png",
+     "caption": "SpecWAM (Hugging Face paper thumbnail)",
+     "body": "Instead of plain speculative decoding, a cache-aware draft and the frozen teacher build every action chunk together: low-noise copies correct accepted drafts, high-noise copies redraw rejected ones. Only 3.3M LoRA params and under one GPU-hour of training; it matches ten-step teachers on RoboTwin 2.0 and LIBERO and runs up to 23.7× faster (<a href=\"https://huggingface.co/papers/2612.05210\">paper</a>).",
+     "stat": "Up to 23.7× faster · +18.84% vs speculative decoding on RoboTwin 2.0",
+     "byline": "Zhejiang University · paper Dec 3, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.05210"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.05210"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 19 HF upvotes",
+       "https://huggingface.co/papers/2612.05210",
+       "hf"
+      ]
+     ]
+    },
+    {
+     "img_alt": "Pixel Code Policy",
+     "tags": [
+      "X",
+      "GitHub"
+     ],
+     "title": "Pixel Code Policy: distill demonstrations into plain visuomotor programs, no neural net at inference",
+     "url": "https://jianghanxiao.github.io/pixel-code-policy/",
+     "img": "https://jianghanxiao.github.io/pixel-code-policy/assets/img/fig/teaser_figure.jpg",
+     "caption": "Pixel Code Policy teaser (project page)",
+     "body": "Columbia's Hanxiao Jiang has an agent write perceive/move/plan programs from demos, browsable across all 50 <a href=\"https://jianghanxiao.github.io/pixel-code-policy/\">RoboTwin tasks</a>. New this weekend: a dexterous-hand port (<a href=\"https://x.com/jiang_hanxiao/status/2129332707159159283\">X</a>), plus 99% on Push-T vs 65% for Diffusion Policy and 89.5% on cube rotation vs 97.5% for the RL expert, running on a CPU (<a href=\"https://x.com/jiang_hanxiao/status/2129446913040634148\">author's post</a>). <a href=\"https://github.com/Jianghanxiao/PixelCodePolicy\">MIT code</a>.",
+     "stat": "Push-T 99% vs 65% Diffusion Policy (author-reported)",
+     "byline": "Columbia University · Dec 5–6, 2026",
+     "refs": [
+      [
+       "Project",
+       "https://jianghanxiao.github.io/pixel-code-policy/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/Jianghanxiao/PixelCodePolicy"
+      ],
+      [
+       "X post",
+       "https://x.com/jiang_hanxiao/status/2129332707159159283"
+      ]
+     ],
+     "badges": [
+      [
+       "♥ 70 likes · 7,835 views on X",
+       "https://x.com/jiang_hanxiao/status/2129332707159159283",
+       "x"
+      ],
+      [
+       "★ 47 GitHub stars",
+       "https://github.com/Jianghanxiao/PixelCodePolicy",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/Jianghanxiao/PixelCodePolicy",
+       "code"
+      ]
+     ]
+    },
+    {
+     "img_alt": "Anvil-1",
+     "tags": [
+      "GitHub",
+      "Edge"
+     ],
+     "title": "Anvil-1: Rust + CUDA runtime that fits Pi0.5 on an 8 GB Jetson Orin Nano",
+     "url": "https://github.com/Aryan95614/anvil-rt",
+     "body": "An independent runtime for Physical Intelligence's 3.3B Pi0.5 VLA, claiming 323.4 ms inference in under 4.8 GB on an 8 GB Jetson Orin Nano, GeForce RTX or Mac (<a href=\"https://github.com/Aryan95614/anvil-rt\">repo</a>, MIT; author's numbers, not independently checked). Relevant if you want an open VLA running on cheap edge hardware for a demo.",
+     "stat": "323.4 ms · < 4.8 GB (author-reported)",
+     "byline": "Independent · Dec 1, 2026",
+     "refs": [
+      [
+       "GitHub",
+       "https://github.com/Aryan95614/anvil-rt"
+      ]
+     ],
+     "badges": [
+      [
+       "★ 156 GitHub stars",
+       "https://github.com/Aryan95614/anvil-rt",
+       "gh"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/Aryan95614/anvil-rt",
+       "code"
+      ]
+     ]
+    },
+    {
+     "img_alt": "SnowBall (\"Robots Should Not Start Over\")",
+     "tags": [
+      "HF",
+      "GitHub"
+     ],
+     "title": "SnowBall (\"Robots Should Not Start Over\"): reusable experience for a frozen VLM",
+     "url": "https://robbyant-research.github.io/Agentic-SnowBall/",
+     "body": "Robbyant turns past robot executions into conditional cases and knowledge that a memory agent feeds to a frozen VLM, then revises from new feedback. It averages 56.50% success on RoboDojo, and fixed libraries raise held-out success from 27.3% to 35.5%, with fewer control decisions on later Franka trials (<a href=\"https://huggingface.co/papers/2612.05284\">paper</a>, <a href=\"https://github.com/robbyant-research/Agentic-SnowBall\">code</a>).",
+     "stat": "56.50% average success on RoboDojo",
+     "byline": "Robbyant · paper Dec 3, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.05284"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.05284"
+      ],
+      [
+       "Project",
+       "https://robbyant-research.github.io/Agentic-SnowBall/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/robbyant-research/Agentic-SnowBall"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 8 HF upvotes",
+       "https://huggingface.co/papers/2612.05284",
+       "hf"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/robbyant-research/Agentic-SnowBall",
+       "code"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Sim & Robot Learning / Data",
+   "items": [
+    {
+     "img_alt": "MuJoCo 4.1.0 and MuJoCo Warp 4.1.0",
+     "tags": [
+      "GitHub",
+      "MuJoCo"
+     ],
+     "title": "MuJoCo 4.1.0 and MuJoCo Warp 4.1.0: ~1.4× faster CPU stepping",
+     "url": "https://github.com/google-deepmind/mujoco/releases/tag/4.1.0",
+     "img": "https://raw.githubusercontent.com/google-deepmind/mujoco/main/banner.png",
+     "caption": "MuJoCo (GitHub)",
+     "body": "A new portable 4-wide SIMD layer (AVX/FMA, ARM NEON, WebAssembly SIMD128) plus fused contact-Jacobian assembly make CPU stepping ~1.4× faster on average, about 2.1× on ALOHA and 2.2× on Shadow Hand (<a href=\"https://github.com/google-deepmind/mujoco/releases/tag/4.1.0\">release notes</a>; track it at <a href=\"https://mjbench.pages.dev/\">mjbench</a>). <a href=\"https://github.com/google-deepmind/mujoco_warp/releases/tag/v4.1.0\">MuJoCo Warp 4.1.0</a> shipped the same day, and Isaac Lab's Newton backend is already moving to it (<a href=\"https://github.com/isaac-sim/IsaacLab/blob/main/source/isaaclab_newton/docs/CHANGELOG.rst\">changelog</a>). Missed by earlier editions.",
+     "stat": "~2.2× faster on Shadow Hand, ~2.1× on ALOHA",
+     "byline": "Google DeepMind · Dec 1, 2026",
+     "refs": [
+      [
+       "Release",
+       "https://github.com/google-deepmind/mujoco/releases/tag/4.1.0"
+      ],
+      [
+       "MJWarp",
+       "https://github.com/google-deepmind/mujoco_warp/releases/tag/v4.1.0"
+      ],
+      [
+       "Isaac Lab Newton changelog",
+       "https://github.com/isaac-sim/IsaacLab/blob/main/source/isaaclab_newton/docs/CHANGELOG.rst"
+      ]
+     ],
+     "badges": [
+      [
+       "★ 18,771 GitHub stars",
+       "https://github.com/google-deepmind/mujoco",
+       "gh"
+      ],
+      [
+       "✓ Open source (Apache-2.0)",
+       "https://github.com/google-deepmind/mujoco/releases/tag/4.1.0",
+       "code"
+      ]
+     ]
+    },
+    {
+     "img_alt": "Passive VLMs already know how to explore",
+     "tags": [
+      "HF",
+      "Benchmark"
+     ],
+     "title": "Passive VLMs already know how to explore: active perception without extra training",
+     "url": "https://leesangoh.github.io/rethinking-active-perception/",
+     "img": "https://leesangoh.github.io/rethinking-active-perception/assets/img/fig01_overview.jpg",
+     "caption": "Overview figure (project page)",
+     "body": "POSTECH shows one frozen VLM can choose camera and interaction commands (open a container, look behind an object) and decide when to answer, by stating the evidence it needs and predicting what an action will reveal. Across 17 tasks and 2,420 ESI-Bench questions, Qwen3.8-27B hits 72.8%, within 0.7 points of oracle views (<a href=\"https://huggingface.co/papers/2612.03306\">paper</a>, <a href=\"https://github.com/Leesangoh/rethinking-active-perception-code\">code</a>); includes a real-robot loop.",
+     "stat": "72.8% · within 0.7 pts of oracle view",
+     "byline": "POSTECH · paper Dec 2, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.03306"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.03306"
+      ],
+      [
+       "Project",
+       "https://leesangoh.github.io/rethinking-active-perception/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/Leesangoh/rethinking-active-perception-code"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 33 HF upvotes",
+       "https://huggingface.co/papers/2612.03306",
+       "hf"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/Leesangoh/rethinking-active-perception-code",
+       "code"
+      ]
+     ]
+    },
+    {
+     "img_alt": "RadGB",
+     "tags": [
+      "HF",
+      "Sim data"
+     ],
+     "title": "RadGB: generate camera and radar driving sequences together",
+     "url": "https://radgb.github.io/",
+     "img": "https://radgb.github.io/static/teaser/s9_cam_08.webp",
+     "caption": "RadGB teaser (project page)",
+     "body": "The first generative model of joint camera + radar sequences, conditioned on any mix of 3D boxes over time, ego path, text and frames, so radar stays tied to the scene even in darkness or rain. Video pretraining transfers to radar it never saw, halving Doppler error (<a href=\"https://huggingface.co/papers/2612.05501\">paper</a>, <a href=\"https://github.com/RadGB/RadGB\">repo</a>). A missing sensor for driving sim data.",
+     "stat": "Doppler error halved vs random init",
+     "byline": "paper Dec 3, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.05501"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.05501"
+      ],
+      [
+       "Project",
+       "https://radgb.github.io/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/RadGB/RadGB"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 15 HF upvotes",
+       "https://huggingface.co/papers/2612.05501",
+       "hf"
+      ],
+      [
+       "★ 3 GitHub stars",
+       "https://github.com/RadGB/RadGB",
+       "gh"
+      ]
+     ]
+    },
+    {
+     "img_alt": "ExecHMR",
+     "tags": [
+      "HF",
+      "Humanoid"
+     ],
+     "title": "ExecHMR: recover human motion from video that a humanoid can actually execute",
+     "url": "https://exechmr.pages.dev/live",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.38651.png",
+     "caption": "ExecHMR (Hugging Face paper thumbnail)",
+     "body": "LimX Dynamics jointly trains human-motion recovery and robot-action prediction with a shared temporal Transformer, using controller commands recorded in closed-loop simulation. It reaches 86.0% execution success on 3DPW/EMDB/RICH videos vs 79.7% for GENMO, and is shown on a physical humanoid (<a href=\"https://huggingface.co/papers/2611.38651\">paper</a>).",
+     "stat": "86.0% execution success vs 79.7% (GENMO)",
+     "byline": "LimX Dynamics · paper Nov 28, 2026 (on HF Daily Dec 7)",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2611.38651"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2611.38651"
+      ],
+      [
+       "Project",
+       "https://exechmr.pages.dev/live"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 8 HF upvotes",
+       "https://huggingface.co/papers/2611.38651",
+       "hf"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Hardware & Sensors",
+   "items": [
+    {
+     "img_alt": "USB-C LiDAR node",
+     "tags": [
+      "GitHub",
+      "Sensor"
+     ],
+     "title": "USB-C LiDAR node: an open VL53L9 dToF 3D sensor + 6-axis IMU you can build",
+     "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+     "img": "https://raw.githubusercontent.com/RemiFM/USB-LiDAR-VL53L9/main/doc/render.png",
+     "caption": "USB-LiDAR-VL53L9 render (GitHub)",
+     "body": "An MIT-licensed USB accessory around ST's VL53L9 direct-ToF 3D LiDAR with an IMU, a cheap depth source for desk robots. It was one of the week's fastest-rising robotics repos (+601 stars, per <a href=\"https://x.com/RoundtableSpace/status/2128923541001138204\">this X roundup</a>) and was updated Dec 6 (<a href=\"https://github.com/RemiFM/USB-LiDAR-VL53L9\">repo</a>). The project dates from June; it's here for this week's surge.",
+     "stat": "+601 stars this week",
+     "byline": "RemiFM · trending Dec 4–6, 2026",
+     "refs": [
+      [
+       "GitHub",
+       "https://github.com/RemiFM/USB-LiDAR-VL53L9"
+      ],
+      [
+       "X roundup",
+       "https://x.com/RoundtableSpace/status/2128923541001138204"
+      ]
+     ],
+     "badges": [
+      [
+       "★ 1,192 GitHub stars",
+       "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+       "gh"
+      ],
+      [
+       "✓ Open hardware",
+       "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+       "code"
+      ]
+     ]
+    },
+    {
+     "img_alt": "DeepHand",
+     "tags": [
+      "GitHub",
+      "Hardware",
+      "Tactile"
+     ],
+     "title": "DeepHand: open tactile dexterous hand with 283 three-axis taxels, ~$3,000 BOM",
+     "url": "https://github.com/open-embodied/deephand",
+     "body": "A community 1:1 rebuild of UCLA RoMeLa's MIDAS Hand: 16 DoF (13 active), 283 three-axis tactile units, about 700 g, BOM ≈ $3,000 and under 3 hours to assemble, with control API, MuJoCo sim and camera teleop steps in the <a href=\"https://github.com/open-embodied/deephand\">repo</a>. Posted Nov 25 and gaining fast this week (+416 stars, per <a href=\"https://x.com/RoundtableSpace/status/2128923541001138204\">this X roundup</a>).",
+     "stat": "283 tactile units · ~700 g · BOM ≈ $3,000 (repo)",
+     "byline": "open-embodied · trending Dec 4, 2026",
+     "refs": [
+      [
+       "GitHub",
+       "https://github.com/open-embodied/deephand"
+      ],
+      [
+       "X roundup",
+       "https://x.com/RoundtableSpace/status/2128923541001138204"
+      ]
+     ],
+     "badges": [
+      [
+       "★ 1,082 GitHub stars",
+       "https://github.com/open-embodied/deephand",
+       "gh"
+      ],
+      [
+       "✓ Open hardware + software",
+       "https://github.com/open-embodied/deephand",
+       "code"
+      ]
+     ]
+    },
+    {
+     "img_alt": "Honghu II",
+     "tags": [
+      "Hardware",
+      "Humanoid"
+     ],
+     "title": "Honghu II: a 2.05 m, 74-DoF full-size bipedal humanoid for heavy industrial work",
+     "url": "https://robottoday.com/industry-briefing/chengdu-humanoid-robot-innovation-center-to-launch-honghu-ii-full-size-bipedal-robot/19870",
+     "img": "https://robottoday.com/uploads/2026/12/5064149724179657.jpg",
+     "caption": "Honghu II (RobotToday)",
+     "body": "Chengdu Humanoid Robot Innovation Center's robot is 2.05 m tall, 100 kg, with 74 DoF, 50+ kg payload, 360° rotation at joints, limbs and torso, and an e-skin hand with 0.005 N sensing accuracy (<a href=\"https://robottoday.com/industry-briefing/chengdu-humanoid-robot-innovation-center-to-launch-honghu-ii-full-size-bipedal-robot/19870\">RobotToday</a>, <a href=\"https://www.ithome.com/1/037/853.htm\">IT Home</a>). Announced Dec 6 for launch this week; the specs are the center's own.",
+     "stat": "2.05 m · 100 kg · 74 DoF · 50+ kg payload (center-reported)",
+     "byline": "Chengdu Humanoid Robot Innovation Center · Dec 6, 2026",
+     "refs": [
+      [
+       "RobotToday",
+       "https://robottoday.com/industry-briefing/chengdu-humanoid-robot-innovation-center-to-launch-honghu-ii-full-size-bipedal-robot/19870"
+      ],
+      [
+       "IT Home",
+       "https://www.ithome.com/1/037/853.htm"
+      ]
+     ]
+    },
+    {
+     "img_alt": "Xinming Eris",
+     "tags": [
+      "Hardware",
+      "Sensor"
+     ],
+     "title": "Xinming Eris: a fingertip-scale dToF + RGB depth module for robot hands",
+     "url": "https://robottoday.com/industry-briefing/xinming-introduces-eris-compact-3d-vision-module-for-robotic-end-effectors/19755",
+     "img": "https://robottoday.com/uploads/2026/12/8383498037594718.jpg",
+     "caption": "Xinming Eris (RobotToday)",
+     "body": "28.5 × 24 × 7.9 mm with on-module RGB-depth sync and fusion; RGB fusion lifts depth output from 48 × 32 to 384 × 256 at 15 fps, with a 50–1,000 mm range and 5.70 mm mean error at 300 mm (<a href=\"https://robottoday.com/industry-briefing/xinming-introduces-eris-compact-3d-vision-module-for-robotic-end-effectors/19755\">RobotToday</a>; company figures). In batch testing at Jundao Robotics, no launch date.",
+     "stat": "28.5 × 24 × 7.9 mm · 5.70 mm MAE @ 300 mm (company-reported)",
+     "byline": "Xinming · Dec 4, 2026",
+     "refs": [
+      [
+       "RobotToday",
+       "https://robottoday.com/industry-briefing/xinming-introduces-eris-compact-3d-vision-module-for-robotic-end-effectors/19755"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Dec 7, 2026 (about 1:30 AM ET) for Latent Worlds DevRel from Hugging Face Daily Papers, arXiv, GitHub, X, YouTube, lab project pages and RobotToday; counts as fetched then. HN, Reddit and LinkedIn had no qualifying technical items this window."
+}
