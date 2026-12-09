@@ -1,0 +1,1036 @@
+{
+ "kind": "research",
+ "date": "2026-12-09",
+ "date_label": "Wednesday, December 9, 2026",
+ "title": "Physical AI Research Daily — Dec 9, 2026",
+ "description": "Top 3: World Labs' Atlas tech report (2,623 X likes), NeDO learned cloth solver from NVIDIA + Dalian (1,522 GitHub stars, 171 HN points), Seoul Drive Model (111 HF upvotes). 22 papers and launches since Monday, by field.",
+ "og_image": "https://worldlabs.ai/images/atlas-paper/social-card.jpg",
+ "lede": "<strong>Papers and launches only:</strong> 22 releases since Monday's edition, ranked by <a href=\"https://huggingface.co/papers\">HF Daily Papers</a> upvotes, GitHub stars, Hacker News points and X engagement. World models led the window. Hardware was thin, and vendor specs and self-run evals are their own claims.",
+ "top3_heading": "Top 3 today",
+ "top3": [
+  {
+   "title": "Atlas technical report: World Labs' 14B world model for 3D reconstruction + generation",
+   "url": "https://worldlabs.ai/blog/atlas-paper",
+   "body": "The most-discussed technical release of the window: one autoregressive diffusion model that spans dense reconstruction to text-to-world, with Gaussian-splat output and open weights promised for early 2027.",
+   "refs": [
+    [
+     "Paper",
+     "https://arxiv.org/abs/2612.12474"
+    ],
+    [
+     "Blog",
+     "https://worldlabs.ai/blog/atlas-paper"
+    ],
+    [
+     "X",
+     "https://x.com/theworldlabs/status/2130362451237748764"
+    ]
+   ],
+   "meta": "tech report Dec 8, 2026",
+   "badges": [
+    [
+     "♥ 2,623 likes · 336,937 views on X",
+     "https://x.com/theworldlabs/status/2130362451237748764",
+     "x"
+    ]
+   ]
+  },
+  {
+   "title": "NeDO: NVIDIA + Dalian's 110K-param learned cloth solver",
+   "url": "https://zhoujingyu.com/nedo/",
+   "body": "A learned solver you can iterate to convergence with zero intersections, which the authors say beats VBD and Newton on residual at equal time. It's the sim release with real traction this window: 1.5K stars and ports to Blender, WebGPU and Rust in its first two days.",
+   "refs": [
+    [
+     "Project",
+     "https://zhoujingyu.com/nedo/"
+    ],
+    [
+     "GitHub",
+     "https://github.com/zhojyu/nedo"
+    ],
+    [
+     "HN",
+     "https://news.ycombinator.com/item?id=50803387"
+    ]
+   ],
+   "meta": "released Dec 6, 2026",
+   "badges": [
+    [
+     "★ 1,522 GitHub stars",
+     "https://github.com/zhojyu/nedo",
+     "gh"
+    ],
+    [
+     "▲ 171 HN points",
+     "https://news.ycombinator.com/item?id=50803387",
+     "hn"
+    ]
+   ]
+  },
+  {
+   "title": "Seoul Drive Model: a programmable driving world model of real Seoul",
+   "url": "https://seoul-drive-model.github.io/",
+   "body": "Pairs city-scale traffic simulation with video generation so you can ask natural-language what-ifs (e.g. making way for an ambulance) and render them from any car. Close to CARLA-style scenario work, rendered as video.",
+   "refs": [
+    [
+     "Paper",
+     "https://arxiv.org/abs/2612.11222"
+    ],
+    [
+     "HF",
+     "https://huggingface.co/papers/2612.11222"
+    ],
+    [
+     "Project",
+     "https://seoul-drive-model.github.io/"
+    ],
+    [
+     "GitHub",
+     "https://github.com/naver-ai/seoul-drive-model"
+    ]
+   ],
+   "meta": "paper Dec 7, 2026",
+   "badges": [
+    [
+     "▲ 111 HF upvotes",
+     "https://huggingface.co/papers/2612.11222",
+     "hf"
+    ],
+    [
+     "★ 47 GitHub stars",
+     "https://github.com/naver-ai/seoul-drive-model",
+     "gh"
+    ]
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "heading": "World Models / 3D / SLAM",
+   "items": [
+    {
+     "img_alt": "Atlas world model",
+     "tags": [
+      "X",
+      "World model",
+      "3D"
+     ],
+     "title": "Atlas technical report: World Labs' 14B world model that unifies 3D reconstruction and generation",
+     "url": "https://worldlabs.ai/blog/atlas-paper",
+     "img": "https://worldlabs.ai/images/atlas-paper/social-card.jpg",
+     "caption": "Atlas paper social card (World Labs)",
+     "body": "World Labs published the full <a href=\"https://arxiv.org/abs/2612.12474\">technical report</a> for Atlas, a 14B-parameter framewise autoregressive diffusion model that treats reconstruction and generation as one view-synthesis problem: it takes text, images, depth maps and timestamps and generates one posed frame at a time conditioned on everything before it (native context of 128 views at 1280×720, per the <a href=\"https://worldlabs.ai/blog/atlas-paper\">blog</a>). A new camera encoding (RICE) and scale anchors let it train on ordinary image and video data; post-training on depth gives Atlas-3D, which also outputs depth maps and Gaussian splats. The team says <a href=\"https://x.com/theworldlabs/status/2130362451237748764\">code and weights open in early 2027</a>; <a href=\"https://x.com/drfeifei/status/2130364010222797031\">Fei-Fei Li's post</a> drew 2,255 likes. The report itself lists limits: drift on long rollouts, flicker at high FPS, and camera poses are inputs, not predictions.",
+     "stat": "14B params · 128-view context at 1280×720 · weights promised early 2027 (World Labs' own benchmarks)",
+     "byline": "World Labs (AMD) · tech report Dec 8, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.12474"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.12474"
+      ],
+      [
+       "Blog",
+       "https://worldlabs.ai/blog/atlas-paper"
+      ],
+      [
+       "X: World Labs",
+       "https://x.com/theworldlabs/status/2130362451237748764"
+      ],
+      [
+       "X: Fei-Fei Li",
+       "https://x.com/drfeifei/status/2130364010222797031"
+      ]
+     ],
+     "badges": [
+      [
+       "♥ 2,623 likes · 336,937 views on X",
+       "https://x.com/theworldlabs/status/2130362451237748764",
+       "x"
+      ],
+      [
+       "♥ 2,255 likes · 119,558 views on X",
+       "https://x.com/drfeifei/status/2130364010222797031",
+       "x"
+      ]
+     ]
+    },
+    {
+     "img_alt": "Vidu S3",
+     "tags": [
+      "HF",
+      "World model",
+      "Open weights"
+     ],
+     "title": "Vidu S3: real-time 1080p interactive video models, including code-driven playable game worlds",
+     "url": "https://github.com/shengshu-ai/Vidu-S3",
+     "body": "A family of mixture-of-experts video models that output 1080p in real time on consumer GPUs: S3-Avatar (characters that move, handle objects or change clothes mid-stream), S3-Editing (live stream editing), and S3-Game, where agents write and update game code while a streaming video model renders the gameplay in a chosen style. All three support synchronized left/right-eye views. The <a href=\"https://huggingface.co/GensPI/Vidu-S3\">weights on Hugging Face</a> already have 350 likes. Most-upvoted paper on <a href=\"https://huggingface.co/papers/date/2026-12-08\">HF Daily Papers</a> Dec 8.",
+     "stat": "Real-time 1080p on consumer GPUs · stereo output · weights + code released",
+     "byline": "Tsinghua University / ShengShu · paper Dec 3, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.05429"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.05429"
+      ],
+      [
+       "GitHub",
+       "https://github.com/shengshu-ai/Vidu-S3"
+      ],
+      [
+       "HF model",
+       "https://huggingface.co/GensPI/Vidu-S3"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 160 HF upvotes",
+       "https://huggingface.co/papers/2612.05429",
+       "hf"
+      ],
+      [
+       "★ 951 GitHub stars",
+       "https://github.com/shengshu-ai/Vidu-S3",
+       "gh"
+      ],
+      [
+       "✓ Weights & code released",
+       "https://huggingface.co/GensPI/Vidu-S3",
+       "code"
+      ]
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05429.png",
+     "caption": "Vidu S3 (Hugging Face paper thumbnail)"
+    },
+    {
+     "img_alt": "Seoul Drive Model",
+     "tags": [
+      "HF",
+      "Driving",
+      "World model"
+     ],
+     "title": "Seoul Drive Model: a programmable driving world model grounded in real Seoul streets and traffic",
+     "url": "https://seoul-drive-model.github.io/",
+     "body": "NAVER AI Lab couples a city-scale traffic simulation (lane-level maps, signal data, traffic measurements) with a video generator. An LLM \"server\" agent turns a natural-language what-if request into an executable program and fixes it from the simulated outcome, client agents drive surrounding vehicles, and a Consensus Cache keeps appearance consistent so views rendered from any vehicle show one world. The <a href=\"https://huggingface.co/papers/2612.11222\">paper</a>'s example: how drivers would make way for an approaching ambulance. A close cousin of CARLA/MetaDrive scenario scripting, but rendered as video.",
+     "stat": "Sim + video generation · any-vehicle viewpoint · natural-language what-if scenarios",
+     "byline": "NAVER AI Lab · paper Dec 7, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.11222"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.11222"
+      ],
+      [
+       "Project",
+       "https://seoul-drive-model.github.io/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/naver-ai/seoul-drive-model"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 111 HF upvotes",
+       "https://huggingface.co/papers/2612.11222",
+       "hf"
+      ],
+      [
+       "★ 47 GitHub stars",
+       "https://github.com/naver-ai/seoul-drive-model",
+       "gh"
+      ]
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11222.png",
+     "caption": "Seoul Drive Model (Hugging Face paper thumbnail)"
+    },
+    {
+     "img_alt": "WorldRender",
+     "tags": [
+      "HF",
+      "Dataset",
+      "World model"
+     ],
+     "title": "WorldRender: a multi-fidelity dataset for proxy-conditioned world models",
+     "url": "https://luocfprime.github.io/WorldRender/",
+     "body": "Tencent ARC's dataset pairs RGB video with colored and white-box 3D proxies at three levels of detail, over first- and third-person long traversals with loop-closure revisits, plus aligned depth, normals, optical flow and material buffers. That's the \"agent builds a coarse 3D scene, video model renders it\" recipe. A geometry-guided memory retrieves past views; per the <a href=\"https://huggingface.co/papers/2612.11702\">paper</a> the trained model beats closed-source models on revisit consistency.",
+     "stat": "3 proxy levels of detail · depth/normals/flow/material buffers · loop-closure revisits",
+     "byline": "Tencent ARC · paper Dec 7, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.11702"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.11702"
+      ],
+      [
+       "Project",
+       "https://luocfprime.github.io/WorldRender/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/TencentARC/WorldRender"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 64 HF upvotes",
+       "https://huggingface.co/papers/2612.11702",
+       "hf"
+      ],
+      [
+       "★ 63 GitHub stars",
+       "https://github.com/TencentARC/WorldRender",
+       "gh"
+      ]
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11702.png",
+     "caption": "WorldRender (Hugging Face paper thumbnail)"
+    },
+    {
+     "img_alt": "PokéWorld",
+     "tags": [
+      "HF",
+      "World model",
+      "Benchmark"
+     ],
+     "title": "PokéWorld: training video world models that remember hours of gameplay",
+     "url": "https://sisyphm.com/pokeworld-page/",
+     "body": "A long-memory test for interactive world models: in Pokémon Emerald, choices made hours earlier decide what appears later. The authors build the PokéLogic benchmark from gameplay annotated with program state, then a three-stage recipe (short clips → stateful training across whole playthroughs → paired rollout training). Per the <a href=\"https://huggingface.co/papers/2612.07628\">paper</a>, partner recall rises from 31% to 91% and the history score from 1% to 86% compared with standard training.",
+     "stat": "Partner recall 31% → 91% · history score 1% → 86% (authors' evals)",
+     "byline": "Seoul National University · paper Dec 4, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.07628"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.07628"
+      ],
+      [
+       "Project",
+       "https://sisyphm.com/pokeworld-page/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/SNU-VGILab/pokeworld"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 37 HF upvotes",
+       "https://huggingface.co/papers/2612.07628",
+       "hf"
+      ],
+      [
+       "★ 9 GitHub stars",
+       "https://github.com/SNU-VGILab/pokeworld",
+       "gh"
+      ]
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07628.png",
+     "caption": "PokéWorld (Hugging Face paper thumbnail)"
+    },
+    {
+     "img_alt": "UniGaussianGPT",
+     "tags": [
+      "HF",
+      "3D",
+      "Gaussian splatting"
+     ],
+     "title": "UniGaussianGPT: autoregressive model that builds and labels composable 3D Gaussian scenes",
+     "url": "https://aresxie.top/unigaussiangpt/",
+     "body": "Instead of refining a whole scene by diffusion, UniGaussianGPT builds a 3D Gaussian scene cell by cell and recognizes what it's building as it goes, so the output is semantic and complete rather than hollow behind occlusions. One model handles both scene understanding and generation (<a href=\"https://huggingface.co/papers/2612.07585\">paper</a>).",
+     "stat": "Unified 3D understanding + generation · composable Gaussian scenes",
+     "byline": "Nanyang Technological University · paper Dec 4, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.07585"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.07585"
+      ],
+      [
+       "Project",
+       "https://aresxie.top/unigaussiangpt/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/AresCheah/UniGaussianGPT"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 35 HF upvotes",
+       "https://huggingface.co/papers/2612.07585",
+       "hf"
+      ],
+      [
+       "★ 52 GitHub stars",
+       "https://github.com/AresCheah/UniGaussianGPT",
+       "gh"
+      ]
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07585.png",
+     "caption": "UniGaussianGPT (Hugging Face paper thumbnail)"
+    },
+    {
+     "img_alt": "Code Any Shape",
+     "tags": [
+      "HF",
+      "3D",
+      "Dataset"
+     ],
+     "title": "Code Any Shape: one image in, an editable 3D program out, in a single forward pass",
+     "url": "https://dyfcalid.github.io/code-any-shape/",
+     "body": "A vision-language model that writes image-aligned 3D programs in GeoFunc, a new general-purpose geometry language, trained on CAS-600K (617K image-3D-code triplets across 19.8K categories) with execution-grounded RL. The <a href=\"https://huggingface.co/papers/2612.11712\">paper</a> says it beats frontier proprietary models on geometric accuracy and matches agent-based methods at about 200× lower cost. Editable code assets are handy for building sim scenes.",
+     "stat": "617K training triplets · ~200× cheaper than agent loops (authors' claim)",
+     "byline": "Johns Hopkins University · paper Dec 7, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.11712"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.11712"
+      ],
+      [
+       "Project",
+       "https://dyfcalid.github.io/code-any-shape/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/dyfcalid/code-any-shape"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 34 HF upvotes",
+       "https://huggingface.co/papers/2612.11712",
+       "hf"
+      ],
+      [
+       "★ 32 GitHub stars",
+       "https://github.com/dyfcalid/code-any-shape",
+       "gh"
+      ]
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11712.png",
+     "caption": "Code Any Shape (Hugging Face paper thumbnail)"
+    },
+    {
+     "img_alt": "WorldGround3D",
+     "tags": [
+      "HF",
+      "3D",
+      "Perception"
+     ],
+     "title": "WorldGround3D: monocular 3D grounding from any prompt, in the wild",
+     "url": "https://polyu-vclab.github.io/WorldGround3D-page/",
+     "body": "Monocular 3D detectors handle category names, points or boxes; WorldGround3D targets the requests people actually make, with objects described by appearance, spatial relations, intent or several constraints combined, and returns 3D boxes from a single image (<a href=\"https://huggingface.co/papers/2612.11709\">paper</a>). Useful for language-driven grasping and navigation targets.",
+     "stat": "Implicit / compositional prompts → monocular 3D boxes",
+     "byline": "Hong Kong Polytechnic University · paper Dec 7, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.11709"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.11709"
+      ],
+      [
+       "Project",
+       "https://polyu-vclab.github.io/WorldGround3D-page/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/PolyU-VCLab/WorldGround3D"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 20 HF upvotes",
+       "https://huggingface.co/papers/2612.11709",
+       "hf"
+      ],
+      [
+       "★ 20 GitHub stars",
+       "https://github.com/PolyU-VCLab/WorldGround3D",
+       "gh"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "VLAs & Robot Policies",
+   "items": [
+    {
+     "img_alt": "Live Imitation",
+     "tags": [
+      "GitHub",
+      "Imitation learning",
+      "Code"
+     ],
+     "title": "Live Imitation: a robot policy that trains from random weights while you demonstrate, with a skill in 17–40 minutes",
+     "url": "https://aneeshers.github.io/live-imitation/",
+     "img": "https://aneeshers.github.io/live-imitation/assets/og_image.jpg",
+     "caption": "Live Imitation (project page image)",
+     "body": "Chelsea Finn's Stanford lab drops offline demo collection entirely. A diffusion policy trains from random weights at the same time as the operator demonstrates and corrects (human-gated DAgger), and every policy query uses the newest weights, a median of 115 ms old, per the <a href=\"https://github.com/Aneeshers/live-imitation\">repo</a>. Across nine real bimanual tasks, the <a href=\"https://aneeshers.github.io/live-imitation/assets/live_imitation.pdf\">paper</a> reports 88–100% success on seven of them within 17–40 minutes of robot power-on (striking a match: 88% in 17 minutes with residual RL), and 12–25 points better than prior human-in-the-loop methods at equal online time. <a href=\"https://x.com/IlirAliu_/status/2130241151030456712\">Ilir Aliu's X post</a> has the match-striking clip.",
+     "stat": "7 of 9 bimanual tasks at 88–100% in 17–40 min · weights ~115 ms fresh (authors' evals)",
+     "byline": "Stanford · paper Dec 8, 2026",
+     "refs": [
+      [
+       "Project",
+       "https://aneeshers.github.io/live-imitation/"
+      ],
+      [
+       "Paper (PDF)",
+       "https://aneeshers.github.io/live-imitation/assets/live_imitation.pdf"
+      ],
+      [
+       "GitHub",
+       "https://github.com/Aneeshers/live-imitation"
+      ],
+      [
+       "X: Ilir Aliu",
+       "https://x.com/IlirAliu_/status/2130241151030456712"
+      ]
+     ],
+     "badges": [
+      [
+       "★ 69 GitHub stars",
+       "https://github.com/Aneeshers/live-imitation",
+       "gh"
+      ],
+      [
+       "♥ 26 likes · 2,212 views on X",
+       "https://x.com/IlirAliu_/status/2130241151030456712",
+       "x"
+      ],
+      [
+       "✓ Code released",
+       "https://github.com/Aneeshers/live-imitation",
+       "code"
+      ]
+     ]
+    },
+    {
+     "img_alt": "Levels of Embodied Intelligence",
+     "tags": [
+      "HF",
+      "Roadmap",
+      "Evaluation"
+     ],
+     "title": "Levels of Embodied Intelligence: an L0–L5 scale for self-improving robots, and an audit of 24 systems",
+     "url": "https://roban-ai.github.io/blog/levels-of-embodied-intelligence/",
+     "body": "A six-level framework (programmed control up to improving the learning process itself) for how deployed robots gain and keep skills, plus an evaluation protocol that measures gains on held-out tasks against a matched control with the update frozen. Auditing public evidence for 24 systems, the <a href=\"https://huggingface.co/papers/2612.05701\">paper</a> finds none that meets the full bar for sustained autonomous improvement, mostly because physical runs were short or had no matched controls. A position/roadmap paper, but the second most-upvoted on HF Daily Papers Dec 8.",
+     "stat": "24 systems audited · 0 meet full sustained-self-improvement criteria",
+     "byline": "Roban · paper Dec 3, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.05701"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.05701"
+      ],
+      [
+       "Project",
+       "https://roban-ai.github.io/blog/levels-of-embodied-intelligence/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/Roban-AI/levels-of-embodied-intelligence"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 153 HF upvotes",
+       "https://huggingface.co/papers/2612.05701",
+       "hf"
+      ],
+      [
+       "★ 13 GitHub stars",
+       "https://github.com/Roban-AI/levels-of-embodied-intelligence",
+       "gh"
+      ]
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05701.png",
+     "caption": "Levels of Embodied Intelligence (Hugging Face paper thumbnail)"
+    },
+    {
+     "img_alt": "ReEmbody",
+     "tags": [
+      "HF",
+      "Cross-embodiment",
+      "Data"
+     ],
+     "title": "ReEmbody: transfer robot demos to a new robot zero-shot, no target demos needed",
+     "url": "https://dagroup-pku.github.io/ReEmbody.github.io/",
+     "body": "Converts source-robot demonstrations into training data for a different robot: it replays source demos to pull out contact and timing cues, has an LLM agent write target-specific grasp and motion controllers and refine them from physical feedback, then renders accepted runs from the target's cameras. Per the <a href=\"https://huggingface.co/papers/2612.11007\">paper</a>, fine-tuned policies reach 78.3–85.0% mean success on three tasks across two real robots with no extra real-world training, and it's also tested on 16 RoboTwin 2.0 task-body pairs.",
+     "stat": "78.3–85.0% real-robot success without target demos (authors' evals)",
+     "byline": "Peking University DAGroup · paper Dec 7, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.11007"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.11007"
+      ],
+      [
+       "Project",
+       "https://dagroup-pku.github.io/ReEmbody.github.io/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/DAGroup-PKU/ReEmbody"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 32 HF upvotes",
+       "https://huggingface.co/papers/2612.11007",
+       "hf"
+      ],
+      [
+       "★ 18 GitHub stars",
+       "https://github.com/DAGroup-PKU/ReEmbody",
+       "gh"
+      ]
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11007.png",
+     "caption": "ReEmbody (Hugging Face paper thumbnail)"
+    },
+    {
+     "img_alt": "GigaWorld-Policy-0.6",
+     "tags": [
+      "HF",
+      "Dexterous",
+      "World action model"
+     ],
+     "title": "GigaWorld-Policy-0.6: a world-action model that learns dexterous hands from human video",
+     "url": "https://open-gigaai.github.io/giga-world-policy/",
+     "body": "GigaAI puts human arm motion and retargeted hand motion in a robot-compatible action space, so egocentric human video and robot demos jointly supervise both actions and visual dynamics. \"Temporally compressed\" policy learning tackles the slow, cautious execution that dexterous imitation policies inherit from teleop demos (<a href=\"https://huggingface.co/papers/2611.40739\">paper</a>).",
+     "stat": "Human video + robot demos in one action space · faster-than-demo execution",
+     "byline": "GigaAI · paper Nov 30, 2026 (on HF Daily Papers Dec 7)",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2611.40739"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2611.40739"
+      ],
+      [
+       "Project",
+       "https://open-gigaai.github.io/giga-world-policy/"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 14 HF upvotes",
+       "https://huggingface.co/papers/2611.40739",
+       "hf"
+      ]
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40739.png",
+     "caption": "GigaWorld-Policy-0.6 (Hugging Face paper thumbnail)"
+    },
+    {
+     "img_alt": "DexWAM",
+     "tags": [
+      "HF",
+      "Dexterous",
+      "World action model"
+     ],
+     "title": "DexWAM: a dexterous world action model pretrained on 50K+ hours of egocentric human data",
+     "url": "https://zhaorw02.github.io/DexWAM/",
+     "body": "A curation pipeline (filtering, retargeting, alignment, hierarchical language labels) turns raw egocentric human footage into dexterous demos; DexWAM pretrains on over 50K hours of it and fine-tunes for robot hands, with multi-view adaptation, wrist-view dropout and training-time RTC for smooth real-time execution (<a href=\"https://huggingface.co/papers/2612.09718\">paper</a>).",
+     "stat": "50K+ hours egocentric pretraining · real-time chunked execution",
+     "byline": "paper Dec 6, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.09718"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.09718"
+      ],
+      [
+       "Project",
+       "https://zhaorw02.github.io/DexWAM/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/zhaorw02/DexWAM"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 9 HF upvotes",
+       "https://huggingface.co/papers/2612.09718",
+       "hf"
+      ],
+      [
+       "★ 8 GitHub stars",
+       "https://github.com/zhaorw02/DexWAM",
+       "gh"
+      ]
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.09718.png",
+     "caption": "DexWAM (Hugging Face paper thumbnail)"
+    },
+    {
+     "img_alt": "What Transfers to Action",
+     "tags": [
+      "HF",
+      "VLA",
+      "Analysis"
+     ],
+     "title": "What Transfers to Action: which VLM skills actually predict VLA success",
+     "url": "https://huggingface.co/papers/2612.05699",
+     "body": "A systematic study linking vision-language-model capabilities to closed-loop vision-language-action performance. Stronger scores on certain VLM benchmarks predict higher robot success, and those capabilities survive adaptation and shape action predictions (<a href=\"https://huggingface.co/papers/2612.05699\">paper</a>). A practical guide for choosing a VLA backbone.",
+     "stat": "VLM benchmark scores → closed-loop VLA success",
+     "byline": "paper Dec 3, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.05699"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.05699"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 10 HF upvotes",
+       "https://huggingface.co/papers/2612.05699",
+       "hf"
+      ]
+     ]
+    },
+    {
+     "img_alt": "StereoViT",
+     "tags": [
+      "HF",
+      "Perception",
+      "Manipulation"
+     ],
+     "title": "StereoViT: a stereo vision transformer that gives manipulation policies better depth",
+     "url": "https://kristen-z.github.io/projects/stereovit/",
+     "body": "ETH Zurich's CVG predicts disparity in a single feed-forward pass and exposes stereo features that transfer to downstream policies, improving accuracy, speed and manipulation performance (<a href=\"https://huggingface.co/papers/2612.07985\">paper</a>). Code is out, and the repo is the most-starred in this section after Live Imitation.",
+     "stat": "Single-pass stereo disparity + transferable features",
+     "byline": "ETH Zurich CVG · paper Dec 4, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.07985"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.07985"
+      ],
+      [
+       "Project",
+       "https://kristen-z.github.io/projects/stereovit/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/cvg/stereovit"
+      ]
+     ],
+     "badges": [
+      [
+       "★ 77 GitHub stars",
+       "https://github.com/cvg/stereovit",
+       "gh"
+      ],
+      [
+       "▲ 4 HF upvotes",
+       "https://huggingface.co/papers/2612.07985",
+       "hf"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Sim & Robot Learning / Data",
+   "items": [
+    {
+     "img_alt": "NeDO cloth simulation",
+     "tags": [
+      "HN",
+      "GitHub",
+      "Simulation"
+     ],
+     "title": "NeDO: a 110K-parameter learned cloth solver from NVIDIA and Dalian, iterable to convergence and penetration-free",
+     "url": "https://zhoujingyu.com/nedo/",
+     "img": "https://zhoujingyu.com/_astro/teaser.Crl0aK6m_Z2npFLh.jpeg",
+     "caption": "NeDO teaser (project page)",
+     "body": "Neural Deformable Optimizer replaces the inner loop of an implicit-Euler cloth solver with a small graph network trained fully unsupervised (the incremental potential itself is the loss), in 98 minutes on one RTX 4090. Because each step is an ordinary optimization iterate, penetration handling can be interleaved and more iterations buy more accuracy. The <a href=\"https://zhoujingyu.com/nedo/\">project page</a> claims a residual two orders of magnitude lower than VBD and four lower than Newton in equal wall-clock time, and faster-than-real-time on a 45K-triangle two-layer outfit. It generalizes untrained to robot manipulation, volumetric bodies and tearing. Co-authored by NVIDIA's Miles Macklin (Warp/Newton). Released Dec 6, it already has community ports to <a href=\"https://github.com/Ni-zav/nedo-blender\">Blender</a> (110 stars), <a href=\"https://github.com/serdarozturk/three-drape\">WebGPU/Three.js</a> and <a href=\"https://github.com/jethac/nedo-strix\">Rust + Vulkan</a>, plus a <a href=\"https://news.ycombinator.com/item?id=50803387\">Hacker News thread</a>.",
+     "stat": "~110K params · 98-min unsupervised training · 0 intersections (authors' evals)",
+     "byline": "Dalian University of Technology + NVIDIA · released Dec 6, 2026",
+     "refs": [
+      [
+       "Project",
+       "https://zhoujingyu.com/nedo/"
+      ],
+      [
+       "Paper (PDF)",
+       "https://zhoujingyu.com/nedo.pdf"
+      ],
+      [
+       "GitHub",
+       "https://github.com/zhojyu/nedo"
+      ],
+      [
+       "HN",
+       "https://news.ycombinator.com/item?id=50803387"
+      ]
+     ],
+     "badges": [
+      [
+       "★ 1,522 GitHub stars",
+       "https://github.com/zhojyu/nedo",
+       "gh"
+      ],
+      [
+       "▲ 171 HN points",
+       "https://news.ycombinator.com/item?id=50803387",
+       "hn"
+      ],
+      [
+       "✓ Code & weights released",
+       "https://github.com/zhojyu/nedo",
+       "code"
+      ]
+     ]
+    },
+    {
+     "img_alt": "GigaEvo-Robotics",
+     "tags": [
+      "HF",
+      "Sim",
+      "RoboCasa"
+     ],
+     "title": "GigaEvo-Robotics: coding agents evolve robot controllers in BEHAVIOR-1K and RoboCasa365 and keep the skills",
+     "url": "https://gigaevo-robotics.com/",
+     "body": "An agentic evolutionary loop: coding agents write closed-loop controllers on RGB(-D) plus proprioception, paired rollouts of child vs parent on identical configs expose improvements and regressions, and quality-diversity search picks survivors. What it learns gets distilled into a persistent library of executable skills and planners. Per the <a href=\"https://huggingface.co/papers/2612.02290\">paper</a>, evolved planners score a mean Q of 0.689 across 14 <a href=\"https://behavior.stanford.edu/\">BEHAVIOR-1K</a> tasks, run in unseen <a href=\"https://github.com/robocasa/robocasa\">RoboCasa365</a> kitchens without adaptation, and are tested real-to-sim-to-real.",
+     "stat": "Mean Q-score 0.689 on 14 BEHAVIOR-1K tasks · zero-shot RoboCasa365 kitchens",
+     "byline": "paper Dec 7, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.02290"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.02290"
+      ],
+      [
+       "Project",
+       "https://gigaevo-robotics.com/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/CognitiveAISystems/GigaEvo-Robotics"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 30 HF upvotes",
+       "https://huggingface.co/papers/2612.02290",
+       "hf"
+      ],
+      [
+       "★ 1 GitHub stars",
+       "https://github.com/CognitiveAISystems/GigaEvo-Robotics",
+       "gh"
+      ]
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02290.png",
+     "caption": "GigaEvo-Robotics (Hugging Face paper thumbnail)"
+    },
+    {
+     "img_alt": "Agentic Data Curation",
+     "tags": [
+      "HF",
+      "Sim data",
+      "Agents"
+     ],
+     "title": "Agentic Data Curation: coding agents fix sim demo data and lift policy success from 34.5% to 98.0%",
+     "url": "https://huggingface.co/papers/2612.06252",
+     "body": "UC Berkeley targets the gap between scripted privileged-state teachers and the policies trained on their demos. A coding agent iteratively rewrites the demo-generating code, trains, evaluates, diagnoses failures (long pauses, ambiguous strategies, error-prone motions) and repeats. Across 25 tasks on nine benchmarks with BC-RNN, SmolVLA and π0.5, average success on the 11 single tasks goes from 34.5% with published data and recipes to 98.0%, and some sim-trained policies transfer to real robots zero-shot (<a href=\"https://huggingface.co/papers/2612.06252\">paper</a>).",
+     "stat": "Single-task success 34.5% → 98.0% across 9 benchmarks (authors' evals)",
+     "byline": "UC Berkeley · paper Dec 3, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.06252"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.06252"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 4 HF upvotes",
+       "https://huggingface.co/papers/2612.06252",
+       "hf"
+      ]
+     ],
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06252.png",
+     "caption": "Agentic Data Curation (Hugging Face paper thumbnail)"
+    },
+    {
+     "img_alt": "The Illusion of Success",
+     "tags": [
+      "HF",
+      "Data quality",
+      "Imitation"
+     ],
+     "title": "The Illusion of Success: why valid demos still break visuomotor policies under camera shift",
+     "url": "https://huggingface.co/papers/2612.10781",
+     "body": "Tsinghua shows that demonstrations which succeed can still teach brittle policies. The fix needs no new data or retraining: trim pauses, re-render viewpoints with a visibility guard, and sample at test time. That improves closed-loop reliability under camera shifts (<a href=\"https://huggingface.co/papers/2612.10781\">paper</a>).",
+     "stat": "No new data, no retraining · camera-shift robustness",
+     "byline": "Tsinghua University · paper Dec 7, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.10781"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.10781"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 5 HF upvotes",
+       "https://huggingface.co/papers/2612.10781",
+       "hf"
+      ]
+     ]
+    },
+    {
+     "img_alt": "DemoShift-Bench",
+     "tags": [
+      "HF",
+      "Benchmark"
+     ],
+     "title": "DemoShift-Bench: stress-testing in-context robot policies on messy human demonstrations",
+     "url": "https://demoshift.github.io/",
+     "body": "A benchmark that applies controlled shifts to the human demonstrations given to in-context-learning and vision-language policies. It finds big weaknesses in video-based adaptation and cross-modal reasoning once demos stop being curated (<a href=\"https://huggingface.co/papers/2612.08887\">paper</a>).",
+     "stat": "Controlled demo shifts for in-context robot policies",
+     "byline": "Johns Hopkins University · paper Dec 5, 2026",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.08887"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.08887"
+      ],
+      [
+       "Project",
+       "https://demoshift.github.io/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/MYMY-young/DemoShift-Bench"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 4 HF upvotes",
+       "https://huggingface.co/papers/2612.08887",
+       "hf"
+      ],
+      [
+       "★ 7 GitHub stars",
+       "https://github.com/MYMY-young/DemoShift-Bench",
+       "gh"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Hardware & Sensors",
+   "items": [
+    {
+     "img_alt": "e-con Systems NetraVis_USB",
+     "tags": [
+      "Sensor",
+      "Depth camera"
+     ],
+     "title": "e-con NetraVis_USB: 1 MP global-shutter active-stereo depth camera with on-camera 3.2 TOPS NPU",
+     "url": "https://www.e-consystems.com/stereo-cameras/1mp-global-shutter-stereo-depth-camera.asp",
+     "img": "https://www.e-consystems.com/images/stereo-cameras/sideview-2.png",
+     "caption": "NetraVis_USB (e-con Systems product image)",
+     "body": "An indoor-robot depth camera with two 1 MP monochrome global-shutter sensors (active stereo), 0.2–6 m range with ≤0.5% depth error at 1 m, 1280×720 @ 30 fps RGB, a 3.2 TOPS NPU for on-camera detection and segmentation, and a 6-axis IMU over USB 3.0 Type-C, with ROS 2, Python, C++ and OpenCV samples. Distributor Silicon Device began selling it in Japan on Dec 7 (<a href=\"https://prtimes.jp/main/html/rd/p/000000029.000195326.html\">press release</a>). A RealSense-class alternative for AMRs, arms and humanoid heads.",
+     "stat": "0.2–6 m · ≤0.5% error @ 1 m · 3.2 TOPS on-camera · ROS 2 (vendor specs)",
+     "byline": "e-con Systems / Silicon Device · Japan launch Dec 7, 2026",
+     "refs": [
+      [
+       "Product page",
+       "https://www.e-consystems.com/stereo-cameras/1mp-global-shutter-stereo-depth-camera.asp"
+      ],
+      [
+       "Press release (JP)",
+       "https://prtimes.jp/main/html/rd/p/000000029.000195326.html"
+      ]
+     ],
+     "badges": []
+    },
+    {
+     "img_alt": "TACTILIA Robotics hand",
+     "tags": [
+      "Hardware",
+      "Dexterous hand"
+     ],
+     "title": "TACTILIA modular industrial hand: 16 DoF, fingers that unscrew individually, 2–5 finger configs",
+     "url": "https://www.robotaigeek.com/news/tactilias-robot-hand-gets-swappable-fingers",
+     "img": "https://roboticsandautomationnews.com/wp-content/uploads/2026/11/Schunk-Tactilia-Robotics-1.jpeg",
+     "caption": "TACTILIA Robotics hand (Robotics & Automation News)",
+     "body": "Munich-based TACTILIA (spun out of Schunk) detailed its industrial dexterous hand: a four-finger, 16-DoF baseline with swappable finger modules, orderable in two- to five-finger configurations, with tactile plus proprioceptive sensing. Commercial launch is planned for spring 2027. Per <a href=\"https://www.robotaigeek.com/news/tactilias-robot-hand-gets-swappable-fingers\">RobotAIGeek</a>, swap time, cycle life, payload, weight, tactile placement and price are still undisclosed.",
+     "stat": "16 DoF · 2–5 swappable fingers · spring 2027 launch (vendor specs)",
+     "byline": "TACTILIA Robotics · details Dec 8, 2026",
+     "refs": [
+      [
+       "RobotAIGeek",
+       "https://www.robotaigeek.com/news/tactilias-robot-hand-gets-swappable-fingers"
+      ]
+     ],
+     "badges": []
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Dec 9, 2026 (about 1:30 AM ET) for Latent Worlds DevRel from Hugging Face Daily Papers, arXiv, GitHub, Hacker News, X, lab project pages and vendor/press pages; counts as fetched then. Reddit, YouTube and LinkedIn had no qualifying technical items this window."
+}
