@@ -1,0 +1,1706 @@
+{
+  "kind": "chronicle",
+  "date": "2026-12-11",
+  "date_label": "Friday, December 11, 2026",
+  "title": "The Physical AI Chronicle — Week of Monday Dec 7, 2026",
+  "description": "The week in Physical AI business: Overland AI raises $360M, Black Forest Labs buys mimic and AMD buys Robotec.ai, Tesla sells FSD in China, Waymo and Rivian expand robotaxis, and the UK picks Anduril for Apache wingmen. $1.31B in 11 closed rounds. Dec 4–11, 2026.",
+  "og_image": "https://cdn.prod.website-files.com/6a82abc0f5f618916b69c408/6b11b5d62577974651438451_abacktools-ULTRA%20African%20Lion-web.webp",
+  "top3_heading": "The week's biggest stories",
+  "top3": [
+    {
+      "title": "Overland AI raises $360M at a $1.5B valuation, the biggest round in a $1.31B week",
+      "url": "https://www.overland.ai/news/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems",
+      "body": "Seattle's <a href=\"https://www.overland.ai/\">Overland AI</a> raised a Benchmark-led Series B. New investors Paradigm, NEA, Sands Capital and Manhattan Venture Partners joined, and 8VC, Point72 Ventures, Valor, Atreides, StepStone and Ascend came back. $60M of the $360M is an expanded venture-debt facility from TriplePoint Capital (<a href=\"https://www.overland.ai/news/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems\">Overland AI</a>, <a href=\"https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/\">GeekWire</a>). The money pays for a dedicated high-volume robotics factory that the company says will more than double output. Its ULTRA and IBEX vehicles are already fielded with the US Army, Marine Corps and Special Operations Forces. It led a week in which 11 closed rounds with disclosed USD amounts added up to $1,310M, including <a href=\"https://www.covenant.com/\">Covenant</a>'s $500M and Mecka's $126M at $1.4B (see the ledger below).",
+      "refs": [
+        [
+          "Overland AI",
+          "https://www.overland.ai/news/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems"
+        ],
+        [
+          "GeekWire",
+          "https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/"
+        ],
+        [
+          "Washington Technology",
+          "https://www.washingtontechnology.com/companies/2026/12/overland-collects-360m-series-b-production-scaling-push/417639/"
+        ]
+      ],
+      "badges": [],
+      "meta": "Dec 8"
+    },
+    {
+      "title": "AI and chip companies buy into robotics: Black Forest Labs takes mimic, AMD takes Robotec.ai",
+      "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+      "body": "Two acquisitions this week. <a href=\"https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics\">Black Forest Labs</a> bought ETH spinout mimic robotics for a reported nine figures and set up Black Forest Labs Robotics to sell complete factory systems (<a href=\"https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/\">Tech.eu</a>). <a href=\"https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/\">AMD</a> bought Warsaw's Robotec.ai, a robot and AV simulation company, to add simulation to its physical-AI portfolio; terms were not disclosed.",
+      "refs": [
+        [
+          "BFL blog",
+          "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+        ],
+        [
+          "GlobeNewswire",
+          "https://www.globenewswire.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html"
+        ],
+        [
+          "AMD Newsroom",
+          "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/"
+        ]
+      ],
+      "badges": [],
+      "meta": "Dec 7–10"
+    },
+    {
+      "title": "Robotaxis spread: Tesla sells FSD in China, Waymo adds 230+ sq mi, Rivian unveils a D2 robotaxi for Uber",
+      "url": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/",
+      "body": "<a href=\"https://www.tesla.com/\">Tesla</a> began pushing its FSD-based driver assistance to owners in China on Dec 4, priced at a one-time ¥64,000 (about $9,600) with no subscription, for 10 AI4-equipped configurations (<a href=\"https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/\">Electrek</a>, <a href=\"https://cnevpost.com/2026/12/04/tesla-updates-driver-assistance-options-china-imminent-fsd-roll-out/\">CnEVPost</a>, <a href=\"https://www.tesla.cn/support/tesla-assisted-driving\">Tesla China support page</a>). A Tesla representative told Bloomberg the company has “partial approval”; neither Tesla nor regulators have said what was approved. Tesla China labels it a hands-on, Level 2 system, and it can't drive through highway toll booths yet. Tesla also took the ¥32,000 Enhanced Autopilot package off its Chinese site (<a href=\"https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/\">Electrek</a>). The news spread through <a href=\"https://x.com/SawyerMerritt/status/2128874129462001938\">Sawyer Merritt on X</a> and <a href=\"https://www.reddit.com/r/SelfDrivingCars/comments/1yclkew/\">r/SelfDrivingCars</a>. Later in the week <a href=\"https://waymo.com/blog/shorts/holidays-expansion-26/\">Waymo</a> grew in five metros, Tesla officially launched Cybercab rides in Miami (<a href=\"https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/\">CBS Miami</a>), and <a href=\"https://rivian.com/newsroom/article/2026-rivian-autonomy-and-ai-day\">Rivian</a> showed the D2 for Uber, with 10,000 robotaxis planned from 2028.",
+      "refs": [
+        [
+          "Electrek",
+          "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/"
+        ],
+        [
+          "CnEVPost",
+          "https://cnevpost.com/2026/12/04/tesla-updates-driver-assistance-options-china-imminent-fsd-roll-out/"
+        ],
+        [
+          "Rivian",
+          "https://rivian.com/newsroom/article/2026-rivian-autonomy-and-ai-day"
+        ]
+      ],
+      "badges": [
+        [
+          "3.2K likes",
+          "https://x.com/SawyerMerritt/status/2128874129462001938",
+          "x"
+        ]
+      ],
+      "meta": "Dec 5–10"
+    }
+  ],
+  "lede": "<strong>The week in funding and industry news (Fri Dec 4 – Fri Dec 11):</strong> a $1.31B funding week led by Overland AI and Covenant, two robotics acquisitions, robotaxi expansion on three continents, and a run of drone and counter-drone defense deals. Daily editions this week: <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-07/news.html\">Mon Dec 7</a>, <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-09/news.html\">Wed Dec 9</a> and <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-11/news.html\">Fri Dec 11</a>.",
+  "sections": [
+    {
+      "heading": "Funding",
+      "items": [
+        {
+          "title": "Covenant raises a $500M Series C at a $4B valuation to mass-produce Anthem strike missiles",
+          "url": "https://www.businesswire.com/news/home/20261204257926/en/Covenant-Raises-$500M-Series-C-at-$4B-Valuation-to-Deliver-Anthem-Its-Deep-Precision-Strike-System-by-the-Thousands",
+          "body": "<a href=\"https://www.covenant.com/\">Covenant</a>, an Israeli-American defense startup, closed a $500M Series C led by <a href=\"https://a16z.com/\">Andreessen Horowitz</a>, with D1 Capital, Washington Harbour Partners, Lightspeed, Altimeter, Lux and 8VC also investing (<a href=\"https://www.businesswire.com/news/home/20261204257926/en/Covenant-Raises-$500M-Series-C-at-$4B-Valuation-to-Deliver-Anthem-Its-Deep-Precision-Strike-System-by-the-Thousands\">Business Wire</a>, <a href=\"https://www.calcalistech.com/ctechnews/article/bjkpyvgemg\">Calcalist</a>). Anthem is a low-cost, long-range cruise missile. Covenant makes it in Dallas and Leipzig, aims for 10,000 a year, and says thousands of deliveries start in early 2027. Total raised is now $750M (<a href=\"https://www.calcalistech.com/ctechnews/article/bjkpyvgemg\">Calcalist</a>).",
+          "stat": "$500M Series C · $4B val.",
+          "byline": "Dec 4",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Business Wire",
+              "https://www.businesswire.com/news/home/20261204257926/en/Covenant-Raises-$500M-Series-C-at-$4B-Valuation-to-Deliver-Anthem-Its-Deep-Precision-Strike-System-by-the-Thousands"
+            ],
+            [
+              "Calcalist",
+              "https://www.calcalistech.com/ctechnews/article/bjkpyvgemg"
+            ]
+          ],
+          "img": "https://pic1.calcalist.co.il/picserver3/crop_images/2026/12/04/H14OmPgeme/H14OmPgeme_278_278_2487_1400_0_large.jpg",
+          "img_alt": "Covenant Anthem missile",
+          "caption": "Anthem (Covenant via Calcalist)"
+        },
+        {
+          "title": "Overland AI: $360M Series B ($60M of it venture debt) for a robotics factory",
+          "url": "https://www.overland.ai/news/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems",
+          "img": "https://cdn.prod.website-files.com/6a82abc0f5f618916b69c408/6b11b5d62577974651438451_abacktools-ULTRA%20African%20Lion-web.webp",
+          "img_alt": "Overland AI ULTRA autonomous ground vehicle at African Lion 2026",
+          "caption": "ULTRA AGV at African Lion 2026 (Overland AI)",
+          "body": "Benchmark led the round, which values <a href=\"https://www.overland.ai/\">Overland AI</a> at $1.5B. The money pays for a high-volume factory and new national-security products (<a href=\"https://www.overland.ai/news/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems\">Overland AI</a>, <a href=\"https://www.washingtontechnology.com/companies/2026/12/overland-collects-360m-series-b-production-scaling-push/417639/\">Washington Technology</a>). At African Lion 2026, soldiers sent two ULTRA vehicles on fully autonomous terrain-shaping and breaching missions.",
+          "stat": "$360M · $1.5B val.",
+          "byline": "Dec 8",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Overland AI",
+              "https://www.overland.ai/news/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems"
+            ],
+            [
+              "GeekWire",
+              "https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/"
+            ]
+          ]
+        },
+        {
+          "title": "Mecka: $126M Series C at $1.4B for egocentric robot-training data",
+          "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+          "img": "https://pbs.twimg.com/media/HZCJnRraQAA3p8k.jpg",
+          "img_alt": "Mecka Series C announcement graphic",
+          "caption": "Mecka (via Josh Gao on X)",
+          "body": "<a href=\"https://mecka.help/\">Mecka</a> is a New York company that records people doing real tasks and sells the data to labs training robot models. Lightspeed led the round and <a href=\"https://www.capitalg.com/\">CapitalG</a> joined (<a href=\"https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/\">TechCrunch</a>, <a href=\"https://x.com/joshavata/status/2130358491034554688\">Josh Gao on X</a>). It comes two months after its Sequoia-led $60M Series B.",
+          "stat": "$126M Series C · $1.4B val.",
+          "byline": "Dec 8",
+          "tags": [
+            "News",
+            "X"
+          ],
+          "refs": [
+            [
+              "TechCrunch",
+              "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+            ],
+            [
+              "X",
+              "https://x.com/joshavata/status/2130358491034554688"
+            ]
+          ],
+          "badges": [
+            [
+              "1.1K likes",
+              "https://x.com/joshavata/status/2130358491034554688",
+              "x"
+            ]
+          ]
+        },
+        {
+          "title": "ZaiNar: $190M Series A2 at a $3.5B valuation",
+          "url": "https://www.prnewswire.com/news-releases/zainar-raises-190-million-at-3-5-billion-valuation-to-build-the-missing-infrastructure-for-physical-ai-302962655.html",
+          "img": "https://mmx.prnewswire.com/media/MS2051310/ZaiNar-Logo.jpg?id=OA3124125&p=facebook",
+          "img_alt": "ZaiNar logo",
+          "caption": "ZaiNar (via PR Newswire)",
+          "body": "<a href=\"https://www.prnewswire.com/news-releases/zainar-raises-190-million-at-3-5-billion-valuation-to-build-the-missing-infrastructure-for-physical-ai-302962655.html\">ZaiNar</a> (Belmont, Calif.) turns existing 5G and Wi-Fi networks into 3D positioning sensors that track workers, machines and robots without new hardware. Its Series A2 was co-led by Steve Jurvetson and IfMagic Ventures, with Open Doors, General Innovation, Alpana and Wisdom Ventures joining (<a href=\"https://www.prnewswire.com/news-releases/zainar-raises-190-million-at-3-5-billion-valuation-to-build-the-missing-infrastructure-for-physical-ai-302962655.html\">PR Newswire</a>). The company says it has signed more than $5B in contracts and MOUs in the past 90 days and works with 20 large carriers. Those are company claims.",
+          "stat": "$190M Series A2 · $3.5B val.",
+          "byline": "Dec 10",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "PR Newswire",
+              "https://www.prnewswire.com/news-releases/zainar-raises-190-million-at-3-5-billion-valuation-to-build-the-missing-infrastructure-for-physical-ai-302962655.html"
+            ]
+          ]
+        },
+        {
+          "title": "Slip Robotics: $60M Series C for truck-loading robots",
+          "url": "https://www.sliprobotics.com/resources/articles/slip-robotics-series-c-60-million",
+          "img": "https://www.sliprobotics.com/assets/images/articles/series-c/slip-robotics-series-c-60m-share.jpg",
+          "img_alt": "Slip Robotics Series C graphic",
+          "caption": "Slip Robotics",
+          "body": "Atlanta's <a href=\"https://www.sliprobotics.com/\">Slip Robotics</a> loads trailers with robots and carriers instead of forklifts. Event Horizon Capital led, with ArcTern, Crosslink, Descante and SkyDeck joining; total raised is now $105M (<a href=\"https://www.sliprobotics.com/resources/articles/slip-robotics-series-c-60-million\">Slip Robotics</a>). Slip says its robots have moved 1.7 billion pounds of freight since 2023 for customers including John Deere, GE Appliances and Nissan (company claims).",
+          "stat": "$60M Series C",
+          "byline": "Dec 10",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Slip Robotics",
+              "https://www.sliprobotics.com/resources/articles/slip-robotics-series-c-60-million"
+            ]
+          ]
+        },
+        {
+          "title": "Burro: $30M Series C to train its outdoor-autonomy foundation model",
+          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417262/0/en/burro-raises-30-million-series-c-to-expand-physical-ai-across-agriculture-and-industrial-markets.html",
+          "img": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-07-11-55-38.png",
+          "img_alt": "Burro autonomous outdoor robot",
+          "caption": "Burro (via SiliconANGLE)",
+          "body": "Philadelphia's <a href=\"https://burro.ai/\">Burro</a> raised a round co-led by Capri Ventures and Catalyst Investors, with Capagro, Voyager Capital and AT&T Ventures joining (<a href=\"https://www.globenewswire.com/news-release/2026/12/08/3417262/0/en/burro-raises-30-million-series-c-to-expand-physical-ai-across-agriculture-and-industrial-markets.html\">GlobeNewswire</a>, <a href=\"https://siliconangle.com/2026/12/08/agricultural-and-industrial-robotics-firm-burro-bags-30m-in-funding/\">SiliconANGLE</a>). The company says it has 800+ robots deployed in 17 countries with more than 1 million autonomous hours. The money funds its Large Ground Model-140, more manufacturing and expansion beyond farms into rail and industrial yards (<a href=\"https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/\">The Robot Report</a>). Total raised is now $63M.",
+          "stat": "$30M Series C",
+          "byline": "Dec 8",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "GlobeNewswire",
+              "https://www.globenewswire.com/news-release/2026/12/08/3417262/0/en/burro-raises-30-million-series-c-to-expand-physical-ai-across-agriculture-and-industrial-markets.html"
+            ],
+            [
+              "The Robot Report",
+              "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/"
+            ]
+          ]
+        },
+        {
+          "title": "Arondite: $30M Series A for software that runs mixed fleets of military drones and ground robots",
+          "url": "https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/",
+          "body": "London-based <a href=\"https://www.arondite.com/\">Arondite</a>, founded by a former British Army officer who also worked at Palantir, makes Cobalt. It lets militaries control drones, ground robots and sensors from different makers through one interface. HV Capital led the round, with Schroders Capital, Paladin Capital Group, Index Ventures, Concept Ventures and Creator Fund (<a href=\"https://www.arondite.com/newsrooms/arondite-announces-30m-series-a-to-accelerate-deployment-of-ai-across-uk-and-allied-forces-in-europe\">Arondite</a>, <a href=\"https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/\">Tech.eu</a>).",
+          "stat": "$30M Series A",
+          "byline": "Dec 7",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Arondite",
+              "https://www.arondite.com/newsrooms/arondite-announces-30m-series-a-to-accelerate-deployment-of-ai-across-uk-and-allied-forces-in-europe"
+            ],
+            [
+              "Tech.eu",
+              "https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/"
+            ]
+          ]
+        },
+        {
+          "title": "LatentWorlds: $31M seed led by Northzone for physical-AI data infrastructure",
+          "url": "https://www.businesswire.com/news/home/20261209071256/en/LatentWorlds-Raises-%2431M-Seed-to-Build-the-Modern-Data-Infrastructure-Stack-for-Physical-AI",
+          "body": "<a href=\"https://www.latentworlds.com/\">LatentWorlds</a>, founded in 2025 by TU Delft PhD Cristian Meo and ex-Google engineer Alejandro Daniel Noel, builds the data layer (collection, dataset creation, training and evaluation) for robotics teams. Northzone led the €28M ($31M) round, with Forward One, Graduate Ventures, Inception Fund and others, and the company plans a San Francisco office in 2027 (<a href=\"https://www.businesswire.com/news/home/20261209071256/en/LatentWorlds-Raises-%2431M-Seed-to-Build-the-Modern-Data-Infrastructure-Stack-for-Physical-AI\">Business Wire</a>, <a href=\"https://www.eu-startups.com/2026/12/dutch-startup-latentworlds-raises-e28-million-for-the-global-deployment-of-physical-ai/\">EU-Startups</a>, <a href=\"https://northzone.com/insights/partnering-with-latentworlds-to-build-the-data-infrastructure-for-physical-ai\">Northzone</a>).",
+          "stat": "$31M seed",
+          "byline": "Dec 9",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Business Wire",
+              "https://www.businesswire.com/news/home/20261209071256/en/LatentWorlds-Raises-%2431M-Seed-to-Build-the-Modern-Data-Infrastructure-Stack-for-Physical-AI"
+            ],
+            [
+              "EU-Startups",
+              "https://www.eu-startups.com/2026/12/dutch-startup-latentworlds-raises-e28-million-for-the-global-deployment-of-physical-ai/"
+            ]
+          ]
+        },
+        {
+          "title": "World Mechanics: $30M pre-seed led by a16z for interpretability of robot AI",
+          "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
+          "body": "San Francisco's World Mechanics, founded by ex-Meta researcher Sonia Joseph with Constantin Venhoff and Ananya Kachru, builds tools that look inside physical-AI models to debug and verify them. Radical Ventures and Laude Ventures also joined (<a href=\"https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/\">TechCrunch</a>).",
+          "stat": "$30M pre-seed",
+          "byline": "Dec 9",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "TechCrunch",
+              "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/"
+            ]
+          ]
+        },
+        {
+          "title": "Reflection Robotics launches with a $12M seed and RM-1, a model for existing factory arms",
+          "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+          "body": "Seattle's <a href=\"https://www.reflectionrobotics.ai/\">Reflection Robotics</a>, started by former NVIDIA and Meta researchers, came out of stealth with RM-1, which it says learns precision assembly from one demonstration. Cota Capital and Fusion Fund co-led; the round actually closed in July and was announced on Dec 9 (<a href=\"https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/\">TechCrunch</a>, <a href=\"https://aijourn.com/ex-nvidia-and-meta-researchers-raise-12m-to-train-factory-robots-in-a-single-day/\">AI Journal</a>).",
+          "stat": "$12M seed",
+          "byline": "Dec 9",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "TechCrunch",
+              "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+            ],
+            [
+              "AI Journal",
+              "https://aijourn.com/ex-nvidia-and-meta-researchers-raise-12m-to-train-factory-robots-in-a-single-day/"
+            ]
+          ]
+        },
+        {
+          "title": "Instinct Robotics comes out of stealth with $8M for AI that grinds metal castings",
+          "url": "https://www.instinct-robotics.com/",
+          "body": "Pittsburgh's <a href=\"https://www.instinct-robotics.com/\">Instinct Robotics</a>, founded by Carnegie Mellon PhDs, says its model teaches a standard industrial arm to grind a casting it has never seen in under 10 minutes, with no CAD or programming. CEO Weiye Zhao's <a href=\"https://x.com/weiyezha/status/2131087969486348660\">launch post on X</a> drew 1.1K likes and 803K views; he later clarified that $8M is total funding to date. Investor <a href=\"https://cofoundpartners.com/blog\">CoFound Partners</a> wrote up its stake.",
+          "stat": "$8M raised to date",
+          "byline": "Dec 10",
+          "tags": [
+            "X",
+            "Web"
+          ],
+          "refs": [
+            [
+              "Instinct Robotics",
+              "https://www.instinct-robotics.com/"
+            ],
+            [
+              "X",
+              "https://x.com/weiyezha/status/2131087969486348660"
+            ],
+            [
+              "CoFound",
+              "https://cofoundpartners.com/blog"
+            ]
+          ],
+          "badges": [
+            [
+              "1.1K likes · 803K views",
+              "https://x.com/weiyezha/status/2131087969486348660",
+              "x"
+            ]
+          ]
+        },
+        {
+          "title": "Noble Machines opens Moby pre-orders and adds Panasonic, Ricoh and Shimizu as investors",
+          "url": "https://www.noblemachines.ai/blog/noble-machines-launches-next-generation-moby",
+          "body": "Sunnyvale's <a href=\"https://www.noblemachines.ai/\">Noble Machines</a> opened early-access pre-orders for the next Moby, an industrial robot for construction, logistics and factory work, with shipments from Q2 2027 and a CES 2027 debut. It also raised an undisclosed round from UP.Partners, South Park Commons, SDF, the <a href=\"https://news.panasonic.com/global/press/en261209-2\">Panasonic Kurashi Visionary Fund</a>, RICOH Innovation Fund and Shimizu (<a href=\"https://www.noblemachines.ai/blog/noble-machines-launches-next-generation-moby\">Noble Machines</a>, <a href=\"https://roboticsandautomationnews.com/2026/12/10/noble-machines-opens-pre-orders-for-moby-industrial-humanoid-robot/108438/\">Robotics & Automation News</a>).",
+          "stat": "Undisclosed round · ships Q2 2027",
+          "byline": "Dec 9",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Noble Machines",
+              "https://www.noblemachines.ai/blog/noble-machines-launches-next-generation-moby"
+            ],
+            [
+              "Panasonic",
+              "https://news.panasonic.com/global/press/en261209-2"
+            ]
+          ]
+        },
+        {
+          "title": "Caddis closes a $1M seed for MANTA, an autonomous drone boat that treats algae with UV light",
+          "url": "https://www.ohiotechnews.com/hilliard-startup-caddis-technology-closes-1m-seed-round/",
+          "body": "Caddis Technology (Hilliard, Ohio) closed a $1M seed, mostly from investors in CEO Kendall Byrd's hometown of Rome, Georgia. It is redesigning MANTA for manufacturing, with new units going to seven clients from March 1. At Cleveland Metroparks' Garfield Pond, the company says MANTA cut chemical use by more than 80% (<a href=\"https://www.ohiotechnews.com/hilliard-startup-caddis-technology-closes-1m-seed-round/\">Ohio Tech News</a>, <a href=\"https://dealroom.co/news/178945-caddis-closes-1m-seed-to-scale-its-chemical-free-algae-drone/\">Dealroom</a>, <a href=\"https://x.com/AmHardtech/status/2129680844000493919\">hardtech roundup on X</a>).",
+          "stat": "$1M seed",
+          "byline": "Dec 4",
+          "tags": [
+            "News",
+            "X"
+          ],
+          "refs": [
+            [
+              "Ohio Tech News",
+              "https://www.ohiotechnews.com/hilliard-startup-caddis-technology-closes-1m-seed-round/"
+            ],
+            [
+              "Dealroom",
+              "https://dealroom.co/news/178945-caddis-closes-1m-seed-to-scale-its-chemical-free-algae-drone/"
+            ]
+          ]
+        },
+        {
+          "title": "Swarm Defense raises $9M in debt to scale Kiwi attack-drone production",
+          "url": "https://theroboticsmedia.com/article/swarm-defense-technologies-raises-9m-kiwi-attack-drones",
+          "body": "Swarm Defense Technologies (Auburn Hills, Michigan) has raised $9M of a $12.5M debt, options-and-warrants offering to expand its 40,000-sq-ft plant (<a href=\"https://theroboticsmedia.com/article/swarm-defense-technologies-raises-9m-kiwi-attack-drones\">The Robotics Media</a>). The plant will build at least $25M of Kiwi one-way attack drones (4,000 units) under the Pentagon's Drone Dominance program (<a href=\"https://www.prnewswire.com/news-releases/swarm-defense-receives-minimum-25-million-drone-dominance-order-for-4-000-kiwi-attack-drones-302885005.html\">company release</a>).",
+          "stat": "$9M of $12.5M (debt)",
+          "byline": "Dec 5",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "The Robotics Media",
+              "https://theroboticsmedia.com/article/swarm-defense-technologies-raises-9m-kiwi-attack-drones"
+            ],
+            [
+              "PR Newswire",
+              "https://www.prnewswire.com/news-releases/swarm-defense-receives-minimum-25-million-drone-dominance-order-for-4-000-kiwi-attack-drones-302885005.html"
+            ]
+          ]
+        },
+        {
+          "title": "Transfer Technology closes a Pre-C of nearly ¥200M for its industrial physical-AI agent",
+          "url": "https://dealroom.co/news/179770-transfer-technology-raises-30m-pre-c-to-scale-industrial-physical-ai-age/",
+          "body": "Hangzhou's <a href=\"https://www.transfer3d.com/en/\">Transfer Technology</a> makes 3D-vision cameras and Epic Agent, a vision-guided robot agent that handles slightly varying parts without reprogramming. Hangzhou Sci-Tech Innovation Fund, Goldport Capital and others invested (<a href=\"https://dealroom.co/news/179770-transfer-technology-raises-30m-pre-c-to-scale-industrial-physical-ai-age/\">Dealroom</a>, <a href=\"https://www.bjnews.com.cn/detail/1796135212129959.html\">Beijing News</a>). On <a href=\"https://www.linkedin.com/posts/transfer3d_transfer-technology-lands-nearly-200-million-activity-7533452323059179521-M1x3\">LinkedIn</a> the company claims 2,000 projects in 40 countries. Dealroom puts the round at about $30M.",
+          "stat": "~¥200M Pre-C",
+          "byline": "Dec 8",
+          "tags": [
+            "News",
+            "LinkedIn"
+          ],
+          "refs": [
+            [
+              "Dealroom",
+              "https://dealroom.co/news/179770-transfer-technology-raises-30m-pre-c-to-scale-industrial-physical-ai-age/"
+            ],
+            [
+              "LinkedIn",
+              "https://www.linkedin.com/posts/transfer3d_transfer-technology-lands-nearly-200-million-activity-7533452323059179521-M1x3"
+            ]
+          ]
+        },
+        {
+          "title": "Snow-clearing robot maker Yarbo raises nearly ¥200M",
+          "url": "https://eu.36kr.com/zh/p/4102356522059265",
+          "body": "<a href=\"https://www.yarbo.com/\">Yarbo</a> (汉阳科技) sells modular snow-clearing robots, mainly in North America. The same base also takes mowing and leaf-blowing modules. Futeng Capital, Yuanhe Puhua and others invested (<a href=\"https://eu.36kr.com/zh/p/4102356522059265\">36Kr</a>, <a href=\"https://finance.eastmoney.com/a/202612093951026955.html\">East Money</a>). The company says annual revenue is in the hundreds of millions of yuan and that a commercial snow-clearing model is coming in 2027.",
+          "stat": "~¥200M",
+          "byline": "Dec 9",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "36Kr",
+              "https://eu.36kr.com/zh/p/4102356522059265"
+            ]
+          ]
+        },
+        {
+          "title": "Luming Robotics closes a Series A+ of “hundreds of millions of yuan” to mass-produce robot skills",
+          "url": "https://eu.36kr.com/en/p/4097714827166729",
+          "body": "Luming (Lumos) Robotics is a Tsinghua-backed embodied-AI company founded in 2024. It closed a Series A+ jointly led by Zhongtai Capital, Xizhou International, Keli Sensing, Shengkun Investment and the Xiong'an Future Industrial Fund. The money goes to its Lumos NexCore skill engine, mass production of robot bodies and industrial deployments (<a href=\"https://eu.36kr.com/en/p/4097714827166729\">36Kr</a>). There's no exact amount: <a href=\"https://dealroom.co/news/179149-china-s-luming-raises-30m-series-a-to-mass-produce-robot-skills/\">Dealroom</a> puts it at “at least RMB 200M (about $30M)”, a figure we couldn't confirm in a primary source.",
+          "stat": "“Hundreds of millions of yuan”",
+          "byline": "Dec 6",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "36Kr",
+              "https://eu.36kr.com/en/p/4097714827166729"
+            ],
+            [
+              "Dealroom",
+              "https://dealroom.co/news/179149-china-s-luming-raises-30m-series-a-to-mass-produce-robot-skills/"
+            ]
+          ]
+        },
+        {
+          "title": "Robot-joint maker ZeroErr closes a C++++ round worth “several hundred million yuan”",
+          "url": "https://www.36kr.com/newsflashes/4101506437055746",
+          "body": "Chinese robot-joint and encoder maker ZeroErr (零差云控) completed another round, with Luxin Venture Capital, Haihui Investment, Guoyuan Innovation and Tangxing Capital. The money funds R&D for joints, hollow absolute encoders and high-power micro servo drives, plus capacity expansion and overseas channels (<a href=\"https://www.36kr.com/newsflashes/4101506437055746\">36Kr</a>, <a href=\"https://www.donews.com/news/detail/8/6792415.html\">DoNews</a>). No exact amount was disclosed.",
+          "stat": "“Several hundred million yuan”",
+          "byline": "Dec 6–7",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "36Kr",
+              "https://www.36kr.com/newsflashes/4101506437055746"
+            ],
+            [
+              "DoNews",
+              "https://www.donews.com/news/detail/8/6792415.html"
+            ]
+          ]
+        },
+        {
+          "title": "LogicOrigin closes an angel round of over ¥100M, led by Hesai",
+          "url": "https://www.jiqizhixin.com/articles/2026-12-10",
+          "body": "Shanghai's LogicOrigin (逻辑起源), founded in August by Horizon Robotics' former world-model lead Yin Wei, wants to be “Claude Code for physical AI”: models that write robot control code. Hesai led, with Horizon Robotics, Sungrow's fund and CHC Navigation following (<a href=\"https://www.jiqizhixin.com/articles/2026-12-10\">Synced</a>, <a href=\"https://news.10jqka.com.cn/20261210/c682755014.shtml\">10jqka</a>).",
+          "stat": "> ¥100M angel",
+          "byline": "Dec 10",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Synced (机器之心)",
+              "https://www.jiqizhixin.com/articles/2026-12-10"
+            ],
+            [
+              "10jqka",
+              "https://news.10jqka.com.cn/20261210/c682755014.shtml"
+            ]
+          ]
+        },
+        {
+          "title": "Carvolix raises €20M to take its TAVIPILOT heart-valve robot to the US",
+          "url": "https://www.eqs-news.com/news/fr-regulatory/carvolix-successfully-raises-e20-million-in-private-placement-backed-by-its-strategic-shareholders-and-new-institutional-investors/2d983bf3-fafb-4305-8221-b5b248eda616_en",
+          "body": "French medtech company <a href=\"https://www.eqs-news.com/news/fr-regulatory/carvolix-successfully-raises-e20-million-in-private-placement-backed-by-its-strategic-shareholders-and-new-institutional-investors/2d983bf3-fafb-4305-8221-b5b248eda616_en\">Carvolix</a> raised €20M in a private placement backed by its strategic shareholders and new institutional investors. Roughly 40–45% of net proceeds go to the commercial rollout and development of its TAVIPILOT software and robot for transcatheter aortic valve implantation, with FDA 510(k) clearance for the robot as a key milestone (<a href=\"https://www.eqs-news.com/news/fr-regulatory/carvolix-successfully-raises-e20-million-in-private-placement-backed-by-its-strategic-shareholders-and-new-institutional-investors/2d983bf3-fafb-4305-8221-b5b248eda616_en\">EQS regulatory release</a>, <a href=\"https://www.lejournaldesentreprises.com/article/carvolix-boucle-une-levee-de-fonds-de-20-millions-deuros-2148881\">Le Journal des Entreprises</a>).",
+          "stat": "€20M private placement",
+          "byline": "Dec 4",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "EQS",
+              "https://www.eqs-news.com/news/fr-regulatory/carvolix-successfully-raises-e20-million-in-private-placement-backed-by-its-strategic-shareholders-and-new-institutional-investors/2d983bf3-fafb-4305-8221-b5b248eda616_en"
+            ],
+            [
+              "Le Journal des Entreprises",
+              "https://www.lejournaldesentreprises.com/article/carvolix-boucle-une-levee-de-fonds-de-20-millions-deuros-2148881"
+            ]
+          ]
+        },
+        {
+          "title": "Flexoo wins €2.4M from SPRIND to give robot grippers a sense of touch",
+          "url": "https://roboticsandautomationnews.com/2026/12/04/flexoo-secures-e2-4-million-to-advance-tactile-intelligence-for-robots/108101/",
+          "body": "German startup <a href=\"https://flexoo.com/\">Flexoo</a> was picked for Stage 1 of SPRIND's Next Frontier Robotics Challenge, which gives it about €2.4M in non-dilutive funding. Later stages could take that to €7.2M. Its REFLEX stack pairs ultra-thin printed contact sensors with edge electronics to detect slip and pressure in real time (<a href=\"https://roboticsandautomationnews.com/2026/12/04/flexoo-secures-e2-4-million-to-advance-tactile-intelligence-for-robots/108101/\">Robotics & Automation News</a>, <a href=\"https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/\">Flexoo</a>).",
+          "stat": "€2.4M non-dilutive",
+          "byline": "Dec 4",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Robotics & Automation News",
+              "https://roboticsandautomationnews.com/2026/12/04/flexoo-secures-e2-4-million-to-advance-tactile-intelligence-for-robots/108101/"
+            ],
+            [
+              "Flexoo",
+              "https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/"
+            ]
+          ]
+        }
+      ],
+      "ledger": {
+        "heading": "Weekly funding ledger, Dec 4–11",
+        "rows": [
+          {
+            "company": "Covenant",
+            "company_url": "https://www.covenant.com/",
+            "location": "Dallas, US / Israel",
+            "location_url": "https://www.calcalistech.com/ctechnews/article/bjkpyvgemg",
+            "what": "Low-cost, mass-produced long-range strike missiles (Anthem)",
+            "amount": "$500M",
+            "stage": "Series C ($4B val.)",
+            "status": "Closed · Dec 4",
+            "counted": "Yes",
+            "investors": "Andreessen Horowitz (lead), D1 Capital, Washington Harbour, Lightspeed, Altimeter, Lux, 8VC",
+            "source": "Business Wire",
+            "source_url": "https://www.businesswire.com/news/home/20261204257926/en/Covenant-Raises-$500M-Series-C-at-$4B-Valuation-to-Deliver-Anthem-Its-Deep-Precision-Strike-System-by-the-Thousands"
+          },
+          {
+            "company": "Overland AI",
+            "company_url": "https://www.overland.ai/",
+            "location": "Seattle, US",
+            "location_url": "https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/",
+            "what": "Autonomous military ground vehicles",
+            "amount": "$360M ($300M equity + $60M venture debt)",
+            "stage": "Series B ($1.5B val.)",
+            "status": "Closed · Dec 8",
+            "counted": "Yes ($300M equity only)",
+            "investors": "Benchmark (lead), Paradigm, NEA, Sands Capital, Manhattan Venture Partners, 8VC, Point72, Valor, Atreides, StepStone, Ascend; debt: TriplePoint, Erebor Bank",
+            "source": "Overland AI",
+            "source_url": "https://www.overland.ai/news/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems"
+          },
+          {
+            "company": "ZaiNar",
+            "company_url": "https://www.prnewswire.com/news-releases/zainar-raises-190-million-at-3-5-billion-valuation-to-build-the-missing-infrastructure-for-physical-ai-302962655.html",
+            "location": "Belmont, US",
+            "location_url": "https://www.prnewswire.com/news-releases/zainar-raises-190-million-at-3-5-billion-valuation-to-build-the-missing-infrastructure-for-physical-ai-302962655.html",
+            "what": "Turns 5G/Wi-Fi networks into 3D sensors for robots and workers",
+            "amount": "$190M",
+            "stage": "Series A2 ($3.5B val.)",
+            "status": "Closed · Dec 10",
+            "counted": "Yes",
+            "investors": "Steve Jurvetson, IfMagic Ventures (co-leads), Open Doors, General Innovation, Alpana, Wisdom Ventures",
+            "source": "PR Newswire",
+            "source_url": "https://www.prnewswire.com/news-releases/zainar-raises-190-million-at-3-5-billion-valuation-to-build-the-missing-infrastructure-for-physical-ai-302962655.html"
+          },
+          {
+            "company": "Mecka",
+            "company_url": "https://mecka.help/",
+            "location": "New York, US",
+            "location_url": "https://fortune.com/2026/06/01/mecka-ai-series-a-60-million-robotics-data-training/",
+            "what": "Egocentric human data for training robot models",
+            "amount": "$126M",
+            "stage": "Series C ($1.4B val.)",
+            "status": "Closed · Dec 8",
+            "counted": "Yes",
+            "investors": "Lightspeed (lead), CapitalG",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+          },
+          {
+            "company": "Slip Robotics",
+            "company_url": "https://www.sliprobotics.com/",
+            "location": "Atlanta, US",
+            "location_url": "https://www.sliprobotics.com/resources/articles/slip-robotics-series-c-60-million",
+            "what": "Robots that load trucks and trailers",
+            "amount": "$60M",
+            "stage": "Series C",
+            "status": "Closed · Dec 10",
+            "counted": "Yes",
+            "investors": "Event Horizon Capital (lead), ArcTern, Crosslink, Descante, SkyDeck; DCVC and others returning",
+            "source": "Slip Robotics",
+            "source_url": "https://www.sliprobotics.com/resources/articles/slip-robotics-series-c-60-million"
+          },
+          {
+            "company": "LatentWorlds",
+            "company_url": "https://www.latentworlds.com/",
+            "location": "Delft, NL / Zurich, CH",
+            "location_url": "https://www.eu-startups.com/2026/12/dutch-startup-latentworlds-raises-e28-million-for-the-global-deployment-of-physical-ai/",
+            "what": "Data infrastructure for physical AI",
+            "amount": "$31M (€28M)",
+            "stage": "Seed",
+            "status": "Closed · Dec 9",
+            "counted": "Yes",
+            "investors": "Northzone (lead), Forward One, Graduate Ventures, Inception Fund, Creator Fund, ZeroPrime, DCG, Illusian",
+            "source": "Business Wire",
+            "source_url": "https://www.businesswire.com/news/home/20261209071256/en/LatentWorlds-Raises-%2431M-Seed-to-Build-the-Modern-Data-Infrastructure-Stack-for-Physical-AI"
+          },
+          {
+            "company": "Burro",
+            "company_url": "https://burro.ai/",
+            "location": "Philadelphia, US",
+            "location_url": "https://www.globenewswire.com/news-release/2026/12/08/3417262/0/en/burro-raises-30-million-series-c-to-expand-physical-ai-across-agriculture-and-industrial-markets.html",
+            "what": "Autonomous outdoor robots for farms and industrial yards",
+            "amount": "$30M",
+            "stage": "Series C",
+            "status": "Closed · Dec 8",
+            "counted": "Yes",
+            "investors": "Capri Ventures and Catalyst Investors (co-leads), Capagro, Voyager Capital, AT&T Ventures",
+            "source": "GlobeNewswire",
+            "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417262/0/en/burro-raises-30-million-series-c-to-expand-physical-ai-across-agriculture-and-industrial-markets.html"
+          },
+          {
+            "company": "Arondite",
+            "company_url": "https://www.arondite.com/",
+            "location": "London, UK",
+            "location_url": "https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/",
+            "what": "Command software for mixed fleets of drones, ground robots and sensors",
+            "amount": "$30M",
+            "stage": "Series A",
+            "status": "Closed · Dec 7",
+            "counted": "Yes",
+            "investors": "HV Capital (lead), Schroders Capital, Paladin Capital Group, Index Ventures, Concept Ventures, Creator Fund",
+            "source": "Tech.eu",
+            "source_url": "https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/"
+          },
+          {
+            "company": "World Mechanics",
+            "company_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
+            "location": "San Francisco, US",
+            "location_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
+            "what": "Interpretability tools for physical-AI models",
+            "amount": "$30M",
+            "stage": "Pre-seed",
+            "status": "Closed · Dec 9",
+            "counted": "Yes",
+            "investors": "a16z (lead), Radical Ventures, Laude Ventures",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/"
+          },
+          {
+            "company": "Reflection Robotics",
+            "company_url": "https://www.reflectionrobotics.ai/",
+            "location": "Seattle, US",
+            "location_url": "https://aijourn.com/ex-nvidia-and-meta-researchers-raise-12m-to-train-factory-robots-in-a-single-day/",
+            "what": "Foundation model for existing factory robot arms",
+            "amount": "$12M",
+            "stage": "Seed",
+            "status": "Closed (July) · announced Dec 9",
+            "counted": "Yes",
+            "investors": "Cota Capital, Fusion Fund (co-leads), Flying Fish, Automotive Ventures, Digital Garage, BridgeX",
+            "source": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+          },
+          {
+            "company": "Caddis Technology",
+            "company_url": "https://www.ohiotechnews.com/hilliard-startup-caddis-technology-closes-1m-seed-round/",
+            "location": "Hilliard, Ohio, US",
+            "location_url": "https://www.ohiotechnews.com/hilliard-startup-caddis-technology-closes-1m-seed-round/",
+            "what": "Autonomous UV drone boat that treats harmful algae",
+            "amount": "$1M",
+            "stage": "Seed",
+            "status": "Closed · Dec 4",
+            "counted": "Yes",
+            "investors": "Angel investors from Rome, Georgia (lead: CEO's childhood pediatrician)",
+            "source": "Ohio Tech News",
+            "source_url": "https://www.ohiotechnews.com/hilliard-startup-caddis-technology-closes-1m-seed-round/"
+          },
+          {
+            "company": "Swarm Defense Technologies",
+            "company_url": "https://www.prnewswire.com/news-releases/swarm-defense-receives-minimum-25-million-drone-dominance-order-for-4-000-kiwi-attack-drones-302885005.html",
+            "location": "Auburn Hills, Michigan, US",
+            "location_url": "https://theroboticsmedia.com/article/swarm-defense-technologies-raises-9m-kiwi-attack-drones",
+            "what": "Kiwi one-way attack drones",
+            "amount": "$9M (of $12.5M offering)",
+            "stage": "Debt + options/warrants",
+            "status": "Partially raised · Dec 5",
+            "counted": "No (debt; offering not complete)",
+            "investors": "Not disclosed",
+            "source": "The Robotics Media",
+            "source_url": "https://theroboticsmedia.com/article/swarm-defense-technologies-raises-9m-kiwi-attack-drones"
+          },
+          {
+            "company": "Instinct Robotics",
+            "company_url": "https://www.instinct-robotics.com/",
+            "location": "Pittsburgh, US",
+            "location_url": "https://cofoundpartners.com/blog",
+            "what": "AI robotic grinding of metal castings",
+            "amount": "$8M (to date)",
+            "stage": "Total funding at launch",
+            "status": "Closed · Dec 10",
+            "counted": "No (cumulative to date, round not specified)",
+            "investors": "CoFound Partners and others",
+            "source": "X (CEO)",
+            "source_url": "https://x.com/weiyezha/status/2131087969486348660"
+          },
+          {
+            "company": "Luming (Lumos) Robotics",
+            "company_url": "https://eu.36kr.com/en/p/4097714827166729",
+            "location": "China",
+            "location_url": "https://eu.36kr.com/en/p/4097714827166729",
+            "what": "Industrial embodied AI: skill engine plus robot bodies",
+            "amount": "“Hundreds of millions of yuan”",
+            "stage": "Series A+",
+            "status": "Closed · Dec 6",
+            "counted": "No (undisclosed RMB amount)",
+            "investors": "Zhongtai Capital, Xizhou International, Keli Sensing, Shengkun Investment, Xiong'an Future Industrial Fund",
+            "source": "36Kr",
+            "source_url": "https://eu.36kr.com/en/p/4097714827166729"
+          },
+          {
+            "company": "ZeroErr",
+            "company_url": "https://www.36kr.com/newsflashes/4101506437055746",
+            "location": "China",
+            "location_url": "https://www.36kr.com/newsflashes/4101506437055746",
+            "what": "Robot joints, encoders and servo drives",
+            "amount": "“Several hundred million yuan”",
+            "stage": "C++++",
+            "status": "Closed · Dec 6–7",
+            "counted": "No (undisclosed RMB amount)",
+            "investors": "Luxin VC, Haihui Investment, Guoyuan Innovation, Tangxing Capital",
+            "source": "36Kr",
+            "source_url": "https://www.36kr.com/newsflashes/4101506437055746"
+          },
+          {
+            "company": "Carvolix",
+            "company_url": "https://www.eqs-news.com/news/fr-regulatory/carvolix-successfully-raises-e20-million-in-private-placement-backed-by-its-strategic-shareholders-and-new-institutional-investors/2d983bf3-fafb-4305-8221-b5b248eda616_en",
+            "location": "France",
+            "location_url": "https://www.lejournaldesentreprises.com/article/carvolix-boucle-une-levee-de-fonds-de-20-millions-deuros-2148881",
+            "what": "Robot-assisted heart-valve (TAVI) procedures",
+            "amount": "€20M",
+            "stage": "Private placement (listed company)",
+            "status": "Closed · Dec 4",
+            "counted": "No (EUR; listed-company placement)",
+            "investors": "Strategic shareholders and new institutional investors",
+            "source": "EQS",
+            "source_url": "https://www.eqs-news.com/news/fr-regulatory/carvolix-successfully-raises-e20-million-in-private-placement-backed-by-its-strategic-shareholders-and-new-institutional-investors/2d983bf3-fafb-4305-8221-b5b248eda616_en"
+          },
+          {
+            "company": "Flexoo",
+            "company_url": "https://flexoo.com/",
+            "location": "Germany",
+            "location_url": "https://flexoo.com/en/news/flexoo-selected-for-sprind-robotics-challenge/",
+            "what": "Printed tactile sensors for robot grippers",
+            "amount": "€2.4M",
+            "stage": "Non-dilutive challenge award (SPRIND)",
+            "status": "Awarded · Dec 4",
+            "counted": "No (EUR; grant, not equity)",
+            "investors": "SPRIND (German federal innovation agency)",
+            "source": "Robotics & Automation News",
+            "source_url": "https://roboticsandautomationnews.com/2026/12/04/flexoo-secures-e2-4-million-to-advance-tactile-intelligence-for-robots/108101/"
+          },
+          {
+            "company": "Transfer Technology (迁移科技)",
+            "company_url": "https://www.transfer3d.com/en/",
+            "location": "Hangzhou, China",
+            "location_url": "https://dealroom.co/news/179770-transfer-technology-raises-30m-pre-c-to-scale-industrial-physical-ai-age/",
+            "what": "3D vision and a physical-AI agent for industrial robot arms",
+            "amount": "Nearly ¥200M (~$30M)",
+            "stage": "Pre-C",
+            "status": "Closed · Dec 8",
+            "counted": "No (RMB, approximate)",
+            "investors": "Hangzhou Sci-Tech Innovation Fund, Hangzhou Talent Fund, Goldport Capital, Shandong Provincial Industrial Investment, Shu'an Fund, Haiyuan Capital, Huadan Angel",
+            "source": "Dealroom",
+            "source_url": "https://dealroom.co/news/179770-transfer-technology-raises-30m-pre-c-to-scale-industrial-physical-ai-age/"
+          },
+          {
+            "company": "Yarbo (汉阳科技)",
+            "company_url": "https://www.yarbo.com/",
+            "location": "China",
+            "location_url": "https://eu.36kr.com/zh/p/4102356522059265",
+            "what": "Modular snow-clearing and yard robots",
+            "amount": "Nearly ¥200M",
+            "stage": "Undisclosed",
+            "status": "Closed · Dec 9",
+            "counted": "No (RMB, approximate)",
+            "investors": "Futeng Capital, Yuanhe Puhua, Zhangke Yaokun, Guyu Jiahe",
+            "source": "36Kr",
+            "source_url": "https://eu.36kr.com/zh/p/4102356522059265"
+          },
+          {
+            "company": "GuanJie QiCe",
+            "company_url": "https://robotbelt.com/ex-horizon-chip-executive-raises-seed-money-for-lab-automati-9/",
+            "location": "China",
+            "location_url": "https://robotbelt.com/ex-horizon-chip-executive-raises-seed-money-for-lab-automati-9/",
+            "what": "Robots that automate lab sample preparation",
+            "amount": "Tens of millions of yuan",
+            "stage": "Seed",
+            "status": "Closed · Dec 7",
+            "counted": "No (undisclosed RMB)",
+            "investors": "Three unnamed industrial investors",
+            "source": "Robot Belt (via Leiphone)",
+            "source_url": "https://robotbelt.com/ex-horizon-chip-executive-raises-seed-money-for-lab-automati-9/"
+          },
+          {
+            "company": "Noble Machines",
+            "company_url": "https://www.noblemachines.ai/",
+            "location": "Sunnyvale, US",
+            "location_url": "https://www.noblemachines.ai/blog/noble-machines-launches-next-generation-moby",
+            "what": "Open, general-purpose industrial robot (Moby)",
+            "amount": "Undisclosed",
+            "stage": "Strategic round",
+            "status": "Closed · Dec 9",
+            "counted": "No (undisclosed)",
+            "investors": "UP.Partners, South Park Commons, SDF, Panasonic Kurashi Visionary Fund, RICOH Innovation Fund, Shimizu",
+            "source": "Noble Machines",
+            "source_url": "https://www.noblemachines.ai/blog/noble-machines-launches-next-generation-moby"
+          },
+          {
+            "company": "LogicOrigin (逻辑起源)",
+            "company_url": "https://www.jiqizhixin.com/articles/2026-12-10",
+            "location": "Shanghai, CN",
+            "location_url": "https://news.10jqka.com.cn/20261210/c682755014.shtml",
+            "what": "Code-writing foundation models for robots",
+            "amount": "> ¥100M",
+            "stage": "Angel",
+            "status": "Closed · Dec 10",
+            "counted": "No (RMB, approximate)",
+            "investors": "Hesai (lead), Horizon Robotics, Sungrow's Renfa fund, CHC Navigation",
+            "source": "Synced",
+            "source_url": "https://www.jiqizhixin.com/articles/2026-12-10"
+          },
+          {
+            "company": "RoboTruck",
+            "company_url": "https://robotruck.jp/en",
+            "location": "Tokyo, JP",
+            "location_url": "https://www.nttdocomo-v.com/en/news/l11l4ru6qs/",
+            "what": "Level 4 autonomy for heavy trucks",
+            "amount": "Undisclosed (~$4.34M per MEKAWIRE, unverified)",
+            "stage": "Series A (second close, per MEKAWIRE)",
+            "status": "Closed · Dec 10",
+            "counted": "No (undisclosed; figure is newsletter-only)",
+            "investors": "NTT DOCOMO Ventures",
+            "source": "NTT DOCOMO Ventures",
+            "source_url": "https://www.nttdocomo-v.com/en/news/l11l4ru6qs/"
+          },
+          {
+            "company": "Autonomous A2Z",
+            "company_url": "https://autoa2z.com/",
+            "location": "Anyang, KR",
+            "location_url": "https://www.mk.co.kr/en/world/12229694",
+            "what": "Level 4 driverless shuttles and software",
+            "amount": "Undisclosed",
+            "stage": "Strategic",
+            "status": "Closed · Dec 9",
+            "counted": "No (undisclosed)",
+            "investors": "Kanematsu",
+            "source": "Kanematsu",
+            "source_url": "https://www.kanematsu.co.jp/en/press/release/20261209_release"
+          }
+        ],
+        "total": "Week total: $1,310M across 11 closed rounds with disclosed USD amounts = Covenant $500M + Overland AI $300M (equity only) + ZaiNar $190M + Mecka $126M + Slip Robotics $60M + LatentWorlds $31M + Burro $30M + Arondite $30M + World Mechanics $30M + Reflection Robotics $12M + Caddis $1M. Covenant (strike missiles) makes up 38% of the total. Not counted: Overland's $60M venture debt; Swarm Defense (partial debt); Instinct ($8M cumulative); Luming, ZeroErr, Transfer Technology, Yarbo, GuanJie QiCe and LogicOrigin (RMB, approximate or undisclosed); Carvolix and Flexoo (EUR; placement and grant); Noble Machines, RoboTruck and Autonomous A2Z (undisclosed). Black Forest Labs–mimic and AMD–Robotec.ai are acquisitions, not rounds."
+      }
+    },
+    {
+      "heading": "Autonomous Vehicles",
+      "items": [
+        {
+          "title": "Tesla starts selling FSD in China as “Tesla Assisted Driving” after a “partial approval”",
+          "url": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/",
+          "body": "<a href=\"https://www.tesla.com/\">Tesla</a> began pushing its FSD-based driver assistance to owners in China on Dec 4, priced at a one-time ¥64,000 (about $9,600) with no subscription, for 10 AI4-equipped configurations (<a href=\"https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/\">Electrek</a>, <a href=\"https://cnevpost.com/2026/12/04/tesla-updates-driver-assistance-options-china-imminent-fsd-roll-out/\">CnEVPost</a>, <a href=\"https://www.tesla.cn/support/tesla-assisted-driving\">Tesla China support page</a>). A Tesla representative told Bloomberg the company has “partial approval”; neither Tesla nor regulators have said what was approved. Tesla China labels it a hands-on, Level 2 system, and it can't drive through highway toll booths yet. Tesla also took the ¥32,000 Enhanced Autopilot package off its Chinese site (<a href=\"https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/\">Electrek</a>). The news spread through <a href=\"https://x.com/SawyerMerritt/status/2128874129462001938\">Sawyer Merritt on X</a> and <a href=\"https://www.reddit.com/r/SelfDrivingCars/comments/1yclkew/\">r/SelfDrivingCars</a>.",
+          "refs": [
+            [
+              "Electrek",
+              "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/"
+            ],
+            [
+              "CnEVPost",
+              "https://cnevpost.com/2026/12/04/tesla-updates-driver-assistance-options-china-imminent-fsd-roll-out/"
+            ],
+            [
+              "Tesla China",
+              "https://www.tesla.cn/support/tesla-assisted-driving"
+            ],
+            [
+              "Sawyer Merritt on X",
+              "https://x.com/SawyerMerritt/status/2128874129462001938"
+            ],
+            [
+              "r/SelfDrivingCars",
+              "https://www.reddit.com/r/SelfDrivingCars/comments/1yclkew/"
+            ]
+          ],
+          "badges": [
+            [
+              "3.2K likes",
+              "https://x.com/SawyerMerritt/status/2128874129462001938",
+              "x"
+            ]
+          ],
+          "byline": "Dec 4",
+          "tags": [
+            "News"
+          ]
+        },
+        {
+          "title": "Rivian's D2: a purpose-built robotaxi for Uber, plus hands-free Point to Point",
+          "url": "https://rivian.com/newsroom/article/2026-rivian-autonomy-and-ai-day",
+          "img": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Rivian-R2-D2-Uber.jpg?quality=82&strip=all&resize=1200,628",
+          "img_alt": "Rivian D2 robotaxi with Uber branding",
+          "caption": "Rivian (via Electrek)",
+          "body": "At its <a href=\"https://rivian.com/newsroom/article/2026-rivian-autonomy-and-ai-day\">Autonomy & AI Day</a> in Palo Alto, <a href=\"https://rivian.com/\">Rivian</a> showed the D2, a lidar-equipped, driverless version of its R2 SUV built for <a href=\"https://www.uber.com/\">Uber</a>. Rivian plans 50,000 robotaxis on Uber over time, starting with 10,000 in San Francisco and Miami from 2028 (<a href=\"https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv\">The Verge</a>, <a href=\"https://electrek.co/2026/12/09/rivian-unveils-d2-its-lidar-equipped-uber-set-to-debut-in-2028/\">Electrek</a>). It also launched supervised hands-free “Point to Point” driving for Autonomy+ subscribers, which Rivian says unlocks the next tranche of Uber's up-to-$1.25B investment.",
+          "stat": "50,000 planned · SF & Miami 2028",
+          "byline": "Dec 9",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Rivian",
+              "https://rivian.com/newsroom/article/2026-rivian-autonomy-and-ai-day"
+            ],
+            [
+              "The Verge",
+              "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv"
+            ],
+            [
+              "Electrek",
+              "https://electrek.co/2026/12/09/rivian-unveils-d2-its-lidar-equipped-uber-set-to-debut-in-2028/"
+            ]
+          ]
+        },
+        {
+          "title": "Waymo adds more than 230 square miles across Dallas, Houston, Miami, Orlando and Tampa",
+          "url": "https://waymo.com/blog/shorts/holidays-expansion-26/",
+          "img": "https://lh3.googleusercontent.com/Wxog9aTltYwVRTg1cXAKmDbN6UaYbb9w6csQYNDsGExeR5xPIORjNQ91A9PTza2Px0q0v8Q0phwQC2T120Wk7IqIqyDm_XhpUU7i",
+          "img_alt": "Waymo holiday expansion",
+          "caption": "Waymo",
+          "body": "<a href=\"https://waymo.com/\">Waymo</a> expanded fully driverless service in five metros at once. It goes farther north in Dallas, east of downtown and into The Heights in Houston, and farther west in Miami, including more of Doral. Orlando grows west and south, and the Tampa area nearly doubles, from Ballast Point to Uptown (<a href=\"https://waymo.com/blog/shorts/holidays-expansion-26/\">Waymo blog</a>, <a href=\"https://x.com/Waymo/status/2130351503567114480\">Waymo on X</a>). Houston alone gains about 20 square miles (<a href=\"https://www.click2houston.com/news/local/2026/12/08/waymo-adds-more-houston-neighborhoods-to-its-ride-service-coverage-area/\">KPRC Click2Houston</a>).",
+          "stat": "+230 sq mi in 5 metros",
+          "byline": "Dec 8",
+          "tags": [
+            "News",
+            "X"
+          ],
+          "refs": [
+            [
+              "Waymo",
+              "https://waymo.com/blog/shorts/holidays-expansion-26/"
+            ],
+            [
+              "X",
+              "https://x.com/Waymo/status/2130351503567114480"
+            ],
+            [
+              "Click2Houston",
+              "https://www.click2houston.com/news/local/2026/12/08/waymo-adds-more-houston-neighborhoods-to-its-ride-service-coverage-area/"
+            ]
+          ],
+          "badges": [
+            [
+              "235 likes · 32K views",
+              "https://x.com/Waymo/status/2130351503567114480",
+              "x"
+            ]
+          ]
+        },
+        {
+          "title": "Tesla more than doubles its Miami Robotaxi zone to 124.6 sq mi and crosses to Miami Beach",
+          "url": "https://robotaxitracker.com/news/tesla-robotaxi-expands-miami-to-miami-beach",
+          "body": "<a href=\"https://www.tesla.com/\">Tesla</a> grew its Miami service area from 59.2 to 124.6 square miles (+110%). It now covers South Beach and Mid-Beach, Coconut Grove, South Miami, Doral and Miami Springs (<a href=\"https://robotaxitracker.com/news/tesla-robotaxi-expands-miami-to-miami-beach\">Robotaxi Tracker</a>, <a href=\"https://www.notateslaapp.com/news/5148/tesla-doubles-miami-robotaxi-area-now-covers-miami-beach\">Not a Tesla App</a>). The expansion comes days before Tesla's planned Dec 10 Cybercab debut in Miami (<a href=\"https://teslanorth.com/2026/12/07/tesla-robotaxi-expands-to-miami-beach-ahead-of-cybercab-debut/\">Tesla North</a>).",
+          "stat": "59.2 → 124.6 sq mi",
+          "byline": "Dec 7",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Robotaxi Tracker",
+              "https://robotaxitracker.com/news/tesla-robotaxi-expands-miami-to-miami-beach"
+            ],
+            [
+              "Not a Tesla App",
+              "https://www.notateslaapp.com/news/5148/tesla-doubles-miami-robotaxi-area-now-covers-miami-beach"
+            ]
+          ]
+        },
+        {
+          "title": "Tesla officially launches driverless Cybercab rides in Miami, its third city",
+          "url": "https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/",
+          "body": "<a href=\"https://www.tesla.com/\">Tesla</a> began its official Cybercab launch in Miami on Thursday, after Austin and Dallas. Miami-Dade officials say they receive no routing or ridership data from AV companies because none is required (<a href=\"https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/\">CBS Miami</a>). Monday's Miami-zone expansion was covered in Wednesday's edition.",
+          "stat": "3rd Cybercab city",
+          "byline": "Dec 10",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "CBS Miami",
+              "https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/"
+            ]
+          ]
+        },
+        {
+          "title": "Aurora puts its second-generation, 50%-cheaper Driver into driverless freight with two new carriers",
+          "url": "https://ir.aurora.tech/news-events/press-releases/detail/145/value-truck-to-deploy-auroras-second-generation-driverless-trucks",
+          "img": "https://storage.googleapis.com/theinference-public/img/deed25d1ca74711b.jpg",
+          "img_alt": "Aurora CEO Chris Urmson",
+          "caption": "Chris Urmson (via The Inference)",
+          "body": "<a href=\"https://aurora.tech/\">Aurora</a>'s new Driver hardware is built for a 1-million-mile life and costs more than 50% less than the first generation. It runs on International LT trucks with no one in the cab between Dallas and Houston and from Fort Worth to Phoenix via El Paso. Value Truck and Charger Logistics joined the program (<a href=\"https://ir.aurora.tech/news-events/press-releases/detail/145/value-truck-to-deploy-auroras-second-generation-driverless-trucks\">Aurora IR</a>, <a href=\"https://truckandbusbuilder.com/article/2026/12/08/aurora-launches-second-generation-driverless-trucks-as-value-truck-and-charger-logistics-join-deployment-programme\">Truck & Bus Builder</a>, <a href=\"https://theinference.org/article/aurora-puts-its-50-cheaper-million-mile-driver-into-driverless-freight-service\">The Inference</a>).",
+          "stat": "1M-mile hardware · >50% cheaper",
+          "byline": "Dec 8",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Aurora",
+              "https://ir.aurora.tech/news-events/press-releases/detail/145/value-truck-to-deploy-auroras-second-generation-driverless-trucks"
+            ],
+            [
+              "The Inference",
+              "https://theinference.org/article/aurora-puts-its-50-cheaper-million-mile-driver-into-driverless-freight-service"
+            ]
+          ]
+        },
+        {
+          "title": "Baidu's Apollo Go expands driverless rides in Dubai to JLT, Dubai Hills and Al Barsha",
+          "url": "https://supercrzy.com/news/baidu-extends-dubai-robotaxi-service-to-three-more-areas-2",
+          "body": "<a href=\"https://x.com/Baidu_Inc\">Apollo Go</a> added Jumeirah Lakes Towers, Dubai Hills and Al Barsha to its Dubai driverless ride-hailing area, following Al Quoz last month, and now runs rides from 7 am to 11 pm (<a href=\"https://supercrzy.com/news/baidu-extends-dubai-robotaxi-service-to-three-more-areas-2\">SUPERCRZY</a>, <a href=\"https://avwhere.com/updates/\">AVwhere tracker, citing @Baidu_Inc on X</a>).",
+          "byline": "Dec 4",
+          "tags": [
+            "News",
+            "X"
+          ],
+          "refs": [
+            [
+              "SUPERCRZY",
+              "https://supercrzy.com/news/baidu-extends-dubai-robotaxi-service-to-three-more-areas-2"
+            ],
+            [
+              "AVwhere",
+              "https://avwhere.com/updates/"
+            ]
+          ],
+          "img": "https://supercrzy.com/uploads/1796449987296-889968854.webp",
+          "img_alt": "Apollo Go Dubai",
+          "caption": "Apollo Go in Dubai (SUPERCRZY)"
+        },
+        {
+          "title": "California regulator opens airports to every AV program and makes pilots publish their operating areas",
+          "url": "https://electrek.co/2026/12/10/tesla-loses-california-robotaxi-secrecy-fight-cpuc/",
+          "body": "The <a href=\"https://www.cpuc.ca.gov/\">CPUC</a>'s Decision 26-12-001, formally issued this week, lets carriers in all four AV programs serve airports once the airport consents, and requires Driverless Pilot and Drivered Deployment operators to publish service maps, hours, road types, weather and speed limits. Tesla had argued that this information is a trade secret. It isn't in any CPUC AV program yet, so the rule doesn't apply to it (<a href=\"https://electrek.co/2026/12/10/tesla-loses-california-robotaxi-secrecy-fight-cpuc/\">Electrek</a>, <a href=\"https://gcn.com/california-clears-path-robotaxi-pickups-state/23886/\">GCN</a>).",
+          "stat": "All 4 AV programs can serve airports",
+          "byline": "Dec 10",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Electrek",
+              "https://electrek.co/2026/12/10/tesla-loses-california-robotaxi-secrecy-fight-cpuc/"
+            ],
+            [
+              "GCN",
+              "https://gcn.com/california-clears-path-robotaxi-pickups-state/23886/"
+            ]
+          ]
+        },
+        {
+          "title": "WSJ: Waymo's robotaxi rollout is losing momentum",
+          "url": "https://www.wsj.com/business/autos/waymos-robotaxi-rollout-is-losing-momentum-df25e809",
+          "body": "The Wall Street Journal says recent setbacks have slowed <a href=\"https://waymo.com/\">Waymo</a>: it paused highway service nationwide after California restricted its freeway operations over construction-zone incidents, NHTSA is looking into reports of its cars passing stopped school buses, and its Washington, D.C. plans stalled after a 3–3 council vote (<a href=\"https://www.wsj.com/business/autos/waymos-robotaxi-rollout-is-losing-momentum-df25e809\">WSJ</a>, syndicated via <a href=\"https://www.itiger.com/news/2689578388\">Dow Jones / Tiger Brokers</a>). Separately, <a href=\"https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/\">TechCrunch Mobility</a> reports that an SPV offering indirect exposure to Waymo stock is circulating, which its sources say is a first for the company. The WSJ piece is being debated on <a href=\"https://www.reddit.com/r/SelfDrivingCars/comments/1yerchu/\">r/SelfDrivingCars</a>.",
+          "byline": "Dec 6–7",
+          "tags": [
+            "News",
+            "Reddit"
+          ],
+          "refs": [
+            [
+              "WSJ",
+              "https://www.wsj.com/business/autos/waymos-robotaxi-rollout-is-losing-momentum-df25e809"
+            ],
+            [
+              "TechCrunch",
+              "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/"
+            ],
+            [
+              "r/SelfDrivingCars",
+              "https://www.reddit.com/r/SelfDrivingCars/comments/1yerchu/"
+            ]
+          ],
+          "badges": [
+            [
+              "63 comments",
+              "https://www.reddit.com/r/SelfDrivingCars/comments/1yerchu/",
+              "rd"
+            ]
+          ]
+        },
+        {
+          "title": "DAF and Einride team up to put Einride Driver into DAF's next-generation trucks",
+          "url": "https://www.daf.com/en/news-and-media/news-articles/global/2026/12-08-2026-einride-and-daf-partner-to-accelerate-scaleup-of-autonomous-electric-freight",
+          "body": "<a href=\"https://www.einride.tech/\">Einride</a> and <a href=\"https://www.daf.com/\">DAF Trucks</a> will integrate Einride's autonomous driving system into DAF's premium vehicle platform. The partners call it a step toward large-scale SAE Level 4 electric freight (<a href=\"https://www.daf.com/en/news-and-media/news-articles/global/2026/12-08-2026-einride-and-daf-partner-to-accelerate-scaleup-of-autonomous-electric-freight\">DAF</a>).",
+          "stat": "SAE Level 4 target",
+          "byline": "Dec 8",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "DAF",
+              "https://www.daf.com/en/news-and-media/news-articles/global/2026/12-08-2026-einride-and-daf-partner-to-accelerate-scaleup-of-autonomous-electric-freight"
+            ]
+          ]
+        },
+        {
+          "title": "Singapore's first AV Pulse report: 189,300 autonomous km, seven incidents, no injuries",
+          "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/12/news-releases/launch-of-autonomous-vehicle-pulse-report-to--track-deployment-a.html",
+          "body": "Singapore's <a href=\"https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/12/news-releases/launch-of-autonomous-vehicle-pulse-report-to--track-deployment-a.html\">Land Transport Authority</a> published its first quarterly Autonomous Vehicle Pulse report. Its 30 approved AVs drove about 189,300 km autonomously from January to September, with no injuries or deaths. LTA reviewed seven incidents, found the AV not at fault in two, and has had some operators pause testing at affected locations (<a href=\"https://www.straitstimes.com/singapore/transport/30-self-driving-vehicles-logged-nearly-190000km-on-spore-roads-from-jan-to-sept-caused-no-accidents\">The Straits Times</a>). The next report is due by February 2027.",
+          "byline": "Dec 4",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "LTA",
+              "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/12/news-releases/launch-of-autonomous-vehicle-pulse-report-to--track-deployment-a.html"
+            ],
+            [
+              "The Straits Times",
+              "https://www.straitstimes.com/singapore/transport/30-self-driving-vehicles-logged-nearly-190000km-on-spore-roads-from-jan-to-sept-caused-no-accidents"
+            ]
+          ]
+        },
+        {
+          "title": "Korea readies its first commercial autonomous tractor-trailer freight service (reported)",
+          "url": "https://www.kedglobal.com/future-mobility/newsView/ked202612080006",
+          "body": "<a href=\"https://www.kedglobal.com/\">KED Global</a> reports, citing people familiar with the plan, that Lotte Global Logistics and startup <a href=\"https://www.marsauto.com/\">Mars Auto</a> will run self-driving tractor-trailers on Korean port corridors. The aim is to link domestic export hubs with autonomous truck routes already running in the US (<a href=\"https://www.kedglobal.com/future-mobility/newsView/ked202612080006\">KED Global</a>).",
+          "stat": "Korea's first autonomous semi freight route",
+          "byline": "Dec 8",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "KED Global",
+              "https://www.kedglobal.com/future-mobility/newsView/ked202612080006"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Robotics Labs",
+      "items": [
+        {
+          "title": "Black Forest Labs acquires mimic robotics and becomes a full-stack robotics company",
+          "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+          "img": "https://bfl.ai/api/og/blog/black-forest-labs-acquires-mimic-robotics",
+          "img_alt": "Black Forest Labs acquires mimic robotics",
+          "caption": "Black Forest Labs",
+          "body": "<a href=\"https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics\">Black Forest Labs</a>, the Freiburg lab behind the FLUX image and video models, bought Zurich-based <a href=\"https://www.mimicrobotics.com/\">mimic robotics</a>, an ETH Zurich spinout that builds dexterous robot hands and the AI that runs them. The 60+ person team becomes a separate division, Black Forest Labs Robotics, which will sell complete systems to manufacturers and license its models to other robot makers. The price was not disclosed beyond “nine figures,” and BFL calls it the largest acquisition of a robotics startup in Europe, a company claim (<a href=\"https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics\">BFL blog</a>, <a href=\"https://www.globenewswire.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html\">press release</a>, <a href=\"https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/\">Tech.eu</a>, <a href=\"https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/\">WIRED</a>). The two already had robots running FLUX-based control tested at Audi. Mimic had raised just over $20M before the deal (Tech.eu).",
+          "stat": "Nine-figure deal · 60+ staff",
+          "byline": "Dec 10",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "BFL blog",
+              "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+            ],
+            [
+              "Tech.eu",
+              "https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/"
+            ],
+            [
+              "WIRED",
+              "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
+            ]
+          ]
+        },
+        {
+          "title": "AMD acquires Robotec.ai to bring robot simulation into its physical-AI portfolio",
+          "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+          "img": "https://newsroom.amd.com/images/2026/12/eae325a0-7c6e-4501-b51f-2e038d80bd0d.jpg",
+          "img_alt": "AMD and Robotec.ai",
+          "caption": "AMD",
+          "body": "Warsaw's <a href=\"https://robotec.ai/\">Robotec.ai</a> lets engineers test robots in virtual environments and plug a physical controller into the simulator (<a href=\"https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/\">The Robot Report</a>). The two companies had already built a warehouse demo together with Liquid AI, running Liquid's vision-language model on a Ryzen AI mini PC. Terms were not disclosed (<a href=\"https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/\">AMD</a>).",
+          "stat": "Terms undisclosed",
+          "byline": "Dec 7",
+          "tags": [
+            "News",
+            "X"
+          ],
+          "refs": [
+            [
+              "AMD",
+              "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/"
+            ],
+            [
+              "X",
+              "https://x.com/AMD/status/2130047225015283891"
+            ]
+          ],
+          "badges": [
+            [
+              "1.3K likes",
+              "https://x.com/AMD/status/2130047225015283891",
+              "x"
+            ]
+          ]
+        },
+        {
+          "title": "XPeng puts a date on IRON humanoid mass production and opens its YOYO robotaxi to the public",
+          "url": "https://atomlog.ai/flash/AL-F-261206-30",
+          "body": "At its 12th-anniversary event in Guangzhou on Dec 5, <a href=\"https://www.xpeng.com/\">XPeng</a> said hardware mass production of its IRON humanoid should start in January 2027. IRON will first work as a sales guide in some stores in Q1, launch externally in Q2 and go global in the second half of 2027 (<a href=\"https://atomlog.ai/flash/AL-F-261206-30\">AtomLog</a>). CEO He Xiaopeng also named the robotaxi service YOYO and said it opens to the public this month. Guangzhou rides have been invitation-only since Oct 8 (<a href=\"https://xpev.net/china/2026-12-05-cn-robotaxi-december-public-opening/\">XPulse</a>, <a href=\"https://evconduit.com/blog/xpeng-s-12th-anniversary-carnival-iron-greets-families-as-robotaxi\">EVConduit</a>, <a href=\"https://finance.eastmoney.com/a/202612063948551833.html\">Eastmoney</a>). XPeng gave no operating area, fleet size or fares.",
+          "refs": [
+            [
+              "AtomLog",
+              "https://atomlog.ai/flash/AL-F-261206-30"
+            ],
+            [
+              "XPulse",
+              "https://xpev.net/china/2026-12-05-cn-robotaxi-december-public-opening/"
+            ],
+            [
+              "EVConduit",
+              "https://evconduit.com/blog/xpeng-s-12th-anniversary-carnival-iron-greets-families-as-robotaxi"
+            ],
+            [
+              "Eastmoney",
+              "https://finance.eastmoney.com/a/202612063948551833.html"
+            ]
+          ],
+          "byline": "Dec 5",
+          "tags": [
+            "News"
+          ]
+        },
+        {
+          "title": "Foundation, the Eric Trump-backed “robo-soldier” humanoid startup, is imploding",
+          "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+          "body": "Foundation Future Industries (Los Angeles) CEO Sankaet Pathak fired co-founder Mike LeBlanc and four other employees on Nov 25, after LeBlanc reportedly asked about a company loan Pathak used to buy a $4.6M home (<a href=\"https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html\">CNBC</a>). LeBlanc filed a wrongful-termination suit on Dec 3 that calls Pathak a “serial fraudster.” The company has missed payroll periods and cut employee health coverage, and is counting on a possible $150M lifeline from Korea's Base Group (<a href=\"https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/\">Ars Technica</a>). The story drew a <a href=\"https://news.ycombinator.com/item?id=50790856\">Hacker News thread</a> (<a href=\"https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246\">Inc.</a>).",
+          "byline": "Dec 4–7",
+          "tags": [
+            "News",
+            "HN"
+          ],
+          "refs": [
+            [
+              "Ars Technica",
+              "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
+            ],
+            [
+              "CNBC",
+              "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html"
+            ],
+            [
+              "Inc.",
+              "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246"
+            ],
+            [
+              "HN thread",
+              "https://news.ycombinator.com/item?id=50790856"
+            ]
+          ],
+          "badges": [
+            [
+              "93 points",
+              "https://news.ycombinator.com/item?id=50790856",
+              "hn"
+            ]
+          ],
+          "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg",
+          "img_alt": "Foundation CEO with humanoid robot",
+          "caption": "Foundation's Phantom (Ars Technica)"
+        },
+        {
+          "title": "Caixin: after a funding frenzy, China's humanoid-robot makers face a freeze",
+          "url": "https://www.caixinglobal.com/2026-12-04/in-depth-after-a-funding-frenzy-chinas-humanoid-robot-makers-face-a-freeze-102511669.html",
+          "body": "<a href=\"https://www.caixinglobal.com/2026-12-04/in-depth-after-a-funding-frenzy-chinas-humanoid-robot-makers-face-a-freeze-102511669.html\">Caixin</a> reports that no humanoid maker has listed on the mainland or in Hong Kong since Unitree's August IPO. Leju suspended its listing process on Sept 30 and Fine Motion withdrew its Shanghai IPO on Sept 21. Citing IT Juzi, Caixin says embodied-AI investment fell from RMB 35.4B in June to RMB 8.7B in October, and to RMB 2.9B in the first 10 days of November. Sources expect the slump to last into 2027.",
+          "byline": "Dec 4",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Caixin Global",
+              "https://www.caixinglobal.com/2026-12-04/in-depth-after-a-funding-frenzy-chinas-humanoid-robot-makers-face-a-freeze-102511669.html"
+            ]
+          ]
+        },
+        {
+          "title": "Galbot unveils its AstraBrain stack, WAM 0.5 world-action model and a new full-size humanoid",
+          "url": "https://pandaily.com/galbot-astrabrain-embodied-stack-next-gen-humanoid",
+          "img": "https://cms-image.pandaily.com/1/astrabrain_914595c764.png",
+          "img_alt": "Galbot AstraBrain launch",
+          "caption": "Pandaily",
+          "body": "At its 2026 Global Ecosystem Conference in Beijing, <a href=\"https://www.galbot.com/\">Galbot</a> released AstraBrain, an end-to-end stack that includes WAM 0.5, a world-action model trained on human video and robot data, and the URA reinforcement-learning method. It also showed an unnamed next-generation biped with no specs or production date (<a href=\"https://pandaily.com/galbot-astrabrain-embodied-stack-next-gen-humanoid\">Pandaily</a>, <a href=\"https://embodiedaifrontier.com/articles/wosJAe.html\">Frontier of Embodied AI</a>).",
+          "stat": "WAM 0.5",
+          "byline": "Dec 9",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Pandaily",
+              "https://pandaily.com/galbot-astrabrain-embodied-stack-next-gen-humanoid"
+            ],
+            [
+              "Frontier of Embodied AI",
+              "https://embodiedaifrontier.com/articles/wosJAe.html"
+            ]
+          ]
+        },
+        {
+          "title": "Amazon confirms a small Austin field test of Rivr's legged delivery robots",
+          "url": "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation",
+          "img": "https://assets.aboutamazon.com/dims4/default/27d5194/2147483647/strip/true/crop/2000x1000+0+0/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fc2%2F4d%2Fc744ff54487983e86c429fe8ad45%2Famazon-delivery-robots-hero-v14-lm.jpg",
+          "img_alt": "Amazon delivery robot",
+          "caption": "Amazon",
+          "body": "<a href=\"https://www.aboutamazon.com/\">Amazon</a> is piloting four-legged, wheeled robots that carry packages from vans to doorsteps alongside drivers. A safety attendant goes with each robot, and customers can opt out (<a href=\"https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation\">Amazon</a>). The robots come from <a href=\"https://www.rivr.ai/\">Rivr</a>, the Swiss startup Amazon bought in March. Amazon confirmed the test after residents filmed the robots climbing out of vans in south Austin (<a href=\"https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html\">CNBC</a>, <a href=\"https://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/\">GeekWire</a>).",
+          "stat": "Austin pilot",
+          "byline": "Dec 7–8",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Amazon",
+              "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation"
+            ],
+            [
+              "CNBC",
+              "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html"
+            ]
+          ]
+        },
+        {
+          "title": "Fujitsu releases Kozuchi Physical OS V1.0 for multi-robot, human-robot collaboration",
+          "url": "https://global.fujitsu/en-global/pr/news/2026/12/09-01",
+          "body": "<a href=\"https://global.fujitsu/\">Fujitsu</a>'s platform combines “brain intelligence” on top of robot foundation models, a 3D digital twin of the workspace, multi-robot coordination and physical-AI security (<a href=\"https://global.fujitsu/en-global/pr/news/2026/12/09-01\">Fujitsu</a>). On Fujitsu's own benchmarks, robot moves got 2.4× faster, coordinated-task success rose from 81.3% to 98.3%, and total planned time fell about 25%.",
+          "stat": "81.3% → 98.3% task success (company benchmark)",
+          "byline": "Dec 9",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Fujitsu",
+              "https://global.fujitsu/en-global/pr/news/2026/12/09-01"
+            ]
+          ]
+        },
+        {
+          "title": "Medra's Physical AI Scientist goes into Bristol Myers Squibb's protein labs",
+          "url": "https://www.medra.ai/bms-collaboration",
+          "body": "<a href=\"https://www.bms.com/\">BMS</a> will use <a href=\"https://www.medra.ai/\">Medra</a>'s platform, an AI experiment planner paired with a robotic wet lab, for high-throughput protein expression, purification and analytics. Medra will connect it to BMS's informatics and machine-learning systems (<a href=\"https://www.medra.ai/bms-collaboration\">Medra</a>, <a href=\"https://www.businesswire.com/news/home/20261208168142/en/Medra-Announces-Collaboration-with-Bristol-Myers-Squibb-to-Advance-Closed-Loop-Therapeutic-Discovery\">Business Wire</a>).",
+          "stat": "BMS deployment",
+          "byline": "Dec 8",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Medra",
+              "https://www.medra.ai/bms-collaboration"
+            ],
+            [
+              "Business Wire",
+              "https://www.businesswire.com/news/home/20261208168142/en/Medra-Announces-Collaboration-with-Bristol-Myers-Squibb-to-Advance-Closed-Loop-Therapeutic-Discovery"
+            ]
+          ]
+        },
+        {
+          "title": "Pudu shows its upgraded D9 humanoid outside China for the first time, at GITEX Dubai",
+          "url": "https://www.prnewswire.com/ae/news-releases/pudu-robotics-debuts-upgraded-pudu-d9-humanoid-showcases-multi-robot-smart-mall-at-gitex-global-2026-302963121.html",
+          "body": "<a href=\"https://www.pudurobotics.com/\">Pudu Robotics</a> brought the upgraded full-size D9 biped to GITEX Global in Dubai as part of a “Smart Mall” demo with its D5 quadruped, D7 semi-humanoid and service and cleaning robots. D9 runs Pudu's PuduFM embodied model. No new specs, price or delivery dates were given (<a href=\"https://www.prnewswire.com/ae/news-releases/pudu-robotics-debuts-upgraded-pudu-d9-humanoid-showcases-multi-robot-smart-mall-at-gitex-global-2026-302963121.html\">PR Newswire</a>).",
+          "stat": "International debut",
+          "byline": "Dec 10",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "PR Newswire",
+              "https://www.prnewswire.com/ae/news-releases/pudu-robotics-debuts-upgraded-pudu-d9-humanoid-showcases-multi-robot-smart-mall-at-gitex-global-2026-302963121.html"
+            ]
+          ]
+        },
+        {
+          "title": "Deliveroo and Coco start robot deliveries across four Leeds neighbourhoods",
+          "url": "https://www.yorkshirepost.co.uk/business/deliveroo-launches-robot-delivery-service-in-leeds-9495434",
+          "body": "<a href=\"https://deliveroo.co.uk/\">Deliveroo</a> launched sidewalk-robot delivery with <a href=\"https://www.cocodelivery.com/\">Coco Robotics</a> in Chapel Allerton, Oakwood, Moortown and Roundhay, covering 15 restaurants, with Leeds City Council's agreement. Human riders will still handle most orders (<a href=\"https://www.yorkshirepost.co.uk/business/deliveroo-launches-robot-delivery-service-in-leeds-9495434\">Yorkshire Post</a>, <a href=\"https://thehootleeds.com/food-drink/you-can-now-get-a-takeaway-delivered-by-a-robot-across-leeds/\">The Hoot</a>).",
+          "stat": "4 zones · 15 restaurants",
+          "byline": "Dec 9",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Yorkshire Post",
+              "https://www.yorkshirepost.co.uk/business/deliveroo-launches-robot-delivery-service-in-leeds-9495434"
+            ]
+          ]
+        },
+        {
+          "title": "Zoox co-founder's HYPRLABS debuts Roobot, a courier robot for roads, sidewalks and indoors",
+          "url": "https://www.businesswire.com/news/home/20261210566666/en/HYPRLABS-Introduces-Roobot-the-Worlds-First-Robo-Courier.",
+          "body": "<a href=\"https://hypr.co/hyprlabs/\">HYPRLABS</a>, led by Tim Kentley Klay, unveiled Roobot in San Francisco and says it made its first paid delivery at launch. It is pitched at a flat 10% fee for restaurants and $0 delivery for customers. The company is backed by Blackbird and Andrew Forrest (<a href=\"https://www.businesswire.com/news/home/20261210566666/en/HYPRLABS-Introduces-Roobot-the-Worlds-First-Robo-Courier.\">Business Wire</a>, <a href=\"https://www.capitalbrief.com/article/tim-kentley-klays-hyprlabs-takes-aim-at-food-delivery-giants-with-roobot-b62789cc-de99-4bd9-8442-dd264bdcf969/\">Capital Brief</a>).",
+          "stat": "10% flat restaurant fee",
+          "byline": "Dec 10",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Business Wire",
+              "https://www.businesswire.com/news/home/20261210566666/en/HYPRLABS-Introduces-Roobot-the-Worlds-First-Robo-Courier."
+            ],
+            [
+              "Capital Brief",
+              "https://www.capitalbrief.com/article/tim-kentley-klays-hyprlabs-takes-aim-at-food-delivery-giants-with-roobot-b62789cc-de99-4bd9-8442-dd264bdcf969/"
+            ]
+          ]
+        },
+        {
+          "title": "Geek+ ships its first batches of Gino 1 wheeled humanoids for warehouse trials",
+          "url": "https://humanoidrobots.com/blog/geekplus-gino-1-warehouse-trials",
+          "body": "Warehouse-robot maker <a href=\"https://www.geekplus.com/\">Geek+</a> has started shipping batches of Gino 1, a two-armed wheeled humanoid for picking, packing, moving boxes and inspections, to customer warehouses for trials, Gasgoo reported on Dec 4 (<a href=\"https://humanoidrobots.com/blog/geekplus-gino-1-warehouse-trials\">HumanoidRobots.com</a>). Unit counts, customers and prices weren't disclosed.",
+          "byline": "Dec 4–6",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "HumanoidRobots.com",
+              "https://humanoidrobots.com/blog/geekplus-gino-1-warehouse-trials"
+            ]
+          ]
+        },
+        {
+          "title": "Anthropic is building robots in-house, a since-deleted job listing shows",
+          "url": "https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12",
+          "body": "A <a href=\"https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12\">Business Insider</a> report says a Dec 7 Anthropic listing for a “Robotics Security Researcher” referred to the company's own robot builds. Anthropic pulled the listing after BI asked about it and did not comment.",
+          "stat": "Job listing pulled",
+          "byline": "Dec 8",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Business Insider",
+              "https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Policy, Defense & Security",
+      "items": [
+        {
+          "title": "Air Force and DIU pick seven companies to design cheap, mass-producible drone aircraft",
+          "url": "https://www.afrc.af.mil/News/Article/4669523/usaf-diu-award-vendors-for-massed-modular-aircraft-initial-design/",
+          "body": "The U.S. Air Force and the Defense Innovation Unit chose <a href=\"https://www.anduril.com/\">Anduril</a>, Chaos Industries, <a href=\"https://www.ga.com/\">General Atomics</a>, Grid Aero, Otto Aerospace, <a href=\"https://shield.ai/\">Shield AI</a> and Swarm Aero to take their designs toward prototypes in the Massed Modular Aircraft program. It calls for uncrewed aircraft that can carry a 2,800-pound payload over long range, flying ISR and strike missions with swappable sensors and munitions such as JASSM-ER and LRASM (<a href=\"https://www.afrc.af.mil/News/Article/4669523/usaf-diu-award-vendors-for-massed-modular-aircraft-initial-design/\">Air Force release</a>). The Air Force didn't release contract values.",
+          "refs": [
+            [
+              "Air Force release",
+              "https://www.afrc.af.mil/News/Article/4669523/usaf-diu-award-vendors-for-massed-modular-aircraft-initial-design/"
+            ]
+          ],
+          "byline": "Dec 5",
+          "tags": [
+            "News"
+          ]
+        },
+        {
+          "title": "L3Harris wins a $500M Army award for AI-enabled counter-drone sensors for “Domestic Shield”",
+          "url": "https://thedefensepost.com/2026/12/08/l3harris-us-army-counter-drone-sensors/",
+          "body": "<a href=\"https://www.l3harris.com/\">L3Harris</a> will supply WESCAM MX-Series EO/IR sensors that detect and track drones for JIATF 401, the task force running the Pentagon's Domestic Shield counter-drone push for US bases (<a href=\"https://thedefensepost.com/2026/12/08/l3harris-us-army-counter-drone-sensors/\">The Defense Post</a>). <a href=\"https://dronexl.co/2026/12/08/l3harris-500m-army-wescam-counter-drone-aerovironment-locust-x3/\">DroneXL</a> describes the deal as worth up to $500M.",
+          "stat": "Up to $500M",
+          "byline": "Dec 8",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "The Defense Post",
+              "https://thedefensepost.com/2026/12/08/l3harris-us-army-counter-drone-sensors/"
+            ],
+            [
+              "DroneXL",
+              "https://dronexl.co/2026/12/08/l3harris-500m-army-wescam-counter-drone-aerovironment-locust-x3/"
+            ]
+          ]
+        },
+        {
+          "title": "Ukrainian brigade uses a ground robot to tow a US-made howitzer into position",
+          "url": "https://united24media.com/war-in-ukraine/ukraine-deploys-ground-robots-to-tow-american-howitzer-into-battle-for-first-time-24982",
+          "body": "Ukraine's 3rd Separate Assault Brigade released footage on Dec 5 of an uncrewed ground vehicle towing a US-made 105mm M119 howitzer to a firing position along a route under constant Russian FPV-drone threat. A remote operator drove it, and soldiers fabricated a custom towing hitch (<a href=\"https://united24media.com/war-in-ukraine/ukraine-deploys-ground-robots-to-tow-american-howitzer-into-battle-for-first-time-24982\">UNITED24 Media</a>, <a href=\"https://thedefensepost.com/2026/12/06/ukrainian-brigade-uses-ground-robot-to-tow-us-made-howitzer/\">The Defense Post</a>). The brigade says it was the first time the unit moved an artillery piece with a ground robot.",
+          "byline": "Dec 5–6",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "UNITED24 Media",
+              "https://united24media.com/war-in-ukraine/ukraine-deploys-ground-robots-to-tow-american-howitzer-into-battle-for-first-time-24982"
+            ],
+            [
+              "The Defense Post",
+              "https://thedefensepost.com/2026/12/06/ukrainian-brigade-uses-ground-robot-to-tow-us-made-howitzer/"
+            ]
+          ],
+          "img": "https://storage.united24media.com/og/c/c4/53eadf4afe476f95a50042218245dc4c.png",
+          "img_alt": "Ukrainian ground robot towing howitzer",
+          "caption": "UGV towing an M119 (UNITED24)"
+        },
+        {
+          "title": "UK picks Anduril UK to build autonomous “loyal wingman” drones for Apache helicopters",
+          "url": "https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract",
+          "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/05/Apache-e1796928053385.jpg",
+          "img_alt": "British Army Apache helicopter",
+          "caption": "Breaking Defense",
+          "body": "The UK Ministry of Defence signed a £27M contract with <a href=\"https://www.anduril.com/\">Anduril UK</a> for Project NYX, part of a £220M programme. The plan is for the drones to fly alongside Army Apaches by 2030, with humans making all weapons decisions. Anduril will unveil its aircraft in 2027 (<a href=\"https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract\">GOV.UK</a>, <a href=\"https://breakingdefense.com/2026/12/uk-selects-anduril-for-apache-drone-wingman-project/\">Breaking Defense</a>).",
+          "stat": "£27M contract",
+          "byline": "Dec 10",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "GOV.UK",
+              "https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract"
+            ],
+            [
+              "Breaking Defense",
+              "https://breakingdefense.com/2026/12/uk-selects-anduril-for-apache-drone-wingman-project/"
+            ]
+          ]
+        },
+        {
+          "title": "House hearing frames robotics as “the next front in the AI arms race” with China",
+          "url": "https://foreignaffairs.house.gov/committee-activity/hearings/the-rise-of-robotics-the-next-front-in-the-ai-arms-race",
+          "body": "A <a href=\"https://foreignaffairs.house.gov/committee-activity/hearings/the-rise-of-robotics-the-next-front-in-the-ai-arms-race\">House Foreign Affairs subcommittee</a> heard from Boston Dynamics' policy VP <a href=\"https://www.congress.gov/119/meeting/house/119627/witnesses/HHRG-119-FA19-Wstate-SchulmanB-20261209.pdf\">Brendan Schulman</a>, Brookings' <a href=\"https://docs.house.gov/meetings/FA/FA19/20261209/119627/HHRG-119-FA19-Wstate-ChanK-20261209.pdf\">Kyle Chan</a> and CSET's <a href=\"https://docs.house.gov/meetings/FA/FA19/20261209/119627/HHRG-119-FA19-Wstate-BresnickS-20261209.pdf\">Sam Bresnick</a> on China's lead in building robots at scale. Chairman Huizenga called for export controls on the chips that power robots.",
+          "stat": "Hearing · Dec 9",
+          "byline": "Dec 9",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "House Foreign Affairs",
+              "https://foreignaffairs.house.gov/committee-activity/hearings/the-rise-of-robotics-the-next-front-in-the-ai-arms-race"
+            ],
+            [
+              "Schulman testimony",
+              "https://www.congress.gov/119/meeting/house/119627/witnesses/HHRG-119-FA19-Wstate-SchulmanB-20261209.pdf"
+            ]
+          ]
+        },
+        {
+          "title": "Lockheed Martin has one operator run a 30+ drone swarm through fully autonomous missions",
+          "url": "https://news.lockheedmartin.com/2026-12-10-Lockheed-Martin-Demonstrates-AI-Enabled-Drone-Swarms-for-Future-Battlefields",
+          "img": "https://www.lockheedmartin.com/content/dam/lockheed-martin/eo/photo/news/2026/feature/RSDS-Demo/RSDS-web-photo3.jpg",
+          "img_alt": "Lockheed Martin swarm demonstration",
+          "caption": "Lockheed Martin",
+          "body": "At Grand Sky, North Dakota, <a href=\"https://news.lockheedmartin.com/2026-12-10-Lockheed-Martin-Demonstrates-AI-Enabled-Drone-Swarms-for-Future-Battlefields\">Lockheed Martin</a> tested a new mission operating system. One operator directed more than 30 small drones across five missions, moving from human control to a fully autonomous swarm. Startup partners included Swarmer (<a href=\"https://www.lockheedmartin.com/en-us/news/features/2026/collaborative-swarm-autonomy-demo.html\">Lockheed Martin</a>, <a href=\"https://insidedefense.com/ai-news-briefs/lockheed-partners-startups-develop-voice-driven-ai-enabled-drone-swarms\">Inside Defense</a>).",
+          "stat": "30+ drones · 1 operator",
+          "byline": "Dec 10",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Lockheed Martin",
+              "https://news.lockheedmartin.com/2026-12-10-Lockheed-Martin-Demonstrates-AI-Enabled-Drone-Swarms-for-Future-Battlefields"
+            ],
+            [
+              "Inside Defense",
+              "https://insidedefense.com/ai-news-briefs/lockheed-partners-startups-develop-voice-driven-ai-enabled-drone-swarms"
+            ]
+          ]
+        },
+        {
+          "title": "Denmark fields Latvian ORIGIN BLAZE autonomous interceptors on mobile counter-drone trucks",
+          "url": "https://www.joint-forces.com/defence-equipment-news/96076-denmark-selects-origin-blaze-autonomous-interceptor-drone",
+          "body": "Denmark selected <a href=\"https://origin-robotics.com/\">ORIGIN Robotics</a>' BLAZE interceptor drone. It is mounted on Military Equipment Denmark's MODRIN Ford Ranger vehicles, and the first units are already in service with the Danish Armed Forces (<a href=\"https://www.joint-forces.com/defence-equipment-news/96076-denmark-selects-origin-blaze-autonomous-interceptor-drone\">Joint Forces News</a>, <a href=\"https://www.suasnews.com/2026/12/denmark-fields-blaze-autonomous-interceptor-on-mobile-counter-drone-vehicles/\">sUAS News</a>).",
+          "stat": "First units in service",
+          "byline": "Dec 9",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Joint Forces News",
+              "https://www.joint-forces.com/defence-equipment-news/96076-denmark-selects-origin-blaze-autonomous-interceptor-drone"
+            ],
+            [
+              "sUAS News",
+              "https://www.suasnews.com/2026/12/denmark-fields-blaze-autonomous-interceptor-on-mobile-counter-drone-vehicles/"
+            ]
+          ]
+        },
+        {
+          "title": "X-Bow's sub-$100,000 Buckler drone interceptor completes three test flights",
+          "url": "https://thedefensepost.com/2026/12/06/x-bows-sub-100000-drone-interceptor-completes-three-test-flights/",
+          "body": "Rocket-motor maker <a href=\"https://xbowsystems.com/\">X-Bow Systems</a> says Buckler, a low-cost missile designed to shoot down mid-size Group 3 attack drones at supersonic speed for under $100,000 per shot, has completed three successful test flights. It released no dates, locations or intercept results (<a href=\"https://thedefensepost.com/2026/12/06/x-bows-sub-100000-drone-interceptor-completes-three-test-flights/\">The Defense Post</a>).",
+          "byline": "Dec 6",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "The Defense Post",
+              "https://thedefensepost.com/2026/12/06/x-bows-sub-100000-drone-interceptor-completes-three-test-flights/"
+            ]
+          ]
+        },
+        {
+          "title": "Air Force buys an AeroVironment LOCUST X3 laser to train counter-drone crews",
+          "url": "https://thedefensepost.com/2026/12/08/aerovironment-us-counter-drone-laser/",
+          "body": "The US Air Force awarded <a href=\"https://www.avinc.com/\">AeroVironment</a> $12.93M for one LOCUST X3 high-energy laser. It goes to the 704th Test Group for testing, operator training and new counter-drone tactics (<a href=\"https://thedefensepost.com/2026/12/08/aerovironment-us-counter-drone-laser/\">The Defense Post</a>).",
+          "stat": "$12.93M",
+          "byline": "Dec 8",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "The Defense Post",
+              "https://thedefensepost.com/2026/12/08/aerovironment-us-counter-drone-laser/"
+            ]
+          ]
+        },
+        {
+          "title": "US interim rule lists the drone “associated elements” that federal money can't buy from covered foreign makers",
+          "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24845/american-security-drone-act-of-2023-unmanned-aircraft-system-uas-list-of-associated-elements",
+          "body": "The <a href=\"https://www.federalregister.gov/agencies/federal-acquisition-security-council\">Federal Acquisition Security Council</a> published the list of parts and systems that count as “associated elements” under the American Security Drone Act. Federal agencies and federal-fund recipients can't buy or operate them if they come from covered foreign entities. The rule takes effect Jan 7, 2027, and comments are due the same day (<a href=\"https://www.federalregister.gov/documents/2026/12/08/2026-24845/american-security-drone-act-of-2023-unmanned-aircraft-system-uas-list-of-associated-elements\">Federal Register</a>).",
+          "stat": "Effective Jan 7, 2027",
+          "byline": "Dec 8",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Federal Register",
+              "https://www.federalregister.gov/documents/2026/12/08/2026-24845/american-security-drone-act-of-2023-unmanned-aircraft-system-uas-list-of-associated-elements"
+            ]
+          ]
+        },
+        {
+          "title": "Re:Build makes Gauntlet 3 of the Pentagon's Drone Dominance program",
+          "url": "https://www.businesswire.com/news/home/20261210612957/en/ReBuild-Advances-to-Gauntlet-3-of-the-Department-of-Wars-Drone-Dominance-Program",
+          "body": "<a href=\"https://rebuildmanufacturing.com/\">Re:Build Manufacturing</a> is one of ten companies competing for a share of a 100,000-drone order under the Department of War's <a href=\"https://www.dronedominance.mil/\">Drone Dominance</a> program (<a href=\"https://www.businesswire.com/news/home/20261210612957/en/ReBuild-Advances-to-Gauntlet-3-of-the-Department-of-Wars-Drone-Dominance-Program\">Business Wire</a>).",
+          "stat": "10 finalists · 100K drones",
+          "byline": "Dec 10",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "Business Wire",
+              "https://www.businesswire.com/news/home/20261210612957/en/ReBuild-Advances-to-Gauntlet-3-of-the-Department-of-Wars-Drone-Dominance-Program"
+            ]
+          ]
+        },
+        {
+          "title": "Colorado and Missouri lawmakers line up driverless-car bills",
+          "url": "https://www.kunc.org/news/2026-12-04/colorado-lawmakers-seek-new-rules-for-driverless-cars",
+          "body": "In Colorado, state Reps. Chad Clifford and Jenny Willford are drafting 2027 legislation to let police ticket cars with no driver and to address access for riders with disabilities, after Waymo began service in Denver (<a href=\"https://www.kunc.org/news/2026-12-04/colorado-lawmakers-seek-new-rules-for-driverless-cars\">KUNC</a>). In Missouri, Rep. Adrian Plank pre-filed <a href=\"https://documents.house.mo.gov/billtracking/bills271/hlrbillspdf/0836H.01I.pdf\">HB 211</a>, which would require a licensed operator in an autonomous vehicle carrying passengers or goods for pay. That could block the driverless service Waymo is preparing in St. Louis (<a href=\"https://www.firstalert4.com/2026/12/05/waymo-tests-continue-stl-lawmakers-researchers-weigh-potential-benefits-risks-self-driving-cars/\">First Alert 4</a>).",
+          "byline": "Dec 4–5",
+          "tags": [
+            "News"
+          ],
+          "refs": [
+            [
+              "KUNC",
+              "https://www.kunc.org/news/2026-12-04/colorado-lawmakers-seek-new-rules-for-driverless-cars"
+            ],
+            [
+              "First Alert 4",
+              "https://www.firstalert4.com/2026/12/05/waymo-tests-continue-stl-lawmakers-researchers-weigh-potential-benefits-risks-self-driving-cars/"
+            ],
+            [
+              "Missouri HB 211",
+              "https://documents.house.mo.gov/billtracking/bills271/hlrbillspdf/0836H.01I.pdf"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": "Compiled Dec 11, 2026 (about 2:25 AM ET) for Latent Worlds DevRel, covering Fri Dec 4 to Fri Dec 11 and drawing on the Mon Dec 7, Wed Dec 9 and Fri Dec 11 News Daily editions. Figures are as reported by the linked sources; company claims are labeled. One figure comes only from a newsletter-style source and is flagged: RoboTruck's ~$4.34M (MEKAWIRE). Research papers live in the Research paper; maker builds, viral posts and videos live in the Viral & Project Ideas paper."
+}
