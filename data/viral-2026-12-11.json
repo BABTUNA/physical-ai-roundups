@@ -1,0 +1,1331 @@
+{
+ "kind": "viral",
+ "date": "2026-12-11",
+ "date_label": "Friday, December 11, 2026",
+ "title": "Physical AI Viral & Project Ideas — Dec 11, 2026",
+ "description": "Tesla opens Cybercab rides in Miami as Musk's Robotaxi posts pass 3M views, a Pi 5 console with NFC mini-vinyl games, the Rivian D2 robotaxi reveal, plus maker builds, sim project ideas for Latent Worlds DevRel and the week's tech blowups. Real engagement counts, every item linked.",
+ "og_image": "https://pbs.twimg.com/amplify_video_thumb/2130850182455599104/img/a4b0LHfB7Aij6zhp.jpg",
+ "top3_heading": "Top 3 viral",
+ "top3": [
+  {
+   "title": "Tesla opens Cybercab rides to the public in Miami, and Musk's Robotaxi posts pass 3M views each",
+   "url": "https://x.com/elonmusk/status/2130960295254450378",
+   "body": "<a href=\"https://x.com/elonmusk\">@elonmusk</a> posted that <a href=\"https://x.com/elonmusk/status/2130960295254450378\">\"we put a lot of effort into ensuring Robotaxi does not run over your pets\"</a> and that <a href=\"https://x.com/elonmusk/status/2130959696656031982\">FSD means \"no driver fatigue\"</a> ahead of the Miami launch. <a href=\"https://x.com/SawyerMerritt\">@SawyerMerritt</a> filmed an <a href=\"https://x.com/SawyerMerritt/status/2130850615488094244\">unsupervised Cybercab on the highway</a> the night before, and the Robotaxi app then <a href=\"https://x.com/SawyerMerritt/status/2131244917993222234\">hit #1 in Travel on the U.S. App Store</a>.",
+   "badges": [
+    [
+     "♥ 23,300 likes · 3,128,800 views",
+     "https://x.com/elonmusk/status/2130960295254450378",
+     "x"
+    ],
+    [
+     "♥ 27,340 likes · 3,897,450 views",
+     "https://x.com/elonmusk/status/2130959696656031982",
+     "x"
+    ],
+    [
+     "♥ 4,213 likes · 116,536 views",
+     "https://x.com/SawyerMerritt/status/2130850615488094244",
+     "x"
+    ]
+   ],
+   "refs": [
+    [
+     "Pets post",
+     "https://x.com/elonmusk/status/2130960295254450378"
+    ],
+    [
+     "FSD post",
+     "https://x.com/elonmusk/status/2130959696656031982"
+    ],
+    [
+     "Cybercab on the highway",
+     "https://x.com/SawyerMerritt/status/2130850615488094244"
+    ],
+    [
+     "r/SelfDrivingCars thread",
+     "https://www.reddit.com/r/SelfDrivingCars/comments/1yhns3g/"
+    ]
+   ],
+   "meta": "Dec 10"
+  },
+  {
+   "title": "A Pi 5 retro console for kids, where every game is a 3D-printed mini vinyl with an NFC tag",
+   "url": "https://www.reddit.com/r/raspberry_pi/comments/1yhncjl/",
+   "body": "The top post on <a href=\"https://www.reddit.com/r/raspberry_pi/\">r/raspberry_pi</a> this window: put a mini \"record\" on the turntable to load a game, lift it off to save. It's the most-upvoted maker build since Wednesday by a wide margin.",
+   "badges": [
+    [
+     "▲ 2,796 upvotes · 109 comments (Arctic Shift)",
+     "https://www.reddit.com/r/raspberry_pi/comments/1yhncjl/",
+     "rd"
+    ]
+   ],
+   "refs": [
+    [
+     "Thread",
+     "https://www.reddit.com/r/raspberry_pi/comments/1yhncjl/"
+    ]
+   ],
+   "meta": "Dec 10"
+  },
+  {
+   "title": "Rivian and Uber unveil the D2 robotaxi",
+   "url": "https://x.com/SawyerMerritt/status/2130729131742806289",
+   "body": "<a href=\"https://x.com/SawyerMerritt\">@SawyerMerritt</a>'s clip of the two CEOs showing a modified R2 built for driverless Uber rides drew nearly 400K views; <a href=\"https://www.reddit.com/r/waymo/\">r/waymo</a> called it <a href=\"https://www.reddit.com/r/waymo/comments/1ygu527/\">\"a new Waymo competitor\"</a> and <a href=\"https://www.reddit.com/r/SelfDrivingCars/\">r/SelfDrivingCars</a> picked apart <a href=\"https://www.reddit.com/r/SelfDrivingCars/comments/1ygrjvx/\">the first Rivian self-driving footage</a>.",
+   "badges": [
+    [
+     "♥ 2,011 likes · 396,361 views",
+     "https://x.com/SawyerMerritt/status/2130729131742806289",
+     "x"
+    ],
+    [
+     "▲ 127 upvotes · 49 comments (Arctic Shift)",
+     "https://www.reddit.com/r/waymo/comments/1ygu527/",
+     "rd"
+    ],
+    [
+     "▲ 93 upvotes · 118 comments (Arctic Shift)",
+     "https://www.reddit.com/r/SelfDrivingCars/comments/1ygrjvx/",
+     "rd"
+    ]
+   ],
+   "refs": [
+    [
+     "Post",
+     "https://x.com/SawyerMerritt/status/2130729131742806289"
+    ],
+    [
+     "r/waymo",
+     "https://www.reddit.com/r/waymo/comments/1ygu527/"
+    ],
+    [
+     "r/SelfDrivingCars",
+     "https://www.reddit.com/r/SelfDrivingCars/comments/1ygrjvx/"
+    ]
+   ],
+   "meta": "Dec 9"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Maker / Arduino / ESP32 projects",
+   "intro": "The best hobby builds from r/raspberry_pi, r/esp32, r/arduino, r/robotics and X, Dec 9–11.",
+   "items": [
+    {
+     "title": "A Pi 5 retro console whose games are 3D-printed mini vinyls with NFC tags",
+     "url": "https://www.reddit.com/r/raspberry_pi/comments/1yhncjl/",
+     "img": "https://external-preview.redd.it/N2tsbXIzdndncjZpMccrENGwCR_FYehRFtdaeunlNaIvie2Qz1Cmd9YWZfQR.png?format=pjpg&auto=webp&s=f96c886fb42b59a6a3383797c5b79da3d53a8542",
+     "img_alt": "A Pi 5 retro console whose games are 3D-printed mini vinyls with NFC tags",
+     "body": "Lifting a record off the turntable saves your game: a physical cartridge UI for emulation.",
+     "badges": [
+      [
+       "▲ 2,796 upvotes · 109 comments (Arctic Shift)",
+       "https://www.reddit.com/r/raspberry_pi/comments/1yhncjl/",
+       "rd"
+      ]
+     ],
+     "byline": "Reddit · r/raspberry_pi · Dec 10",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/raspberry_pi/comments/1yhncjl/"
+      ]
+     ]
+    },
+    {
+     "title": "An RP2350 rocket flight computer smaller than a coin (16 × 13.6 mm)",
+     "url": "https://www.reddit.com/r/raspberry_pi/comments/1ygpa1i/",
+     "body": "A full flight computer on a board smaller than a coin, posted to <a href=\"https://www.reddit.com/r/raspberry_pi/\">r/raspberry_pi</a>.",
+     "badges": [
+      [
+       "▲ 519 upvotes · 40 comments (Arctic Shift)",
+       "https://www.reddit.com/r/raspberry_pi/comments/1ygpa1i/",
+       "rd"
+      ]
+     ],
+     "byline": "Reddit · r/raspberry_pi · Dec 9",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/raspberry_pi/comments/1ygpa1i/"
+      ]
+     ]
+    },
+    {
+     "title": "A 73 KB INT8 neural network on a $25 ESP32-S3 plays pinball at 60 FPS",
+     "url": "https://www.reddit.com/r/esp32/comments/1ygxjsv/",
+     "img": "https://external-preview.redd.it/MWtwc2NncGZ4azZpMTfN7hId08ES2IT4c_HN28U0lTvrlgjY40C6XcwNMaQn.png?auto=webp&s=537a27dd9bae0fa15ffc97fec299119efa2a1820",
+     "img_alt": "A 73 KB INT8 neural network on a $25 ESP32-S3 plays pinball at 60 FPS",
+     "body": "The whole policy fits in on-chip RAM. A neat example of tiny on-device control learning.",
+     "badges": [
+      [
+       "▲ 323 upvotes · 22 comments (Arctic Shift)",
+       "https://www.reddit.com/r/esp32/comments/1ygxjsv/",
+       "rd"
+      ]
+     ],
+     "byline": "Reddit · r/esp32 · Dec 9",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/esp32/comments/1ygxjsv/"
+      ]
+     ]
+    },
+    {
+     "title": "Android Auto and vehicle monitoring on an Arduino UNO Q",
+     "url": "https://www.reddit.com/r/arduino/comments/1yglqup/",
+     "body": "Car telemetry and an Android Auto head unit on Arduino's Linux-capable board, from <a href=\"https://www.reddit.com/r/arduino/\">r/arduino</a>.",
+     "badges": [
+      [
+       "▲ 71 upvotes · 5 comments (Arctic Shift)",
+       "https://www.reddit.com/r/arduino/comments/1yglqup/",
+       "rd"
+      ]
+     ],
+     "byline": "Reddit · r/arduino · Dec 9",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/arduino/comments/1yglqup/"
+      ]
+     ]
+    },
+    {
+     "title": "An ESP32-S3 desk robot with no camera that still sees you, using Wi-Fi CSI",
+     "url": "https://www.reddit.com/r/esp32/comments/1yhus96/",
+     "img": "https://external-preview.redd.it/dzNlZDF0ZHgwdDZpMStxHjhDg39IJb52BS_DXn61Soqx7Lksv-fwM7VthYhk.png?auto=webp&s=0bfea370d1b2cc42e507c42c7581d54172a43fdc",
+     "img_alt": "An ESP32-S3 desk robot with no camera that still sees you, using Wi-Fi CSI",
+     "body": "It reads Wi-Fi channel state information to notice when someone's at the desk. Sensing without a camera.",
+     "badges": [
+      [
+       "▲ 67 upvotes · 15 comments (Arctic Shift)",
+       "https://www.reddit.com/r/esp32/comments/1yhus96/",
+       "rd"
+      ]
+     ],
+     "byline": "Reddit · r/esp32 · Dec 10",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/esp32/comments/1yhus96/"
+      ]
+     ]
+    },
+    {
+     "title": "Open-source Code-CAD and a WebGL2 physics digital twin for a ~$100 6-DOF desktop arm",
+     "url": "https://www.reddit.com/r/robotics/comments/1yhiur9/",
+     "img": "https://external-preview.redd.it/aWQzOHp5dWxpcTZpMZAk4yK71lxXUOeqAN8ZgsjfZKQUJDSz3iJzx5wSPWJh.png?format=pjpg&auto=webp&s=d469835b41ab33029ec5ee81ca459678162785c8",
+     "img_alt": "Open-source Code-CAD and a WebGL2 physics digital twin for a ~$100 6-DOF desktop arm",
+     "body": "Seven ST-3215 servos, with a browser sim sandbox to test the arm before you print anything.",
+     "badges": [
+      [
+       "▲ 38 upvotes · 1 comments (Arctic Shift)",
+       "https://www.reddit.com/r/robotics/comments/1yhiur9/",
+       "rd"
+      ]
+     ],
+     "byline": "Reddit · r/robotics · Dec 10",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/robotics/comments/1yhiur9/"
+      ]
+     ]
+    },
+    {
+     "title": "The pass/fail checklist for 5-servo robot lamps at a hackathon",
+     "url": "https://www.reddit.com/r/robotics/comments/1yh9q6x/",
+     "img": "https://preview.redd.it/ylqsj645ln6i1.jpeg?auto=webp&s=70272af5c58f3a5fbf4eeea0112c18eda1c8e017",
+     "img_alt": "The pass/fail checklist for 5-servo robot lamps at a hackathon",
+     "body": "What every lamp had to pass before teams got one. A useful template for anyone handing robots to beginners.",
+     "badges": [
+      [
+       "▲ 32 upvotes · 9 comments (Arctic Shift)",
+       "https://www.reddit.com/r/robotics/comments/1yh9q6x/",
+       "rd"
+      ]
+     ],
+     "byline": "Reddit · r/robotics · Dec 9",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/robotics/comments/1yh9q6x/"
+      ]
+     ]
+    },
+    {
+     "title": "Pupster: a budget flying quadruped from Stanford CS123, fully open-sourced",
+     "url": "https://x.com/adoshi25/status/2131089883079077976",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2131089858324217856/img/RHAxR7UK8-sa0j3X.jpg",
+     "img_alt": "Pupster: a budget flying quadruped from Stanford CS123, fully open-sourced",
+     "body": "<a href=\"https://x.com/adoshi25\">@adoshi25</a>'s team put a drone on a robot dog and released all the hardware and code. More from the class: <a href=\"https://x.com/ankushd5812/status/2130725332366111146\">dogs on skateboards and playing soccer</a>.",
+     "badges": [
+      [
+       "♥ 54 likes · 3,779 views",
+       "https://x.com/adoshi25/status/2131089883079077976",
+       "x"
+      ]
+     ],
+     "byline": "X · @adoshi25 · Dec 10",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/adoshi25/status/2131089883079077976"
+      ]
+     ]
+    },
+    {
+     "title": "Claude Code designs a 6-DOF robot arm in SolidWorks: 33 printable parts, one of them wrong",
+     "url": "https://x.com/nataliexbz/status/2130680115390554365",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2130679924641943552/img/aSdll2fJQvsCfL56.jpg",
+     "img_alt": "Claude Code designs a 6-DOF robot arm in SolidWorks: 33 printable parts, one of them wrong",
+     "body": "<a href=\"https://x.com/nataliexbz\">@nataliexbz</a> on a maker who plugged a coding agent into CAD, and the part it swore was fine.",
+     "badges": [
+      [
+       "♥ 33 likes · 1,080 views",
+       "https://x.com/nataliexbz/status/2130680115390554365",
+       "x"
+      ]
+     ],
+     "byline": "X · @nataliexbz · Dec 9",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/nataliexbz/status/2130680115390554365"
+      ]
+     ]
+    },
+    {
+     "title": "A Pi 4 running a DIY radar sensor network",
+     "url": "https://www.reddit.com/r/raspberry_pi/comments/1yhow41/",
+     "body": "A home-built radar mesh posted to <a href=\"https://www.reddit.com/r/raspberry_pi/\">r/raspberry_pi</a>.",
+     "badges": [
+      [
+       "▲ 28 upvotes · 0 comments (Arctic Shift)",
+       "https://www.reddit.com/r/raspberry_pi/comments/1yhow41/",
+       "rd"
+      ]
+     ],
+     "byline": "Reddit · r/raspberry_pi · Dec 10",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/raspberry_pi/comments/1yhow41/"
+      ]
+     ]
+    },
+    {
+     "title": "An AgriTech PCB arrives: Pi camera plus a custom board, after a year of R&D",
+     "url": "https://x.com/VkBoit/status/2130924115364139515",
+     "body": "<a href=\"https://x.com/VkBoit\">@VkBoit</a> shows the first boards of a farm-sensing project.",
+     "badges": [
+      [
+       "♥ 96 likes · 1,976 views",
+       "https://x.com/VkBoit/status/2130924115364139515",
+       "x"
+      ]
+     ],
+     "byline": "X · @VkBoit · Dec 10",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/VkBoit/status/2130924115364139515"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Viral in Physical AI",
+   "intro": "Grouped by platform: X, Reddit. No Physical AI story cleared 25 points on Hacker News this window, and YouTube and LinkedIn couldn't be searched with engagement counts this run (see footer). X counts read 1:55–1:58 AM ET, Reddit 2:03–2:08 AM ET, Dec 11.",
+   "items": [
+    {
+     "title": "X: Musk says FSD means arriving with \"no driver fatigue\"",
+     "url": "https://x.com/elonmusk/status/2130959696656031982",
+     "body": "The most-viewed Physical AI post of the window, from <a href=\"https://x.com/elonmusk\">@elonmusk</a>.",
+     "badges": [
+      [
+       "♥ 27,340 likes · 3,897,450 views",
+       "https://x.com/elonmusk/status/2130959696656031982",
+       "x"
+      ]
+     ],
+     "byline": "X · @elonmusk · Dec 10",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/elonmusk/status/2130959696656031982"
+      ]
+     ]
+    },
+    {
+     "title": "X: Musk shares Ashlee Vance's Neuralink documentary",
+     "url": "https://x.com/elonmusk/status/2130705554733682972",
+     "body": "Neuralink's own post about <a href=\"https://x.com/neuralink/status/2130711590504681814\">\"a documentary about our first decade\"</a> drew ♥ 1,256 likes · 61,577 views.",
+     "badges": [
+      [
+       "♥ 15,956 likes · 2,317,248 views",
+       "https://x.com/elonmusk/status/2130705554733682972",
+       "x"
+      ]
+     ],
+     "byline": "X · @elonmusk · Dec 9",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/elonmusk/status/2130705554733682972"
+      ]
+     ]
+    },
+    {
+     "title": "X: an unsupervised Cybercab V1.5 spotted on a Miami highway, Starlink built in",
+     "url": "https://x.com/SawyerMerritt/status/2130850615488094244",
+     "body": "<a href=\"https://x.com/SawyerMerritt\">@SawyerMerritt</a>, the night before rides opened. Tesla's fleet also <a href=\"https://x.com/teslaownersSV/status/2131080994581066223\">passed 12 million autonomous miles</a>.",
+     "badges": [
+      [
+       "♥ 4,213 likes · 116,536 views",
+       "https://x.com/SawyerMerritt/status/2130850615488094244",
+       "x"
+      ]
+     ],
+     "byline": "X · @SawyerMerritt · Dec 9",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/SawyerMerritt/status/2130850615488094244"
+      ]
+     ]
+    },
+    {
+     "title": "X: Figure's humanoid at the F1 Las Vegas Grand Prix",
+     "url": "https://x.com/adcock_brett/status/2130706160152162569",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2130706095215894529/img/2ASZswW25ON5PQ_j.jpg",
+     "img_alt": "X: Figure's humanoid at the F1 Las Vegas Grand Prix",
+     "body": "<a href=\"https://x.com/adcock_brett\">@adcock_brett</a> posted the clip; <a href=\"https://x.com/Figure_robot/status/2130705947823853940\">Figure's own post</a> credits T-Mobile.",
+     "badges": [
+      [
+       "♥ 646 likes · 49,047 views",
+       "https://x.com/adcock_brett/status/2130706160152162569",
+       "x"
+      ]
+     ],
+     "byline": "X · @adcock_brett · Dec 9",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/adcock_brett/status/2130706160152162569"
+      ]
+     ]
+    },
+    {
+     "title": "X: NVIDIA Robotics introduces Beni from Mondo Robotics",
+     "url": "https://x.com/NVIDIARobotics/status/2130744017520337303",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2130743970628030465/img/Wm6GATwnqtlvR55V.jpg",
+     "img_alt": "X: NVIDIA Robotics introduces Beni from Mondo Robotics",
+     "body": "<a href=\"https://x.com/NVIDIARobotics\">@NVIDIARobotics</a> spotlighted the robot with a short video.",
+     "badges": [
+      [
+       "♥ 334 likes · 18,233 views",
+       "https://x.com/NVIDIARobotics/status/2130744017520337303",
+       "x"
+      ]
+     ],
+     "byline": "X · @NVIDIARobotics · Dec 9",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/NVIDIARobotics/status/2130744017520337303"
+      ]
+     ]
+    },
+    {
+     "title": "X: \"the most unglamorous AI robot ever\" grinds lumps off metal parts",
+     "url": "https://x.com/itsolelehmann/status/2131089701855748522",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2131089651331170304/img/V_I7Rx5uQ6ZJSoCC.jpg",
+     "img_alt": "X: \"the most unglamorous AI robot ever\" grinds lumps off metal parts",
+     "body": "<a href=\"https://x.com/itsolelehmann\">@itsolelehmann</a> on Pittsburgh's Instinct Robotics.",
+     "badges": [
+      [
+       "♥ 153 likes · 11,764 views",
+       "https://x.com/itsolelehmann/status/2131089701855748522",
+       "x"
+      ]
+     ],
+     "byline": "X · @itsolelehmann · Dec 10",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/itsolelehmann/status/2131089701855748522"
+      ]
+     ]
+    },
+    {
+     "title": "X: half a LimX humanoid bolted onto an industrial arm drives screws with a Hilti drill",
+     "url": "https://x.com/IlirAliu_/status/2130709641562571170",
+     "img": "https://pbs.twimg.com/ext_tw_video_thumb/2130709623430672384/pu/img/NO9BKdHh8GhA1NJa.jpg",
+     "img_alt": "X: half a LimX humanoid bolted onto an industrial arm drives screws with a Hilti drill",
+     "body": "<a href=\"https://x.com/IlirAliu_\">@IlirAliu_</a> on a torso used as an end effector.",
+     "badges": [
+      [
+       "♥ 47 likes · 4,101 views",
+       "https://x.com/IlirAliu_/status/2130709641562571170",
+       "x"
+      ]
+     ],
+     "byline": "X · @IlirAliu_ · Dec 9",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/IlirAliu_/status/2130709641562571170"
+      ]
+     ]
+    },
+    {
+     "title": "Reddit: \"Hello World!!\"",
+     "url": "https://www.reddit.com/r/robotics/comments/1ygspbp/",
+     "img": "https://external-preview.redd.it/cjExdWt4NGZ5ajZpMZA6GfQjkf4kRqf2NZYtRJNacsKZz_vgjvtaHwyXyCRF.png?format=pjpg&auto=webp&s=3f6aa0600c25d402624eaf849a1b35fc9f6785fa",
+     "img_alt": "Reddit: \"Hello World!!\"",
+     "body": "The top <a href=\"https://www.reddit.com/r/robotics/\">r/robotics</a> post of the window, a robot's first video.",
+     "badges": [
+      [
+       "▲ 123 upvotes · 23 comments (Arctic Shift)",
+       "https://www.reddit.com/r/robotics/comments/1ygspbp/",
+       "rd"
+      ]
+     ],
+     "byline": "Reddit · r/robotics · Dec 9",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/robotics/comments/1ygspbp/"
+      ]
+     ]
+    },
+    {
+     "title": "Reddit: Tesla's self-driving cars crash several times right after debuting in China",
+     "url": "https://www.reddit.com/r/SelfDrivingCars/comments/1yheen7/",
+     "body": "The most-discussed <a href=\"https://www.reddit.com/r/SelfDrivingCars/\">r/SelfDrivingCars</a> thread (102 comments).",
+     "badges": [
+      [
+       "▲ 121 upvotes · 102 comments (Arctic Shift)",
+       "https://www.reddit.com/r/SelfDrivingCars/comments/1yheen7/",
+       "rd"
+      ]
+     ],
+     "byline": "Reddit · r/SelfDrivingCars · Dec 10",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/SelfDrivingCars/comments/1yheen7/"
+      ]
+     ]
+    },
+    {
+     "title": "Reddit: the Sharpa Wave W01 dexterous hand next to a real hand for scale",
+     "url": "https://www.reddit.com/r/robotics/comments/1ygs9u9/",
+     "body": "Gallery on <a href=\"https://www.reddit.com/r/robotics/\">r/robotics</a>.",
+     "badges": [
+      [
+       "▲ 42 upvotes · 13 comments (Arctic Shift)",
+       "https://www.reddit.com/r/robotics/comments/1ygs9u9/",
+       "rd"
+      ]
+     ],
+     "byline": "Reddit · r/robotics · Dec 9",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/robotics/comments/1ygs9u9/"
+      ]
+     ]
+    },
+    {
+     "title": "Reddit: Swiss Re study of 220 million miles says Waymo's safety lead grew at scale",
+     "url": "https://www.reddit.com/r/SelfDrivingCars/comments/1yhsatu/",
+     "body": "Posted to <a href=\"https://www.reddit.com/r/SelfDrivingCars/\">r/SelfDrivingCars</a>; the same link got <a href=\"https://www.reddit.com/r/waymo/comments/1yhqglu/\">68 upvotes on r/waymo</a>.",
+     "badges": [
+      [
+       "▲ 44 upvotes · 6 comments (Arctic Shift)",
+       "https://www.reddit.com/r/SelfDrivingCars/comments/1yhsatu/",
+       "rd"
+      ]
+     ],
+     "byline": "Reddit · r/SelfDrivingCars · Dec 10",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/SelfDrivingCars/comments/1yhsatu/"
+      ]
+     ]
+    },
+    {
+     "title": "Reddit: police enter a Waymo in an intersection after a child is left alone inside",
+     "url": "https://www.reddit.com/r/waymo/comments/1yhxmio/",
+     "body": "From <a href=\"https://www.reddit.com/r/waymo/\">r/waymo</a>.",
+     "badges": [
+      [
+       "▲ 26 upvotes · 14 comments (Arctic Shift)",
+       "https://www.reddit.com/r/waymo/comments/1yhxmio/",
+       "rd"
+      ]
+     ],
+     "byline": "Reddit · r/waymo · Dec 10",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/waymo/comments/1yhxmio/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Cool Ideas & Concepts",
+   "intro": "Project and content ideas for Latent Worlds DevRel, each built on something that surfaced this window.",
+   "items": [
+    {
+     "title": "Portal hopping between sim worlds in the browser",
+     "url": "https://x.com/oliviscusAI/status/2130869655363538947",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2130869475423735808/img/SQ4R7ZNBXfnmCXUq.jpg",
+     "img_alt": "Portal hopping between sim worlds in the browser",
+     "body": "<a href=\"https://x.com/oliviscusAI\">@oliviscusAI</a> showed Gaussian Splat Lite v2.0 walking through portals between splat scenes in one Three.js tab. A Latent Worlds demo could do the same with simulated environments: step from a kitchen sim into a warehouse sim, same robot.",
+     "badges": [
+      [
+       "♥ 814 likes · 46,308 views",
+       "https://x.com/oliviscusAI/status/2130869655363538947",
+       "x"
+      ]
+     ],
+     "byline": "X · @oliviscusAI · Dec 9",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/oliviscusAI/status/2130869655363538947"
+      ]
+     ]
+    },
+    {
+     "title": "City-scale splat to driving sim",
+     "url": "https://x.com/asimahmed/status/2130735135188541451",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2130734893835714560/img/19d8bnHupNE5S1Ct.jpg",
+     "img_alt": "City-scale splat to driving sim",
+     "body": "<a href=\"https://x.com/asimahmed\">@asimahmed</a>'s team rebuilt San Francisco as a 15B+ Gaussian splat in a weekend. Content idea: drop a CARLA or MetaDrive vehicle into a reconstructed street and compare against the stock map.",
+     "badges": [
+      [
+       "♥ 371 likes · 49,952 views",
+       "https://x.com/asimahmed/status/2130735135188541451",
+       "x"
+      ]
+     ],
+     "byline": "X · @asimahmed · Dec 9",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/asimahmed/status/2130735135188541451"
+      ]
+     ]
+    },
+    {
+     "title": "A robot that improves by rewriting its own harness, run in sim",
+     "url": "https://x.com/yunongliu1/status/2130680115957047485",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2130635392932327424/img/R74Q5OHTq8FTXXiQ.jpg",
+     "img_alt": "A robot that improves by rewriting its own harness, run in sim",
+     "body": "<a href=\"https://x.com/yunongliu1\">@yunongliu1</a>'s Robota-RSI has a coding agent rewrite the strategy and tool library from execution feedback, no weight updates. A sim tutorial could show 10 rewrite loops on a MuJoCo task and chart success rate.",
+     "badges": [
+      [
+       "♥ 195 likes · 13,442 views",
+       "https://x.com/yunongliu1/status/2130680115957047485",
+       "x"
+      ]
+     ],
+     "byline": "X · @yunongliu1 · Dec 9",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/yunongliu1/status/2130680115957047485"
+      ]
+     ]
+    },
+    {
+     "title": "Newton physics, extended: reproduce a FUSE-style skill in Isaac Lab",
+     "url": "https://x.com/NVIDIARobotics/status/2131212262887366834",
+     "body": "<a href=\"https://x.com/NVIDIARobotics\">@NVIDIARobotics</a> says <a href=\"https://x.com/FlexionAI\">@FlexionAI</a> extended the open-source Newton engine to train skills at scale and transfer to real robots. A short \"train one skill on Newton\" walkthrough fits the NVIDIA-stack focus.",
+     "badges": [
+      [
+       "♥ 84 likes · 4,855 views",
+       "https://x.com/NVIDIARobotics/status/2131212262887366834",
+       "x"
+      ]
+     ],
+     "byline": "X · @NVIDIARobotics · Dec 10",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/NVIDIARobotics/status/2131212262887366834"
+      ]
+     ]
+    },
+    {
+     "title": "Turn an open-source game into a robot training world",
+     "url": "https://www.reddit.com/r/robotics/comments/1yhnxvi/",
+     "img": "https://external-preview.redd.it/djZvN3N5N29scjZpMfkl1Y8peo6pY7DTNYD0dFGBX4RCQpBX6Im9iGF-2Ucc.png?auto=webp&s=4eee5d917f0fa432a4920370e56d1c2042e8ece2",
+     "img_alt": "Turn an open-source game into a robot training world",
+     "body": "A <a href=\"https://www.reddit.com/r/robotics/\">r/robotics</a> team skipped building sims from scratch and hijacked an open-source video game. A good debate video: game engines vs. physics engines for robot learning.",
+     "badges": [
+      [
+       "▲ 31 upvotes · 1 comments (Arctic Shift)",
+       "https://www.reddit.com/r/robotics/comments/1yhnxvi/",
+       "rd"
+      ]
+     ],
+     "byline": "Reddit · r/robotics · Dec 10",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/robotics/comments/1yhnxvi/"
+      ]
+     ]
+    },
+    {
+     "title": "Digital twin before you print: browser sim for a $100 arm",
+     "url": "https://www.reddit.com/r/robotics/comments/1yhiur9/",
+     "body": "The open-sourced Code-CAD plus WebGL2 twin is a ready-made \"try it in sim first\" story; import the same arm into MuJoCo and compare.",
+     "badges": [
+      [
+       "▲ 38 upvotes · 1 comments (Arctic Shift)",
+       "https://www.reddit.com/r/robotics/comments/1yhiur9/",
+       "rd"
+      ]
+     ],
+     "byline": "Reddit · r/robotics · Dec 10",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/robotics/comments/1yhiur9/"
+      ]
+     ]
+    },
+    {
+     "title": "Auto-label robot footage with SAM 3.1 + Qwen 3.8, then check it against sim ground truth",
+     "url": "https://www.reddit.com/r/robotics/comments/1yhrj49/",
+     "img": "https://external-preview.redd.it/NjN4bDlxZnRiczZpMU-SaeUxoO0jMOxY4_sdr66HSzqQxBh4CiEDHIK0PQEx.png?format=pjpg&auto=webp&s=3ca20423db526b30f280c3e66b633d41ee2d43a7",
+     "img_alt": "Auto-label robot footage with SAM 3.1 + Qwen 3.8, then check it against sim ground truth",
+     "body": "The <a href=\"https://www.reddit.com/r/robotics/\">r/robotics</a> auto-labeling demo pairs well with sim, where every label is known: measure how often the auto-labels are right.",
+     "badges": [
+      [
+       "▲ 78 upvotes · 7 comments (Arctic Shift)",
+       "https://www.reddit.com/r/robotics/comments/1yhrj49/",
+       "rd"
+      ]
+     ],
+     "byline": "Reddit · r/robotics · Dec 10",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/robotics/comments/1yhrj49/"
+      ]
+     ]
+    },
+    {
+     "title": "SimReady asset to running robot in one sitting",
+     "url": "https://x.com/NVIDIARobotics/status/2131124717465829502",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2131123924327092224/img/2xdhvs0lVjAcbY5h.jpg",
+     "img_alt": "SimReady asset to running robot in one sitting",
+     "body": "<a href=\"https://x.com/NVIDIARobotics\">@NVIDIARobotics</a>' livestream highlight has <a href=\"https://x.com/PalatialSim\">@PalatialSim</a> bringing a robot from SimReady Central into a scene. A Latent Worlds speed-run version would make a crisp short.",
+     "badges": [
+      [
+       "♥ 67 likes · 3,530 views",
+       "https://x.com/NVIDIARobotics/status/2131124717465829502",
+       "x"
+      ]
+     ],
+     "byline": "X · @NVIDIARobotics · Dec 10",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/NVIDIARobotics/status/2131124717465829502"
+      ]
+     ]
+    },
+    {
+     "title": "Payload-aware humanoid control: a G1 that adapts with no retraining",
+     "url": "https://x.com/IlirAliu_/status/2130965989852357052",
+     "body": "<a href=\"https://x.com/IlirAliu_\">@IlirAliu_</a> on ECHO, which lets a Unitree G1 adjust whole-body control to a new payload. Recreate the \"hand it a heavy box\" test in sim with randomized masses.",
+     "badges": [
+      [
+       "♥ 28 likes · 1,735 views",
+       "https://x.com/IlirAliu_/status/2130965989852357052",
+       "x"
+      ]
+     ],
+     "byline": "X · @IlirAliu_ · Dec 10",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/IlirAliu_/status/2130965989852357052"
+      ]
+     ]
+    },
+    {
+     "title": "One photo to a splat to a sim asset",
+     "url": "https://x.com/Vochsel/status/2130671311697404336",
+     "body": "<a href=\"https://x.com/Vochsel\">@Vochsel</a> open-sourced a one-photo-to-Gaussian-splat pipeline. Chain it into a sim: photo in, object a robot can see and push.",
+     "badges": [
+      [
+       "♥ 47 likes · 1,597 views",
+       "https://x.com/Vochsel/status/2130671311697404336",
+       "x"
+      ]
+     ],
+     "byline": "X · @Vochsel · Dec 9",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/Vochsel/status/2130671311697404336"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Viral in Tech",
+   "intro": "What blew up across tech since Wednesday (HN points read 1:58 AM ET, Reddit scores 2:03–2:08 AM ET, Dec 11).",
+   "items": [
+    {
+     "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+     "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+     "body": "A billing bug writeup that topped Hacker News this window.",
+     "badges": [
+      [
+       "▲ 2,985 points · 828 comments",
+       "https://news.ycombinator.com/item?id=50837118",
+       "hn"
+      ]
+     ],
+     "byline": "Hacker News · Dec 10",
+     "tags": [
+      "Hacker News"
+     ],
+     "refs": [
+      [
+       "Link",
+       "https://hyperknot.com/blog/github-sponsors-fee-bug/"
+      ],
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=50837118"
+      ]
+     ]
+    },
+    {
+     "title": "U.S. Cyber Command hacked; Air Force finds Chinese code in a platform",
+     "url": "https://www.reddit.com/r/technology/comments/1yhsfg9/",
+     "body": "The top <a href=\"https://www.reddit.com/r/technology/\">r/technology</a> post of the window.",
+     "badges": [
+      [
+       "▲ 20,380 upvotes · 1382 comments (Arctic Shift)",
+       "https://www.reddit.com/r/technology/comments/1yhsfg9/",
+       "rd"
+      ]
+     ],
+     "byline": "Reddit · r/technology · Dec 10",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/technology/comments/1yhsfg9/"
+      ]
+     ]
+    },
+    {
+     "title": "The internet needs new locks. Don't let NSA pick them",
+     "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+     "body": "On who gets to choose the next generation of cryptography.",
+     "badges": [
+      [
+       "▲ 1,277 points · 533 comments",
+       "https://news.ycombinator.com/item?id=50826306",
+       "hn"
+      ]
+     ],
+     "byline": "Hacker News · Dec 9",
+     "tags": [
+      "Hacker News"
+     ],
+     "refs": [
+      [
+       "Link",
+       "https://soghoian.net/blog/internet-needs-new-locks/"
+      ],
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=50826306"
+      ]
+     ]
+    },
+    {
+     "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+     "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+     "body": "Cloudflare's own account of pulling its DNS resolver from a country.",
+     "badges": [
+      [
+       "▲ 1,136 points · 689 comments",
+       "https://news.ycombinator.com/item?id=50836021",
+       "hn"
+      ]
+     ],
+     "byline": "Hacker News · Dec 10",
+     "tags": [
+      "Hacker News"
+     ],
+     "refs": [
+      [
+       "Link",
+       "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+      ],
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=50836021"
+      ]
+     ]
+    },
+    {
+     "title": "Lawsuit filings say Dario Amodei approved torrenting 5M books from LibGen",
+     "url": "https://twitter.com/i/trending/2130681329087906197",
+     "body": "Anthropic copyright filings, discussed in 659 HN comments.",
+     "badges": [
+      [
+       "▲ 1,129 points · 659 comments",
+       "https://news.ycombinator.com/item?id=50826766",
+       "hn"
+      ]
+     ],
+     "byline": "Hacker News · Dec 9",
+     "tags": [
+      "Hacker News"
+     ],
+     "refs": [
+      [
+       "Link",
+       "https://twitter.com/i/trending/2130681329087906197"
+      ],
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=50826766"
+      ]
+     ]
+    },
+    {
+     "title": "Google stops working on TensorFlow",
+     "url": "https://www.reddit.com/r/technology/comments/1yhxysn/",
+     "body": "<a href=\"https://www.reddit.com/r/technology/\">r/technology</a>: \"PyTorch is victorious.\"",
+     "badges": [
+      [
+       "▲ 1,107 upvotes · 45 comments (Arctic Shift)",
+       "https://www.reddit.com/r/technology/comments/1yhxysn/",
+       "rd"
+      ]
+     ],
+     "byline": "Reddit · r/technology · Dec 10",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/technology/comments/1yhxysn/"
+      ]
+     ]
+    },
+    {
+     "title": "Qwen-SVG",
+     "url": "https://github.com/QwenLM/Qwen-SVG",
+     "body": "The Qwen team released an SVG-generation project on GitHub.",
+     "badges": [
+      [
+       "▲ 702 points · 102 comments",
+       "https://news.ycombinator.com/item?id=50837516",
+       "hn"
+      ]
+     ],
+     "byline": "Hacker News · Dec 10",
+     "tags": [
+      "Hacker News"
+     ],
+     "refs": [
+      [
+       "Link",
+       "https://github.com/QwenLM/Qwen-SVG"
+      ],
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=50837516"
+      ]
+     ]
+    },
+    {
+     "title": "Theta: a foundation model trained directly on neural network weights",
+     "url": "https://weightspacelabs.ai/theta/",
+     "body": "A model whose training data is other models' weights.",
+     "badges": [
+      [
+       "▲ 598 points · 199 comments",
+       "https://news.ycombinator.com/item?id=50823377",
+       "hn"
+      ]
+     ],
+     "byline": "Hacker News · Dec 9",
+     "tags": [
+      "Hacker News"
+     ],
+     "refs": [
+      [
+       "Link",
+       "https://weightspacelabs.ai/theta/"
+      ],
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=50823377"
+      ]
+     ]
+    },
+    {
+     "title": "GitLab pushes a prompt injection to every instance",
+     "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+     "body": "A security writeup on an AI feature gone wrong.",
+     "badges": [
+      [
+       "▲ 557 points · 304 comments",
+       "https://news.ycombinator.com/item?id=50843712",
+       "hn"
+      ]
+     ],
+     "byline": "Hacker News · Dec 10",
+     "tags": [
+      "Hacker News"
+     ],
+     "refs": [
+      [
+       "Link",
+       "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+      ],
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=50843712"
+      ]
+     ]
+    },
+    {
+     "title": "Gemini Transcribe 1",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+     "body": "Google's new speech-to-text model.",
+     "badges": [
+      [
+       "▲ 486 points · 262 comments",
+       "https://news.ycombinator.com/item?id=50841026",
+       "hn"
+      ]
+     ],
+     "byline": "Hacker News · Dec 10",
+     "tags": [
+      "Hacker News"
+     ],
+     "refs": [
+      [
+       "Link",
+       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      ],
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=50841026"
+      ]
+     ]
+    },
+    {
+     "title": "A stock sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to a November low",
+     "url": "https://www.reddit.com/r/technology/comments/1yhqxe2/",
+     "body": "From <a href=\"https://www.reddit.com/r/technology/\">r/technology</a>.",
+     "badges": [
+      [
+       "▲ 2,468 upvotes · 227 comments (Arctic Shift)",
+       "https://www.reddit.com/r/technology/comments/1yhqxe2/",
+       "rd"
+      ]
+     ],
+     "byline": "Reddit · r/technology · Dec 10",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/technology/comments/1yhqxe2/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Videos",
+   "intro": "The clips worth watching from this window.",
+   "items": [
+    {
+     "title": "Rivian D2 robotaxi reveal with the Rivian and Uber CEOs",
+     "url": "https://x.com/SawyerMerritt/status/2130729131742806289",
+     "body": "The full reveal clip.",
+     "badges": [
+      [
+       "♥ 2,011 likes · 396,361 views",
+       "https://x.com/SawyerMerritt/status/2130729131742806289",
+       "x"
+      ]
+     ],
+     "byline": "X · @SawyerMerritt · Dec 9",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/SawyerMerritt/status/2130729131742806289"
+      ]
+     ]
+    },
+    {
+     "title": "Cybercab V1.5 on a Miami highway at night",
+     "url": "https://x.com/SawyerMerritt/status/2130850615488094244",
+     "body": "Filmed by <a href=\"https://x.com/SawyerMerritt\">@SawyerMerritt</a>.",
+     "badges": [
+      [
+       "♥ 4,213 likes · 116,536 views",
+       "https://x.com/SawyerMerritt/status/2130850615488094244",
+       "x"
+      ]
+     ],
+     "byline": "X · @SawyerMerritt · Dec 9",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/SawyerMerritt/status/2130850615488094244"
+      ]
+     ]
+    },
+    {
+     "title": "NFC mini-vinyl retro console in action",
+     "url": "https://www.reddit.com/r/raspberry_pi/comments/1yhncjl/",
+     "body": "Drop a record, play; lift it, save.",
+     "badges": [
+      [
+       "▲ 2,796 upvotes · 109 comments (Arctic Shift)",
+       "https://www.reddit.com/r/raspberry_pi/comments/1yhncjl/",
+       "rd"
+      ]
+     ],
+     "byline": "Reddit · r/raspberry_pi · Dec 10",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/raspberry_pi/comments/1yhncjl/"
+      ]
+     ]
+    },
+    {
+     "title": "ESP32-S3 neural net playing pinball at 60 FPS",
+     "url": "https://www.reddit.com/r/esp32/comments/1ygxjsv/",
+     "body": "73 KB of INT8 weights at work.",
+     "badges": [
+      [
+       "▲ 323 upvotes · 22 comments (Arctic Shift)",
+       "https://www.reddit.com/r/esp32/comments/1ygxjsv/",
+       "rd"
+      ]
+     ],
+     "byline": "Reddit · r/esp32 · Dec 9",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/esp32/comments/1ygxjsv/"
+      ]
+     ]
+    },
+    {
+     "title": "Stanford CS123 robot dogs fly, skateboard and play soccer",
+     "url": "https://x.com/ankushd5812/status/2130725332366111146",
+     "body": "<a href=\"https://x.com/ankushd5812\">@ankushd5812</a> on the class's Pupper projects.",
+     "badges": [
+      [
+       "♥ 82 likes · 7,183 views",
+       "https://x.com/ankushd5812/status/2130725332366111146",
+       "x"
+      ]
+     ],
+     "byline": "X · @ankushd5812 · Dec 9",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/ankushd5812/status/2130725332366111146"
+      ]
+     ]
+    },
+    {
+     "title": "Riding a robot to a robot conference",
+     "url": "https://x.com/campedersen/status/2131124742761652582",
+     "body": "<a href=\"https://x.com/campedersen\">@campedersen</a>'s tour: 9 startups, a $9,800 arm, a $14,000 hand and a humanoid in a wig.",
+     "badges": [
+      [
+       "♥ 15 likes · 472 views",
+       "https://x.com/campedersen/status/2131124742761652582",
+       "x"
+      ]
+     ],
+     "byline": "X · @campedersen · Dec 10",
+     "tags": [
+      "X"
+     ],
+     "refs": [
+      [
+       "Post",
+       "https://x.com/campedersen/status/2131124742761652582"
+      ]
+     ]
+    },
+    {
+     "title": "Reachy Mini sings Christmas carols",
+     "url": "https://www.reddit.com/r/robotics/comments/1yhegq7/",
+     "body": "Seasonal content from <a href=\"https://www.reddit.com/r/robotics/\">r/robotics</a>.",
+     "badges": [
+      [
+       "▲ 23 upvotes · 3 comments (Arctic Shift)",
+       "https://www.reddit.com/r/robotics/comments/1yhegq7/",
+       "rd"
+      ]
+     ],
+     "byline": "Reddit · r/robotics · Dec 10",
+     "tags": [
+      "Reddit"
+     ],
+     "refs": [
+      [
+       "Thread",
+       "https://www.reddit.com/r/robotics/comments/1yhegq7/"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Dec 11, 2026 for Latent Worlds DevRel, covering Dec 9–11 (counts read 1:55–2:08 AM ET, Dec 11). X counts come from the X API (likes, views), Reddit scores from the Arctic Shift archive (archive scores can lag the live site), and HN points from the Algolia API. r/3Dprinting and r/singularity couldn't be read from the archive this run, and YouTube and LinkedIn weren't searched with engagement counts, so those platforms aren't covered."
+}
