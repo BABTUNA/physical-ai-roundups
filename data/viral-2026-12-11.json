@@ -370,7 +370,7 @@
   },
   {
    "heading": "Viral in Physical AI",
-   "intro": "Grouped by platform: X, Reddit. No Physical AI story cleared 25 points on Hacker News this window, and YouTube and LinkedIn couldn't be searched with engagement counts this run (see footer). X counts read 1:55–1:58 AM ET, Reddit 2:03–2:08 AM ET, Dec 11.",
+   "intro": "Grouped by platform: X, Reddit. No Physical AI story cleared 25 points on Hacker News this window, and YouTube and LinkedIn couldn't be searched with engagement counts this run (see footer). X counts read 1:54–1:55 AM ET, Reddit 1:55–1:57 AM ET, Dec 11.",
    "items": [
     {
      "title": "X: Musk says FSD means arriving with \"no driver fatigue\"",
@@ -888,7 +888,7 @@
   },
   {
    "heading": "Viral in Tech",
-   "intro": "What blew up across tech since Wednesday (HN points read 1:58 AM ET, Reddit scores 2:03–2:08 AM ET, Dec 11).",
+   "intro": "What blew up across tech since Wednesday (HN points read 1:55 AM ET, Reddit scores 1:55–1:57 AM ET, Dec 11).",
    "items": [
     {
      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
@@ -1327,5 +1327,5 @@
    ]
   }
  ],
- "footer": "Compiled Dec 11, 2026 for Latent Worlds DevRel, covering Dec 9–11 (counts read 1:55–2:08 AM ET, Dec 11). X counts come from the X API (likes, views), Reddit scores from the Arctic Shift archive (archive scores can lag the live site), and HN points from the Algolia API. r/3Dprinting and r/singularity couldn't be read from the archive this run, and YouTube and LinkedIn weren't searched with engagement counts, so those platforms aren't covered."
+ "footer": "Compiled Dec 11, 2026 for Latent Worlds DevRel, covering Dec 9–11 (counts read 1:54–1:57 AM ET, Dec 11). X counts come from the X API (likes, views), Reddit scores from the Arctic Shift archive (archive scores can lag the live site), and HN points from the Algolia API. r/3Dprinting and r/singularity couldn't be read from the archive this run, and YouTube and LinkedIn weren't searched with engagement counts, so those platforms aren't covered."
 }
