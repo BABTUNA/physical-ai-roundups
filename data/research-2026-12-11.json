@@ -1,880 +1,880 @@
 {
- "kind": "research",
- "date": "2026-12-11",
- "date_label": "Friday, December 11, 2026",
- "title": "Physical AI Research Daily — Dec 11, 2026",
- "description": "Top 3: AMD Kria AI Robotics Developer Platform (164 X likes), Object Anchor (57 HF upvotes), MetroMesh (47 HF upvotes). Plus Newton 1.9, MuJoCo Playground multi-asset worlds, Kairos 3.2, HWM-0, TouchWAM and MoGe-3: 18 papers and launches since Wednesday.",
- "og_image": "https://www.amd.com/content/dam/amd/en/images/blogs/designs/5460351-amd-kria-ai-robotics-blog.jpg",
- "lede": "<strong>Papers and launches only:</strong> 18 releases since Wednesday's edition, ranked by launch-specific <a href=\"https://huggingface.co/papers\">HF Daily Papers</a> upvotes, GitHub stars and X engagement (stars on long-running repos such as Newton and MoGe are shown but not used to rank). World-action models trained on human video dominated, and <a href=\"https://github.com/newton-physics/newton/releases/tag/v1.9.0\">Newton 1.9</a> and <a href=\"https://github.com/google-deepmind/mujoco_playground\">MuJoCo Playground</a> both shipped sim updates.",
- "top3_heading": "Top 3 today",
- "top3": [
-  {
-   "title": "AMD Kria AI Robotics Developer Platform opens for orders: 16-core CPU, 50 TOPS NPU, FPGA, 128 GB",
-   "url": "https://www.amd.com/en/blogs/2026/order-the-amd-kria-ai-robotics-developer-platform-now.html",
-   "body": "The most-engaged technical launch of the window: a $5,499 robot-brain dev kit with CPU, GPU, 50 TOPS NPU and an FPGA on one board, now orderable (28-week lead time).",
-   "refs": [
-    [
-     "AMD blog",
-     "https://www.amd.com/en/blogs/2026/order-the-amd-kria-ai-robotics-developer-platform-now.html"
-    ],
-    [
-     "Product page",
-     "https://www.amd.com/en/products/system-on-modules/kria/ai/robotics-developer-platform.html"
-    ],
-    [
-     "X",
-     "https://x.com/AMDembedded/status/2131072763716600245"
-    ]
-   ],
-   "meta": "orders opened Dec 10",
-   "badges": [
-    [
-     "♥ 164 likes · 6,676 views on X · @AMDembedded",
-     "https://x.com/AMDembedded/status/2131072763716600245",
-     "x"
-    ]
-   ]
-  },
-  {
-   "title": "Object Anchor: give every object a fixed 3D anchor so generative rendering keeps it consistent",
-   "url": "https://genuxtech.com/research/object-anchor/",
-   "body": "Top Physical AI paper on HF Daily Papers this window: persistent per-object 3D anchors keep objects consistent in generative rendering from sim.",
-   "refs": [
-    [
-     "Paper",
-     "https://arxiv.org/abs/2612.14777"
-    ],
-    [
-     "HF",
-     "https://huggingface.co/papers/2612.14777"
-    ],
-    [
-     "Project",
-     "https://genuxtech.com/research/object-anchor/"
-    ]
-   ],
-   "meta": "paper Dec 9",
-   "badges": [
-    [
-     "▲ 57 HF upvotes",
-     "https://huggingface.co/papers/2612.14777",
-     "hf"
-    ],
-    [
-     "★ 4 GitHub stars",
-     "https://github.com/GenuX-Tech/ObjectAnchor",
-     "gh"
-    ]
-   ]
-  },
-  {
-   "title": "MetroMesh: a metric-scale city mesh from a few aerial photos, no per-scene fitting",
-   "url": "https://metro-mesh.github.io/",
-   "body": "Turns a few aerial photos into a complete metric-scale city mesh with no per-scene fitting, with code from NAVER AI Lab.",
-   "refs": [
-    [
-     "Paper",
-     "https://arxiv.org/abs/2612.13005"
-    ],
-    [
-     "HF",
-     "https://huggingface.co/papers/2612.13005"
-    ],
-    [
-     "Project",
-     "https://metro-mesh.github.io/"
-    ]
-   ],
-   "meta": "paper Dec 8 (HF Daily Dec 9)",
-   "badges": [
-    [
-     "▲ 47 HF upvotes",
-     "https://huggingface.co/papers/2612.13005",
-     "hf"
-    ],
-    [
-     "★ 35 GitHub stars",
-     "https://github.com/naver-ai/metro-mesh",
-     "gh"
-    ]
-   ]
-  }
- ],
- "sections": [
-  {
-   "heading": "World Models / 3D / SLAM",
-   "intro": "Reconstruction and generative rendering that keep geometry and objects consistent.",
-   "items": [
+  "kind": "research",
+  "date": "2026-12-11",
+  "date_label": "Friday, December 11, 2026",
+  "title": "Physical AI Research Daily — Dec 11, 2026",
+  "description": "Top 3: AMD Kria AI Robotics Developer Platform (164 X likes), Object Anchor (57 HF upvotes), MetroMesh (47 HF upvotes). Plus Newton 1.9, MuJoCo Playground multi-asset worlds, Kairos 3.2, HWM-0, TouchWAM and MoGe-3: 18 papers and launches since Wednesday.",
+  "og_image": "https://www.amd.com/content/dam/amd/en/images/blogs/designs/5460351-amd-kria-ai-robotics-blog.jpg",
+  "lede": "<strong>Papers and launches only:</strong> 18 releases since Wednesday's edition, ranked by launch-specific <a href=\"https://huggingface.co/papers\">HF Daily Papers</a> upvotes, GitHub stars and X engagement (stars on long-running repos such as Newton and MoGe are shown but not used to rank). World-action models trained on human video dominated, and <a href=\"https://github.com/newton-physics/newton/releases/tag/v1.9.0\">Newton 1.9</a> and <a href=\"https://github.com/google-deepmind/mujoco_playground\">MuJoCo Playground</a> both shipped sim updates.",
+  "top3_heading": "Top 3 today",
+  "top3": [
     {
-     "title": "Object Anchor: give every object a fixed 3D anchor so generative rendering keeps it consistent",
-     "url": "https://genuxtech.com/research/object-anchor/",
-     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.14777.png",
-     "img_alt": "Object Anchor paper thumbnail",
-     "caption": "Object Anchor (HF Daily Papers thumbnail)",
-     "body": "GenuX turns coarse 3D renders into photoreal video, but pins each object to a persistent anchor in world coordinates. Its InstRoPE extends rotary position embeddings with instance identity and the 6-DoF camera-to-anchor transform, so attention can match the same object across views, motion and scene revisits (<a href=\"https://arxiv.org/abs/2612.14777\">paper</a>, <a href=\"https://genuxtech.com/research/object-anchor/\">project page</a>). For sim-to-video pipelines this targets the classic failure: the mug that changes color when the camera comes back. Code is at <a href=\"https://github.com/GenuX-Tech/ObjectAnchor\">GenuX-Tech/ObjectAnchor</a>.",
-     "stat": "Most-upvoted paper on HF Daily Papers for Dec 11 at compile time",
-     "byline": "GenuX · paper Dec 9, 2026 (on HF Daily Dec 11)",
-     "refs": [
-      [
-       "Paper",
-       "https://arxiv.org/abs/2612.14777"
+      "title": "AMD Kria AI Robotics Developer Platform opens for orders: 16-core CPU, 50 TOPS NPU, FPGA, 128 GB",
+      "url": "https://www.amd.com/en/blogs/2026/order-the-amd-kria-ai-robotics-developer-platform-now.html",
+      "body": "The most-engaged technical launch of the window: a $5,499 robot-brain dev kit with CPU, GPU, 50 TOPS NPU and an FPGA on one board, now orderable (28-week lead time).",
+      "refs": [
+        [
+          "AMD blog",
+          "https://www.amd.com/en/blogs/2026/order-the-amd-kria-ai-robotics-developer-platform-now.html"
+        ],
+        [
+          "Product page",
+          "https://www.amd.com/en/products/system-on-modules/kria/ai/robotics-developer-platform.html"
+        ],
+        [
+          "X",
+          "https://x.com/AMDembedded/status/2131072763716600245"
+        ]
       ],
-      [
-       "HF",
-       "https://huggingface.co/papers/2612.14777"
-      ],
-      [
-       "Project",
-       "https://genuxtech.com/research/object-anchor/"
-      ],
-      [
-       "GitHub",
-       "https://github.com/GenuX-Tech/ObjectAnchor"
+      "meta": "orders opened Dec 10",
+      "badges": [
+        [
+          "♥ 164 likes · 6,676 views on X · @AMDembedded",
+          "https://x.com/AMDembedded/status/2131072763716600245",
+          "x"
+        ]
       ]
-     ],
-     "badges": [
-      [
-       "▲ 57 HF upvotes",
-       "https://huggingface.co/papers/2612.14777",
-       "hf"
-      ],
-      [
-       "★ 4 GitHub stars",
-       "https://github.com/GenuX-Tech/ObjectAnchor",
-       "gh"
-      ]
-     ],
-     "tags": [
-      "World model",
-      "Generative rendering"
-     ]
     },
     {
-     "title": "MetroMesh: a metric-scale city mesh from a few aerial photos, no per-scene fitting",
-     "url": "https://metro-mesh.github.io/",
-     "img": "https://metro-mesh.github.io/static/images/fig_teaser.jpg",
-     "img_alt": "MetroMesh teaser",
-     "caption": "MetroMesh teaser figure (NAVER AI Lab)",
-     "body": "NAVER AI Lab, KAIST and SNU generate a city in overlapping chunks: voxel occupancy first, then a textured mesh inside the occupied voxels. Its Masked Voxel Completion learns to fill in what tall buildings hide, so sparse aerial views still give a complete, metric-scale mesh (<a href=\"https://arxiv.org/abs/2612.13005\">paper</a>, <a href=\"https://metro-mesh.github.io/\">project</a>). Useful for anyone building drone or driving sims from real places. Code: <a href=\"https://github.com/naver-ai/metro-mesh\">naver-ai/metro-mesh</a>; <a href=\"https://x.com/HyunwookEE/status/2130616735015526584\">co-author thread</a>.",
-     "byline": "NAVER AI Lab · paper Dec 8, 2026 (on HF Daily Dec 9)",
-     "refs": [
-      [
-       "Paper",
-       "https://arxiv.org/abs/2612.13005"
+      "title": "Object Anchor: give every object a fixed 3D anchor so generative rendering keeps it consistent",
+      "url": "https://genuxtech.com/research/object-anchor/",
+      "body": "Top Physical AI paper on HF Daily Papers this window: persistent per-object 3D anchors keep objects consistent in generative rendering from sim.",
+      "refs": [
+        [
+          "Paper",
+          "https://arxiv.org/abs/2612.14777"
+        ],
+        [
+          "HF",
+          "https://huggingface.co/papers/2612.14777"
+        ],
+        [
+          "Project",
+          "https://genuxtech.com/research/object-anchor/"
+        ]
       ],
-      [
-       "HF",
-       "https://huggingface.co/papers/2612.13005"
-      ],
-      [
-       "Project",
-       "https://metro-mesh.github.io/"
-      ],
-      [
-       "GitHub",
-       "https://github.com/naver-ai/metro-mesh"
+      "meta": "paper Dec 9",
+      "badges": [
+        [
+          "▲ 57 HF upvotes",
+          "https://huggingface.co/papers/2612.14777",
+          "hf"
+        ],
+        [
+          "★ 4 GitHub stars",
+          "https://github.com/GenuX-Tech/ObjectAnchor",
+          "gh"
+        ]
       ]
-     ],
-     "badges": [
-      [
-       "▲ 47 HF upvotes",
-       "https://huggingface.co/papers/2612.13005",
-       "hf"
-      ],
-      [
-       "★ 35 GitHub stars",
-       "https://github.com/naver-ai/metro-mesh",
-       "gh"
-      ]
-     ],
-     "tags": [
-      "3D",
-      "City mesh"
-     ]
     },
     {
-     "title": "MoGe-3: Microsoft posts fine-detail monocular geometry weights on Hugging Face",
-     "url": "https://microsoft.github.io/MoGe-3/",
-     "img": "https://opengraph.githubassets.com/1/microsoft/MoGe",
-     "img_alt": "microsoft/MoGe GitHub card",
-     "caption": "microsoft/MoGe repository card (GitHub)",
-     "body": "Microsoft Research (with Tsinghua and USTC) put MoGe-3 weights under its own Hugging Face account on Dec 10: <a href=\"https://huggingface.co/microsoft/moge-3-vitl\">ViT-L</a> and <a href=\"https://huggingface.co/microsoft/moge-3-vitg\">ViT-G</a> checkpoints for single-image geometry, with \"self-guided sparse volumetric refinement\" for fine detail (<a href=\"https://microsoft.github.io/MoGe-3/\">project page</a>). One RGB frame in, dense metric geometry out: a cheap depth prior for robot perception and real-to-sim. Code lives in <a href=\"https://github.com/microsoft/MoGe\">microsoft/MoGe</a> (MIT); the weight repos are marked CC BY-NC-SA 4.0. <a href=\"https://x.com/HuggingPapers/status/2131224011900150113\">Spotted by @HuggingPapers</a>.",
-     "stat": "Weights: ViT-L and ViT-G · license CC BY-NC-SA 4.0 (weights)",
-     "byline": "Microsoft Research · weights posted Dec 10, 2026",
-     "refs": [
-      [
-       "Project",
-       "https://microsoft.github.io/MoGe-3/"
+      "title": "MetroMesh: a metric-scale city mesh from a few aerial photos, no per-scene fitting",
+      "url": "https://metro-mesh.github.io/",
+      "body": "Turns a few aerial photos into a complete metric-scale city mesh with no per-scene fitting, with code from NAVER AI Lab.",
+      "refs": [
+        [
+          "Paper",
+          "https://arxiv.org/abs/2612.13005"
+        ],
+        [
+          "HF",
+          "https://huggingface.co/papers/2612.13005"
+        ],
+        [
+          "Project",
+          "https://metro-mesh.github.io/"
+        ]
       ],
-      [
-       "HF ViT-G",
-       "https://huggingface.co/microsoft/moge-3-vitg"
-      ],
-      [
-       "GitHub",
-       "https://github.com/microsoft/MoGe"
-      ],
-      [
-       "X",
-       "https://x.com/HuggingPapers/status/2131224011900150113"
+      "meta": "paper Dec 8 (HF Daily Dec 9)",
+      "badges": [
+        [
+          "▲ 47 HF upvotes",
+          "https://huggingface.co/papers/2612.13005",
+          "hf"
+        ],
+        [
+          "★ 35 GitHub stars",
+          "https://github.com/naver-ai/metro-mesh",
+          "gh"
+        ]
       ]
-     ],
-     "badges": [
-      [
-       "★ 3,215 GitHub stars",
-       "https://github.com/microsoft/MoGe",
-       "gh"
-      ],
-      [
-       "♥ 21 likes · 1,311 views on X · @HuggingPapers",
-       "https://x.com/HuggingPapers/status/2131224011900150113",
-       "x"
-      ],
-      [
-       "✓ Weights released",
-       "https://huggingface.co/microsoft/moge-3-vitg",
-       "code"
-      ]
-     ],
-     "tags": [
-      "Depth",
-      "3D"
-     ]
-    },
-    {
-     "title": "CROSSBOW: a small adapter that gives frozen 4D reconstruction models sharp high-res geometry",
-     "url": "https://crossbow-paper.github.io/",
-     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15486.png",
-     "img_alt": "CROSSBOW thumbnail",
-     "caption": "CROSSBOW (HF Daily Papers thumbnail)",
-     "body": "Google DeepMind injects features from a frozen 2D foundation model into the middle of a frozen feed-forward 3D/4D reconstruction encoder, so the decoder can read out thin structures and sharp edges without retraining the big model or collecting high-res 3D labels (<a href=\"https://arxiv.org/abs/2612.15486\">paper</a>, <a href=\"https://crossbow-paper.github.io/\">project</a>). It is a cheap upgrade path for video-to-scene pipelines.",
-     "byline": "Google DeepMind · paper Dec 9, 2026 (on HF Daily Dec 10)",
-     "refs": [
-      [
-       "Paper",
-       "https://arxiv.org/abs/2612.15486"
-      ],
-      [
-       "HF",
-       "https://huggingface.co/papers/2612.15486"
-      ],
-      [
-       "Project",
-       "https://crossbow-paper.github.io/"
-      ]
-     ],
-     "badges": [
-      [
-       "▲ 27 HF upvotes",
-       "https://huggingface.co/papers/2612.15486",
-       "hf"
-      ]
-     ],
-     "tags": [
-      "4D",
-      "Reconstruction"
-     ]
-    },
-    {
-     "title": "DiFF3R: feed-forward 3D reconstruction that fills in what passers-by hide",
-     "url": "https://cvlab-kaist.github.io/DiFF3R/",
-     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15485.png",
-     "img_alt": "DiFF3R thumbnail",
-     "caption": "DiFF3R (HF Daily Papers thumbnail)",
-     "body": "KAIST treats transient objects as a completion problem inside a 3D foundation model's feature space: a flow-matching model moves distractor-corrupted tokens toward clean ones using the other views, so the static scene behind people and cars is recovered instead of left as holes (<a href=\"https://arxiv.org/abs/2612.15485\">paper</a>, <a href=\"https://cvlab-kaist.github.io/DiFF3R/\">project</a>). Handy for capturing real spaces for sim while they are in use.",
-     "byline": "KAIST AI · paper Dec 9, 2026 (on HF Daily Dec 10)",
-     "refs": [
-      [
-       "Paper",
-       "https://arxiv.org/abs/2612.15485"
-      ],
-      [
-       "HF",
-       "https://huggingface.co/papers/2612.15485"
-      ],
-      [
-       "Project",
-       "https://cvlab-kaist.github.io/DiFF3R/"
-      ]
-     ],
-     "badges": [
-      [
-       "▲ 21 HF upvotes",
-       "https://huggingface.co/papers/2612.15485",
-       "hf"
-      ]
-     ],
-     "tags": [
-      "3D",
-      "Real-to-sim"
-     ]
     }
-   ]
-  },
-  {
-   "heading": "VLAs & Robot Policies",
-   "intro": "World-action models trained on human video, tactile signals and code.",
-   "items": [
+  ],
+  "sections": [
     {
-     "title": "PyRUA-Coder 1.0: an open 27B robot-use agent that acts, reasons and remembers in code",
-     "url": "https://dagroup-pku.github.io/PyRUA-Lean/coder/",
-     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17172.png",
-     "img_alt": "PyRUA-Coder thumbnail",
-     "caption": "PyRUA-Coder 1.0 (HF Daily Papers thumbnail)",
-     "body": "Peking University's DAGroup argues code-based actions make most chain-of-thought redundant: executable code already carries spatial and temporal structure, so they add only line-level \"residual contextual\" annotations. Per <a href=\"https://x.com/HuggingPapers/status/2131241136392130847\">@HuggingPapers</a>, the 27B model is simulation-trained, uses 18–45× fewer tokens than a same-size reasoning agent, takes about 1 s per turn and runs zero-shot on an unseen real dual-arm robot (<a href=\"https://arxiv.org/abs/2612.17172\">paper</a>, <a href=\"https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder\">code</a>). Paper-reported numbers.",
-     "stat": "27B · 18–45× fewer tokens · ~1 s per turn (paper-reported)",
-     "byline": "Peking University DAGroup · paper Dec 10, 2026",
-     "refs": [
-      [
-       "Paper",
-       "https://arxiv.org/abs/2612.17172"
-      ],
-      [
-       "HF",
-       "https://huggingface.co/papers/2612.17172"
-      ],
-      [
-       "Project",
-       "https://dagroup-pku.github.io/PyRUA-Lean/coder/"
-      ],
-      [
-       "Code",
-       "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder"
-      ],
-      [
-       "X",
-       "https://x.com/HuggingPapers/status/2131241126359347218"
+      "heading": "World Models / 3D / SLAM",
+      "intro": "Reconstruction and generative rendering that keep geometry and objects consistent.",
+      "items": [
+        {
+          "title": "Object Anchor: give every object a fixed 3D anchor so generative rendering keeps it consistent",
+          "url": "https://genuxtech.com/research/object-anchor/",
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.14777.png",
+          "img_alt": "Object Anchor paper thumbnail",
+          "caption": "Object Anchor (HF Daily Papers thumbnail)",
+          "body": "GenuX turns coarse 3D renders into photoreal video, but pins each object to a persistent anchor in world coordinates. Its InstRoPE extends rotary position embeddings with instance identity and the 6-DoF camera-to-anchor transform, so attention can match the same object across views, motion and scene revisits (<a href=\"https://arxiv.org/abs/2612.14777\">paper</a>, <a href=\"https://genuxtech.com/research/object-anchor/\">project page</a>). For sim-to-video pipelines this targets the classic failure: the mug that changes color when the camera comes back. Code is at <a href=\"https://github.com/GenuX-Tech/ObjectAnchor\">GenuX-Tech/ObjectAnchor</a>.",
+          "stat": "Most-upvoted paper on HF Daily Papers for Dec 11 at compile time",
+          "byline": "GenuX · paper Dec 9, 2026 (on HF Daily Dec 11)",
+          "refs": [
+            [
+              "Paper",
+              "https://arxiv.org/abs/2612.14777"
+            ],
+            [
+              "HF",
+              "https://huggingface.co/papers/2612.14777"
+            ],
+            [
+              "Project",
+              "https://genuxtech.com/research/object-anchor/"
+            ],
+            [
+              "GitHub",
+              "https://github.com/GenuX-Tech/ObjectAnchor"
+            ]
+          ],
+          "badges": [
+            [
+              "▲ 57 HF upvotes",
+              "https://huggingface.co/papers/2612.14777",
+              "hf"
+            ],
+            [
+              "★ 4 GitHub stars",
+              "https://github.com/GenuX-Tech/ObjectAnchor",
+              "gh"
+            ]
+          ],
+          "tags": [
+            "World model",
+            "Generative rendering"
+          ]
+        },
+        {
+          "title": "MetroMesh: a metric-scale city mesh from a few aerial photos, no per-scene fitting",
+          "url": "https://metro-mesh.github.io/",
+          "img": "https://metro-mesh.github.io/static/images/fig_teaser.jpg",
+          "img_alt": "MetroMesh teaser",
+          "caption": "MetroMesh teaser figure (NAVER AI Lab)",
+          "body": "NAVER AI Lab, KAIST and SNU generate a city in overlapping chunks: voxel occupancy first, then a textured mesh inside the occupied voxels. Its Masked Voxel Completion learns to fill in what tall buildings hide, so sparse aerial views still give a complete, metric-scale mesh (<a href=\"https://arxiv.org/abs/2612.13005\">paper</a>, <a href=\"https://metro-mesh.github.io/\">project</a>). Useful for anyone building drone or driving sims from real places. Code: <a href=\"https://github.com/naver-ai/metro-mesh\">naver-ai/metro-mesh</a>; <a href=\"https://x.com/HyunwookEE/status/2130616735015526584\">co-author thread</a>.",
+          "byline": "NAVER AI Lab · paper Dec 8, 2026 (on HF Daily Dec 9)",
+          "refs": [
+            [
+              "Paper",
+              "https://arxiv.org/abs/2612.13005"
+            ],
+            [
+              "HF",
+              "https://huggingface.co/papers/2612.13005"
+            ],
+            [
+              "Project",
+              "https://metro-mesh.github.io/"
+            ],
+            [
+              "GitHub",
+              "https://github.com/naver-ai/metro-mesh"
+            ]
+          ],
+          "badges": [
+            [
+              "▲ 47 HF upvotes",
+              "https://huggingface.co/papers/2612.13005",
+              "hf"
+            ],
+            [
+              "★ 35 GitHub stars",
+              "https://github.com/naver-ai/metro-mesh",
+              "gh"
+            ]
+          ],
+          "tags": [
+            "3D",
+            "City mesh"
+          ]
+        },
+        {
+          "title": "MoGe-3: Microsoft posts fine-detail monocular geometry weights on Hugging Face",
+          "url": "https://microsoft.github.io/MoGe-3/",
+          "img": "https://opengraph.githubassets.com/1/microsoft/MoGe",
+          "img_alt": "microsoft/MoGe GitHub card",
+          "caption": "microsoft/MoGe repository card (GitHub)",
+          "body": "Microsoft Research (with Tsinghua and USTC) put MoGe-3 weights under its own Hugging Face account on Dec 10: <a href=\"https://huggingface.co/microsoft/moge-3-vitl\">ViT-L</a> and <a href=\"https://huggingface.co/microsoft/moge-3-vitg\">ViT-G</a> checkpoints for single-image geometry, with \"self-guided sparse volumetric refinement\" for fine detail (<a href=\"https://microsoft.github.io/MoGe-3/\">project page</a>). One RGB frame in, dense metric geometry out: a cheap depth prior for robot perception and real-to-sim. Code lives in <a href=\"https://github.com/microsoft/MoGe\">microsoft/MoGe</a> (MIT); the weight repos are marked CC BY-NC-SA 4.0. <a href=\"https://x.com/HuggingPapers/status/2131224011900150113\">Spotted by @HuggingPapers</a>.",
+          "stat": "Weights: ViT-L and ViT-G · license CC BY-NC-SA 4.0 (weights)",
+          "byline": "Microsoft Research · weights posted Dec 10, 2026",
+          "refs": [
+            [
+              "Project",
+              "https://microsoft.github.io/MoGe-3/"
+            ],
+            [
+              "HF ViT-G",
+              "https://huggingface.co/microsoft/moge-3-vitg"
+            ],
+            [
+              "GitHub",
+              "https://github.com/microsoft/MoGe"
+            ],
+            [
+              "X",
+              "https://x.com/HuggingPapers/status/2131224011900150113"
+            ]
+          ],
+          "badges": [
+            [
+              "★ 3,215 GitHub stars",
+              "https://github.com/microsoft/MoGe",
+              "gh"
+            ],
+            [
+              "♥ 21 likes · 1,311 views on X · @HuggingPapers",
+              "https://x.com/HuggingPapers/status/2131224011900150113",
+              "x"
+            ],
+            [
+              "✓ Weights released",
+              "https://huggingface.co/microsoft/moge-3-vitg",
+              "code"
+            ]
+          ],
+          "tags": [
+            "Depth",
+            "3D"
+          ]
+        },
+        {
+          "title": "CROSSBOW: a small adapter that gives frozen 4D reconstruction models sharp high-res geometry",
+          "url": "https://crossbow-paper.github.io/",
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15486.png",
+          "img_alt": "CROSSBOW thumbnail",
+          "caption": "CROSSBOW (HF Daily Papers thumbnail)",
+          "body": "Google DeepMind injects features from a frozen 2D foundation model into the middle of a frozen feed-forward 3D/4D reconstruction encoder, so the decoder can read out thin structures and sharp edges without retraining the big model or collecting high-res 3D labels (<a href=\"https://arxiv.org/abs/2612.15486\">paper</a>, <a href=\"https://crossbow-paper.github.io/\">project</a>). It is a cheap upgrade path for video-to-scene pipelines.",
+          "byline": "Google DeepMind · paper Dec 9, 2026 (on HF Daily Dec 10)",
+          "refs": [
+            [
+              "Paper",
+              "https://arxiv.org/abs/2612.15486"
+            ],
+            [
+              "HF",
+              "https://huggingface.co/papers/2612.15486"
+            ],
+            [
+              "Project",
+              "https://crossbow-paper.github.io/"
+            ]
+          ],
+          "badges": [
+            [
+              "▲ 27 HF upvotes",
+              "https://huggingface.co/papers/2612.15486",
+              "hf"
+            ]
+          ],
+          "tags": [
+            "4D",
+            "Reconstruction"
+          ]
+        },
+        {
+          "title": "DiFF3R: feed-forward 3D reconstruction that fills in what passers-by hide",
+          "url": "https://cvlab-kaist.github.io/DiFF3R/",
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15485.png",
+          "img_alt": "DiFF3R thumbnail",
+          "caption": "DiFF3R (HF Daily Papers thumbnail)",
+          "body": "KAIST treats transient objects as a completion problem inside a 3D foundation model's feature space: a flow-matching model moves distractor-corrupted tokens toward clean ones using the other views, so the static scene behind people and cars is recovered instead of left as holes (<a href=\"https://arxiv.org/abs/2612.15485\">paper</a>, <a href=\"https://cvlab-kaist.github.io/DiFF3R/\">project</a>). Handy for capturing real spaces for sim while they are in use.",
+          "byline": "KAIST AI · paper Dec 9, 2026 (on HF Daily Dec 10)",
+          "refs": [
+            [
+              "Paper",
+              "https://arxiv.org/abs/2612.15485"
+            ],
+            [
+              "HF",
+              "https://huggingface.co/papers/2612.15485"
+            ],
+            [
+              "Project",
+              "https://cvlab-kaist.github.io/DiFF3R/"
+            ]
+          ],
+          "badges": [
+            [
+              "▲ 21 HF upvotes",
+              "https://huggingface.co/papers/2612.15485",
+              "hf"
+            ]
+          ],
+          "tags": [
+            "3D",
+            "Real-to-sim"
+          ]
+        }
       ]
-     ],
-     "badges": [
-      [
-       "▲ 35 HF upvotes",
-       "https://huggingface.co/papers/2612.17172",
-       "hf"
-      ],
-      [
-       "♥ 23 likes · 1,115 views on X · @HuggingPapers",
-       "https://x.com/HuggingPapers/status/2131241126359347218",
-       "x"
-      ],
-      [
-       "✓ Code released",
-       "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder",
-       "code"
-      ]
-     ],
-     "tags": [
-      "Robot agent",
-      "Code as policy"
-     ]
     },
     {
-     "title": "Kairos 3.2 open-sourced: a 14B world-action model pretrained on 200K hours of egocentric video",
-     "url": "https://kairos-agi.github.io/kairos32_website/",
-     "img": "https://kairos-agi.github.io/kairos32_website/static/figures/fig01.png",
-     "img_alt": "Kairos 3.2 overview figure",
-     "caption": "Kairos 3.2 overview (ACE Robotics project page)",
-     "body": "ACE Robotics (Daxiao) <a href=\"https://www.newswire.com/newsroom/en/computers-technology-and-internet/ace-robotics-open-sources-kairos-3.2-a-world-action-model-that-learns-z-1551037\">announced the open release on Dec 9</a>: <a href=\"https://github.com/kairos-agi/kairos32\">code</a> plus <a href=\"https://huggingface.co/collections/ACERobotics/kairos32\">14B Base and Generalist weights</a>, with post-training from any LeRobot dataset. It pairs a frozen Qwen3.5-9B with a 4.05B video DiT and a 1.24B action DiT. On a Unitree G1 with Linker hands, scaling egocentric pretraining from 50K to 200K hours lifted average few-shot success from 46.4% to 75.0%; with one human demo video, coffee pouring went from 0% to 70% (<a href=\"https://arxiv.org/abs/2612.00978\">tech report</a>; company-reported). <a href=\"https://x.com/ace_robotics/status/2130953403245498674\">Launch post</a>.",
-     "stat": "96.5% LIBERO-Plus · 91.3% RoboTwin 2.0 · 84.2% RoboCasa50 with the JiL agent (company-reported)",
-     "byline": "ACE Robotics · open release Dec 9, 2026 (tech report Nov 30; HF Daily Dec 10)",
-     "refs": [
-      [
-       "Tech report",
-       "https://arxiv.org/abs/2612.00978"
-      ],
-      [
-       "HF",
-       "https://huggingface.co/papers/2612.00978"
-      ],
-      [
-       "GitHub",
-       "https://github.com/kairos-agi/kairos32"
-      ],
-      [
-       "Weights",
-       "https://huggingface.co/collections/ACERobotics/kairos32"
-      ],
-      [
-       "X",
-       "https://x.com/ace_robotics/status/2130953403245498674"
+      "heading": "VLAs & Robot Policies",
+      "intro": "World-action models trained on human video, tactile signals and code.",
+      "items": [
+        {
+          "title": "PyRUA-Coder 1.0: an open 27B robot-use agent that acts, reasons and remembers in code",
+          "url": "https://dagroup-pku.github.io/PyRUA-Lean/coder/",
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17172.png",
+          "img_alt": "PyRUA-Coder thumbnail",
+          "caption": "PyRUA-Coder 1.0 (HF Daily Papers thumbnail)",
+          "body": "Peking University's DAGroup argues code-based actions make most chain-of-thought redundant: executable code already carries spatial and temporal structure, so they add only line-level \"residual contextual\" annotations. Per <a href=\"https://x.com/HuggingPapers/status/2131241136392130847\">@HuggingPapers</a>, the 27B model is simulation-trained, uses 18–45× fewer tokens than a same-size reasoning agent, takes about 1 s per turn and runs zero-shot on an unseen real dual-arm robot (<a href=\"https://arxiv.org/abs/2612.17172\">paper</a>, <a href=\"https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder\">code</a>). Paper-reported numbers.",
+          "stat": "27B · 18–45× fewer tokens · ~1 s per turn (paper-reported)",
+          "byline": "Peking University DAGroup · paper Dec 10, 2026",
+          "refs": [
+            [
+              "Paper",
+              "https://arxiv.org/abs/2612.17172"
+            ],
+            [
+              "HF",
+              "https://huggingface.co/papers/2612.17172"
+            ],
+            [
+              "Project",
+              "https://dagroup-pku.github.io/PyRUA-Lean/coder/"
+            ],
+            [
+              "Code",
+              "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder"
+            ],
+            [
+              "X",
+              "https://x.com/HuggingPapers/status/2131241126359347218"
+            ]
+          ],
+          "badges": [
+            [
+              "▲ 35 HF upvotes",
+              "https://huggingface.co/papers/2612.17172",
+              "hf"
+            ],
+            [
+              "♥ 23 likes · 1,115 views on X · @HuggingPapers",
+              "https://x.com/HuggingPapers/status/2131241126359347218",
+              "x"
+            ],
+            [
+              "✓ Code released",
+              "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder",
+              "code"
+            ]
+          ],
+          "tags": [
+            "Robot agent",
+            "Code as policy"
+          ]
+        },
+        {
+          "title": "Kairos 3.2 open-sourced: a 14B world-action model pretrained on 200K hours of egocentric video",
+          "url": "https://kairos-agi.github.io/kairos32_website/",
+          "img": "https://kairos-agi.github.io/kairos32_website/static/figures/fig01.png",
+          "img_alt": "Kairos 3.2 overview figure",
+          "caption": "Kairos 3.2 overview (ACE Robotics project page)",
+          "body": "ACE Robotics (Daxiao) <a href=\"https://www.newswire.com/newsroom/en/computers-technology-and-internet/ace-robotics-open-sources-kairos-3.2-a-world-action-model-that-learns-z-1551037\">announced the open release on Dec 9</a>: <a href=\"https://github.com/kairos-agi/kairos32\">code</a> plus <a href=\"https://huggingface.co/collections/ACERobotics/kairos32\">14B Base and Generalist weights</a>, with post-training from any LeRobot dataset. It pairs a frozen Qwen3.5-9B with a 4.05B video DiT and a 1.24B action DiT. On a Unitree G1 with Linker hands, scaling egocentric pretraining from 50K to 200K hours lifted average few-shot success from 46.4% to 75.0%; with one human demo video, coffee pouring went from 0% to 70% (<a href=\"https://arxiv.org/abs/2612.00978\">tech report</a>; company-reported). <a href=\"https://x.com/ace_robotics/status/2130953403245498674\">Launch post</a>.",
+          "stat": "96.5% LIBERO-Plus · 91.3% RoboTwin 2.0 · 84.2% RoboCasa50 with the JiL agent (company-reported)",
+          "byline": "ACE Robotics · open release Dec 9, 2026 (tech report Nov 30; HF Daily Dec 10)",
+          "refs": [
+            [
+              "Tech report",
+              "https://arxiv.org/abs/2612.00978"
+            ],
+            [
+              "HF",
+              "https://huggingface.co/papers/2612.00978"
+            ],
+            [
+              "GitHub",
+              "https://github.com/kairos-agi/kairos32"
+            ],
+            [
+              "Weights",
+              "https://huggingface.co/collections/ACERobotics/kairos32"
+            ],
+            [
+              "X",
+              "https://x.com/ace_robotics/status/2130953403245498674"
+            ]
+          ],
+          "badges": [
+            [
+              "▲ 32 HF upvotes",
+              "https://huggingface.co/papers/2612.00978",
+              "hf"
+            ],
+            [
+              "★ 59 GitHub stars",
+              "https://github.com/kairos-agi/kairos32",
+              "gh"
+            ],
+            [
+              "✓ Weights & code released",
+              "https://huggingface.co/collections/ACERobotics/kairos32",
+              "code"
+            ]
+          ],
+          "tags": [
+            "World-action model",
+            "Humanoid"
+          ]
+        },
+        {
+          "title": "HWM-0: Horizon Robotics' first embodied world model, trained on 107K hours of interaction",
+          "url": "https://horizonrobotics.github.io/HWM/",
+          "img": "https://horizonrobotics.github.io/HWM/assets/media/overview/hwm-0-share.jpg",
+          "img_alt": "HWM-0 overview",
+          "caption": "HWM-0 share image (Horizon Robotics)",
+          "body": "Horizon Robotics' robot lab <a href=\"https://www.horizon.auto/news/technology/491\">released HWM-0 on Dec 9</a>: one model for embodied understanding, world prediction and action, with the action branch reading the world-prediction latents directly instead of waiting for a full future video. Training mixes about 98K hours of egocentric human video, 7K hours of real robot data across 15 embodiments and 2.2K hours of sim, plus about 120M VQA samples. Horizon reports it beat the listed baselines on eight sim benchmarks and averaged 75.75% task progress on eight standard DROID real-robot tasks (<a href=\"https://horizonrobotics.github.io/HWM/\">project</a>, <a href=\"https://github.com/HorizonRobotics/HWM\">GitHub</a>; company-reported).",
+          "stat": "~107K h training data · 15 robot embodiments · 75.75% avg progress on 8 DROID tasks (company-reported)",
+          "byline": "Horizon Robotics · Dec 9, 2026",
+          "refs": [
+            [
+              "Project",
+              "https://horizonrobotics.github.io/HWM/"
+            ],
+            [
+              "GitHub",
+              "https://github.com/HorizonRobotics/HWM"
+            ],
+            [
+              "Announcement",
+              "https://www.horizon.auto/news/technology/491"
+            ]
+          ],
+          "badges": [
+            [
+              "★ 14 GitHub stars",
+              "https://github.com/HorizonRobotics/HWM",
+              "gh"
+            ]
+          ],
+          "tags": [
+            "World-action model",
+            "Manipulation"
+          ]
+        },
+        {
+          "title": "TouchWAM: an open tactile world-action model for dexterous hands, with 1,100+ hours of data",
+          "url": "https://touchwam.phanes-ai.com/",
+          "img": "https://raw.githubusercontent.com/PhanesAI/TouchWAM/main/assets/repo_images/teaser.png",
+          "img_alt": "TouchWAM teaser",
+          "caption": "TouchWAM overview (PhanesAI GitHub)",
+          "body": "PHANES AI and HIT Shenzhen map optical gel images, pressure grids and 3-axis force points from different sensors onto 67 shared hand regions, and different hands onto 24 joint slots, so one Wan2.2-based video + action + tactile model can train across 29 data sources (8,048 h). The <a href=\"https://x.com/PhanesAItech/status/2130849698336698468\">Dec 10 launch post</a> claims #1 on four sim benchmarks and a 60.1% average on 10 real tasks. Released: <a href=\"https://github.com/PhanesAI/TouchWAM\">code</a>, <a href=\"https://huggingface.co/collections/PHANES-AI/touchwam-models\">checkpoints</a> (including DexJoCo/MuJoCo and Isaac Lab ones) and <a href=\"https://huggingface.co/collections/PHANES-AI/touchwam-datasets\">an initial 1,100+ h of LeRobot datasets</a> (<a href=\"https://arxiv.org/abs/2612.09653\">paper</a>).",
+          "stat": "8,048 h pretraining · 67 tactile regions · 24 hand slots (team-reported)",
+          "byline": "PHANES AI + HIT (Shenzhen) · paper Dec 6; open release announced Dec 10, 2026",
+          "refs": [
+            [
+              "Paper",
+              "https://arxiv.org/abs/2612.09653"
+            ],
+            [
+              "HF",
+              "https://huggingface.co/papers/2612.09653"
+            ],
+            [
+              "GitHub",
+              "https://github.com/PhanesAI/TouchWAM"
+            ],
+            [
+              "Models",
+              "https://huggingface.co/collections/PHANES-AI/touchwam-models"
+            ],
+            [
+              "X",
+              "https://x.com/PhanesAItech/status/2130849698336698468"
+            ]
+          ],
+          "badges": [
+            [
+              "★ 92 GitHub stars",
+              "https://github.com/PhanesAI/TouchWAM",
+              "gh"
+            ],
+            [
+              "▲ 20 HF upvotes",
+              "https://huggingface.co/papers/2612.09653",
+              "hf"
+            ],
+            [
+              "✓ Weights, data & code",
+              "https://huggingface.co/collections/PHANES-AI/touchwam-models",
+              "code"
+            ]
+          ],
+          "tags": [
+            "Tactile",
+            "Dexterous hands"
+          ]
+        },
+        {
+          "title": "VR4WAM: 100+ world-action models trained to find the best visual state space",
+          "url": "https://robbyant-research.github.io/VR4WAM/",
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.12528.png",
+          "img_alt": "VR4WAM thumbnail",
+          "caption": "Exploring Visual Representations for WAMs (HF thumbnail)",
+          "body": "Robbyant trained more than 100 same-architecture world-action models from scratch, changing only the latent space they predict in. Representation latents from pretrained encoders beat video/image-generator reconstruction latents, mostly out of domain, and a second space helps as a training target, not as an input (<a href=\"https://arxiv.org/abs/2612.12528\">paper</a>, <a href=\"https://github.com/robbyant-research/VR4WAM\">code and models</a>). A useful ablation for anyone picking a WAM backbone.",
+          "byline": "Robbyant Research · paper Dec 9, 2026 (on HF Daily Dec 10)",
+          "refs": [
+            [
+              "Paper",
+              "https://arxiv.org/abs/2612.12528"
+            ],
+            [
+              "HF",
+              "https://huggingface.co/papers/2612.12528"
+            ],
+            [
+              "Project",
+              "https://robbyant-research.github.io/VR4WAM/"
+            ],
+            [
+              "GitHub",
+              "https://github.com/robbyant-research/VR4WAM"
+            ]
+          ],
+          "badges": [
+            [
+              "▲ 17 HF upvotes",
+              "https://huggingface.co/papers/2612.12528",
+              "hf"
+            ],
+            [
+              "★ 14 GitHub stars",
+              "https://github.com/robbyant-research/VR4WAM",
+              "gh"
+            ],
+            [
+              "✓ Code released",
+              "https://github.com/robbyant-research/VR4WAM",
+              "code"
+            ]
+          ],
+          "tags": [
+            "World-action model",
+            "Ablation"
+          ]
+        }
       ]
-     ],
-     "badges": [
-      [
-       "▲ 32 HF upvotes",
-       "https://huggingface.co/papers/2612.00978",
-       "hf"
-      ],
-      [
-       "★ 59 GitHub stars",
-       "https://github.com/kairos-agi/kairos32",
-       "gh"
-      ],
-      [
-       "✓ Weights & code released",
-       "https://huggingface.co/collections/ACERobotics/kairos32",
-       "code"
-      ]
-     ],
-     "tags": [
-      "World-action model",
-      "Humanoid"
-     ]
     },
     {
-     "title": "HWM-0: Horizon Robotics' first embodied world model, trained on 107K hours of interaction",
-     "url": "https://horizonrobotics.github.io/HWM/",
-     "img": "https://horizonrobotics.github.io/HWM/assets/media/overview/hwm-0-share.jpg",
-     "img_alt": "HWM-0 overview",
-     "caption": "HWM-0 share image (Horizon Robotics)",
-     "body": "Horizon Robotics' robot lab <a href=\"https://www.horizon.auto/news/technology/491\">released HWM-0 on Dec 9</a>: one model for embodied understanding, world prediction and action, with the action branch reading the world-prediction latents directly instead of waiting for a full future video. Training mixes about 98K hours of egocentric human video, 7K hours of real robot data across 15 embodiments and 2.2K hours of sim, plus about 120M VQA samples. Horizon reports it beat the listed baselines on eight sim benchmarks and averaged 75.75% task progress on eight standard DROID real-robot tasks (<a href=\"https://horizonrobotics.github.io/HWM/\">project</a>, <a href=\"https://github.com/HorizonRobotics/HWM\">GitHub</a>; company-reported).",
-     "stat": "~107K h training data · 15 robot embodiments · 75.75% avg progress on 8 DROID tasks (company-reported)",
-     "byline": "Horizon Robotics · Dec 9, 2026",
-     "refs": [
-      [
-       "Project",
-       "https://horizonrobotics.github.io/HWM/"
-      ],
-      [
-       "GitHub",
-       "https://github.com/HorizonRobotics/HWM"
-      ],
-      [
-       "Announcement",
-       "https://www.horizon.auto/news/technology/491"
+      "heading": "Sim & Robot Learning / Data",
+      "intro": "Newton and MuJoCo updates, faster camera sims, sim-to-real rendering, human data.",
+      "items": [
+        {
+          "title": "Newton 1.9: tactile sensors, electrical actuator models, MuJoCo 4.1 deformables and OptiX cameras",
+          "url": "https://github.com/newton-physics/newton/releases/tag/v1.9.0",
+          "img": "https://opengraph.githubassets.com/aef17abdf5fbdea57960bb735ef6083bd6776f807338c77910c69f407fe4f938/newton-physics/newton/releases/tag/v1.9.0",
+          "img_alt": "Newton v1.9.0 release card",
+          "caption": "Newton v1.9.0 release (GitHub)",
+          "body": "The GPU physics engine behind Isaac Lab's Newton backend shipped <a href=\"https://github.com/newton-physics/newton/releases/tag/v1.9.0\">v1.9.0</a> on Dec 10. New: an experimental <code>SensorTactile</code> that reports per-taxel skin deformation (with a peg-insertion hand example), DC motor and shared battery models so robots feel supply sag and backlash, deformables simulated as MuJoCo 4.1 flexes next to rigid bodies, per-shape torsional/rolling friction, and an OptiX ray-tracing camera that used 2.6–6× less GPU time than the Warp BVH backend in the team's benchmarks. MuJoCo Warp 4.1 raises G1 steps per second by 22%. <a href=\"https://github.com/isaac-sim/IsaacLab/blob/main/source/isaaclab_newton/docs/CHANGELOG.rst\">Isaac Lab’s isaaclab_newton 22.0.0</a> followed the same day.",
+          "stat": "+22% G1 steps/s (MuJoCo Warp 4.1) · OptiX rendering 2.6–6× less GPU time (project benchmarks)",
+          "byline": "Newton (NVIDIA, Google DeepMind, Disney Research) · Dec 10, 2026",
+          "refs": [
+            [
+              "Release",
+              "https://github.com/newton-physics/newton/releases/tag/v1.9.0"
+            ],
+            [
+              "Changelog",
+              "https://github.com/newton-physics/newton/blob/main/CHANGELOG.md"
+            ],
+            [
+              "Isaac Lab changelog",
+              "https://github.com/isaac-sim/IsaacLab/blob/main/source/isaaclab_newton/docs/CHANGELOG.rst"
+            ]
+          ],
+          "badges": [
+            [
+              "★ 6,108 GitHub stars",
+              "https://github.com/newton-physics/newton",
+              "gh"
+            ],
+            [
+              "✓ Open source (Apache-2.0)",
+              "https://github.com/newton-physics/newton",
+              "code"
+            ]
+          ],
+          "tags": [
+            "Newton",
+            "Isaac Lab",
+            "MuJoCo"
+          ]
+        },
+        {
+          "title": "MuJoCo Playground: multi-asset worlds, and a pixels-only YAM pick trained on 100+ objects",
+          "url": "https://github.com/google-deepmind/mujoco_playground/tree/main/mujoco_playground/tasks/manipulation/pick_mesh",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2131127855857942528/img/n7CH_TNFssYPyHqQ.jpg",
+          "img_alt": "MuJoCo Playground multi-world YAM pick",
+          "caption": "Multi-world YAM pick in MuJoCo Studio (video still, @officialtonyma on X)",
+          "body": "MuJoCo Playground added <a href=\"https://github.com/google-deepmind/mujoco_playground/tree/main/mujoco_playground/tasks/manipulation/pick_mesh\">an open-source example</a> where each parallel world can hold a different asset: a cup in one world becomes a spoon or a toy after reset. The new YAM-arm pick policy is trained in sim from pixels only across 100+ objects, and NVIDIA's OptiX integration lets training converge in about 6 minutes, per <a href=\"https://x.com/officialtonyma/status/2131129055181500645\">the announcement</a>. A ready-made demo template for domain-randomized grasping.",
+          "stat": "100+ objects · pixels-only policy · ~6 min to converge with OptiX (author-reported)",
+          "byline": "Google DeepMind MuJoCo team + NVIDIA · Dec 10, 2026",
+          "refs": [
+            [
+              "Code",
+              "https://github.com/google-deepmind/mujoco_playground/tree/main/mujoco_playground/tasks/manipulation/pick_mesh"
+            ],
+            [
+              "X",
+              "https://x.com/officialtonyma/status/2131129055181500645"
+            ]
+          ],
+          "badges": [
+            [
+              "♥ 14 likes · 4,693 views on X · @officialtonyma",
+              "https://x.com/officialtonyma/status/2131129055181500645",
+              "x"
+            ],
+            [
+              "★ 2,385 GitHub stars",
+              "https://github.com/google-deepmind/mujoco_playground",
+              "gh"
+            ],
+            [
+              "✓ Code released",
+              "https://github.com/google-deepmind/mujoco_playground/tree/main/mujoco_playground/tasks/manipulation/pick_mesh",
+              "code"
+            ]
+          ],
+          "tags": [
+            "MuJoCo Playground",
+            "Manipulation"
+          ]
+        },
+        {
+          "title": "SpatialRT: a pure-CUDA renderer for 65,535 camera-equipped sim worlds on one GPU",
+          "url": "https://www.spatialrt.com/",
+          "img": "https://spatialrt.com/media/wall/hero.jpg?v=r4",
+          "img_alt": "SpatialRT hero",
+          "caption": "SpatialRT / SpatialWorld (project page)",
+          "body": "Shanghai AI Lab's SpatialRT separates rendering from physics: static geometry and baked lighting compile into one shared GPU cache, and robots stepped by any physics backend (Isaac Lab, MuJoCo, AirSim, UE5) are composited in by depth. The authors report up to 65,535 worlds and 1.01M FPS peak on one RTX 4090, and 208×–2,466× single-GPU speedups over UE 5.8.2, MuJoCo+EGL and Isaac Sim 6.2 RTX on indoor scenes. It ships with SpatialWorld, linking streets and airspace to 17,288 enterable two-story venues (<a href=\"https://arxiv.org/abs/2612.14607\">paper</a>, <a href=\"https://github.com/xkqin/SpatialRT\">GitHub</a>, <a href=\"https://x.com/QinXukun/status/2131055535164375096\">author thread</a>; self-run benchmarks).",
+          "stat": "65,535 worlds · 1.01M FPS peak on one RTX 4090 (author benchmarks)",
+          "byline": "Shanghai AI Laboratory (IPEC) · paper Dec 9, released Dec 10, 2026",
+          "refs": [
+            [
+              "Paper",
+              "https://arxiv.org/abs/2612.14607"
+            ],
+            [
+              "HF",
+              "https://huggingface.co/papers/2612.14607"
+            ],
+            [
+              "GitHub",
+              "https://github.com/xkqin/SpatialRT"
+            ],
+            [
+              "Project",
+              "https://www.spatialrt.com/"
+            ],
+            [
+              "X",
+              "https://x.com/QinXukun/status/2131055535164375096"
+            ]
+          ],
+          "badges": [
+            [
+              "★ 49 GitHub stars",
+              "https://github.com/xkqin/SpatialRT",
+              "gh"
+            ],
+            [
+              "▲ 13 HF upvotes",
+              "https://huggingface.co/papers/2612.14607",
+              "hf"
+            ],
+            [
+              "✓ Code released (Apache-2.0)",
+              "https://github.com/xkqin/SpatialRT",
+              "code"
+            ]
+          ],
+          "tags": [
+            "Rendering",
+            "Isaac Lab",
+            "MuJoCo"
+          ]
+        },
+        {
+          "title": "RobotDLSS: a one-step diffusion renderer that makes sim frames look like your real lab",
+          "url": "https://allenai.github.io/RobotDLSS/",
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.14021.png",
+          "img_alt": "RobotDLSS thumbnail",
+          "caption": "RobotDLSS (HF Daily Papers thumbnail)",
+          "body": "Ai2's take on DLSS for robotics: give it simulated frames plus a few real reference photos of the target scene and objects, and it outputs pixel-aligned photoreal video at 14.5 FPS on one H100, aimed at closing the visual sim-to-real gap for policy training (<a href=\"https://arxiv.org/abs/2612.14021\">paper</a>, <a href=\"https://github.com/allenai/RobotDLSS\">inference code</a>).",
+          "stat": "14.5 FPS on one H100 (paper-reported)",
+          "byline": "Ai2 · paper Dec 8, 2026 (on HF Daily Dec 10)",
+          "refs": [
+            [
+              "Paper",
+              "https://arxiv.org/abs/2612.14021"
+            ],
+            [
+              "HF",
+              "https://huggingface.co/papers/2612.14021"
+            ],
+            [
+              "Project",
+              "https://allenai.github.io/RobotDLSS/"
+            ],
+            [
+              "GitHub",
+              "https://github.com/allenai/RobotDLSS"
+            ]
+          ],
+          "badges": [
+            [
+              "★ 29 GitHub stars",
+              "https://github.com/allenai/RobotDLSS",
+              "gh"
+            ],
+            [
+              "▲ 3 HF upvotes",
+              "https://huggingface.co/papers/2612.14021",
+              "hf"
+            ],
+            [
+              "✓ Code released",
+              "https://github.com/allenai/RobotDLSS",
+              "code"
+            ]
+          ],
+          "tags": [
+            "Sim-to-real",
+            "Rendering"
+          ]
+        },
+        {
+          "title": "FORM-HOI: NVIDIA's 43.6-hour markerless 4D human–object dataset, retargeted to a humanoid",
+          "url": "https://nvidia-isaac.github.io/FORM-HOI/",
+          "img": "https://nvidia-isaac.github.io/FORM-HOI/assets/figures/teaser.webp",
+          "img_alt": "FORM-HOI teaser",
+          "caption": "FORM-HOI teaser (NVIDIA)",
+          "body": "NVIDIA captured 50 people handling 96 everyday objects in multiview stereo, with no markers or wearables, and auto-annotated whole-body motion plus metric 6-DoF object trajectories at centimeter-level accuracy against mocap. The team retargets the interactions to a humanoid and learns loco-manipulation from them (<a href=\"https://arxiv.org/abs/2612.15683\">paper</a>, <a href=\"https://nvidia-isaac.github.io/FORM-HOI/\">project</a>).",
+          "stat": "43.6 h · 50 subjects · 96 objects",
+          "byline": "NVIDIA · paper Dec 9, 2026 (on HF Daily Dec 11)",
+          "refs": [
+            [
+              "Paper",
+              "https://arxiv.org/abs/2612.15683"
+            ],
+            [
+              "HF",
+              "https://huggingface.co/papers/2612.15683"
+            ],
+            [
+              "Project",
+              "https://nvidia-isaac.github.io/FORM-HOI/"
+            ]
+          ],
+          "badges": [
+            [
+              "▲ 8 HF upvotes",
+              "https://huggingface.co/papers/2612.15683",
+              "hf"
+            ]
+          ],
+          "tags": [
+            "Dataset",
+            "Humanoid"
+          ]
+        }
       ]
-     ],
-     "badges": [
-      [
-       "★ 14 GitHub stars",
-       "https://github.com/HorizonRobotics/HWM",
-       "gh"
-      ]
-     ],
-     "tags": [
-      "World-action model",
-      "Manipulation"
-     ]
     },
     {
-     "title": "TouchWAM: an open tactile world-action model for dexterous hands, with 1,100+ hours of data",
-     "url": "https://touchwam.phanes-ai.com/",
-     "img": "https://raw.githubusercontent.com/PhanesAI/TouchWAM/main/assets/repo_images/teaser.png",
-     "img_alt": "TouchWAM teaser",
-     "caption": "TouchWAM overview (PhanesAI GitHub)",
-     "body": "PHANES AI and HIT Shenzhen map optical gel images, pressure grids and 3-axis force points from different sensors onto 67 shared hand regions, and different hands onto 24 joint slots, so one Wan2.2-based video + action + tactile model can train across 29 data sources (8,048 h). The <a href=\"https://x.com/PhanesAItech/status/2130849698336698468\">Dec 10 launch post</a> claims #1 on four sim benchmarks and a 60.1% average on 10 real tasks. Released: <a href=\"https://github.com/PhanesAI/TouchWAM\">code</a>, <a href=\"https://huggingface.co/collections/PHANES-AI/touchwam-models\">checkpoints</a> (including DexJoCo/MuJoCo and Isaac Lab ones) and <a href=\"https://huggingface.co/collections/PHANES-AI/touchwam-datasets\">an initial 1,100+ h of LeRobot datasets</a> (<a href=\"https://arxiv.org/abs/2612.09653\">paper</a>).",
-     "stat": "8,048 h pretraining · 67 tactile regions · 24 hand slots (team-reported)",
-     "byline": "PHANES AI + HIT (Shenzhen) · paper Dec 6; open release announced Dec 10, 2026",
-     "refs": [
-      [
-       "Paper",
-       "https://arxiv.org/abs/2612.09653"
-      ],
-      [
-       "HF",
-       "https://huggingface.co/papers/2612.09653"
-      ],
-      [
-       "GitHub",
-       "https://github.com/PhanesAI/TouchWAM"
-      ],
-      [
-       "Models",
-       "https://huggingface.co/collections/PHANES-AI/touchwam-models"
-      ],
-      [
-       "X",
-       "https://x.com/PhanesAItech/status/2130849698336698468"
+      "heading": "Hardware & Sensors",
+      "intro": "Vendor specs are the vendors' own claims.",
+      "items": [
+        {
+          "title": "AMD Kria AI Robotics Developer Platform opens for orders: 16-core CPU, 50 TOPS NPU, FPGA, 128 GB",
+          "url": "https://www.amd.com/en/blogs/2026/order-the-amd-kria-ai-robotics-developer-platform-now.html",
+          "img": "https://www.amd.com/content/dam/amd/en/images/blogs/designs/5460351-amd-kria-ai-robotics-blog.jpg",
+          "img_alt": "AMD Kria AI Robotics Developer Platform",
+          "caption": "AMD Kria AI Robotics Developer Platform (AMD)",
+          "body": "AMD <a href=\"https://www.amd.com/en/blogs/2026/order-the-amd-kria-ai-robotics-developer-platform-now.html\">opened orders on Dec 10</a> for its robot-brain dev kit: a Kria AI module with the Ryzen AI Embedded X199 (16-core CPU, iGPU up to 40 CUs, NPU up to 50 TOPS) and 128 GB LPDDR5X unified memory, on a carrier card with a Spartan UltraScale+ FPGA and EtherCAT/TSN, CAN-FD, RS485, USB and GMSL camera I/O. Software is the ROCm- and ROS 2-based AMD Robotics Software Suite. The <a href=\"https://www.amd.com/en/products/system-on-modules/kria/ai/robotics-developer-platform.html\">product page</a> lists $5,499 MSRP, a 2-unit limit and a 28-week lead time.",
+          "stat": "$5,499 · 50 TOPS NPU · 128 GB unified memory · 28-week lead time",
+          "byline": "AMD · orders opened Dec 10, 2026",
+          "refs": [
+            [
+              "AMD blog",
+              "https://www.amd.com/en/blogs/2026/order-the-amd-kria-ai-robotics-developer-platform-now.html"
+            ],
+            [
+              "Product page",
+              "https://www.amd.com/en/products/system-on-modules/kria/ai/robotics-developer-platform.html"
+            ],
+            [
+              "X",
+              "https://x.com/AMDembedded/status/2131072763716600245"
+            ]
+          ],
+          "badges": [
+            [
+              "♥ 164 likes · 6,676 views on X · @AMDembedded",
+              "https://x.com/AMDembedded/status/2131072763716600245",
+              "x"
+            ]
+          ],
+          "tags": [
+            "Compute",
+            "Robot brain"
+          ]
+        },
+        {
+          "title": "Stereolabs Neural Depth Gen 4 (ZED SDK 5.6) and IP69K ZED R cameras",
+          "url": "https://www.stereolabs.com/en-eu/blog/neural-depth-gen-4-neural-max",
+          "img": "https://cdn.sanity.io/images/s18ewfw4/staging/7da42dafd542a731fbe8f7b6c1a65aa3440c6786-1400x1400.webp?rect=0,333,1400,735&w=1200&h=630",
+          "img_alt": "Stereolabs Neural Depth Gen 4",
+          "caption": "Neural Depth Gen 4 (Stereolabs)",
+          "body": "On Dec 9 Stereolabs shipped <a href=\"https://www.stereolabs.com/en-eu/blog/neural-depth-gen-4-neural-max\">Neural Depth Gen 4</a> in ZED SDK 5.6. Its new Neural Max mode runs at 65 ms per frame on Jetson AGX Thor (FP8), with 84.3% of pixels within 5% and 59.1% within 1% of true depth on 1,400 rendered frames; Stereolabs says that matches NVIDIA Fast-FoundationStereo's speed with 17 points more pixels within 1%. Same day: the <a href=\"https://www.stereolabs.com/blog/stereolabs-launches-zed-r-series-rugged-ai-cameras-for-off-road-and-industrial-machines\">ZED R series</a>, IP69K GMSL2 stereo and mono cameras for heavy machines (Sony ISX031 120 dB HDR, up to 28 m HDR stereo depth, from $449). Vendor-run evals.",
+          "stat": "65 ms/frame on Jetson AGX Thor · 59.1% of pixels within 1% depth error (vendor eval) · ZED R from $449",
+          "byline": "Stereolabs (Ouster) · Dec 9, 2026",
+          "refs": [
+            [
+              "Neural Depth Gen 4",
+              "https://www.stereolabs.com/en-eu/blog/neural-depth-gen-4-neural-max"
+            ],
+            [
+              "ZED R",
+              "https://www.stereolabs.com/blog/stereolabs-launches-zed-r-series-rugged-ai-cameras-for-off-road-and-industrial-machines"
+            ]
+          ],
+          "badges": [],
+          "tags": [
+            "Depth camera",
+            "Stereo"
+          ]
+        },
+        {
+          "title": "Hyperhands F1: a 37-DoF tendon-driven hand with pin-free joints, shown at GITEX",
+          "url": "https://tbreak.com/hyperhands-f1-robotic-hand-gitex-dubai/",
+          "img": "https://i0.wp.com/tbreak.com/wp-content/uploads/2026/12/hyperhands-f1-robotic-hand-gitex-dubai.jpg?fit=1200%2C675&ssl=1",
+          "img_alt": "Hyperhands F1 hand",
+          "caption": "Hyperhands F1 at GITEX Global 2026 (tbreak)",
+          "body": "Chinese startup Hyperhands made the F1's first overseas showing at GITEX Global in Dubai: 37 degrees of freedom, tendon drive, pin-free flexible joints meant to survive impacts, and individual tendons that swap in about three minutes, per <a href=\"https://tbreak.com/hyperhands-f1-robotic-hand-gitex-dubai/\">tbreak</a>. The lighter L1 is listed at about 610 g, up to 25 kg payload and a 0.2 s full open-close cycle. No price or ship date yet.",
+          "stat": "F1: 37 DoF · L1: ~610 g, 25 kg payload, 0.2 s cycle (company specs)",
+          "byline": "Hyperhands · GITEX Dubai, Dec 9–10, 2026",
+          "refs": [
+            [
+              "tbreak",
+              "https://tbreak.com/hyperhands-f1-robotic-hand-gitex-dubai/"
+            ],
+            [
+              "X: @droidhunt",
+              "https://x.com/droidhunt/status/2131001787825938660"
+            ]
+          ],
+          "badges": [],
+          "tags": [
+            "Dexterous hand"
+          ]
+        }
       ]
-     ],
-     "badges": [
-      [
-       "★ 92 GitHub stars",
-       "https://github.com/PhanesAI/TouchWAM",
-       "gh"
-      ],
-      [
-       "▲ 20 HF upvotes",
-       "https://huggingface.co/papers/2612.09653",
-       "hf"
-      ],
-      [
-       "✓ Weights, data & code",
-       "https://huggingface.co/collections/PHANES-AI/touchwam-models",
-       "code"
-      ]
-     ],
-     "tags": [
-      "Tactile",
-      "Dexterous hands"
-     ]
-    },
-    {
-     "title": "VR4WAM: 100+ world-action models trained to find the best visual state space",
-     "url": "https://robbyant-research.github.io/VR4WAM/",
-     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.12528.png",
-     "img_alt": "VR4WAM thumbnail",
-     "caption": "Exploring Visual Representations for WAMs (HF thumbnail)",
-     "body": "Robbyant trained more than 100 same-architecture world-action models from scratch, changing only the latent space they predict in. Representation latents from pretrained encoders beat video/image-generator reconstruction latents, mostly out of domain, and a second space helps as a training target, not as an input (<a href=\"https://arxiv.org/abs/2612.12528\">paper</a>, <a href=\"https://github.com/robbyant-research/VR4WAM\">code and models</a>). A useful ablation for anyone picking a WAM backbone.",
-     "byline": "Robbyant Research · paper Dec 9, 2026 (on HF Daily Dec 10)",
-     "refs": [
-      [
-       "Paper",
-       "https://arxiv.org/abs/2612.12528"
-      ],
-      [
-       "HF",
-       "https://huggingface.co/papers/2612.12528"
-      ],
-      [
-       "Project",
-       "https://robbyant-research.github.io/VR4WAM/"
-      ],
-      [
-       "GitHub",
-       "https://github.com/robbyant-research/VR4WAM"
-      ]
-     ],
-     "badges": [
-      [
-       "▲ 17 HF upvotes",
-       "https://huggingface.co/papers/2612.12528",
-       "hf"
-      ],
-      [
-       "★ 14 GitHub stars",
-       "https://github.com/robbyant-research/VR4WAM",
-       "gh"
-      ],
-      [
-       "✓ Code released",
-       "https://github.com/robbyant-research/VR4WAM",
-       "code"
-      ]
-     ],
-     "tags": [
-      "World-action model",
-      "Ablation"
-     ]
     }
-   ]
-  },
-  {
-   "heading": "Sim & Robot Learning / Data",
-   "intro": "Newton and MuJoCo updates, faster camera sims, sim-to-real rendering, human data.",
-   "items": [
-    {
-     "title": "Newton 1.9: tactile sensors, electrical actuator models, MuJoCo 4.1 deformables and OptiX cameras",
-     "url": "https://github.com/newton-physics/newton/releases/tag/v1.9.0",
-     "img": "https://opengraph.githubassets.com/aef17abdf5fbdea57960bb735ef6083bd6776f807338c77910c69f407fe4f938/newton-physics/newton/releases/tag/v1.9.0",
-     "img_alt": "Newton v1.9.0 release card",
-     "caption": "Newton v1.9.0 release (GitHub)",
-     "body": "The GPU physics engine behind Isaac Lab's Newton backend shipped <a href=\"https://github.com/newton-physics/newton/releases/tag/v1.9.0\">v1.9.0</a> on Dec 10. New: an experimental <code>SensorTactile</code> that reports per-taxel skin deformation (with a peg-insertion hand example), DC motor and shared battery models so robots feel supply sag and backlash, deformables simulated as MuJoCo 4.1 flexes next to rigid bodies, per-shape torsional/rolling friction, and an OptiX ray-tracing camera that used 2.6–6× less GPU time than the Warp BVH backend in the team's benchmarks. MuJoCo Warp 4.1 raises G1 steps per second by 22%. <a href=\"https://github.com/isaac-sim/IsaacLab/blob/main/source/isaaclab_newton/docs/CHANGELOG.rst\">Isaac Lab’s isaaclab_newton 22.0.0</a> followed the same day.",
-     "stat": "+22% G1 steps/s (MuJoCo Warp 4.1) · OptiX rendering 2.6–6× less GPU time (project benchmarks)",
-     "byline": "Newton (NVIDIA, Google DeepMind, Disney Research) · Dec 10, 2026",
-     "refs": [
-      [
-       "Release",
-       "https://github.com/newton-physics/newton/releases/tag/v1.9.0"
-      ],
-      [
-       "Changelog",
-       "https://github.com/newton-physics/newton/blob/main/CHANGELOG.md"
-      ],
-      [
-       "Isaac Lab changelog",
-       "https://github.com/isaac-sim/IsaacLab/blob/main/source/isaaclab_newton/docs/CHANGELOG.rst"
-      ]
-     ],
-     "badges": [
-      [
-       "★ 6,108 GitHub stars",
-       "https://github.com/newton-physics/newton",
-       "gh"
-      ],
-      [
-       "✓ Open source (Apache-2.0)",
-       "https://github.com/newton-physics/newton",
-       "code"
-      ]
-     ],
-     "tags": [
-      "Newton",
-      "Isaac Lab",
-      "MuJoCo"
-     ]
-    },
-    {
-     "title": "MuJoCo Playground: multi-asset worlds, and a pixels-only YAM pick trained on 100+ objects",
-     "url": "https://github.com/google-deepmind/mujoco_playground/tree/main/mujoco_playground/tasks/manipulation/pick_mesh",
-     "img": "https://pbs.twimg.com/amplify_video_thumb/2131127855857942528/img/n7CH_TNFssYPyHqQ.jpg",
-     "img_alt": "MuJoCo Playground multi-world YAM pick",
-     "caption": "Multi-world YAM pick in MuJoCo Studio (video still, @officialtonyma on X)",
-     "body": "MuJoCo Playground added <a href=\"https://github.com/google-deepmind/mujoco_playground/tree/main/mujoco_playground/tasks/manipulation/pick_mesh\">an open-source example</a> where each parallel world can hold a different asset: a cup in one world becomes a spoon or a toy after reset. The new YAM-arm pick policy is trained in sim from pixels only across 100+ objects, and NVIDIA's OptiX integration lets training converge in about 6 minutes, per <a href=\"https://x.com/officialtonyma/status/2131129055181500645\">the announcement</a>. A ready-made demo template for domain-randomized grasping.",
-     "stat": "100+ objects · pixels-only policy · ~6 min to converge with OptiX (author-reported)",
-     "byline": "Google DeepMind MuJoCo team + NVIDIA · Dec 10, 2026",
-     "refs": [
-      [
-       "Code",
-       "https://github.com/google-deepmind/mujoco_playground/tree/main/mujoco_playground/tasks/manipulation/pick_mesh"
-      ],
-      [
-       "X",
-       "https://x.com/officialtonyma/status/2131129055181500645"
-      ]
-     ],
-     "badges": [
-      [
-       "♥ 14 likes · 4,693 views on X · @officialtonyma",
-       "https://x.com/officialtonyma/status/2131129055181500645",
-       "x"
-      ],
-      [
-       "★ 2,385 GitHub stars",
-       "https://github.com/google-deepmind/mujoco_playground",
-       "gh"
-      ],
-      [
-       "✓ Code released",
-       "https://github.com/google-deepmind/mujoco_playground/tree/main/mujoco_playground/tasks/manipulation/pick_mesh",
-       "code"
-      ]
-     ],
-     "tags": [
-      "MuJoCo Playground",
-      "Manipulation"
-     ]
-    },
-    {
-     "title": "SpatialRT: a pure-CUDA renderer for 65,535 camera-equipped sim worlds on one GPU",
-     "url": "https://www.spatialrt.com/",
-     "img": "https://spatialrt.com/media/wall/hero.jpg?v=r4",
-     "img_alt": "SpatialRT hero",
-     "caption": "SpatialRT / SpatialWorld (project page)",
-     "body": "Shanghai AI Lab's SpatialRT separates rendering from physics: static geometry and baked lighting compile into one shared GPU cache, and robots stepped by any physics backend (Isaac Lab, MuJoCo, AirSim, UE5) are composited in by depth. The authors report up to 65,535 worlds and 1.01M FPS peak on one RTX 4090, and 208×–2,466× single-GPU speedups over UE 5.8.2, MuJoCo+EGL and Isaac Sim 6.2 RTX on indoor scenes. It ships with SpatialWorld, linking streets and airspace to 17,288 enterable two-story venues (<a href=\"https://arxiv.org/abs/2612.14607\">paper</a>, <a href=\"https://github.com/xkqin/SpatialRT\">GitHub</a>, <a href=\"https://x.com/QinXukun/status/2131055535164375096\">author thread</a>; self-run benchmarks).",
-     "stat": "65,535 worlds · 1.01M FPS peak on one RTX 4090 (author benchmarks)",
-     "byline": "Shanghai AI Laboratory (IPEC) · paper Dec 9, released Dec 10, 2026",
-     "refs": [
-      [
-       "Paper",
-       "https://arxiv.org/abs/2612.14607"
-      ],
-      [
-       "HF",
-       "https://huggingface.co/papers/2612.14607"
-      ],
-      [
-       "GitHub",
-       "https://github.com/xkqin/SpatialRT"
-      ],
-      [
-       "Project",
-       "https://www.spatialrt.com/"
-      ],
-      [
-       "X",
-       "https://x.com/QinXukun/status/2131055535164375096"
-      ]
-     ],
-     "badges": [
-      [
-       "★ 49 GitHub stars",
-       "https://github.com/xkqin/SpatialRT",
-       "gh"
-      ],
-      [
-       "▲ 13 HF upvotes",
-       "https://huggingface.co/papers/2612.14607",
-       "hf"
-      ],
-      [
-       "✓ Code released (Apache-2.0)",
-       "https://github.com/xkqin/SpatialRT",
-       "code"
-      ]
-     ],
-     "tags": [
-      "Rendering",
-      "Isaac Lab",
-      "MuJoCo"
-     ]
-    },
-    {
-     "title": "RobotDLSS: a one-step diffusion renderer that makes sim frames look like your real lab",
-     "url": "https://allenai.github.io/RobotDLSS/",
-     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.14021.png",
-     "img_alt": "RobotDLSS thumbnail",
-     "caption": "RobotDLSS (HF Daily Papers thumbnail)",
-     "body": "Ai2's take on DLSS for robotics: give it simulated frames plus a few real reference photos of the target scene and objects, and it outputs pixel-aligned photoreal video at 14.5 FPS on one H100, aimed at closing the visual sim-to-real gap for policy training (<a href=\"https://arxiv.org/abs/2612.14021\">paper</a>, <a href=\"https://github.com/allenai/RobotDLSS\">inference code</a>).",
-     "stat": "14.5 FPS on one H100 (paper-reported)",
-     "byline": "Ai2 · paper Dec 8, 2026 (on HF Daily Dec 10)",
-     "refs": [
-      [
-       "Paper",
-       "https://arxiv.org/abs/2612.14021"
-      ],
-      [
-       "HF",
-       "https://huggingface.co/papers/2612.14021"
-      ],
-      [
-       "Project",
-       "https://allenai.github.io/RobotDLSS/"
-      ],
-      [
-       "GitHub",
-       "https://github.com/allenai/RobotDLSS"
-      ]
-     ],
-     "badges": [
-      [
-       "★ 29 GitHub stars",
-       "https://github.com/allenai/RobotDLSS",
-       "gh"
-      ],
-      [
-       "▲ 3 HF upvotes",
-       "https://huggingface.co/papers/2612.14021",
-       "hf"
-      ],
-      [
-       "✓ Code released",
-       "https://github.com/allenai/RobotDLSS",
-       "code"
-      ]
-     ],
-     "tags": [
-      "Sim-to-real",
-      "Rendering"
-     ]
-    },
-    {
-     "title": "FORM-HOI: NVIDIA's 43.6-hour markerless 4D human–object dataset, retargeted to a humanoid",
-     "url": "https://nvidia-isaac.github.io/FORM-HOI/",
-     "img": "https://nvidia-isaac.github.io/FORM-HOI/assets/figures/teaser.webp",
-     "img_alt": "FORM-HOI teaser",
-     "caption": "FORM-HOI teaser (NVIDIA)",
-     "body": "NVIDIA captured 50 people handling 96 everyday objects in multiview stereo, with no markers or wearables, and auto-annotated whole-body motion plus metric 6-DoF object trajectories at centimeter-level accuracy against mocap. The team retargets the interactions to a humanoid and learns loco-manipulation from them (<a href=\"https://arxiv.org/abs/2612.15683\">paper</a>, <a href=\"https://nvidia-isaac.github.io/FORM-HOI/\">project</a>).",
-     "stat": "43.6 h · 50 subjects · 96 objects",
-     "byline": "NVIDIA · paper Dec 9, 2026 (on HF Daily Dec 11)",
-     "refs": [
-      [
-       "Paper",
-       "https://arxiv.org/abs/2612.15683"
-      ],
-      [
-       "HF",
-       "https://huggingface.co/papers/2612.15683"
-      ],
-      [
-       "Project",
-       "https://nvidia-isaac.github.io/FORM-HOI/"
-      ]
-     ],
-     "badges": [
-      [
-       "▲ 8 HF upvotes",
-       "https://huggingface.co/papers/2612.15683",
-       "hf"
-      ]
-     ],
-     "tags": [
-      "Dataset",
-      "Humanoid"
-     ]
-    }
-   ]
-  },
-  {
-   "heading": "Hardware & Sensors",
-   "intro": "Vendor specs are the vendors' own claims.",
-   "items": [
-    {
-     "title": "AMD Kria AI Robotics Developer Platform opens for orders: 16-core CPU, 50 TOPS NPU, FPGA, 128 GB",
-     "url": "https://www.amd.com/en/blogs/2026/order-the-amd-kria-ai-robotics-developer-platform-now.html",
-     "img": "https://www.amd.com/content/dam/amd/en/images/blogs/designs/5460351-amd-kria-ai-robotics-blog.jpg",
-     "img_alt": "AMD Kria AI Robotics Developer Platform",
-     "caption": "AMD Kria AI Robotics Developer Platform (AMD)",
-     "body": "AMD <a href=\"https://www.amd.com/en/blogs/2026/order-the-amd-kria-ai-robotics-developer-platform-now.html\">opened orders on Dec 10</a> for its robot-brain dev kit: a Kria AI module with the Ryzen AI Embedded X199 (16-core CPU, iGPU up to 40 CUs, NPU up to 50 TOPS) and 128 GB LPDDR5X unified memory, on a carrier card with a Spartan UltraScale+ FPGA and EtherCAT/TSN, CAN-FD, RS485, USB and GMSL camera I/O. Software is the ROCm- and ROS 2-based AMD Robotics Software Suite. The <a href=\"https://www.amd.com/en/products/system-on-modules/kria/ai/robotics-developer-platform.html\">product page</a> lists $5,499 MSRP, a 2-unit limit and a 28-week lead time.",
-     "stat": "$5,499 · 50 TOPS NPU · 128 GB unified memory · 28-week lead time",
-     "byline": "AMD · orders opened Dec 10, 2026",
-     "refs": [
-      [
-       "AMD blog",
-       "https://www.amd.com/en/blogs/2026/order-the-amd-kria-ai-robotics-developer-platform-now.html"
-      ],
-      [
-       "Product page",
-       "https://www.amd.com/en/products/system-on-modules/kria/ai/robotics-developer-platform.html"
-      ],
-      [
-       "X",
-       "https://x.com/AMDembedded/status/2131072763716600245"
-      ]
-     ],
-     "badges": [
-      [
-       "♥ 164 likes · 6,676 views on X · @AMDembedded",
-       "https://x.com/AMDembedded/status/2131072763716600245",
-       "x"
-      ]
-     ],
-     "tags": [
-      "Compute",
-      "Robot brain"
-     ]
-    },
-    {
-     "title": "Stereolabs Neural Depth Gen 4 (ZED SDK 5.6) and IP69K ZED R cameras",
-     "url": "https://www.stereolabs.com/en-eu/blog/neural-depth-gen-4-neural-max",
-     "img": "https://cdn.sanity.io/images/s18ewfw4/staging/7da42dafd542a731fbe8f7b6c1a65aa3440c6786-1400x1400.webp?rect=0,333,1400,735&w=1200&h=630",
-     "img_alt": "Stereolabs Neural Depth Gen 4",
-     "caption": "Neural Depth Gen 4 (Stereolabs)",
-     "body": "On Dec 9 Stereolabs shipped <a href=\"https://www.stereolabs.com/en-eu/blog/neural-depth-gen-4-neural-max\">Neural Depth Gen 4</a> in ZED SDK 5.6. Its new Neural Max mode runs at 65 ms per frame on Jetson AGX Thor (FP8), with 84.3% of pixels within 5% and 59.1% within 1% of true depth on 1,400 rendered frames; Stereolabs says that matches NVIDIA Fast-FoundationStereo's speed with 17 points more pixels within 1%. Same day: the <a href=\"https://www.stereolabs.com/blog/stereolabs-launches-zed-r-series-rugged-ai-cameras-for-off-road-and-industrial-machines\">ZED R series</a>, IP69K GMSL2 stereo and mono cameras for heavy machines (Sony ISX031 120 dB HDR, up to 28 m HDR stereo depth, from $449). Vendor-run evals.",
-     "stat": "65 ms/frame on Jetson AGX Thor · 59.1% of pixels within 1% depth error (vendor eval) · ZED R from $449",
-     "byline": "Stereolabs (Ouster) · Dec 9, 2026",
-     "refs": [
-      [
-       "Neural Depth Gen 4",
-       "https://www.stereolabs.com/en-eu/blog/neural-depth-gen-4-neural-max"
-      ],
-      [
-       "ZED R",
-       "https://www.stereolabs.com/blog/stereolabs-launches-zed-r-series-rugged-ai-cameras-for-off-road-and-industrial-machines"
-      ]
-     ],
-     "badges": [],
-     "tags": [
-      "Depth camera",
-      "Stereo"
-     ]
-    },
-    {
-     "title": "Hyperhands F1: a 37-DoF tendon-driven hand with pin-free joints, shown at GITEX",
-     "url": "https://tbreak.com/hyperhands-f1-robotic-hand-gitex-dubai/",
-     "img": "https://i0.wp.com/tbreak.com/wp-content/uploads/2026/12/hyperhands-f1-robotic-hand-gitex-dubai.jpg?fit=1200%2C675&ssl=1",
-     "img_alt": "Hyperhands F1 hand",
-     "caption": "Hyperhands F1 at GITEX Global 2026 (tbreak)",
-     "body": "Chinese startup Hyperhands made the F1's first overseas showing at GITEX Global in Dubai: 37 degrees of freedom, tendon drive, pin-free flexible joints meant to survive impacts, and individual tendons that swap in about three minutes, per <a href=\"https://tbreak.com/hyperhands-f1-robotic-hand-gitex-dubai/\">tbreak</a>. The lighter L1 is listed at about 610 g, up to 25 kg payload and a 0.2 s full open-close cycle. No price or ship date yet.",
-     "stat": "F1: 37 DoF · L1: ~610 g, 25 kg payload, 0.2 s cycle (company specs)",
-     "byline": "Hyperhands · GITEX Dubai, Dec 9–10, 2026",
-     "refs": [
-      [
-       "tbreak",
-       "https://tbreak.com/hyperhands-f1-robotic-hand-gitex-dubai/"
-      ],
-      [
-       "X: @droidhunt",
-       "https://x.com/droidhunt/status/2131001787825938660"
-      ]
-     ],
-     "badges": [],
-     "tags": [
-      "Dexterous hand"
-     ]
-    }
-   ]
-  }
- ],
- "footer": "Compiled Dec 11, 2026 (about 1:45 AM ET) for Latent Worlds DevRel from Hugging Face Daily Papers, arXiv, GitHub, X, lab project pages and vendor/press pages; counts as fetched then. Hacker News, Reddit, YouTube and LinkedIn had no qualifying technical items with counts this window."
+  ],
+  "footer": "Compiled Dec 11, 2026 (about 1:10 AM ET) for Latent Worlds DevRel from Hugging Face Daily Papers, arXiv, GitHub, X, lab project pages and vendor/press pages; counts as fetched then. Hacker News had no qualifying technical items this window."
 }
