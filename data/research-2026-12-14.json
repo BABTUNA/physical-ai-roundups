@@ -1,0 +1,917 @@
+{
+ "kind": "research",
+ "date": "2026-12-14",
+ "date_label": "Monday, December 14, 2026",
+ "title": "Physical AI Research Daily — Dec 14, 2026",
+ "description": "Top 3: Hugging Face Microduck ships (981 X likes), Lento 1.0 open-weight robot agent (38 HF upvotes), MiDiVLA (38 HF upvotes). Plus ETA0-27B, InSpatio-R2S2R, Genesis 1.5.1, MobileRUA, WM4VLA and UMA's 21-DoF hand: 21 papers and launches since Friday.",
+ "og_image": "https://pbs.twimg.com/media/HZWNmAtWAAA9ogh.jpg",
+ "lede": "<strong>Papers and launches only:</strong> 21 releases from Friday through the weekend, ranked by <a href=\"https://huggingface.co/papers\">HF Daily Papers</a> upvotes, GitHub stars and X engagement (stars on the long-running Genesis repo are shown but not used to rank). Open-weight robot agents trained in simulation led the papers, and <a href=\"https://r2s2r.inspatio.com\">InSpatio-R2S2R</a> open-sourced an Isaac Sim + MuJoCo real-to-sim-to-real pipeline.",
+ "top3_heading": "Top 3 today",
+ "top3": [
+  {
+   "title": "Hugging Face Microduck starts shipping: 25 cm open-source biped, 15 motors, $399",
+   "url": "https://x.com/ClementDelangue/status/2131765690029723777",
+   "body": "The most-engaged technical launch of the window: Hugging Face's open-source biped is now shipping at 1,000 units a week.",
+   "refs": [
+    [
+     "X",
+     "https://x.com/ClementDelangue/status/2131765690029723777"
+    ],
+    [
+     "Fathom",
+     "https://www.fathom.news/hugging-face-microduck/"
+    ]
+   ],
+   "meta": "shipping began Dec 12",
+   "badges": [
+    [
+     "♥ 981 likes · 82,659 views on X · @ClementDelangue",
+     "https://x.com/ClementDelangue/status/2131765690029723777",
+     "x"
+    ]
+   ]
+  },
+  {
+   "title": "Lento 1.0: an open-weight 27B robot-use agent trained only in simulation, with 0.89 s decisions",
+   "url": "https://lento-1.github.io",
+   "body": "Top robotics paper on HF Daily Papers for Dec 14: an open-weight robot agent trained only in sim that runs zero-shot on three real robots.",
+   "refs": [
+    [
+     "Paper",
+     "https://arxiv.org/abs/2612.18627"
+    ],
+    [
+     "HF",
+     "https://huggingface.co/papers/2612.18627"
+    ],
+    [
+     "Weights",
+     "https://huggingface.co/RLinf/Lento-1.0"
+    ]
+   ],
+   "meta": "paper Dec 11 (HF Daily Dec 14)",
+   "badges": [
+    [
+     "▲ 38 HF upvotes",
+     "https://huggingface.co/papers/2612.18627",
+     "hf"
+    ],
+    [
+     "✓ Open weights",
+     "https://huggingface.co/RLinf/Lento-1.0",
+     "code"
+    ]
+   ]
+  },
+  {
+   "title": "MiDiVLA: pretrain a VLA on internet video with multi-scale latent actions",
+   "url": "https://weiyu0726.github.io/midivla/",
+   "body": "Tied for top HF upvotes, with code: internet-video latent actions lift real Franka success from 38.7% to 61.7%.",
+   "refs": [
+    [
+     "Paper",
+     "https://arxiv.org/abs/2612.16918"
+    ],
+    [
+     "HF",
+     "https://huggingface.co/papers/2612.16918"
+    ],
+    [
+     "GitHub",
+     "https://github.com/Weiyu0726/MiDiVLA"
+    ]
+   ],
+   "meta": "paper Dec 10 (HF Daily Dec 11)",
+   "badges": [
+    [
+     "▲ 38 HF upvotes",
+     "https://huggingface.co/papers/2612.16918",
+     "hf"
+    ],
+    [
+     "★ 28 GitHub stars",
+     "https://github.com/Weiyu0726/MiDiVLA",
+     "gh"
+    ]
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "heading": "World Models / 3D / SLAM",
+   "intro": "Action-conditioned video worlds, streaming splats and simulatable 3D assets.",
+   "items": [
+    {
+     "title": "Echo-RoboWorld: an action-conditioned video world model that doubles as a robot data platform",
+     "url": "https://waynejin0918.github.io/echo-roboworld-page/",
+     "img": "https://waynejin0918.github.io/echo-roboworld-page/assets/web/overview.webp",
+     "img_alt": "Echo-RoboWorld platform overview",
+     "caption": "Echo-RoboWorld overview (project page)",
+     "body": "HKU MMLab and JD's Joy Future Academy steer a head-camera video world model with bimanual end-effector targets, then audit accepted rollouts into reusable clips that keep the commanded actions and provenance (<a href=\"https://arxiv.org/abs/2612.18985\">paper</a>, <a href=\"https://waynejin0918.github.io/echo-roboworld-page/\">project page</a>). On their new ERWBench it scores 75.32 overall vs 58.79 for DreamDojo; scaling audited windows from 10k to 982k cuts held-out action loss from 0.02561 to 0.00781, and swapping 20% of simulator head views in a RoboTwin fine-tune adds +52 Elo. Inference code is at <a href=\"https://github.com/WayneJin0918/Echo-RoboWorld\">WayneJin0918/Echo-RoboWorld</a>; weights are listed as restricted.",
+     "stat": "ERWBench overall 75.32 vs DreamDojo 58.79 (authors' benchmark)",
+     "byline": "HKU, JD Joy Future Academy et al. · paper Dec 11 (HF Daily Dec 14)",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.18985"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.18985"
+      ],
+      [
+       "Project",
+       "https://waynejin0918.github.io/echo-roboworld-page/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/WayneJin0918/Echo-RoboWorld"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 20 HF upvotes",
+       "https://huggingface.co/papers/2612.18985",
+       "hf"
+      ],
+      [
+       "★ 5 GitHub stars",
+       "https://github.com/WayneJin0918/Echo-RoboWorld",
+       "gh"
+      ]
+     ],
+     "tags": [
+      "World model",
+      "Robot data"
+     ]
+    },
+    {
+     "title": "ReMemSplat: streaming feed-forward Gaussian splatting that remembers what it already built",
+     "url": "https://cvlab-kaist.github.io/ReMemSplat/",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17335.png",
+     "img_alt": "ReMemSplat paper thumbnail",
+     "caption": "ReMemSplat (HF Daily Papers thumbnail)",
+     "body": "Sony and KAIST's ReMemSplat reconstructs long image streams chunk by chunk without re-generating Gaussians for regions it has already seen: it renders a 3D Gaussian spatial memory into the new views, spawns queries only where the scene is new or poorly reconstructed, and refines old tokens with a token-memory retrieval step (<a href=\"https://arxiv.org/abs/2612.17335\">paper</a>, <a href=\"https://cvlab-kaist.github.io/ReMemSplat/\">project page</a>). Across five datasets it beats offline and streaming baselines and scales to sequences where offline methods run out of memory, which is the regime robot mapping lives in. Code: <a href=\"https://github.com/cvlab-kaist/ReMemSplat\">cvlab-kaist/ReMemSplat</a>.",
+     "byline": "Sony, KAIST · paper Dec 10 (HF Daily Dec 11)",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.17335"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.17335"
+      ],
+      [
+       "Project",
+       "https://cvlab-kaist.github.io/ReMemSplat/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/cvlab-kaist/ReMemSplat"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 30 HF upvotes",
+       "https://huggingface.co/papers/2612.17335",
+       "hf"
+      ],
+      [
+       "★ 30 GitHub stars",
+       "https://github.com/cvlab-kaist/ReMemSplat",
+       "gh"
+      ]
+     ],
+     "tags": [
+      "3DGS",
+      "Streaming reconstruction"
+     ]
+    },
+    {
+     "title": "4K4World: a 4K Gaussian scene from fewer than 10 photos in about two seconds",
+     "url": "https://weiyixue999.github.io/4K4World.github.io/",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.01299.png",
+     "img_alt": "4K4World paper thumbnail",
+     "caption": "4K4World (HF Daily Papers thumbnail)",
+     "body": "HKUST's feed-forward model fuses fewer than ten forward-facing 4K images into a sparse, non-uniform frustum voxel grid (fine near the camera, coarse far away), progressively folds in 2K and 4K features, then runs a learned refiner on render-vs-input differences (<a href=\"https://arxiv.org/abs/2612.01299\">paper</a>, <a href=\"https://weiyixue999.github.io/4K4World.github.io/\">project page</a>). Trained only on DL3DV, it beats feed-forward and per-scene-optimization baselines on six datasets. The paper is from Dec 1 but reached HF Daily Papers on Dec 11; code is at <a href=\"https://github.com/weiyixue999/4K4World\">weiyixue999/4K4World</a>.",
+     "byline": "HKUST · paper Dec 1 (HF Daily Dec 11)",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.01299"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.01299"
+      ],
+      [
+       "Project",
+       "https://weiyixue999.github.io/4K4World.github.io/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/weiyixue999/4K4World"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 21 HF upvotes",
+       "https://huggingface.co/papers/2612.01299",
+       "hf"
+      ],
+      [
+       "★ 127 GitHub stars",
+       "https://github.com/weiyixue999/4K4World",
+       "gh"
+      ]
+     ],
+     "tags": [
+      "3DGS",
+      "Feed-forward"
+     ]
+    },
+    {
+     "title": "Planopolis: a semantic 3D city from a single layout and height map",
+     "url": "https://github.com/cvlab-kaist/Planopolis",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16851.png",
+     "img_alt": "Planopolis paper thumbnail",
+     "caption": "Planopolis (HF Daily Papers thumbnail)",
+     "body": "KAIST AI turns a semantic map plus a height map into a detailed semantic urban mesh using cascaded semantic conditioning on a pretrained 3D generator, then uses the mesh's aligned depth and semantics to drive a video diffusion model for text-controllable appearance along camera paths (<a href=\"https://arxiv.org/abs/2612.16851\">paper</a>, <a href=\"https://github.com/cvlab-kaist/Planopolis\">code</a>). For driving-sim builders (CARLA, MetaDrive) this is a route from a 2D plan to a labeled 3D city.",
+     "byline": "KAIST AI · paper Dec 10 (HF Daily Dec 11)",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.16851"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.16851"
+      ],
+      [
+       "GitHub",
+       "https://github.com/cvlab-kaist/Planopolis"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 13 HF upvotes",
+       "https://huggingface.co/papers/2612.16851",
+       "hf"
+      ],
+      [
+       "★ 13 GitHub stars",
+       "https://github.com/cvlab-kaist/Planopolis",
+       "gh"
+      ]
+     ],
+     "tags": [
+      "3D generation",
+      "Driving scenes"
+     ]
+    },
+    {
+     "title": "SuperArt: one consistent superquadric model of an articulated object across all its states",
+     "url": "https://da-eun07.github.io/superart",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10413.png",
+     "img_alt": "SuperArt paper thumbnail",
+     "caption": "SuperArt (HF Daily Papers thumbnail)",
+     "body": "Seoul National University's SuperArt takes point clouds of a drawer or cabinet in several articulation states and jointly recovers a shared superquadric decomposition plus the motion: parts that move together share a screw axis with per-state joint parameters (<a href=\"https://arxiv.org/abs/2612.10413\">paper</a>, <a href=\"https://da-eun07.github.io/superart\">project page</a>). On PartNet-Mobility it matches per-state methods on Chamfer error with less variation across states and gives more accurate articulation estimates, which is what you need to turn scans into simulatable articulated assets. No code link yet.",
+     "byline": "Seoul National University · paper Dec 7 (HF Daily Dec 14)",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.10413"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.10413"
+      ],
+      [
+       "Project",
+       "https://da-eun07.github.io/superart"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 19 HF upvotes",
+       "https://huggingface.co/papers/2612.10413",
+       "hf"
+      ]
+     ],
+     "tags": [
+      "Articulated objects",
+      "Sim assets"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "VLAs & Robot Policies",
+   "intro": "Open robot-use agents trained in sim, video-pretrained VLAs and timing-aware policies.",
+   "items": [
+    {
+     "title": "Lento 1.0: an open-weight 27B robot-use agent trained only in simulation, with 0.89 s decisions",
+     "url": "https://lento-1.github.io",
+     "img": "https://lento-1.github.io/assets/img/lento.png",
+     "img_alt": "Lento 1.0 logo",
+     "caption": "Lento 1.0 (project page)",
+     "body": "Tsinghua, Striding AI and Infinigence argue the interface between a VLM and the robot matters most: too few primitives cause bias, free-form code causes variance, and generalization peaks at a \"Minimal-Complete\" interface of five primitives (<code>ground</code>, <code>move_pose</code>, <code>move_delta</code>, <code>set_gripper</code>, <code>finish</code>) (<a href=\"https://arxiv.org/abs/2612.18627\">paper</a>, <a href=\"https://lento-1.github.io\">project page</a>). Lento 1.0 is Qwen3.8-27B fine-tuned on about 6.6k simulated closed-loop trajectories, with no RL and no real-robot data; across eight sim benchmarks and three physical robots it beats open-weight agents and approaches GPT-6 Astra, at 0.89 s network-excluded latency vs 11.10 s. Weights are at <a href=\"https://huggingface.co/RLinf/Lento-1.0\">RLinf/Lento-1.0</a>, serving code at <a href=\"https://github.com/RLinf/RUAInfer\">RLinf/RUAInfer</a>; launch post on <a href=\"https://x.com/StridingAI/status/2132320057736995053\">X</a>.",
+     "stat": "Most-upvoted robotics paper on HF Daily Papers for Dec 14 at compile time",
+     "byline": "Tsinghua, Striding AI, Infinigence · paper Dec 11 (HF Daily Dec 14)",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.18627"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.18627"
+      ],
+      [
+       "Project",
+       "https://lento-1.github.io"
+      ],
+      [
+       "Weights",
+       "https://huggingface.co/RLinf/Lento-1.0"
+      ],
+      [
+       "RUAInfer",
+       "https://github.com/RLinf/RUAInfer"
+      ],
+      [
+       "X",
+       "https://x.com/StridingAI/status/2132320057736995053"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 38 HF upvotes",
+       "https://huggingface.co/papers/2612.18627",
+       "hf"
+      ],
+      [
+       "✓ Open weights",
+       "https://huggingface.co/RLinf/Lento-1.0",
+       "code"
+      ]
+     ],
+     "tags": [
+      "Robot-use agent",
+      "Sim-to-real"
+     ]
+    },
+    {
+     "title": "MiDiVLA: pretrain a VLA on internet video with multi-scale latent actions",
+     "url": "https://weiyu0726.github.io/midivla/",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16918.png",
+     "img_alt": "MiDiVLA paper thumbnail",
+     "caption": "MiDiVLA (HF Daily Papers thumbnail)",
+     "body": "HIT, NTU, Tsinghua and others learn latent actions from unlabeled video with a multi-scale VQ model that pushes motion into the coarsest 3×3 scale and leaves appearance to the finer scales, then use those nine tokens as pseudo-labels to pretrain a VLA before a small robot-data fine-tune (<a href=\"https://arxiv.org/abs/2612.16918\">paper</a>, <a href=\"https://weiyu0726.github.io/midivla/\">project page</a>). With EgoDex pretraining, average success goes from 52.1% to 64.6% on SimplerEnv and from 38.7% to 61.7% on four real Franka tasks. Code: <a href=\"https://github.com/Weiyu0726/MiDiVLA\">Weiyu0726/MiDiVLA</a>.",
+     "byline": "HIT, NTU, Tsinghua et al. · paper Dec 10 (HF Daily Dec 11)",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.16918"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.16918"
+      ],
+      [
+       "Project",
+       "https://weiyu0726.github.io/midivla/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/Weiyu0726/MiDiVLA"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 38 HF upvotes",
+       "https://huggingface.co/papers/2612.16918",
+       "hf"
+      ],
+      [
+       "★ 28 GitHub stars",
+       "https://github.com/Weiyu0726/MiDiVLA",
+       "gh"
+      ]
+     ],
+     "tags": [
+      "VLA",
+      "Latent actions"
+     ]
+    },
+    {
+     "title": "MobileRUA: a training-free agent for household mobile manipulation, 42% on 100 BEHAVIOR-1K tasks",
+     "url": "https://kaname-madoka18.github.io/mobilerua-page/",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.14377.png",
+     "img_alt": "MobileRUA paper thumbnail",
+     "caption": "MobileRUA (HF Daily Papers thumbnail)",
+     "body": "Peking University's framework drives cross-room search and bimanual manipulation with one multimodal LLM: it paints single-arm reachability masks onto the head camera view, builds a TSDF map online with SLAM, and splits actions into goal-level and motion-level primitives (<a href=\"https://arxiv.org/abs/2612.14377\">paper</a>, <a href=\"https://kaname-madoka18.github.io/mobilerua-page/\">project page</a>). Without per-task training it reaches 42.00% success and a 0.5485 Q-score on 100 BEHAVIOR-1K tasks vs 26.00% and 0.4572 for RoboHarness V2. MIT-licensed code: <a href=\"https://github.com/kaname-madoka18/MobileRUA\">kaname-madoka18/MobileRUA</a>.",
+     "byline": "Peking University · paper Dec 9 (HF Daily Dec 11)",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.14377"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.14377"
+      ],
+      [
+       "Project",
+       "https://kaname-madoka18.github.io/mobilerua-page/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/kaname-madoka18/MobileRUA"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 33 HF upvotes",
+       "https://huggingface.co/papers/2612.14377",
+       "hf"
+      ],
+      [
+       "★ 48 GitHub stars",
+       "https://github.com/kaname-madoka18/MobileRUA",
+       "gh"
+      ]
+     ],
+     "tags": [
+      "Mobile manipulation",
+      "BEHAVIOR-1K"
+     ]
+    },
+    {
+     "title": "WM4VLA: a world model forecasts the future frame so async VLAs act on time (4.18 s → 31.3 ms)",
+     "url": "https://wm4vla.github.io/",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17132.png",
+     "img_alt": "WM4VLA paper thumbnail",
+     "caption": "WM4VLA (HF Daily Papers thumbnail)",
+     "body": "Tsinghua's fix for asynchronous VLA control: a horizon-conditioned, action-conditioned world model predicts the observation the robot will see when the next action chunk actually executes, without generating intermediate frames, and the VLA runs on that forecast (<a href=\"https://arxiv.org/abs/2612.17132\">paper</a>, <a href=\"https://wm4vla.github.io/\">project page</a>). End-to-end acceleration cuts forecast latency from 4.18 s to 31.3 ms on one RTX 4090, and it beats real-time async baselines on Kinetix, Meta-World and a real conveyor-picking task. Apache-2.0 code: <a href=\"https://github.com/ky-ji/WM4VLA\">ky-ji/WM4VLA</a> (AAAI 2027).",
+     "byline": "Tsinghua University et al. · paper Dec 10 (HF Daily Dec 11)",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.17132"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.17132"
+      ],
+      [
+       "Project",
+       "https://wm4vla.github.io/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/ky-ji/WM4VLA"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 24 HF upvotes",
+       "https://huggingface.co/papers/2612.17132",
+       "hf"
+      ],
+      [
+       "★ 25 GitHub stars",
+       "https://github.com/ky-ji/WM4VLA",
+       "gh"
+      ]
+     ],
+     "tags": [
+      "VLA",
+      "Real-time control"
+     ]
+    },
+    {
+     "title": "CollaParte: imitation policies know what to do but not when, if their partner changes pace",
+     "url": "https://worv-ai.github.io/collaparte/",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17541.png",
+     "img_alt": "CollaParte paper thumbnail",
+     "caption": "CollaParte (HF Daily Papers thumbnail)",
+     "body": "maum-ai's benchmark splits bimanual demos so the learned policy controls only the left arm while the right arm acts as a partner that pauses, slows or speeds up (<a href=\"https://arxiv.org/abs/2612.17541\">paper</a>, <a href=\"https://worv-ai.github.io/collaparte/\">project page</a>). They trace failures to action leakage in action chunking (the chunk already contains the departure after the wait), and their Fermata remedies lift π<sub>0.5</sub> under long pauses from 10% to 27–34%; on a real bimanual robot an 8 s pause goes from 22% to 50% success. Benchmark and code: <a href=\"https://github.com/worv-ai/collaparte\">worv-ai/collaparte</a>.",
+     "byline": "maum-ai · paper Dec 10 (HF Daily Dec 14)",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.17541"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.17541"
+      ],
+      [
+       "Project",
+       "https://worv-ai.github.io/collaparte/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/worv-ai/collaparte"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 24 HF upvotes",
+       "https://huggingface.co/papers/2612.17541",
+       "hf"
+      ],
+      [
+       "★ 0 GitHub stars",
+       "https://github.com/worv-ai/collaparte",
+       "gh"
+      ]
+     ],
+     "tags": [
+      "Benchmark",
+      "Bimanual"
+     ]
+    },
+    {
+     "title": "ETA0-27B: OpenETA's open embodied agent model, 83.25% on LIBERO and evaluated on RoboCasa",
+     "url": "https://openmoss.ai/OpenETA/",
+     "img": "https://openmoss.ai/OpenETA/static/images/eta0/reel/flower.jpg",
+     "img_alt": "ETA0-27B flower-arranging demo frame",
+     "caption": "ETA0-27B demo (OpenETA project page)",
+     "body": "Shanghai Innovation Institute's OpenETA team released full BF16 weights for <a href=\"https://huggingface.co/OpenMOSS-Team/ETA0-27B\">ETA0-27B</a> (Apache-2.0), a Qwen3.8-27B fine-tune that skips the action head and controls arms through five tool calls in an Observe → Think → Act → Verify loop (<a href=\"https://openmoss.ai/OpenETA/\">project page</a>). The project page reports 83.25% on LIBERO, 73.90% across 1,640 LIBERO / LIBERO-Pro / RoboCasa tasks, 9/10 zero-shot Franka pick-and-place, and an NVFP4 build that runs on one RTX 5090; the model card's per-benchmark table lists RoboCasa Cosmos at 52.30%. Control loop code: <a href=\"https://github.com/OpenMOSS/OpenETA\">OpenMOSS/OpenETA</a>.",
+     "byline": "OpenETA team, Shanghai Innovation Institute · weights posted Dec 12",
+     "refs": [
+      [
+       "Weights",
+       "https://huggingface.co/OpenMOSS-Team/ETA0-27B"
+      ],
+      [
+       "Project",
+       "https://openmoss.ai/OpenETA/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/OpenMOSS/OpenETA"
+      ]
+     ],
+     "badges": [
+      [
+       "♥ 4 HF likes",
+       "https://huggingface.co/OpenMOSS-Team/ETA0-27B",
+       "hf"
+      ],
+      [
+       "★ 242 GitHub stars",
+       "https://github.com/OpenMOSS/OpenETA",
+       "gh"
+      ],
+      [
+       "✓ Open weights",
+       "https://huggingface.co/OpenMOSS-Team/ETA0-27B",
+       "code"
+      ]
+     ],
+     "tags": [
+      "Embodied agent",
+      "RoboCasa"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Sim & Robot Learning / Data",
+   "intro": "Real-to-sim pipelines, a Genesis release, mjlab and Gazebo stacks, egocentric data.",
+   "items": [
+    {
+     "title": "InSpatio-R2S2R: open real-to-sim-to-real stack (Isaac Sim + MuJoCo) with 92% real success from sim-only demos",
+     "url": "https://r2s2r.inspatio.com",
+     "img": "https://r2s2r.inspatio.com/assets/web/brand/og.jpg",
+     "img_alt": "InSpatio-R2S2R real and sim workcell",
+     "caption": "InSpatio-R2S2R (project page)",
+     "body": "InSpatio open-sourced a full pipeline that calibrates a twin of a real workcell (0.39 px head-camera reprojection RMS), generates 4,400 randomized pick-and-place demos in Isaac Sim with a planning expert, then trains policies with zero real task demonstrations and deploys them on a dual-arm AgileX PiPER (<a href=\"https://r2s2r.inspatio.com\">project page</a>). Over 88 real trials per policy, a fine-tuned π<sub>0.5</sub> hit 92.0%, an 18M-parameter world action model 80.7%, and a training-free controller written by a coding agent in MuJoCo 81.8%; full domain randomization lifted success under a lighting shift from 40.9% to 88.6%. Code at <a href=\"https://github.com/inspatio/InSpatio-R2S2R\">inspatio/InSpatio-R2S2R</a>, data at <a href=\"https://huggingface.co/datasets/inspatio/R2S2R\">inspatio/R2S2R</a>; paper \"soon\".",
+     "stat": "π0.5 92.0% real success, sim-only demos (88 trials)",
+     "byline": "InSpatio · repo created Dec 14",
+     "refs": [
+      [
+       "Project",
+       "https://r2s2r.inspatio.com"
+      ],
+      [
+       "GitHub",
+       "https://github.com/inspatio/InSpatio-R2S2R"
+      ],
+      [
+       "Dataset",
+       "https://huggingface.co/datasets/inspatio/R2S2R"
+      ]
+     ],
+     "badges": [
+      [
+       "★ 5 GitHub stars",
+       "https://github.com/inspatio/InSpatio-R2S2R",
+       "gh"
+      ],
+      [
+       "✓ Code + data",
+       "https://github.com/inspatio/InSpatio-R2S2R",
+       "code"
+      ]
+     ],
+     "tags": [
+      "Real-to-sim",
+      "Isaac Sim",
+      "MuJoCo"
+     ]
+    },
+    {
+     "title": "Genesis 1.5.1: rasterizer overhaul, fisheye cameras, terrain contact fix, ~1.8x faster differentiable rigid sim",
+     "url": "https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.5.1",
+     "img": "https://opengraph.githubassets.com/8445c5a65f675742b6889a544ba59eafce1b000e50550cb9c25644ec008b16f6/Genesis-Embodied-AI/genesis-world/releases/tag/v1.5.1",
+     "img_alt": "Genesis v1.5.1 release card",
+     "caption": "Genesis v1.5.1 (GitHub)",
+     "body": "The <a href=\"https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.5.1\">v1.5.1 release</a> renders metals, glass, water and transparent shadows, adds spot lights, normal/occlusion maps and fisheye (wrist) cameras to the rasterizer, and reworks terrain collision to stop geoms drifting, chattering or sinking. Differentiable rigid simulation is about 1.8x faster, resets and contact queries no longer force GPU syncs, the move to Quadrants 1.5.0 cuts compile time by up to 30%, and scene export and trajectory recording now cover every entity type. Repo: <a href=\"https://github.com/Genesis-Embodied-AI/genesis-world\">Genesis-Embodied-AI/genesis-world</a> (long-running repo; stars shown, not used to rank).",
+     "byline": "Genesis Embodied AI · released Dec 11",
+     "refs": [
+      [
+       "Release notes",
+       "https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.5.1"
+      ],
+      [
+       "Docs",
+       "https://genesis-world.readthedocs.io"
+      ]
+     ],
+     "badges": [
+      [
+       "★ 30,428 GitHub stars",
+       "https://github.com/Genesis-Embodied-AI/genesis-world",
+       "gh"
+      ]
+     ],
+     "tags": [
+      "Simulator",
+      "Release"
+     ]
+    },
+    {
+     "title": "Casual Exo2Ego: first-person robot-style video from a casual third-person recording",
+     "url": "https://casual-exo2ego.github.io/",
+     "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16424.png",
+     "img_alt": "Casual Exo2Ego paper thumbnail",
+     "caption": "Casual Exo2Ego (HF Daily Papers thumbnail)",
+     "body": "University of Washington's framework generates egocentric video from a single monocular exocentric clip, even from a moving camera, by guiding a pretrained video generator with reconstructed scene geometry, human motion and camera cues (<a href=\"https://arxiv.org/abs/2612.16424\">paper</a>, <a href=\"https://casual-exo2ego.github.io/\">project page</a>). It improves fidelity over prior methods on Ego-Exo4D and Nymeria. For robot learning, that is a way to mine the huge pool of third-person video for the egocentric views that human-to-robot pipelines want. Code: <a href=\"https://github.com/ShihMengLi/casual_exo2ego\">ShihMengLi/casual_exo2ego</a>.",
+     "byline": "University of Washington et al. · paper Dec 10 (HF Daily Dec 11)",
+     "refs": [
+      [
+       "Paper",
+       "https://arxiv.org/abs/2612.16424"
+      ],
+      [
+       "HF",
+       "https://huggingface.co/papers/2612.16424"
+      ],
+      [
+       "Project",
+       "https://casual-exo2ego.github.io/"
+      ],
+      [
+       "GitHub",
+       "https://github.com/ShihMengLi/casual_exo2ego"
+      ]
+     ],
+     "badges": [
+      [
+       "▲ 24 HF upvotes",
+       "https://huggingface.co/papers/2612.16424",
+       "hf"
+      ],
+      [
+       "★ 98 GitHub stars",
+       "https://github.com/ShihMengLi/casual_exo2ego",
+       "gh"
+      ]
+     ],
+     "tags": [
+      "Egocentric data",
+      "Video generation"
+     ]
+    },
+    {
+     "title": "Sulimo: an open drone-racing autonomy stack with Gazebo + Betaflight SITL, 11.90 s laps at the AI Grand Prix",
+     "url": "https://aiofsauron.github.io/sulimo/",
+     "img": "https://aiofsauron.github.io/sulimo/assets/social-preview.png",
+     "img_alt": "Sulimo drone racing stack preview",
+     "caption": "Sulimo (docs site)",
+     "body": "<a href=\"https://github.com/AIofSauron/sulimo\">Sulimo</a> flies a 6S racing quad through a multi-gate course using only a monocular camera, an IMU and a gate map, with ROS 2 Humble, C++17, an ESKF, SE(3) geometric control and TensorRT perception on a Jetson Orin NX. Its README reports a 23.92 s official two-lap run (11.90 s/lap, 5th overall) at the 2026 AI Grand Prix Finals, and the repo ships a <a href=\"https://aiofsauron.github.io/sulimo/\">Gazebo Harmonic + Betaflight SITL tutorial</a> for a first simulated race. License is PolyForm Noncommercial.",
+     "byline": "AIofSauron · repo created Dec 11",
+     "refs": [
+      [
+       "GitHub",
+       "https://github.com/AIofSauron/sulimo"
+      ],
+      [
+       "Docs",
+       "https://aiofsauron.github.io/sulimo/"
+      ]
+     ],
+     "badges": [
+      [
+       "★ 17 GitHub stars",
+       "https://github.com/AIofSauron/sulimo",
+       "gh"
+      ],
+      [
+       "✓ Code",
+       "https://github.com/AIofSauron/sulimo",
+       "code"
+      ]
+     ],
+     "tags": [
+      "Drones",
+      "Gazebo"
+     ]
+    },
+    {
+     "title": "Unsplat: an agent rebuilds a 3DGS capture into per-object, physics-ready USD for Isaac Sim",
+     "url": "https://github.com/bhqanhuit/unsplat",
+     "img": "https://raw.githubusercontent.com/bhqanhuit/unsplat/main/media/mismatch.jpg",
+     "img_alt": "3DGS capture with collision mesh mismatch highlighted",
+     "caption": "Collision-mesh mismatch Unsplat targets (repo)",
+     "body": "<a href=\"https://github.com/bhqanhuit/unsplat\">Unsplat</a> tackles a common sim-from-scan bug: the splat looks right but the robot collides with a separate lumpy mesh. An AI agent rebuilds the capture in Blender 4.5 object by object (walls, chairs, cars, trees), gives each a simple collider and an editable material (friction, bounciness, density), and exports one Z-up, metre-scale USD that loads in Isaac Sim. MIT-licensed.",
+     "byline": "bhqanhuit · repo created Dec 12",
+     "refs": [
+      [
+       "GitHub",
+       "https://github.com/bhqanhuit/unsplat"
+      ]
+     ],
+     "badges": [
+      [
+       "★ 25 GitHub stars",
+       "https://github.com/bhqanhuit/unsplat",
+       "gh"
+      ],
+      [
+       "✓ Code",
+       "https://github.com/bhqanhuit/unsplat",
+       "code"
+      ]
+     ],
+     "tags": [
+      "Isaac Sim",
+      "3DGS to sim"
+     ]
+    },
+    {
+     "title": "Open-DynaMimic: an unofficial mjlab (MuJoCo Warp) reproduction of DynaMimic for the 29-DoF Unitree G1",
+     "url": "https://github.com/fly-pigTH/Open-DynaMimic",
+     "body": "<a href=\"https://github.com/fly-pigTH/Open-DynaMimic\">Open-DynaMimic</a> is an independent reimplementation of the physics-informed humanoid motion-tracking world model from <a href=\"https://arxiv.org/abs/2611.32944\">DynaMimic</a>, built on SuperMimic and <a href=\"https://github.com/HybridRobotics/mjlab_research\">mjlab</a>. It swaps implicit next-state prediction for a neural contact-wrench and residual-force predictor coupled to a GPU Featherstone articulated-body solver in NVIDIA Warp, differentiable inside PyTorch CUDA Graphs. The README stresses it is not affiliated with the original authors. Apache-2.0.",
+     "byline": "fly-pigTH · repo created Dec 12",
+     "refs": [
+      [
+       "GitHub",
+       "https://github.com/fly-pigTH/Open-DynaMimic"
+      ],
+      [
+       "DynaMimic paper",
+       "https://arxiv.org/abs/2611.32944"
+      ]
+     ],
+     "badges": [
+      [
+       "★ 8 GitHub stars",
+       "https://github.com/fly-pigTH/Open-DynaMimic",
+       "gh"
+      ],
+      [
+       "✓ Code",
+       "https://github.com/fly-pigTH/Open-DynaMimic",
+       "code"
+      ]
+     ],
+     "tags": [
+      "mjlab",
+      "Humanoid"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Hardware & Sensors",
+   "intro": "Vendor specs are the vendors' own claims.",
+   "items": [
+    {
+     "title": "Hugging Face Microduck starts shipping: 25 cm open-source biped, 15 motors, $399",
+     "url": "https://x.com/ClementDelangue/status/2131765690029723777",
+     "img": "https://pbs.twimg.com/media/HZWNmAtWAAA9ogh.jpg",
+     "img_alt": "Clement Delangue holding the Microduck retail box",
+     "caption": "Microduck retail box (Clement Delangue on X)",
+     "body": "Hugging Face CEO Clement Delangue <a href=\"https://x.com/ClementDelangue/status/2131765690029723777\">posted on Dec 12</a> that the first Microducks shipped this weekend, with production at 1,000 robots a week after a switch to metal gearboxes, targeting 5,000 shipped in December and 50,000 by June. Per <a href=\"https://www.fathom.news/hugging-face-microduck/\">Fathom's write-up</a> of Pollen Robotics' listing, the biped is about 25 cm tall, under 800 g, with 15 motors, a camera, a small depth sensor and two IMUs, priced at $399; owners train moves in simulation and push them to the robot. Delangue warns v1 will have bugs and few apps.",
+     "stat": "Most-engaged hardware post of the window on X",
+     "byline": "Hugging Face / Pollen Robotics · shipping began Dec 12",
+     "refs": [
+      [
+       "X",
+       "https://x.com/ClementDelangue/status/2131765690029723777"
+      ],
+      [
+       "Fathom",
+       "https://www.fathom.news/hugging-face-microduck/"
+      ],
+      [
+       "Pollen shipping policy",
+       "https://store.pollen-robotics.com/policies/shipping-policy"
+      ]
+     ],
+     "badges": [
+      [
+       "♥ 981 likes · 82,659 views on X · @ClementDelangue",
+       "https://x.com/ClementDelangue/status/2131765690029723777",
+       "x"
+      ]
+     ],
+     "tags": [
+      "Biped",
+      "Open-source hardware"
+     ]
+    },
+    {
+     "title": "UMA's tendon-driven hand: 21 DoF, motors out of the fingers, lifted 32 kg",
+     "url": "https://uma.bot/tendon-driven-hands/",
+     "img": "https://uma.bot/tendon-driven-hands/tendon_hand_photo_studio.jpg",
+     "img_alt": "UMA tendon-driven robot hand",
+     "caption": "UMA hand (UMA blog)",
+     "body": "Paris humanoid startup UMA <a href=\"https://uma.bot/tendon-driven-hands/\">published a design post and technical primer</a> on Dec 11 for the hand on its Astro humanoid: a tendon/direct-drive hybrid with 21 DoF excluding the wrist, motors and gearboxes kept out of the fingers so struck fingers yield and recover, and a coupling that lets customers swap a broken finger with simple tools. In UMA's video it lifts 32 kg. The primer walks through retargeting (an example maps 21 MediaPipe keypoints to 20 joint angles). Weight, grip force, sensors and price are not published (<a href=\"https://robotics.world/news/uma-hybrid-tendon-driven-hand-industrial-humanoids\">Robotics.world summary</a>).",
+     "byline": "UMA · post Dec 11 · vendor claims",
+     "refs": [
+      [
+       "UMA blog",
+       "https://uma.bot/tendon-driven-hands/"
+      ],
+      [
+       "Robotics.world",
+       "https://robotics.world/news/uma-hybrid-tendon-driven-hand-industrial-humanoids"
+      ]
+     ],
+     "tags": [
+      "Dexterous hand",
+      "Tendon-driven"
+     ]
+    },
+    {
+     "title": "Inspire Robots RH5MK1 goes on global sale: 22-DoF direct-drive hand, 0.005 N fingertip force resolution",
+     "url": "https://autonews.gasgoo.com/articles/news/inspire-robots-launches-global-sales-of-22-dof-fully-direct-drive-dexterous-hand-2131411515437412353",
+     "img": "https://gascloud.gasgoo.com/production/2026/12/3048d856-7a1f-4fb7-81bf-35ac5a814676-1797031807.png",
+     "img_alt": "Inspire Robots RH5MK1 dexterous hand",
+     "caption": "RH5MK1 (Inspire Robots via Gasgoo)",
+     "body": "Inspire Robots announced global sales of the RH5MK1 at the China Robot Industry Annual Conference in Hangzhou, about two months after its IROS 2026 debut (<a href=\"https://autonews.gasgoo.com/articles/news/inspire-robots-launches-global-sales-of-22-dof-fully-direct-drive-dexterous-hand-2131411515437412353\">Gasgoo</a>). It is a fully direct-drive five-finger hand with 22 DoF, independently moving digits and 90° active thumb rotation, closed-loop joint position control, six-axis force sensing at the fingertips (0.005 N resolution) and flexible tactile sensing across the palm. Price was not given.",
+     "byline": "Inspire Robots · announced Dec 11 · vendor claims",
+     "refs": [
+      [
+       "Gasgoo",
+       "https://autonews.gasgoo.com/articles/news/inspire-robots-launches-global-sales-of-22-dof-fully-direct-drive-dexterous-hand-2131411515437412353"
+      ]
+     ],
+     "tags": [
+      "Dexterous hand",
+      "Tactile"
+     ]
+    },
+    {
+     "title": "RO80-IDSPG-16: an open-source 16:1 dual-stage planetary joint actuator around the CubeMars RO80",
+     "url": "https://github.com/Yihang-Lv/RO80-IDSPG-16",
+     "img": "https://raw.githubusercontent.com/Yihang-Lv/RO80-IDSPG-16/main/images/hero.jpg",
+     "img_alt": "RO80-IDSPG-16 actuator render",
+     "caption": "RO80-IDSPG-16 (repo)",
+     "body": "<a href=\"https://github.com/Yihang-Lv/RO80-IDSPG-16\">This repo</a> publishes the full mechanical design of a two-stage (4:1 × 4:1) internal planetary joint built on a CubeMars RO80 KV105 frameless outrunner, following the COMPAct sizing method. Listed theoretical specs: 18.77 N·m rated and 57.76 N·m peak output, 225 rpm rated, 110 mm diameter × 106 mm long, about 2.871 kg, for 20.12 N·m/kg peak torque density. These are design calculations (95% efficiency per stage assumed), not bench measurements.",
+     "byline": "Yihang-Lv · repo created Dec 12",
+     "refs": [
+      [
+       "GitHub",
+       "https://github.com/Yihang-Lv/RO80-IDSPG-16"
+      ]
+     ],
+     "badges": [
+      [
+       "★ 17 GitHub stars",
+       "https://github.com/Yihang-Lv/RO80-IDSPG-16",
+       "gh"
+      ],
+      [
+       "✓ Open design files",
+       "https://github.com/Yihang-Lv/RO80-IDSPG-16",
+       "code"
+      ]
+     ],
+     "tags": [
+      "Actuator",
+      "Open hardware"
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Dec 14, 2026 (about 1:30 AM ET) for Latent Worlds DevRel from Hugging Face Daily Papers, arXiv, GitHub, X, Hacker News, project pages and vendor/press pages; counts as fetched then. HF Daily Papers had no lists for Dec 12–13 (weekend) and Hacker News had no qualifying technical items this window."
+}
