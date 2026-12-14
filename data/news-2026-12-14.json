@@ -1,0 +1,483 @@
+{
+  "kind": "news",
+  "date": "2026-12-14",
+  "date_label": "Monday, December 14, 2026",
+  "title": "Physical AI News Daily — Dec 14, 2026",
+  "description": "Pentagon picks Anduril, Palantir and SpaceX for drone-fleet software, Faraday Future exits EVs for robotics, Seoul gets Level 4 taxis on Shucle, Raphe mPhibr becomes India's first defense-tech unicorn. Dec 11–14, 2026. Every item links to its source.",
+  "og_image": "https://wimg.heraldcorp.com/news/cms/2026/12/13/news-p.v1.20261213.2aceb792610843379100059e4ccb4061_P1.jpg",
+  "top3": [
+    {
+      "title": "Pentagon picks Anduril, Palantir and SpaceX to build software that lets one operator run a mixed drone fleet",
+      "url": "https://www.war.gov/News/Releases/Release/Article/4674249/department-of-war-announces-autonomous-vehicle-orchestrator-challenge-results/",
+      "body": "The <a href=\"https://www.war.gov/News/Releases/Release/Article/4674249/department-of-war-announces-autonomous-vehicle-orchestrator-challenge-results/\">Department of War</a> named <a href=\"https://www.anduril.com/\">Anduril</a>, <a href=\"https://www.palantir.com/\">Palantir</a> and <a href=\"https://www.spacex.com/\">SpaceX</a> winners of DIU's Autonomous Vehicle Orchestrator challenge on Dec 11. The software uses voice, text and agentic planning so a single operator can task many kinds of unmanned vehicles at once. DIU received more than 200 submissions and ran live and simulated trials with unmanned surface vessels; the program set aside up to $100M in awards, but per-company amounts were not disclosed (<a href=\"https://teslanorth.com/2026/12/12/spacex-pentagon-autonomous-vehicle-prototype-contract/\">TeslaNorth</a>, <a href=\"https://defensebook.com/pentagon-names-spacex-anduril-palantir-winners-of-up-to-100m-drone-control-contest/\">DefenseBook</a>).",
+      "refs": [
+        [
+          "Department of War",
+          "https://www.war.gov/News/Releases/Release/Article/4674249/department-of-war-announces-autonomous-vehicle-orchestrator-challenge-results/"
+        ],
+        [
+          "TeslaNorth",
+          "https://teslanorth.com/2026/12/12/spacex-pentagon-autonomous-vehicle-prototype-contract/"
+        ],
+        [
+          "DefenseBook",
+          "https://defensebook.com/pentagon-names-spacex-anduril-palantir-winners-of-up-to-100m-drone-control-contest/"
+        ]
+      ],
+      "badges": [],
+      "meta": "Dec 11 · Web"
+    },
+    {
+      "title": "Faraday Future puts its car business up for sale and exits EV manufacturing to focus on robotics",
+      "url": "https://www.ffai.com/us/press-room/",
+      "body": "<a href=\"https://www.ffai.com/us/press-room/\">Faraday Future</a> (NASDAQ: FFAI) said on Dec 13 it has hired a U.S. investment bank to run a competitive sale of its automotive business and will exit vehicle manufacturing after 12 years and nearly $4B invested, a company figure. It will focus on AI across the robotics value chain, its VisiCabin applications and a physical-AI investment holding business, alongside its separately listed robotics arm FF EAI Robotics Ecosystem (NASDAQ: FFR). The company says several buyers have already expressed interest (<a href=\"https://x.com/FaradayFuture/status/2132280236314329216\">FF on X</a>, <a href=\"https://www.unite.ai/faraday-future-plans-auto-business-sale-to-focus-on-physical-ai/\">Unite.AI</a>).",
+      "refs": [
+        [
+          "FF press room",
+          "https://www.ffai.com/us/press-room/"
+        ],
+        [
+          "X",
+          "https://x.com/FaradayFuture/status/2132280236314329216"
+        ],
+        [
+          "Unite.AI",
+          "https://www.unite.ai/faraday-future-plans-auto-business-sale-to-focus-on-physical-ai/"
+        ]
+      ],
+      "badges": [],
+      "meta": "Dec 13 · Web, X"
+    },
+    {
+      "title": "Hyundai and Kia's Shucle starts running Level 4 driverless taxis in Seoul's Sangam district on Tuesday",
+      "url": "https://www.koreaherald.com/article/10967838",
+      "body": "<a href=\"https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-seoul-autonomous-taxi-shucle-platform\">Hyundai Motor and Kia</a> said their Shucle platform will run Seoul's new Level 4 taxi service in Sangam-dong from Dec 15, handling booking, pickup-spot selection, door unlock and live fleet monitoring. The driver's seat is empty, though a safety operator rides in the front passenger seat at first. Shucle will add Gangnam's late-night Level 3 taxis later this month and is pitched as a common platform for fleets from multiple AV developers (<a href=\"https://www.koreaherald.com/article/10967838\">Korea Herald</a>).",
+      "refs": [
+        [
+          "Korea Herald",
+          "https://www.koreaherald.com/article/10967838"
+        ],
+        [
+          "Hyundai Motor Group",
+          "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-seoul-autonomous-taxi-shucle-platform"
+        ],
+        [
+          "X",
+          "https://x.com/YiweiJin007/status/2132326097320644665"
+        ]
+      ],
+      "badges": [],
+      "meta": "Dec 13 · Web"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Funding",
+      "items": [
+        {
+          "title": "Raphe mPhibr becomes India's first defense-tech unicorn with a ₹200 crore Series C at a $2.25B valuation",
+          "url": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/",
+          "img": "https://asset.inc42.com/2026/12/Raphe-unicorn-social.jpg",
+          "img_alt": "Raphe mPhibr unicorn graphic",
+          "caption": "Inc42",
+          "body": "<a href=\"https://raphe.com/\">Raphe mPhibr</a>, which builds military drones, swarm systems and high-altitude logistics UAVs, raised ₹200 crore (about $21.6M, per <a href=\"https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/\">Inc42</a>) in an oversubscribed Series C led by existing backers including General Catalyst, at a $2.25B valuation, up from about $900M a year ago. Inc42's sources say new Indian investors are still joining, and the company is eyeing a $400–500M round in 2027 (<a href=\"https://www.bwdisrupt.com/article/raphe-mphibr-raises-rs-200-cr-at-2-25-bn-valuation-becomes-india-s-first-defence-tech-unicorn-637934\">BW Disrupt</a>, <a href=\"https://defenserounds.com/raphe-mphibr-adds-21-6-million-from-existing-backers-in-reported-series-c/\">Defense Rounds</a>).",
+          "stat": "$2.25B valuation · India's 144th unicorn",
+          "byline": "Dec 11",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "Inc42",
+              "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/"
+            ],
+            [
+              "BW Disrupt",
+              "https://www.bwdisrupt.com/article/raphe-mphibr-raises-rs-200-cr-at-2-25-bn-valuation-becomes-india-s-first-defence-tech-unicorn-637934"
+            ],
+            [
+              "Defense Rounds",
+              "https://defenserounds.com/raphe-mphibr-adds-21-6-million-from-existing-backers-in-reported-series-c/"
+            ]
+          ]
+        },
+        {
+          "title": "Daimon Robotics closes a strategic round of “several hundred million yuan” for tactile foundation models",
+          "url": "https://www.dmrobot.com/news/267.html",
+          "img": "https://www.dmrobot.com/template/index/pc/images/product-1.jpg",
+          "img_alt": "Daimon Robotics product image",
+          "caption": "Daimon Robotics",
+          "body": "Shenzhen's <a href=\"https://www.dmrobot.com/news/267.html\">Daimon Robotics</a> (戴盟机器人), which builds visuotactile sensing and dexterous manipulation for robots, said on Dec 14 it closed a strategic round worth “several hundred million yuan.” Backers include an unnamed global optical-module leader, Kunpeng Capital, Hunan Energy Group, Guosen Capital and Tianqi Capital, with existing investor Guozhong Capital adding more. The money goes to a larger native tactile foundation model, physical-AI data infrastructure and overseas expansion; <a href=\"https://www.donews.com/news/detail/1/6799062.html\">DoNews</a> says the company has raised about ¥1B in six months. A <a href=\"https://dealroom.co/news/181438-daimon-robotics-raises-44-9m-as-six-month-haul-hits-1b-yuan/\">Dealroom News</a> headline puts the round at $44.9M; that figure is not in the company release and is not counted.",
+          "stat": "≈¥1B raised in six months (DoNews)",
+          "byline": "Dec 14",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "Daimon Robotics",
+              "https://www.dmrobot.com/news/267.html"
+            ],
+            [
+              "DoNews",
+              "https://www.donews.com/news/detail/1/6799062.html"
+            ],
+            [
+              "Dealroom News",
+              "https://dealroom.co/news/181438-daimon-robotics-raises-44-9m-as-six-month-haul-hits-1b-yuan/"
+            ]
+          ]
+        }
+      ],
+      "ledger": {
+        "heading": "Funding ledger, Dec 11–14",
+        "rows": [
+          {
+            "company": "Raphe mPhibr",
+            "company_url": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/",
+            "location": "India",
+            "location_url": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/",
+            "what": "Military drones, swarms and logistics UAVs",
+            "amount": "₹200 Cr (≈$21.6M)",
+            "stage": "Series C ($2.25B val.)",
+            "status": "Closed · Dec 11 (more investors expected)",
+            "counted": "No (INR)",
+            "investors": "General Catalyst and other existing investors",
+            "source": "Inc42",
+            "source_url": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/"
+          },
+          {
+            "company": "Daimon Robotics (戴盟机器人)",
+            "company_url": "https://www.dmrobot.com/news/267.html",
+            "location": "Shenzhen, China",
+            "location_url": "https://www.dmrobot.com/news/267.html",
+            "what": "Visuotactile sensing and dexterous manipulation",
+            "amount": "“Several hundred million yuan”",
+            "stage": "Strategic",
+            "status": "Closed · Dec 14 (amount undisclosed)",
+            "counted": "No",
+            "investors": "Unnamed optical-module leader, Kunpeng Capital, Hunan Energy Group, Guosen Capital, Tianqi Capital, Guozhong Capital (existing)",
+            "source": "Daimon Robotics",
+            "source_url": "https://www.dmrobot.com/news/267.html"
+          }
+        ],
+        "total": "Period total: $0 in verified, closed rounds disclosed in USD (announced Dec 11–14), a quiet weekend for robotics money. Not counted: Raphe mPhibr's ₹200 crore Series C (≈$21.6M per Inc42; INR-denominated) and Daimon Robotics (exact amount undisclosed; Dealroom's $44.9M is unverified)."
+      }
+    },
+    {
+      "heading": "Autonomous Vehicles",
+      "items": [
+        {
+          "title": "Shucle runs Seoul's first Level 4 taxis from an app, with an empty driver's seat",
+          "url": "https://www.koreaherald.com/article/10967838",
+          "img": "https://wimg.heraldcorp.com/news/cms/2026/12/13/news-p.v1.20261213.2aceb792610843379100059e4ccb4061_P1.jpg",
+          "img_alt": "Hyundai Motor Group Shucle platform",
+          "caption": "Hyundai Motor Group (via Korea Herald)",
+          "body": "From Dec 15, riders in Sangam-dong, Mapo-gu hail, find and unlock the taxi in <a href=\"https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-seoul-autonomous-taxi-shucle-platform\">Shucle</a>, which also picks safe pickup and drop-off points and alerts the AV supplier if something goes wrong. A safety operator sits in the passenger seat at first, and other booking apps join in January (<a href=\"https://www.koreaherald.com/article/10967838\">Korea Herald</a>). Hyundai and Kia have run Shucle on-demand transit in 42 municipalities since 2019.",
+          "stat": "Launch Dec 15 · 42 municipalities on Shucle",
+          "byline": "Dec 13",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "Korea Herald",
+              "https://www.koreaherald.com/article/10967838"
+            ],
+            [
+              "Hyundai Motor Group",
+              "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-seoul-autonomous-taxi-shucle-platform"
+            ]
+          ]
+        },
+        {
+          "title": "Texas lists 2,295 Tesla driverless vehicles, 1,561 of them Cybercabs",
+          "url": "https://therobotaxireport.com/news/tesla-texas-roster-2295-vehicles-1561-cybercabs",
+          "img": "https://therobotaxireport.com/assets/tesla-cybercab-at-santana-row-side-view.jpg",
+          "img_alt": "Tesla Cybercab show car, side view",
+          "caption": "Dllu, CC BY-SA 4.0 (via The Robotaxi Report)",
+          "body": "Counts of the Texas DMV's driverless roster on Dec 12–13 found 2,295 <a href=\"https://www.tesla.com/robotaxi\">Tesla</a> vehicles, 1,561 Cybercabs and 734 Model Ys, including 337 Cybercabs added in one day, a record, per EVXL and <a href=\"https://teslanorth.com/2026/12/13/tesla-robotaxi-wait-times-cybercab-fleet-expansion/\">TeslaNorth</a> as compiled by <a href=\"https://therobotaxireport.com/news/tesla-texas-roster-2295-vehicles-1561-cybercabs\">The Robotaxi Report</a>. A registration allows driverless operation but does not show how many cars carry riders; <a href=\"https://waymo.com/\">Waymo</a>'s Texas roster was 1,535. These are third-party counts of state records, and Tesla has not confirmed them.",
+          "stat": "2,295 listed · +337 Cybercabs in a day",
+          "byline": "Dec 13",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "The Robotaxi Report",
+              "https://therobotaxireport.com/news/tesla-texas-roster-2295-vehicles-1561-cybercabs"
+            ],
+            [
+              "TeslaNorth",
+              "https://teslanorth.com/2026/12/13/tesla-robotaxi-wait-times-cybercab-fleet-expansion/"
+            ]
+          ]
+        },
+        {
+          "title": "Pickup truck hits a Tesla Cybercab in Miami three days after launch; police fault the truck",
+          "url": "https://www.nbcmiami.com/news/local/cybercab-and-pickup-truck-collided-in-miami-police-say/3900002/",
+          "img": "https://media.nbcmiami.com/2026/12/image-1-2.png?resize=1200%2C675&quality=85&strip=all",
+          "img_alt": "Cybercab after collision in Miami",
+          "caption": "NBC 6 South Florida",
+          "body": "Miami police said a <a href=\"https://www.tesla.com/robotaxi\">Cybercab</a> was turning left from the correct lane on Sunday when a pickup made an improper left turn and struck it at NW 7th Avenue and 19th Street. No injuries were reported (<a href=\"https://www.nbcmiami.com/news/local/cybercab-and-pickup-truck-collided-in-miami-police-say/3900002/\">NBC 6</a>, <a href=\"https://wsvn.com/news/local/miami-dade/tesla-cybercab-miami-crash/\">WSVN</a>). Miami became the first city outside Texas with Cybercab rides on Thursday; NBC 6 updated its headline to make clear the pickup hit the Cybercab.",
+          "stat": "No injuries",
+          "byline": "Dec 13",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "NBC 6",
+              "https://www.nbcmiami.com/news/local/cybercab-and-pickup-truck-collided-in-miami-police-say/3900002/"
+            ],
+            [
+              "WSVN",
+              "https://wsvn.com/news/local/miami-dade/tesla-cybercab-miami-crash/"
+            ]
+          ]
+        },
+        {
+          "title": "Nevada lets Uber deploy up to 1,000 robotaxis statewide in year one, then lifts the cap",
+          "url": "https://wheresthedriver.com/news/2026/12/13/nevada-authorizes-1000-uber-robotaxis-statewide/",
+          "img": "https://wheresthedriver.com/news/images/SDM8228QIL.png",
+          "img_alt": "Uber robotaxi in Nevada",
+          "caption": "Where's the Driver?",
+          "body": "Nevada's Transportation Authority has authorized <a href=\"https://www.uber.com/\">Uber</a> to run as many as 1,000 autonomous vehicles statewide during an initial period, with no numerical limit after the first year, according to <a href=\"https://wheresthedriver.com/news/2026/12/13/nevada-authorizes-1000-uber-robotaxis-statewide/\">Where's the Driver?</a>, citing the Nevada Globe. <a href=\"https://motional.com/\">Motional</a>'s driverless IONIQ 5s already take paid Uber trips in Las Vegas. The authority approved Tesla, Waymo and Uber's Aviari in August with first-year caps (<a href=\"https://www.business.nv.gov/news-media/press-releases/2026/ntata/nevada-transportation-authority-approves-autonomous-vehicle-network-applications-for-tesla-waymo-and-aviari/\">Nevada B&I</a>).",
+          "stat": "Up to 1,000 AVs in year one",
+          "byline": "Dec 13",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "Where's the Driver?",
+              "https://wheresthedriver.com/news/2026/12/13/nevada-authorizes-1000-uber-robotaxis-statewide/"
+            ],
+            [
+              "Nevada B&I",
+              "https://www.business.nv.gov/news-media/press-releases/2026/ntata/nevada-transportation-authority-approves-autonomous-vehicle-network-applications-for-tesla-waymo-and-aviari/"
+            ]
+          ]
+        },
+        {
+          "title": "Waymo doubles its Tampa service area to reach Ballast Point, Uptown and USF",
+          "url": "https://wearetampabay.org/news/2026/12/12/waymo-tampa-robotaxi-service-expansion",
+          "body": "<a href=\"https://waymo.com/\">Waymo</a> said fully driverless rides in Tampa now run from Ballast Point north to Uptown, including the University of South Florida area, roughly doubling the zone (<a href=\"https://wearetampabay.org/news/2026/12/12/waymo-tampa-robotaxi-service-expansion\">We Are Tampa Bay</a>, citing St Pete Catalyst).",
+          "stat": "Service area ≈2×",
+          "byline": "Dec 12",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "We Are Tampa Bay",
+              "https://wearetampabay.org/news/2026/12/12/waymo-tampa-robotaxi-service-expansion"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Robotics Labs",
+      "items": [
+        {
+          "title": "Faraday Future will sell its car business and pivot to physical-AI robotics",
+          "url": "https://www.ffai.com/us/press-room/",
+          "img": "https://genesis-cdn.ff.com/BruceLee/neweb/0918/635f6fbebf6ddf51757a33cb5c08ac43-default.jpg",
+          "img_alt": "Faraday Future press image",
+          "caption": "Faraday Future",
+          "body": "<a href=\"https://www.ffai.com/us/press-room/\">FFAI</a> has engaged a U.S. investment bank for a global sale of its automotive business and assets, approved by its board, and will work on robotics AI and VisiCabin alongside its listed robotics affiliate FF EAI Robotics Ecosystem (FFR) (<a href=\"https://x.com/FaradayFuture/status/2132280236314329216\">X post</a>, <a href=\"https://www.unite.ai/faraday-future-plans-auto-business-sale-to-focus-on-physical-ai/\">Unite.AI</a>). All strategy claims are the company's.",
+          "stat": "≈$4B invested over 12 years (company)",
+          "byline": "Dec 13",
+          "tags": [
+            "Web",
+            "X"
+          ],
+          "refs": [
+            [
+              "FF press room",
+              "https://www.ffai.com/us/press-room/"
+            ],
+            [
+              "X",
+              "https://x.com/FaradayFuture/status/2132280236314329216"
+            ],
+            [
+              "Unite.AI",
+              "https://www.unite.ai/faraday-future-plans-auto-business-sale-to-focus-on-physical-ai/"
+            ]
+          ]
+        },
+        {
+          "title": "Matic teases Droid, a child-sized home robot with arms, for a spring 2027 reveal",
+          "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+          "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200",
+          "img_alt": "Matic Droid teaser",
+          "caption": "Matic Robots (via The Verge)",
+          "body": "Robot-vacuum maker <a href=\"https://maticrobots.com/\">Matic Robots</a> teased Droid, a tidying robot with long arms and pincer hands that picks up shoes and clutter. Co-founder Mehul Nariyawala told <a href=\"https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser\">The Verge</a> it adds manipulation to “nine years of Matic intelligence.” The full reveal and a new name are due in spring 2027 (<a href=\"https://9to5mac.com/2026/12/12/matic-home-robot-spring-2027/\">9to5Mac</a>).",
+          "stat": "Reveal spring 2027",
+          "byline": "Dec 11",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "The Verge",
+              "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser"
+            ],
+            [
+              "9to5Mac",
+              "https://9to5mac.com/2026/12/12/matic-home-robot-spring-2027/"
+            ]
+          ]
+        },
+        {
+          "title": "Report: Tesla plans a late-December Optimus stress test at 2,000–2,500 units a week",
+          "url": "https://www.evshift.com/552616/tesla-reportedly-plans-to-lift-optimus-output-to-as-many-as-2500-units-per-week/",
+          "body": "<a href=\"https://www.evshift.com/552616/tesla-reportedly-plans-to-lift-optimus-output-to-as-many-as-2500-units-per-week/\">EVSHIFT</a>, relaying a Kalshi post via Crypto Briefing, reports that <a href=\"https://www.tesla.com/AI\">Tesla</a> plans to push Optimus V3 output at Fremont to 2,000–2,500 a week in the third and fourth weeks of December, up from about 1,000, to size 2027 equipment. The report says more than 10,000 units were built by late November, mostly for internal use. Tesla has not confirmed any of these figures, and they come from secondhand reports.",
+          "stat": "Unconfirmed · ~1,000/week now (reported)",
+          "byline": "Dec 13",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "EVSHIFT",
+              "https://www.evshift.com/552616/tesla-reportedly-plans-to-lift-optimus-output-to-as-many-as-2500-units-per-week/"
+            ]
+          ]
+        },
+        {
+          "title": "Athens puts three Unitree robot dogs on wildfire and emergency patrols",
+          "url": "https://news.az/news/athens-deploys-chinese-robot-dogs-for-emergency-response",
+          "img": "https://news.az/photos/2026/12/1797090044.webp",
+          "img_alt": "Unitree Go2 robot dog in Athens",
+          "caption": "News.az",
+          "body": "The Municipality of Athens deployed three <a href=\"https://www.unitree.com/\">Unitree</a> Go2 quadrupeds, tested on Mount Lycabettus, to stream live video for fire-prevention patrols and to support emergency teams in hard-to-reach terrain. Each runs at least an hour per charge and carries up to 8 kg (<a href=\"https://news.az/news/athens-deploys-chinese-robot-dogs-for-emergency-response\">News.az, citing Reuters/Xinhua</a>).",
+          "stat": "3 robots · 8 kg payload",
+          "byline": "Dec 12",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "News.az",
+              "https://news.az/news/athens-deploys-chinese-robot-dogs-for-emergency-response"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Policy, Defense & Security",
+      "items": [
+        {
+          "title": "DIU's Autonomous Vehicle Orchestrator challenge goes to Anduril, Palantir and SpaceX",
+          "url": "https://www.war.gov/News/Releases/Release/Article/4674249/department-of-war-announces-autonomous-vehicle-orchestrator-challenge-results/",
+          "body": "Winners get prototype contracts to keep developing vehicle-agnostic software for one operator to command mixed unmanned fleets; the Pentagon hasn't said if it will pick one system (<a href=\"https://www.war.gov/News/Releases/Release/Article/4674249/department-of-war-announces-autonomous-vehicle-orchestrator-challenge-results/\">Department of War</a>, <a href=\"https://teslanorth.com/2026/12/12/spacex-pentagon-autonomous-vehicle-prototype-contract/\">TeslaNorth</a>).",
+          "stat": "200+ submissions · up to $100M pool",
+          "byline": "Dec 11",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "Department of War",
+              "https://www.war.gov/News/Releases/Release/Article/4674249/department-of-war-announces-autonomous-vehicle-orchestrator-challenge-results/"
+            ],
+            [
+              "TeslaNorth",
+              "https://teslanorth.com/2026/12/12/spacex-pentagon-autonomous-vehicle-prototype-contract/"
+            ]
+          ]
+        },
+        {
+          "title": "Army awards D-Fend up to $200M for counter-drone “cyber takeover” systems",
+          "url": "https://defence-blog.com/u-s-army-awards-d-fend-200-million-for-drone-hijacking-defense-tech/",
+          "img": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3993.jpg",
+          "img_alt": "D-Fend EnforceAir2 counter-drone system",
+          "caption": "U.S. Army (via Defence Blog)",
+          "body": "<a href=\"https://d-fendsolutions.com/\">D-Fend Solutions</a> won an IDIQ worth up to $200M through Dec 2029 for RF takeover tech that seizes hostile drones and lands them; the Army got 76 bids, and JIATF 401 placed a first $2.7M sensor order (<a href=\"https://defence-blog.com/u-s-army-awards-d-fend-200-million-for-drone-hijacking-defense-tech/\">Defence Blog</a>, <a href=\"https://www.dvidshub.net/news/581317/jiatf-401-awards-idiq-contract-d-fend-advanced-counter-uas-capabilities\">DVIDS</a>).",
+          "stat": "Up to $200M · 76 bids",
+          "byline": "Dec 11–12",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "Defence Blog",
+              "https://defence-blog.com/u-s-army-awards-d-fend-200-million-for-drone-hijacking-defense-tech/"
+            ],
+            [
+              "DVIDS",
+              "https://www.dvidshub.net/news/581317/jiatf-401-awards-idiq-contract-d-fend-advanced-counter-uas-capabilities"
+            ]
+          ]
+        },
+        {
+          "title": "NDAA text would widen the Pentagon's China-robot ban from humanoids to all ground robots",
+          "url": "https://mekawire.com/news/house-ndaa-2027-text-widens-pentagon-ban-chinese-humanoids-to-all-ground-robots-unitree-deep-robotics-20261211",
+          "img": "https://mekawire.com/media/e787b8d2dc24ba4b0a8de4bbc051eb27.webp",
+          "img_alt": "NDAA ground robot ban illustration",
+          "caption": "MEKAWIRE",
+          "body": "The FY2027 NDAA text in H.R. 11244 would bar DoD, a year after enactment, from buying or leasing ground robots made by covered foreign entities, including humanoids, mobile robots and patrol robots, and names <a href=\"https://www.unitree.com/\">Unitree</a> and DEEP Robotics for review. The path is unsettled: the House rejected the rule for the bill 197–224 on Dec 10 (<a href=\"https://mekawire.com/news/house-ndaa-2027-text-widens-pentagon-ban-chinese-humanoids-to-all-ground-robots-unitree-deep-robotics-20261211\">MEKAWIRE</a>, <a href=\"https://therobotdaily.com/fy2027-ndaa-ground-robot-ban\">The Robot Daily</a>). Both are AI-run newsletter-style outlets, so this is flagged.",
+          "stat": "Not law yet",
+          "byline": "Dec 11–12",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "MEKAWIRE",
+              "https://mekawire.com/news/house-ndaa-2027-text-widens-pentagon-ban-chinese-humanoids-to-all-ground-robots-unitree-deep-robotics-20261211"
+            ],
+            [
+              "The Robot Daily",
+              "https://therobotdaily.com/fy2027-ndaa-ground-robot-ban"
+            ]
+          ]
+        },
+        {
+          "title": "FAA drone-noise complaints hit a record as delivery drones spread",
+          "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
+          "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Prime-Air-MK30-drone-dropping-package-1152x648.jpg",
+          "img_alt": "Amazon Prime Air MK30 drone dropping a package",
+          "caption": "Amazon (via Ars Technica)",
+          "body": "<a href=\"https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/\">Ars Technica</a> reports the FAA logged a record number of drone noise complaints in 2026 as <a href=\"https://www.aboutamazon.com/news/transportation/amazon-prime-air-drone-delivery\">Amazon</a>, Wing, Zipline and Flytrex expand, and residents are building DIY Remote ID trackers with DroneAware. <a href=\"https://dronexl.co/2026/12/12/faa-drone-noise-complaints-nearly-triple-amazon-prime-air/\">DroneXL</a> says complaints nearly tripled, led by three Prime Air states.",
+          "stat": "Record complaints in 2026",
+          "byline": "Dec 11",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "Ars Technica",
+              "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/"
+            ],
+            [
+              "DroneXL",
+              "https://dronexl.co/2026/12/12/faa-drone-noise-complaints-nearly-triple-amazon-prime-air/"
+            ]
+          ]
+        },
+        {
+          "title": "European Parliament votes this week on a push for robotics deployment and strategic autonomy",
+          "url": "https://www.europarl.europa.eu/news/en/agenda/plenary-news/2026-12-14/8/robotics-deployment-to-boost-eu-competitiveness-and-strategic-autonomy",
+          "body": "At the Dec 14–17 Strasbourg plenary, MEPs will vote on a resolution with proposals to grow the EU's competitiveness and strategic autonomy in robotics and autonomous systems (<a href=\"https://www.europarl.europa.eu/news/en/agenda/plenary-news/2026-12-14/8/robotics-deployment-to-boost-eu-competitiveness-and-strategic-autonomy\">European Parliament</a>).",
+          "stat": "Vote Thursday",
+          "byline": "Dec 14",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "European Parliament",
+              "https://www.europarl.europa.eu/news/en/agenda/plenary-news/2026-12-14/8/robotics-deployment-to-boost-eu-competitiveness-and-strategic-autonomy"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": "Compiled Dec 14, 2026 (about 2 AM ET) for Latent Worlds DevRel, covering Fri Dec 11 to Mon Dec 14. Figures are as reported by the linked sources; company claims are labeled. Flagged: the Tesla Texas roster counts and Optimus production plans are secondhand, unconfirmed reports, and the NDAA item rests on newsletter-style outlets (MEKAWIRE, The Robot Daily). Research papers live in the Research paper; maker builds, viral posts and videos live in the Viral & Project Ideas paper."
+}
