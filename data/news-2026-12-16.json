@@ -1,0 +1,634 @@
+{
+  "kind": "news",
+  "date": "2026-12-16",
+  "date_label": "Wednesday, December 16, 2026",
+  "title": "Physical AI News Daily — Dec 16, 2026",
+  "description": "Kodiak starts daily driverless highway runs for IKEA, Westmag raises $80M from a16z and Lightspeed to make US robot actuators, Hegseth puts dollar figures on eight drone product lines, and Boston Dynamics sends Spot out with Veho drivers. Dec 14–16, 2026. Every item links to its source.",
+  "og_image": "https://techcrunch.com/wp-content/uploads/2026/12/Kodiak_Driverless_3_1.jpg?resize=1200,675",
+  "top3_heading": "Top 3 headlines",
+  "top3": [
+    {
+      "title": "Kodiak's first fully driverless truck now hauls IKEA freight on I-45 every day",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "body": "<a href=\"https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/\">Kodiak AI</a> said Monday that one of its big rigs carries IKEA goods daily between Dallas and Houston with no safety operator in the cab, the start of its commercial driverless highway service and a head-to-head with Aurora in Texas. It is one truck for now; Kodiak told <a href=\"https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/\">TechCrunch</a> it plans five driverless trucks on highways by the end of 2026 (<a href=\"https://www.axios.com/2026/12/14/kodiak-driverless-long-haul-trucking-texas\">Axios</a>, <a href=\"https://www.automotiveworld.com/news/kodiak-ai-starts-daily-driverless-truck-runs-for-ikea/\">Automotive World</a>).",
+      "refs": [
+        [
+          "TechCrunch",
+          "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+        ],
+        [
+          "Axios",
+          "https://www.axios.com/2026/12/14/kodiak-driverless-long-haul-trucking-texas"
+        ]
+      ],
+      "badges": [],
+      "meta": "Dec 14 · Web"
+    },
+    {
+      "title": "Westmag raises an $80M Series A from a16z and Lightspeed to build robot actuators and drone motors in the US",
+      "url": "https://theaiinsider.tech/2026/12/15/westmag-raises-80m-in-series-a-funding-to-expand-us-production-of-robot-actuators-and-drone-motors/",
+      "body": "South San Francisco's <a href=\"https://theaiinsider.tech/2026/12/15/westmag-raises-80m-in-series-a-funding-to-expand-us-production-of-robot-actuators-and-drone-motors/\">Westmag</a> says it already ships thousands of motors a week and will add two factories this month to lift capacity more than tenfold; total funding is now $94M. The company pointed to new Chinese export licensing for some integrated robot actuators taking effect Dec 29 (<a href=\"https://theaiinsider.tech/2026/12/15/westmag-raises-80m-in-series-a-funding-to-expand-us-production-of-robot-actuators-and-drone-motors/\">The AI Insider</a>).",
+      "refs": [
+        [
+          "The AI Insider",
+          "https://theaiinsider.tech/2026/12/15/westmag-raises-80m-in-series-a-funding-to-expand-us-production-of-robot-actuators-and-drone-motors/"
+        ]
+      ],
+      "badges": [],
+      "meta": "Dec 15 · Web"
+    },
+    {
+      "title": "Hegseth names the Pentagon's “Elite 8” drone product lines, with $4.9B for counter-drone and $1.5B for long-range strike",
+      "url": "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day/",
+      "body": "At the Project Agincourt industry day for the planned Autonomous Warfare Command, <a href=\"https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day/\">Defense Secretary Pete Hegseth</a> listed eight Drone Dominance product lines with projected funding from the FY2027 request, from $660M for uncrewed ground vehicles to $1.4B for underwater drones (<a href=\"https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day/\">DefenseScoop</a>).",
+      "refs": [
+        [
+          "DefenseScoop",
+          "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day/"
+        ]
+      ],
+      "badges": [],
+      "meta": "Dec 15 · Web"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Funding",
+      "items": [
+        {
+          "title": "Westmag: $80M Series A to onshore the robot's “muscle”",
+          "url": "https://theaiinsider.tech/2026/12/15/westmag-raises-80m-in-series-a-funding-to-expand-us-production-of-robot-actuators-and-drone-motors/",
+          "img": "https://theaiinsider.tech/wp-content/uploads/2026/12/Westmag-Logo-on-White-1.png",
+          "img_alt": "Westmag logo",
+          "caption": "Westmag (via The AI Insider)",
+          "body": "<a href=\"https://theaiinsider.tech/2026/12/15/westmag-raises-80m-in-series-a-funding-to-expand-us-production-of-robot-actuators-and-drone-motors/\">Westmag</a> designs and makes motors and actuators for robots and drones. <a href=\"https://theaiinsider.tech/2026/12/15/westmag-raises-80m-in-series-a-funding-to-expand-us-production-of-robot-actuators-and-drone-motors/\">Andreessen Horowitz and Lightspeed</a> co-led, with Valor, StepStone, Menlo, Founders Fund, Lux and NFDG joining. It came out of stealth in June with $11M raised in 2025. Social chatter tied the round to China's actuator export rules (<a href=\"https://x.com/tominaga_koyo/status/2133025739423568202\">X</a>).",
+          "stat": "$80M · total raised $94M",
+          "byline": "Dec 15",
+          "tags": [
+            "Web",
+            "X"
+          ],
+          "refs": [
+            [
+              "The AI Insider",
+              "https://theaiinsider.tech/2026/12/15/westmag-raises-80m-in-series-a-funding-to-expand-us-production-of-robot-actuators-and-drone-motors/"
+            ]
+          ]
+        },
+        {
+          "title": "ASTRM raises $8.3M to build a “battlefield OS” that links drones, radars and unmanned systems",
+          "url": "https://m.economictimes.com/tech/funding/deftech-startup-astrm-raises-8-3-million-led-by-elevation-capital/articleshow/136747280.cms",
+          "img": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-193628,resizemode-75,msid-136747280/tech/funding/deftech-startup-astrm-raises-8-3-million-led-by-elevation-capital.jpg",
+          "img_alt": "ASTRM cofounders Shivam Kajale and Uddeshya Upadhyay",
+          "caption": "The Economic Times",
+          "body": "Bengaluru's <a href=\"https://m.economictimes.com/tech/funding/deftech-startup-astrm-raises-8-3-million-led-by-elevation-capital/articleshow/136747280.cms\">ASTRM Intelligence Labs</a>, founded in 2025 by two IIT Bombay alumni, builds AI software so military equipment from different makers can talk and work together. <a href=\"https://m.economictimes.com/tech/funding/deftech-startup-astrm-raises-8-3-million-led-by-elevation-capital/articleshow/136747280.cms\">Elevation Capital</a> led, with Mukesh Bansal's Meraki Labs (<a href=\"https://m.economictimes.com/tech/funding/deftech-startup-astrm-raises-8-3-million-led-by-elevation-capital/articleshow/136747280.cms\">Economic Times</a>).",
+          "stat": "$8.3M",
+          "byline": "Dec 15",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "Economic Times",
+              "https://m.economictimes.com/tech/funding/deftech-startup-astrm-raises-8-3-million-led-by-elevation-capital/articleshow/136747280.cms"
+            ]
+          ]
+        },
+        {
+          "title": "Aktoria Robotics raises a $6M seed led by Accel for teleop data from robots on live shifts",
+          "url": "https://www.finsmes.com/2026/12/aktoria-robotics-raises-6m-in-seed-funding.html",
+          "img": "https://india.entrepreneur.com/wp-content/uploads/sites/5/2026/12/WhatsApp-Image-2026-12-16-at-10.56.59-AM.jpeg",
+          "img_alt": "Aktoria Robotics",
+          "caption": "Entrepreneur India",
+          "body": "San Francisco's <a href=\"https://www.finsmes.com/2026/12/aktoria-robotics-raises-6m-in-seed-funding.html\">Aktoria Robotics</a> collects teleoperation sessions, intervention data, egocentric video and UMI data from arms, mobile manipulators and humanoids working in real facilities, and also runs remote operation for deployed robots. <a href=\"https://www.finsmes.com/2026/12/aktoria-robotics-raises-6m-in-seed-funding.html\">Accel</a> led, with Y Combinator and angels (<a href=\"https://www.finsmes.com/2026/12/aktoria-robotics-raises-6m-in-seed-funding.html\">FinSMEs</a>, <a href=\"https://india.entrepreneur.com/business-news/aktoria-robotics-raises-usd-6-mn-seed-led-by-accel\">Entrepreneur India</a>).",
+          "stat": "$6M seed",
+          "byline": "Dec 15",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "FinSMEs",
+              "https://www.finsmes.com/2026/12/aktoria-robotics-raises-6m-in-seed-funding.html"
+            ],
+            [
+              "Entrepreneur India",
+              "https://india.entrepreneur.com/business-news/aktoria-robotics-raises-usd-6-mn-seed-led-by-accel"
+            ]
+          ]
+        },
+        {
+          "title": "Grip Robotics raises $3M pre-seed for robots that pull plastic out of compost",
+          "url": "https://siliconangle.com/2026/12/15/grip-robotics-raises-3m-for-ai-powered-robots-that-pull-plastic-out-of-organic-waste/",
+          "img": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Grip-Robotics.jpg",
+          "img_alt": "Grip Robotics",
+          "caption": "SiliconANGLE",
+          "body": "Zurich-based <a href=\"https://siliconangle.com/2026/12/15/grip-robotics-raises-3m-for-ai-powered-robots-that-pull-plastic-out-of-organic-waste/\">Grip Robotics</a> pairs learned manipulation with a custom three-way gripper to pick contaminants from wet organic waste, starting with composting and anaerobic-digestion plants. VitaminºC and Movens Capital co-led, with Y Combinator and others (<a href=\"https://siliconangle.com/2026/12/15/grip-robotics-raises-3m-for-ai-powered-robots-that-pull-plastic-out-of-organic-waste/\">SiliconANGLE</a>, <a href=\"https://dealroom.co/news/181902-grip-raises-3m-pre-seed-for-robots-that-pull-plastic-from-compost/\">Dealroom</a>).",
+          "stat": "$3M pre-seed",
+          "byline": "Dec 15",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "SiliconANGLE",
+              "https://siliconangle.com/2026/12/15/grip-robotics-raises-3m-for-ai-powered-robots-that-pull-plastic-out-of-organic-waste/"
+            ],
+            [
+              "Dealroom",
+              "https://dealroom.co/news/181902-grip-raises-3m-pre-seed-for-robots-that-pull-plastic-from-compost/"
+            ]
+          ]
+        },
+        {
+          "title": "Meridian Lightyear gets a nine-figure-yuan seed from Hillhouse to train physical AI on web video",
+          "url": "https://robotbelt.com/hillhouse-leads-a-seed-round-for-physical-ai-built-on-intern/",
+          "img": "https://robotbelt.com/wp-content/uploads/2026/12/2_0-13.jpg",
+          "img_alt": "Meridian Lightyear founding team",
+          "caption": "Gasgoo (via The Robot Belt)",
+          "body": "Founded in June 2026 by Wang Pengwei, former head of BAAI's embodied model center (RoboBrain, RoboOS), <a href=\"https://robotbelt.com/hillhouse-leads-a-seed-round-for-physical-ai-built-on-intern/\">Meridian Lightyear</a> raised a seed “worth hundreds of millions of yuan” led by Hillhouse, with Sequoia China and L2F. The amount comes only from <a href=\"https://www.gasgoo.com/apps/e060bad9eca91db7f01403fc7120041f/robot/news/70480986-seeds-%E7%94%A8%E4%BA%92%E8%81%94%E7%BD%91%E8%A7%86%E9%A2%91%E8%AE%AD%E6%9C%BA%E5%99%A8%E4%BA%BA/\">Gasgoo</a>'s report as translated by <a href=\"https://robotbelt.com/hillhouse-leads-a-seed-round-for-physical-ai-built-on-intern/\">The Robot Belt</a>.",
+          "stat": "“Hundreds of millions of yuan” seed",
+          "byline": "Dec 15",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "The Robot Belt",
+              "https://robotbelt.com/hillhouse-leads-a-seed-round-for-physical-ai-built-on-intern/"
+            ],
+            [
+              "Gasgoo",
+              "https://www.gasgoo.com/apps/e060bad9eca91db7f01403fc7120041f/robot/news/70480986-seeds-%E7%94%A8%E4%BA%92%E8%81%94%E7%BD%91%E8%A7%86%E9%A2%91%E8%AE%AD%E6%9C%BA%E5%99%A8%E4%BA%BA/"
+            ]
+          ]
+        },
+        {
+          "title": "AliciaBots raises a Series A for autonomous underwater hull-cleaning robots",
+          "url": "https://theaiinsider.tech/2026/12/14/singapores-aliciabots-raises-series-a-funding-to-expand-autonomous-ship-hull-maintenance/",
+          "img": "https://theaiinsider.tech/wp-content/uploads/2026/12/AliciaBots-Series-A.jpg",
+          "img_alt": "AliciaBots RoverClean robot",
+          "caption": "AliciaBots (via The AI Insider)",
+          "body": "Singapore's <a href=\"https://theaiinsider.tech/2026/12/14/singapores-aliciabots-raises-series-a-funding-to-expand-autonomous-ship-hull-maintenance/\">AliciaBots</a> keeps marine growth off ship hulls with its RoverClean robots. SWEN Capital Partners led, with Big Pi Ventures and Stolt Ventures; the amount was not disclosed (<a href=\"https://theaiinsider.tech/2026/12/14/singapores-aliciabots-raises-series-a-funding-to-expand-autonomous-ship-hull-maintenance/\">The AI Insider</a>).",
+          "stat": "Series A · amount undisclosed",
+          "byline": "Dec 14",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "The AI Insider",
+              "https://theaiinsider.tech/2026/12/14/singapores-aliciabots-raises-series-a-funding-to-expand-autonomous-ship-hull-maintenance/"
+            ]
+          ]
+        }
+      ],
+      "ledger": {
+        "heading": "Funding ledger, Dec 14–16",
+        "rows": [
+          {
+            "company": "Westmag",
+            "company_url": "https://theaiinsider.tech/2026/12/15/westmag-raises-80m-in-series-a-funding-to-expand-us-production-of-robot-actuators-and-drone-motors/",
+            "location": "South San Francisco, USA",
+            "location_url": "https://theaiinsider.tech/2026/12/15/westmag-raises-80m-in-series-a-funding-to-expand-us-production-of-robot-actuators-and-drone-motors/",
+            "what": "Robot actuators and drone motors made in the US",
+            "amount": "$80M",
+            "stage": "Series A",
+            "status": "Closed · Dec 15",
+            "counted": "Yes",
+            "investors": "a16z, Lightspeed (co-leads); Valor, StepStone, Menlo, Founders Fund, Lux, NFDG",
+            "source": "The AI Insider",
+            "source_url": "https://theaiinsider.tech/2026/12/15/westmag-raises-80m-in-series-a-funding-to-expand-us-production-of-robot-actuators-and-drone-motors/"
+          },
+          {
+            "company": "ASTRM Intelligence Labs",
+            "company_url": "https://m.economictimes.com/tech/funding/deftech-startup-astrm-raises-8-3-million-led-by-elevation-capital/articleshow/136747280.cms",
+            "location": "Bengaluru, India",
+            "location_url": "https://m.economictimes.com/tech/funding/deftech-startup-astrm-raises-8-3-million-led-by-elevation-capital/articleshow/136747280.cms",
+            "what": "AI software linking drones, radars and unmanned systems",
+            "amount": "$8.3M",
+            "stage": "Undisclosed stage",
+            "status": "Closed · Dec 15",
+            "counted": "Yes",
+            "investors": "Elevation Capital (lead), Meraki Labs",
+            "source": "Economic Times",
+            "source_url": "https://m.economictimes.com/tech/funding/deftech-startup-astrm-raises-8-3-million-led-by-elevation-capital/articleshow/136747280.cms"
+          },
+          {
+            "company": "Aktoria Robotics",
+            "company_url": "https://www.finsmes.com/2026/12/aktoria-robotics-raises-6m-in-seed-funding.html",
+            "location": "San Francisco, USA",
+            "location_url": "https://www.finsmes.com/2026/12/aktoria-robotics-raises-6m-in-seed-funding.html",
+            "what": "Teleoperation data for robot foundation models",
+            "amount": "$6M",
+            "stage": "Seed",
+            "status": "Closed · Dec 15",
+            "counted": "Yes",
+            "investors": "Accel (lead), Y Combinator, angels",
+            "source": "FinSMEs",
+            "source_url": "https://www.finsmes.com/2026/12/aktoria-robotics-raises-6m-in-seed-funding.html"
+          },
+          {
+            "company": "Grip Robotics",
+            "company_url": "https://siliconangle.com/2026/12/15/grip-robotics-raises-3m-for-ai-powered-robots-that-pull-plastic-out-of-organic-waste/",
+            "location": "Zurich, Switzerland",
+            "location_url": "https://siliconangle.com/2026/12/15/grip-robotics-raises-3m-for-ai-powered-robots-that-pull-plastic-out-of-organic-waste/",
+            "what": "Robots that remove plastic from organic waste",
+            "amount": "$3M",
+            "stage": "Pre-seed",
+            "status": "Closed · Dec 15",
+            "counted": "Yes",
+            "investors": "VitaminºC, Movens Capital (co-leads); Y Combinator, Vastpoint, REALR, angels",
+            "source": "SiliconANGLE",
+            "source_url": "https://siliconangle.com/2026/12/15/grip-robotics-raises-3m-for-ai-powered-robots-that-pull-plastic-out-of-organic-waste/"
+          },
+          {
+            "company": "Lupa Robotics",
+            "company_url": "https://africabizmonitor.com/2026/12/15/lupa-robotics-lands-1-67m-seed-backing-from-long-journey/",
+            "location": "South Africa / USA",
+            "location_url": "https://africabizmonitor.com/2026/12/15/lupa-robotics-lands-1-67m-seed-backing-from-long-journey/",
+            "what": "Glove-captured human hand data licensed for robot training",
+            "amount": "$1.67M",
+            "stage": "Seed",
+            "status": "Reported · Dec 15",
+            "counted": "No (reported only)",
+            "investors": "Long Journey Ventures (reported lead)",
+            "source": "Africa Business Monitor",
+            "source_url": "https://africabizmonitor.com/2026/12/15/lupa-robotics-lands-1-67m-seed-backing-from-long-journey/"
+          },
+          {
+            "company": "Nexxis",
+            "company_url": "https://dealroom.co/news/181838-perth-robotics-firm-nexxis-raises-a-10-5m-in-first-outside-capital/",
+            "location": "Perth, Australia",
+            "location_url": "https://dealroom.co/news/181838-perth-robotics-firm-nexxis-raises-a-10-5m-in-first-outside-capital/",
+            "what": "Industrial inspection robotics",
+            "amount": "A$10.5M (≈$6.8M)",
+            "stage": "Convertible note",
+            "status": "Closed · Dec 15",
+            "counted": "No (AUD convertible)",
+            "investors": "Perennial Value (lead); founder Jason De Silveira",
+            "source": "Dealroom",
+            "source_url": "https://dealroom.co/news/181838-perth-robotics-firm-nexxis-raises-a-10-5m-in-first-outside-capital/"
+          },
+          {
+            "company": "Meridian Lightyear",
+            "company_url": "https://robotbelt.com/hillhouse-leads-a-seed-round-for-physical-ai-built-on-intern/",
+            "location": "China",
+            "location_url": "https://robotbelt.com/hillhouse-leads-a-seed-round-for-physical-ai-built-on-intern/",
+            "what": "Physical AI foundation model trained on internet video",
+            "amount": "“Hundreds of millions of yuan”",
+            "stage": "Seed",
+            "status": "Closed · Dec 15",
+            "counted": "No (RMB, approximate)",
+            "investors": "Hillhouse (lead), Sequoia China, L2F",
+            "source": "The Robot Belt / Gasgoo",
+            "source_url": "https://robotbelt.com/hillhouse-leads-a-seed-round-for-physical-ai-built-on-intern/"
+          },
+          {
+            "company": "AliciaBots",
+            "company_url": "https://theaiinsider.tech/2026/12/14/singapores-aliciabots-raises-series-a-funding-to-expand-autonomous-ship-hull-maintenance/",
+            "location": "Singapore",
+            "location_url": "https://theaiinsider.tech/2026/12/14/singapores-aliciabots-raises-series-a-funding-to-expand-autonomous-ship-hull-maintenance/",
+            "what": "Autonomous underwater hull-cleaning robots",
+            "amount": "Undisclosed",
+            "stage": "Series A",
+            "status": "Undisclosed · Dec 14",
+            "counted": "No (undisclosed)",
+            "investors": "SWEN Capital Partners (lead), Big Pi Ventures, Stolt Ventures",
+            "source": "The AI Insider",
+            "source_url": "https://theaiinsider.tech/2026/12/14/singapores-aliciabots-raises-series-a-funding-to-expand-autonomous-ship-hull-maintenance/"
+          },
+          {
+            "company": "Narvo (Huma investment)",
+            "company_url": "https://siliconangle.com/2026/12/15/ai-health-unicorn-huma-pivots-to-physical-ai-with-robotics-startup-narvo/",
+            "location": "Abu Dhabi, UAE",
+            "location_url": "https://siliconangle.com/2026/12/15/ai-health-unicorn-huma-pivots-to-physical-ai-with-robotics-startup-narvo/",
+            "what": "Physical AI startup; Huma pivots into robotics",
+            "amount": "Undisclosed (“sizable”)",
+            "stage": "Strategic investment",
+            "status": "Undisclosed · Dec 15",
+            "counted": "No (undisclosed)",
+            "investors": "Huma Therapeutics",
+            "source": "SiliconANGLE",
+            "source_url": "https://siliconangle.com/2026/12/15/ai-health-unicorn-huma-pivots-to-physical-ai-with-robotics-startup-narvo/"
+          }
+        ],
+        "total": "Period total: $97.3M in verified, closed rounds disclosed in USD (Westmag $80M, ASTRM $8.3M, Aktoria $6M, Grip $3M), announced Dec 14–16. Not counted: Lupa Robotics' $1.67M (reported only), Nexxis' A$10.5M convertible note (AUD), Meridian Lightyear (approximate RMB amount), and the undisclosed AliciaBots Series A and Huma investment in Narvo."
+      }
+    },
+    {
+      "heading": "Autonomous Vehicles",
+      "items": [
+        {
+          "title": "Kodiak goes fully driverless on I-45 with a daily IKEA run",
+          "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+          "img": "https://techcrunch.com/wp-content/uploads/2026/12/Kodiak_Driverless_3_1.jpg?resize=1200,675",
+          "img_alt": "Kodiak driverless truck",
+          "caption": "Kodiak AI (via TechCrunch)",
+          "body": "<a href=\"https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/\">Kodiak AI</a>'s driverless truck runs the 219-mile Dallas–Houston route nightly for IKEA with nobody in the cab, joining <a href=\"https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/\">Aurora</a> as the second company with a commercial driverless freight service in Texas. Kodiak plans five driverless trucks by year-end (<a href=\"https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/\">TechCrunch</a>, <a href=\"https://www.techradar.com/transport/hybrid-electric-vehicles/driverless-trucks-are-now-hauling-ikea-furniture-across-texas-kodiaks-semi-starts-regular-219-mile-journey-with-nobody-behind-the-wheel\">TechRadar</a>). On <a href=\"https://x.com/i/status/2133007465054720323\">X</a>, the milestone drew praise alongside questions about Kodiak's finances.",
+          "stat": "1 truck now · 5 planned by end of 2026",
+          "byline": "Dec 14",
+          "tags": [
+            "Web",
+            "X"
+          ],
+          "refs": [
+            [
+              "TechCrunch",
+              "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+            ],
+            [
+              "Axios",
+              "https://www.axios.com/2026/12/14/kodiak-driverless-long-haul-trucking-texas"
+            ]
+          ]
+        },
+        {
+          "title": "Seoul's first empty-driver's-seat taxi starts carrying riders in Sangam",
+          "url": "https://selfdrivenews.com/seoul-driverless-taxi-sangam-rideflux-shucle/",
+          "img": "https://selfdrivenews.com/wp-content/uploads/2026/12/seoul-driverless-taxi-rideflux-gv80.webp",
+          "img_alt": "RideFlux Genesis GV80 driverless taxi",
+          "caption": "Self Drive News",
+          "body": "Following last edition's preview, the service went live at 2 p.m. Dec 15 in Sangam's Digital Media City: a <a href=\"https://selfdrivenews.com/seoul-driverless-taxi-sangam-rideflux-shucle/\">RideFlux</a>-equipped Genesis GV80 booked through Hyundai's Shucle app, free on weekdays 10 a.m.–5 p.m. The city calls it Korea's first Level 4 driverless taxi and says it makes Korea the third country after the US and China to run one (<a href=\"https://selfdrivenews.com/seoul-driverless-taxi-sangam-rideflux-shucle/\">Self Drive News</a>, <a href=\"https://www.reuters.com/world/asia-pacific/driverless-taxi-begins-service-seoul-south-korea-chases-us-china-2026-12-15/\">Reuters</a>).",
+          "stat": "Free weekday rides · Level 4",
+          "byline": "Dec 15",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "Self Drive News",
+              "https://selfdrivenews.com/seoul-driverless-taxi-sangam-rideflux-shucle/"
+            ],
+            [
+              "Reuters",
+              "https://www.reuters.com/world/asia-pacific/driverless-taxi-begins-service-seoul-south-korea-chases-us-china-2026-12-15/"
+            ]
+          ]
+        },
+        {
+          "title": "Geely-backed CaoCao starts closed-road robotaxi tests in Abu Dhabi",
+          "url": "https://theaiinsider.tech/2026/12/15/chinas-caocao-begins-closed-road-robotaxi-testing-in-abu-dhabi/",
+          "img": "https://theaiinsider.tech/wp-content/uploads/2026/12/caocao1-1.png",
+          "img_alt": "CaoCao robotaxi",
+          "caption": "CaoCao (via The AI Insider)",
+          "body": "<a href=\"https://theaiinsider.tech/2026/12/15/chinas-caocao-begins-closed-road-robotaxi-testing-in-abu-dhabi/\">CaoCao</a>, the commercialization platform for Geely's RoboX business, moved from agreements with the Abu Dhabi Investment Office and K2 Group to vehicle trials. It runs a second-generation fleet of more than 250 robotaxis across seven Chinese cities (<a href=\"https://theaiinsider.tech/2026/12/15/chinas-caocao-begins-closed-road-robotaxi-testing-in-abu-dhabi/\">The AI Insider</a>).",
+          "stat": "250+ robotaxis in 7 Chinese cities",
+          "byline": "Dec 15",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "The AI Insider",
+              "https://theaiinsider.tech/2026/12/15/chinas-caocao-begins-closed-road-robotaxi-testing-in-abu-dhabi/"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Robotics Labs",
+      "items": [
+        {
+          "title": "Boston Dynamics puts Spot on doorstep delivery with Veho",
+          "url": "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/",
+          "img": "https://bostondynamics.com/wp-content/uploads/2026/12/veho-pr-robot-1360x960-1.jpg",
+          "img_alt": "Spot with a Veho package",
+          "caption": "Boston Dynamics",
+          "body": "<a href=\"https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/\">Boston Dynamics</a> and parcel platform Veho will use Spot alongside driver partners to carry packages from the van to the door. A pilot is running in Boston-area neighborhoods, with wider deployment expected in 2027 (<a href=\"https://www.dcvelocity.com/material-handling/robotics/boston-dynamics-offers-robot-dog-for-parcel-delivery-through-veho-deal\">DC Velocity</a>). The <a href=\"https://x.com/BostonDynamics/status/2132850074820485151\">announcement on X</a> drew 465 likes and 36.6K views.",
+          "badges": [
+            [
+              "465 likes on X",
+              "https://x.com/BostonDynamics/status/2132850074820485151",
+              "x"
+            ]
+          ],
+          "stat": "Pilot now · broader rollout 2027",
+          "byline": "Dec 15",
+          "tags": [
+            "Web",
+            "X"
+          ],
+          "refs": [
+            [
+              "Boston Dynamics",
+              "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/"
+            ],
+            [
+              "X",
+              "https://x.com/BostonDynamics/status/2132850074820485151"
+            ]
+          ]
+        },
+        {
+          "title": "Agility will premiere Digit 5 at CES 2027 with $300M+ in multiyear orders behind it",
+          "url": "https://www.agilityrobotics.com/content/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027",
+          "img": "https://cdn.prod.website-files.com/6980c63561bbbeb67b4b7ab5/6b209c618c0351bd0442c4fa_Press-Release_0141226%20(1).jpg",
+          "img_alt": "Agility Digit humanoid",
+          "caption": "Agility Robotics",
+          "body": "<a href=\"https://www.agilityrobotics.com/content/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027\">Agility</a> (Nasdaq: AGLT) will show its next-generation humanoid live at booth 10502 in LVCC North Hall, Jan 6–9. It cites more than $300M in previously announced multiyear Digit 5 orders, subject to milestones (company claim). <a href=\"https://x.com/agilityrobotics/status/2132808399637061765\">Agility's X post</a> promises live demos of the Digit 5 prototype.",
+          "badges": [
+            [
+              "50 likes on X",
+              "https://x.com/agilityrobotics/status/2132808399637061765",
+              "x"
+            ]
+          ],
+          "stat": "$300M+ orders (company figure)",
+          "byline": "Dec 15",
+          "tags": [
+            "Web",
+            "X"
+          ],
+          "refs": [
+            [
+              "Agility",
+              "https://www.agilityrobotics.com/content/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027"
+            ],
+            [
+              "X",
+              "https://x.com/agilityrobotics/status/2132808399637061765"
+            ]
+          ]
+        },
+        {
+          "title": "ABI Research: Unitree shipped about 11,200 bipedal humanoids in the first three quarters of 2026",
+          "url": "https://www.abiresearch.com/press/unitree-ships-11200-bipedal-humanoids-in-2026-setting-early-pace-for-the-physical-ai-market",
+          "img": "https://www.abiresearch.com/hubfs/Marketing/Whitepapers/Unitree%20Robotics%20A%20Competitive%20Market%20Assessment%20(Unitree)/Unitree%20Robotics%20A%20Competitive%20Market%20Assessment%20Bkg.jpg",
+          "img_alt": "Unitree robots",
+          "caption": "ABI Research",
+          "body": "<a href=\"https://www.abiresearch.com/press/unitree-ships-11200-bipedal-humanoids-in-2026-setting-early-pace-for-the-physical-ai-market\">ABI Research</a> counts about 4,600 of those outside China, with the G1 the top model at about 7,900 units. It notes Unitree's reported H1 2026 net profit of RMB274M at a 56.0% gross margin, and starting prices from $4,900 (R1).",
+          "stat": "≈11,200 humanoids Q1–Q3 · G1 ≈7,900",
+          "byline": "Dec 15",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "ABI Research",
+              "https://www.abiresearch.com/press/unitree-ships-11200-bipedal-humanoids-in-2026-setting-early-pace-for-the-physical-ai-market"
+            ]
+          ]
+        },
+        {
+          "title": "Tuesday Labs bets on charm first with Voxel, a small home humanoid animated by a Pixar veteran",
+          "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+          "img": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2412-rotated.jpg?resize=900,1200",
+          "img_alt": "Tuesday Labs Voxel robot",
+          "caption": "Tim Fernholz / TechCrunch",
+          "body": "<a href=\"https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/\">TechCrunch</a> met Voxel, which Tuesday Labs positions as a home tidying robot. It can't do that work yet, so CEO Ros Shinkle is leading with expressive motion: dancing, fist bumps and quizzical poses designed by a former Pixar animator.",
+          "stat": "Hands-on report",
+          "byline": "Dec 15",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "TechCrunch",
+              "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
+            ]
+          ]
+        },
+        {
+          "title": "Seres launches AIROB, a robotics brand with a consumer robot dog due Dec 17",
+          "url": "https://technode.com/2026/12/15/seres-launches-airob-robotics-brand-with-consumer-robot-dog-due-december-17/",
+          "body": "Aito automaker <a href=\"https://technode.com/2026/12/15/seres-launches-airob-robotics-brand-with-consumer-robot-dog-due-december-17/\">Seres</a> already runs humanoids in its car plant for exterior and underbody inspection and container handling, with single robots working eight-hour shifts on some tasks. AIROB will also offer an industrial mobile platform with an SDK for developers (<a href=\"https://technode.com/2026/12/15/seres-launches-airob-robotics-brand-with-consumer-robot-dog-due-december-17/\">TechNode</a>, <a href=\"https://cnevpost.com/2026/12/15/seres-launches-airob-robotics-brand/\">CnEVPost</a>).",
+          "stat": "Quadruped launch Dec 17",
+          "byline": "Dec 15",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "TechNode",
+              "https://technode.com/2026/12/15/seres-launches-airob-robotics-brand-with-consumer-robot-dog-due-december-17/"
+            ],
+            [
+              "CnEVPost",
+              "https://cnevpost.com/2026/12/15/seres-launches-airob-robotics-brand/"
+            ]
+          ]
+        },
+        {
+          "title": "Report: Apple supplier Lingyi iTech is gearing up to build humanoids for Meta",
+          "url": "https://theaiinsider.tech/2026/12/15/lingyi-itech-reportedly-preparing-to-manufacture-humanoid-robots-for-meta/",
+          "body": "Per <a href=\"https://theaiinsider.tech/2026/12/15/lingyi-itech-reportedly-preparing-to-manufacture-humanoid-robots-for-meta/\">Caijing via The AI Insider</a>, Lingyi disclosed on Dec 14 that Meta executives toured its Dongguan robot lines to check core components, whole-robot ODM and automation. The project now has a dedicated team at the parent company. Meta has not confirmed it; treat it as a report.",
+          "stat": "Reported, unconfirmed by Meta",
+          "byline": "Dec 15",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "The AI Insider",
+              "https://theaiinsider.tech/2026/12/15/lingyi-itech-reportedly-preparing-to-manufacture-humanoid-robots-for-meta/"
+            ]
+          ]
+        },
+        {
+          "title": "Mitsubishi Estate tests two humanoids at its Tokyo HQ before logistics trials",
+          "url": "https://roboticsandautomationnews.com/2026/12/15/mitsubishi-estate-tests-humanoid-robots-ahead-of-logistics-trials/108707/",
+          "img": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/1.png",
+          "img_alt": "Humanoid robot in Mitsubishi Estate office",
+          "caption": "Robotics & Automation News",
+          "body": "With INSOL-HIGH and Fuyo Lease, <a href=\"https://roboticsandautomationnews.com/2026/12/15/mitsubishi-estate-tests-humanoid-robots-ahead-of-logistics-trials/108707/\">Mitsubishi Estate</a> is having the robots move goods, push carts, place items and hand objects to staff in shared office space to judge safety around people before trials at logistics sites (<a href=\"https://roboticsandautomationnews.com/2026/12/15/mitsubishi-estate-tests-humanoid-robots-ahead-of-logistics-trials/108707/\">Robotics & Automation News</a>).",
+          "stat": "2 humanoids · office phase from Nov 16",
+          "byline": "Dec 15",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "Robotics & Automation News",
+              "https://roboticsandautomationnews.com/2026/12/15/mitsubishi-estate-tests-humanoid-robots-ahead-of-logistics-trials/108707/"
+            ]
+          ]
+        },
+        {
+          "title": "X Square Robot brings a 1,911-parcels-an-hour sorting demo to its CES debut",
+          "url": "https://www.prnewswire.com/news-releases/1-911-parcels-an-hour-x-square-robot-brings-high-speed-logistics-technology-to-ces-debut-302968695.html",
+          "body": "Shenzhen's <a href=\"https://www.prnewswire.com/news-releases/1-911-parcels-an-hour-x-square-robot-brings-high-speed-logistics-technology-to-ces-debut-302968695.html\">X Square Robot</a> will show parcel sorting and its CES Innovation Awards honoree QUANTA X1 Pro at booth 40017, South Hall 3. The throughput figure is the company's own (<a href=\"https://www.prnewswire.com/news-releases/1-911-parcels-an-hour-x-square-robot-brings-high-speed-logistics-technology-to-ces-debut-302968695.html\">PR Newswire</a>).",
+          "stat": "1,911 parcels/hour (company claim)",
+          "byline": "Dec 15",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "PR Newswire",
+              "https://www.prnewswire.com/news-releases/1-911-parcels-an-hour-x-square-robot-brings-high-speed-logistics-technology-to-ces-debut-302968695.html"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Policy, Defense & Security",
+      "items": [
+        {
+          "title": "Hegseth's “Elite 8”: dollar figures for eight drone product lines under the planned Autonomous Warfare Command",
+          "url": "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day/",
+          "img": "https://defensescoop.com/wp-content/uploads/sites/8/2026/12/GettyImages-2309221235-e1797378130860.jpg",
+          "img_alt": "Defense Secretary Pete Hegseth",
+          "caption": "Mandel Ngan / AFP via Getty Images (via DefenseScoop)",
+          "body": "Projected lines from the FY2027 request: $1B short-range strike, $700M mid-range, $1.5B long-range strike, $360M low-cost ISR, $1.2B drone boats, $1.4B underwater drones, $660M ground vehicles and $4.9B counter-drone. A new Hegseth memo also outlines the command's staffing (<a href=\"https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day/\">DefenseScoop</a>).",
+          "stat": "$4.9B counter-drone · $660M UGVs",
+          "byline": "Dec 15",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "DefenseScoop",
+              "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day/"
+            ]
+          ]
+        },
+        {
+          "title": "Four vendors win the Pentagon's Gauntlet 2.5 “bomber” drone competition",
+          "url": "https://defensescoop.com/2026/12/15/pentagon-drone-dominance-program-bomber-gauntlet/",
+          "img": "https://defensescoop.com/wp-content/uploads/sites/8/2026/12/Drone-Bomber.jpg",
+          "img_alt": "Drone bomber illustration",
+          "caption": "DefenseScoop",
+          "body": "Achiever UA, KrateoSky, Swarm Defense and UA Defense Tech topped the reusable bomber/dropper round at Camp Grayling. DoD previously said about $32M in initial prototype orders would go to top performers, with up to 1,200 systems bought in this phase (<a href=\"https://defensescoop.com/2026/12/15/pentagon-drone-dominance-program-bomber-gauntlet/\">DefenseScoop</a>, <a href=\"https://insidedefense.com/insider/pentagon-names-winners-drone-dominance-reusable-bomber-competition\">Inside Defense</a>).",
+          "stat": "≈$32M prototype orders · up to 1,200 systems",
+          "byline": "Dec 15",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "DefenseScoop",
+              "https://defensescoop.com/2026/12/15/pentagon-drone-dominance-program-bomber-gauntlet/"
+            ],
+            [
+              "Inside Defense",
+              "https://insidedefense.com/insider/pentagon-names-winners-drone-dominance-reusable-bomber-competition"
+            ]
+          ]
+        },
+        {
+          "title": "Beijing says it led China in humanoid shipments this year and targets 200,000-a-year capacity",
+          "url": "https://www.ecns.cn/cns-wire/2026-12-15/detail-ihfnzsym3210884.shtml",
+          "img": "https://image.chinanews.com/cspimp/2026/12-15/48e33f2e-6697-4251-acda-b93f8ae2535a_small.JPG",
+          "img_alt": "Robots dancing at a Beijing E-Town event",
+          "caption": "China News Service / Jia Tianyong (via ECNS)",
+          "body": "A Beijing economy and IT bureau spokesperson said the city's humanoid shipments and output value doubled in 2026 and that 11 unicorns emerged across its humanoid supply chain. The city plans capacity for 200,000 humanoids a year (<a href=\"https://www.ecns.cn/cns-wire/2026-12-15/detail-ihfnzsym3210884.shtml\">ECNS</a>).",
+          "stat": "11 unicorns · 200K/yr capacity target",
+          "byline": "Dec 14",
+          "tags": [
+            "Web"
+          ],
+          "refs": [
+            [
+              "ECNS",
+              "https://www.ecns.cn/cns-wire/2026-12-15/detail-ihfnzsym3210884.shtml"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": "Compiled Dec 16, 2026 (about 2 AM ET) for Latent Worlds DevRel, covering Mon Dec 14 to Wed Dec 16. Figures are as reported by the linked sources; company claims are labeled. Flagged: Meridian Lightyear's amount comes only from Gasgoo via The Robot Belt (an aggregator), Lupa's round is reported rather than announced, and the Lingyi–Meta item is an unconfirmed press report. Checked X, LinkedIn and Hacker News; no robotics business story there beat the web coverage this period. Research papers live in the Research paper; maker builds, viral posts and videos live in the Viral & Project Ideas paper."
+}
