@@ -1,0 +1,569 @@
+{
+  "kind": "news",
+  "date": "2026-12-18",
+  "date_label": "Friday, December 18, 2026",
+  "title": "Physical AI News Daily — Dec 18, 2026",
+  "description": "Physical Intelligence raises $1.5B at $20.6B valuation and unveils π1; LionsBot raises $84.4M Series B2; Tesla Cybercab crashes in Round Rock and applies in California; Waymo hits 339M miles; Agility projects $183M in 2026 expenses. $1.61B in closed USD funding.",
+  "og_image": "https://venture-block.com/content/images/size/w1200/2026/12/physical-intelligence-pi1.jpg",
+  "top3_heading": "Top 3 headlines",
+  "top3": [
+    {
+      "title": "Physical Intelligence raises more than $1.5B at a $20.6B valuation and unveils its π1 robot model",
+      "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+      "body": "San Francisco robot-foundation-model startup <a href=\"https://www.pi.website/pi1\">Physical Intelligence</a> raised more than $1.5 billion at a $20.6 billion valuation in a round led by existing investors <a href=\"https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/\">Avenir and Lux Capital</a>, bringing total capital raised to roughly $3.5 billion (<a href=\"https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/\">SiliconANGLE</a>, <a href=\"https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/\">Forbes</a>). The same day, the startup unveiled <a href=\"https://www.pi.website/pi1\">π1</a>, which it says extends continuous robot task horizons to nearly seven minutes — about 10x the human-work horizon of its previous best system.",
+      "refs": [
+        [
+          "SiliconANGLE",
+          "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/"
+        ],
+        [
+          "Reuters",
+          "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/"
+        ],
+        [
+          "Forbes",
+          "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/"
+        ],
+        [
+          "π1 announcement",
+          "https://www.pi.website/pi1"
+        ]
+      ],
+      "badges": [],
+      "meta": "Dec 16 · Web"
+    },
+    {
+      "title": "Singapore's LionsBot raises $84.4M Series B2 from Germany's Freudenberg Group to push into physical AI and humanoids",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-robot-maker-lionsbot-raises-us84-4-million-germanys-freudenberg-physical-ai-push",
+      "body": "Commercial cleaning-robot maker <a href=\"https://www.businesstimes.com.sg/companies-markets/singapore-robot-maker-lionsbot-raises-us84-4-million-germanys-freudenberg-physical-ai-push\">LionsBot</a> closed an $84.4 million Series B2 equity injection from German industrial conglomerate <a href=\"https://dealroom.co/news/182795-singapore-s-lionsbot-raises-84-4m-series-b-led-by-freudenberg/\">Freudenberg Group</a> on Dec 17. LionsBot will use the capital to expand its autonomous cleaning fleet and fund frontier embodied AI and humanoid development, including its GL-1 semi-humanoid via subsidiary Griffin Labs (<a href=\"https://x.com/Techmeme/status/2133799818623631593\">Techmeme on X</a>).",
+      "refs": [
+        [
+          "The Business Times",
+          "https://www.businesstimes.com.sg/companies-markets/singapore-robot-maker-lionsbot-raises-us84-4-million-germanys-freudenberg-physical-ai-push"
+        ],
+        [
+          "Dealroom News",
+          "https://dealroom.co/news/182795-singapore-s-lionsbot-raises-84-4m-series-b-led-by-freudenberg/"
+        ],
+        [
+          "Techmeme (X)",
+          "https://x.com/Techmeme/status/2133799818623631593"
+        ]
+      ],
+      "badges": [],
+      "meta": "Dec 17 · Web · X"
+    },
+    {
+      "title": "Tesla Cybercab crashes into a barrier in Round Rock, TX — prompting a service suspension and NHTSA contact as Tesla applies in California",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "body": "An empty driverless <a href=\"https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/\">Tesla Cybercab</a> struck a barrier in Round Rock, north of Austin, after taking evasive action, with no injuries reported; <a href=\"https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/\">Electrek</a> reported Tesla suspended Round Rock service two weeks after launch, and NHTSA told <a href=\"https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/\">TechCrunch</a> it is in contact with the company. The incident landed the same week Tesla applied to the <a href=\"https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/\">California DMV</a> for a driverless testing permit.",
+      "refs": [
+        [
+          "TechCrunch (crash)",
+          "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/"
+        ],
+        [
+          "Electrek",
+          "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"
+        ],
+        [
+          "TechCrunch (CA DMV)",
+          "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/"
+        ],
+        [
+          "HN thread",
+          "https://news.ycombinator.com/item?id=50936217"
+        ]
+      ],
+      "badges": [],
+      "meta": "Dec 16–17 · Web · HN"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Funding",
+      "items": [
+        {
+          "title": "Physical Intelligence raises $1.5B+ at a $20.6B valuation alongside π1",
+          "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+          "img": "https://venture-block.com/content/images/size/w1200/2026/12/physical-intelligence-pi1.jpg",
+          "img_alt": "Physical Intelligence π1 robot model and $1.5B round",
+          "body": "<a href=\"https://www.pi.website/pi1\">Physical Intelligence</a> (San Francisco) raised more than $1.5 billion in new capital led by existing backers Avenir and Lux Capital, lifting its valuation to $20.6 billion — up from $11.5 billion in the first half of 2026 (<a href=\"https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/\">Forbes</a>, <a href=\"https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/\">Reuters</a>). Prior investors include Jeff Bezos, Thrive Capital and CapitalG, bringing total funding to roughly $3.5 billion (<a href=\"https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/\">SiliconANGLE</a>). Alongside the raise, the company unveiled <a href=\"https://www.pi.website/pi1\">π1</a>, which it says handles multi-step tasks lasting nearly seven minutes (<a href=\"https://venture-block.com/physical-intelligence-1-5b-20-6b-valuation-pi1-robot-model/\">VentureBlock</a>).",
+          "stat": "$1.5B+ · $20.6B valuation · ~7-min task horizon (company claim)",
+          "byline": "Dec 16 · San Francisco, CA · Web",
+          "refs": [
+            [
+              "SiliconANGLE",
+              "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/"
+            ],
+            [
+              "Reuters",
+              "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/"
+            ],
+            [
+              "Forbes",
+              "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/"
+            ],
+            [
+              "π1 page",
+              "https://www.pi.website/pi1"
+            ]
+          ],
+          "tags": [
+            "Web",
+            "Funding"
+          ]
+        },
+        {
+          "title": "LionsBot closes $84.4M Series B2 from Freudenberg Group for cleaning fleets and physical AI",
+          "url": "https://www.businesstimes.com.sg/companies-markets/singapore-robot-maker-lionsbot-raises-us84-4-million-germanys-freudenberg-physical-ai-push",
+          "img": "https://cassette.sphdigital.com.sg/image/businesstimes/58c4abf003226d64aead611ae8303900a5f626239618819023b00fd173fa7095?t=og&f=webp&w=1200",
+          "img_alt": "LionsBot next-generation cleaning and semi-humanoid robots",
+          "body": "Singapore-based <a href=\"https://www.businesstimes.com.sg/companies-markets/singapore-robot-maker-lionsbot-raises-us84-4-million-germanys-freudenberg-physical-ai-push\">LionsBot</a> raised $84.4 million in a Series B2 equity round from German industrial group <a href=\"https://dealroom.co/news/182795-singapore-s-lionsbot-raises-84-4m-series-b-led-by-freudenberg/\">Freudenberg Group</a>. Announced Dec 17, the round funds production of next-generation commercial cleaning robots — including its T1 toilet-cleaning unit — and frontier embodied AI and humanoid work through subsidiary Griffin Labs, including its GL-1 semi-humanoid (<a href=\"https://x.com/Techmeme/status/2133799818623631593\">Techmeme on X</a>).",
+          "stat": "$84.4M Series B2 · sole lead Freudenberg Group",
+          "byline": "Dec 17 · Singapore · Web · X",
+          "refs": [
+            [
+              "The Business Times",
+              "https://www.businesstimes.com.sg/companies-markets/singapore-robot-maker-lionsbot-raises-us84-4-million-germanys-freudenberg-physical-ai-push"
+            ],
+            [
+              "Dealroom News",
+              "https://dealroom.co/news/182795-singapore-s-lionsbot-raises-84-4m-series-b-led-by-freudenberg/"
+            ],
+            [
+              "Techmeme (X)",
+              "https://x.com/Techmeme/status/2133799818623631593"
+            ]
+          ],
+          "tags": [
+            "Web",
+            "X",
+            "Funding"
+          ]
+        },
+        {
+          "title": "Strydent Autonomous Technologies raises $15.3M seed for swarm-capable underwater drones",
+          "url": "https://www.finsmes.com/2026/12/strydent-autonomous-technologies-raises-15-3m-in-seed-funding.html",
+          "body": "Dayton, Maryland-based <a href=\"https://www.finsmes.com/2026/12/strydent-autonomous-technologies-raises-15-3m-in-seed-funding.html\">Strydent Autonomous Technologies</a> closed a $15.3 million seed round from undisclosed backers to move its SPEAR-1 Model 100 autonomous underwater vehicle from prototype to production. The company says the 1-meter, 20 kg AUV runs 18 hours down to 100 meters using its Poseidon swarm software (10 to 1,000 units in GPS-denied waters) and targets capacity of 5,000+ units per year by late 2027 (<a href=\"https://www.finsmes.com/2026/12/strydent-autonomous-technologies-raises-15-3m-in-seed-funding.html\">FinSMEs</a>).",
+          "stat": "$15.3M Seed · 20 kg AUV, 18-hr runtime (company claim)",
+          "byline": "Dec 16 · Dayton, MD · Web",
+          "refs": [
+            [
+              "FinSMEs",
+              "https://www.finsmes.com/2026/12/strydent-autonomous-technologies-raises-15-3m-in-seed-funding.html"
+            ]
+          ],
+          "tags": [
+            "Web",
+            "Funding"
+          ]
+        },
+        {
+          "title": "Artly closes $8.8M round to expand beyond robotic baristas into full-stack physical AI",
+          "url": "https://www.prnewswire.com/news-releases/artly-closes-8-8-million-funding-round-bringing-total-investment-to-23-million-302970249.html",
+          "img": "https://mmx.prnewswire.com/media/MS2055615/Artly-Logo.jpg?id=OA3136035&p=facebook",
+          "img_alt": "Artly logo",
+          "body": "Seattle-based <a href=\"https://www.prnewswire.com/news-releases/artly-closes-8-8-million-funding-round-bringing-total-investment-to-23-million-302970249.html\">Artly</a> announced an $8.8 million close on Dec 17 — combining $4.09 million from a StartEngine Reg CF campaign with $4.75 million from private and strategic investors including AAC Technologies and Capstone Resources Holding. The raise brings total funding to $23 million as Artly expands from its commercial coffee-making robots into broader hardware and robot-learning deployments (<a href=\"https://www.finsmes.com/2026/12/artly-raises-8-8m-in-funding-brings-total-to-23m.html\">FinSMEs</a>).",
+          "stat": "$8.8M closed · $23M total raised",
+          "byline": "Dec 17 · Seattle, WA · Press",
+          "refs": [
+            [
+              "PR Newswire",
+              "https://www.prnewswire.com/news-releases/artly-closes-8-8-million-funding-round-bringing-total-investment-to-23-million-302970249.html"
+            ],
+            [
+              "FinSMEs",
+              "https://www.finsmes.com/2026/12/artly-raises-8-8m-in-funding-brings-total-to-23m.html"
+            ]
+          ],
+          "tags": [
+            "Press",
+            "Web",
+            "Funding"
+          ]
+        },
+        {
+          "title": "Flexxbotics raises $6M seed led by Momenta for autonomous factory robot control",
+          "url": "https://www.finsmes.com/2026/12/flexxbotics-raises-6m-in-seed-funding.html",
+          "body": "Boston-based <a href=\"https://flexxbotics.com/news/flexxbotics-new-investment-round-led-by-momenta-to-accelerate-manufacturing-autonomy/\">Flexxbotics</a> closed a $6 million seed round led by Momenta with participation from existing backers including eCoast Angels (<a href=\"https://www.finsmes.com/2026/12/flexxbotics-raises-6m-in-seed-funding.html\">FinSMEs</a>, <a href=\"https://dealroom.co/news/182440-flexxbotics-raises-6m-seed-to-make-factory-robots-more-autonomous/\">Dealroom News</a>). Flexxbotics builds a real-time software control plane that coordinates mixed factory robots and industrial equipment across aerospace, defense, automotive and electronics lines without replacing legacy hardware.",
+          "stat": "$6M Seed · led by Momenta",
+          "byline": "Dec 16–17 · Boston, MA · Web",
+          "refs": [
+            [
+              "FinSMEs",
+              "https://www.finsmes.com/2026/12/flexxbotics-raises-6m-in-seed-funding.html"
+            ],
+            [
+              "Flexxbotics release",
+              "https://flexxbotics.com/news/flexxbotics-new-investment-round-led-by-momenta-to-accelerate-manufacturing-autonomy/"
+            ],
+            [
+              "Dealroom News",
+              "https://dealroom.co/news/182440-flexxbotics-raises-6m-seed-to-make-factory-robots-more-autonomous/"
+            ]
+          ],
+          "tags": [
+            "Web",
+            "Funding"
+          ]
+        }
+      ],
+      "ledger": {
+        "heading": "Funding ledger, Dec 16–18",
+        "rows": [
+          {
+            "company": "Physical Intelligence",
+            "company_url": "https://www.pi.website/pi1",
+            "location": "San Francisco, CA, US",
+            "location_url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+            "what": "General-purpose robot foundation models (π1)",
+            "amount": "$1.5B+",
+            "stage": "Late-stage ($20.6B val.)",
+            "status": "Closed · Dec 16",
+            "counted": "Yes ($1,500M)",
+            "investors": "Avenir, Lux Capital (co-leads)",
+            "source": "SiliconANGLE / Reuters",
+            "source_url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/"
+          },
+          {
+            "company": "LionsBot",
+            "company_url": "https://www.businesstimes.com.sg/companies-markets/singapore-robot-maker-lionsbot-raises-us84-4-million-germanys-freudenberg-physical-ai-push",
+            "location": "Singapore",
+            "location_url": "https://www.businesstimes.com.sg/companies-markets/singapore-robot-maker-lionsbot-raises-us84-4-million-germanys-freudenberg-physical-ai-push",
+            "what": "Autonomous cleaning robots & physical AI / humanoids (Griffin Labs)",
+            "amount": "$84.4M",
+            "stage": "Series B2",
+            "status": "Closed · Dec 17",
+            "counted": "Yes",
+            "investors": "Freudenberg Group",
+            "source": "The Business Times",
+            "source_url": "https://www.businesstimes.com.sg/companies-markets/singapore-robot-maker-lionsbot-raises-us84-4-million-germanys-freudenberg-physical-ai-push"
+          },
+          {
+            "company": "Strydent Autonomous Technologies",
+            "company_url": "https://www.finsmes.com/2026/12/strydent-autonomous-technologies-raises-15-3m-in-seed-funding.html",
+            "location": "Dayton, MD, US",
+            "location_url": "https://www.finsmes.com/2026/12/strydent-autonomous-technologies-raises-15-3m-in-seed-funding.html",
+            "what": "Portable swarm-capable autonomous underwater vehicles (SPEAR-1)",
+            "amount": "$15.3M",
+            "stage": "Seed",
+            "status": "Closed · Dec 16",
+            "counted": "Yes",
+            "investors": "Undisclosed",
+            "source": "FinSMEs",
+            "source_url": "https://www.finsmes.com/2026/12/strydent-autonomous-technologies-raises-15-3m-in-seed-funding.html"
+          },
+          {
+            "company": "Artly",
+            "company_url": "https://www.prnewswire.com/news-releases/artly-closes-8-8-million-funding-round-bringing-total-investment-to-23-million-302970249.html",
+            "location": "Seattle, WA, US",
+            "location_url": "https://www.prnewswire.com/news-releases/artly-closes-8-8-million-funding-round-bringing-total-investment-to-23-million-302970249.html",
+            "what": "Robotic barista & full-stack physical AI automation",
+            "amount": "$8.8M",
+            "stage": "Reg CF + Strategic",
+            "status": "Closed · Dec 17",
+            "counted": "Yes",
+            "investors": "StartEngine Reg CF ($4.09M); AAC Technologies, Capstone Resources ($4.75M)",
+            "source": "PR Newswire",
+            "source_url": "https://www.prnewswire.com/news-releases/artly-closes-8-8-million-funding-round-bringing-total-investment-to-23-million-302970249.html"
+          },
+          {
+            "company": "Flexxbotics",
+            "company_url": "https://flexxbotics.com/news/flexxbotics-new-investment-round-led-by-momenta-to-accelerate-manufacturing-autonomy/",
+            "location": "Boston, MA, US",
+            "location_url": "https://www.finsmes.com/2026/12/flexxbotics-raises-6m-in-seed-funding.html",
+            "what": "Autonomous manufacturing control plane for factory robots",
+            "amount": "$6M",
+            "stage": "Seed",
+            "status": "Closed · Dec 16–17",
+            "counted": "Yes",
+            "investors": "Momenta (lead), eCoast Angels",
+            "source": "FinSMEs",
+            "source_url": "https://www.finsmes.com/2026/12/flexxbotics-raises-6m-in-seed-funding.html"
+          }
+        ],
+        "total": "Period total: $1,614.5M ($1.61B) in verified, closed rounds disclosed in USD (Physical Intelligence $1,500M, LionsBot $84.4M, Strydent Autonomous Technologies $15.3M, Artly $8.8M, Flexxbotics $6M), announced Dec 16–18. Note: Physical Intelligence's raise is reported as “more than $1.5 billion” and counted conservatively at $1,500M."
+      }
+    },
+    {
+      "heading": "Autonomous Vehicles",
+      "items": [
+        {
+          "title": "Tesla Cybercab crashes into a barrier in Round Rock, TX; service paused and NHTSA in contact",
+          "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+          "img": "https://i0.wp.com/electrek.co/wp-content/uploads/sites/3/2026/12/robotaxi-cybercab-crash-round-rock-texas.jpg?w=640&quality=82&strip=all&ssl=1",
+          "img_alt": "Tesla Cybercab crash in Round Rock, Texas",
+          "body": "An unoccupied driverless <a href=\"https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/\">Tesla Cybercab</a> hit a highway barrier in Round Rock, north of Austin, after taking evasive action to avoid a potential collision, according to preliminary Round Rock Police findings; nobody was injured. <a href=\"https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/\">Electrek</a> reported Tesla suspended Round Rock Robotaxi service just two weeks after expanding there, and NHTSA confirmed to <a href=\"https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/\">TechCrunch</a> it is in contact with Tesla (<a href=\"https://news.ycombinator.com/item?id=50936217\">HN discussion</a>).",
+          "stat": "0 injuries · Round Rock service paused · NHTSA contacted",
+          "byline": "Dec 16–17 · Round Rock, TX · Web · HN",
+          "refs": [
+            [
+              "TechCrunch",
+              "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/"
+            ],
+            [
+              "Electrek",
+              "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"
+            ],
+            [
+              "HN thread",
+              "https://news.ycombinator.com/item?id=50936217"
+            ]
+          ],
+          "tags": [
+            "Web",
+            "HN"
+          ]
+        },
+        {
+          "title": "Tesla applies to the California DMV for a driverless testing permit",
+          "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+          "img": "https://techcrunch.com/wp-content/uploads/2026/04/tesla-getty.jpg?resize=1200,801",
+          "img_alt": "Tesla vehicles in California",
+          "body": "The California Department of Motor Vehicles confirmed to <a href=\"https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/\">TechCrunch</a> that <a href=\"https://www.reuters.com/business/autos-transportation/tesla-seeks-driverless-vehicle-testing-permit-california-bloomberg-news-reports-2026-12-16/\">Tesla</a> has applied for a permit to test fully driverless vehicles on California public roads — the only driverless testing application currently under DMV review. The filing is the second regulatory hurdle toward commercial robotaxi operations in the state, before a separate deployment permit and CPUC approval.",
+          "stat": "Only driverless testing permit currently under CA DMV review",
+          "byline": "Dec 16 · California · Web",
+          "refs": [
+            [
+              "TechCrunch",
+              "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/"
+            ],
+            [
+              "Reuters",
+              "https://www.reuters.com/business/autos-transportation/tesla-seeks-driverless-vehicle-testing-permit-california-bloomberg-news-reports-2026-12-16/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Waymo's Safety Impact Data Hub reaches 339M driverless miles across 11 US regions",
+          "url": "https://waymo.com/blog/shorts/dec2026safetyhub/",
+          "img": "https://lh3.googleusercontent.com/bnfvXFtZDG0u6Pen-d7RGFIOWMXGHG7xyeqyzvcN9NiulLwWN6HZfN5lwc2LxgLzGBweXalEZ0dB8dgQlCvPwQV5rWss9tm0Ui4",
+          "img_alt": "Waymo Safety Impact Data Hub update",
+          "body": "In a Dec 16 <a href=\"https://waymo.com/blog/shorts/dec2026safetyhub/\">Safety Impact Data Hub</a> update covering 339 million fully autonomous miles through September 2026, <a href=\"https://waymo.com/safety/impact/\">Waymo</a> added six newly statistically significant markets — Dallas, Houston, Miami, Nashville, Orlando and San Antonio — more than doubling its self-reported geographic footprint to 11 US regions. Waymo reports 95% fewer serious-injury-or-worse crashes, 84% fewer any-injury crashes and 83% fewer airbag-deployment crashes than human benchmarks, claiming it prevents more than two injury crashes per day (<a href=\"https://aiweekly.co/alerts/waymo-posts-339m-autonomous-miles-95-fewer-serious-crashes\">AI Weekly</a>).",
+          "stat": "339M miles · 11 US regions · 95% fewer serious crashes (company data)",
+          "byline": "Dec 16–17 · US · Lab blog · Web",
+          "refs": [
+            [
+              "Waymo blog",
+              "https://waymo.com/blog/shorts/dec2026safetyhub/"
+            ],
+            [
+              "AI Weekly",
+              "https://aiweekly.co/alerts/waymo-posts-339m-autonomous-miles-95-fewer-serious-crashes"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Robotics Labs",
+      "items": [
+        {
+          "title": "Agility Robotics' first public earnings project $183M in 2026 expenses with “negligible” revenue",
+          "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+          "img": "https://cdn.prod.website-files.com/6980c63561bbbeb67b4b7ab5/6b209c618c0351bd0442c4fa_Press-Release_0141226%20(1).jpg",
+          "img_alt": "Agility Robotics Digit humanoid",
+          "body": "In its first quarterly report since debuting on the Nasdaq in November, <a href=\"https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/\">Agility Robotics</a> said it expects $183 million in total 2026 expenses alongside “fairly negligible” 2026 revenue due to the structure of its customer acceleration program. CFO Michael Beer pointed to $300 million in committed Digit orders (subject to milestones and specs) and eight new customer facility deployments signed in 2026, five since October's Investor Day (<a href=\"https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/\">The Robot Report</a>).",
+          "stat": "$183M projected 2026 expenses · $300M committed orders · 8 deployments",
+          "byline": "Dec 16 · US · Web",
+          "refs": [
+            [
+              "The Robot Report",
+              "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Boston Dynamics shows Atlas sequencing auto parts at Hyundai's Georgia Metaplant — and handling a dropped part",
+          "url": "https://www.koreaherald.com/article/10972825",
+          "img": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261217.b6163f11e6a74f72be6eced1e664bd5d_P1.png",
+          "img_alt": "Boston Dynamics Atlas sorting auto parts at Hyundai Metaplant",
+          "body": "<a href=\"https://www.youtube.com/watch?v=icy5PYYiqi8\">Boston Dynamics</a> published a Tech Talk video from Hyundai Motor Group's Robotics Metaplant Application Center in Georgia showing its <a href=\"https://www.koreaherald.com/article/10972825\">Atlas</a> humanoid taking manufacturing-system orders to locate, retrieve and sequence automotive components end-to-end. In one unscripted recovery highlighted by <a href=\"https://www.mt.co.kr/en/industry/2026/12/17/2026121708450395276\">MoneyToday</a>, Atlas dropped a part on the floor, picked it up, and placed it on a separate exception-handling shelf for human inspection rather than sending a potentially damaged part down the line. Hyundai targets plant deployment in 2028 and assembly use in 2030.",
+          "stat": "End-to-end sequencing · 2028 plant deployment target",
+          "byline": "Dec 16–17 · Georgia, US / Seoul · YouTube · Web",
+          "refs": [
+            [
+              "Boston Dynamics (YouTube)",
+              "https://www.youtube.com/watch?v=icy5PYYiqi8"
+            ],
+            [
+              "The Korea Herald",
+              "https://www.koreaherald.com/article/10972825"
+            ],
+            [
+              "MoneyToday",
+              "https://www.mt.co.kr/en/industry/2026/12/17/2026121708450395276"
+            ]
+          ],
+          "tags": [
+            "YouTube",
+            "Web"
+          ]
+        },
+        {
+          "title": "ABB Robotics launches OmniCore RobotDriver for physical AI developers",
+          "url": "https://roboticsandautomationnews.com/2026/12/16/abb-launches-omnicore-robotdriver-for-physical-ai-developers/108826/",
+          "img": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/abb-RobotDriver-III.jpg",
+          "img_alt": "ABB Robotics OmniCore RobotDriver",
+          "body": "<a href=\"https://roboticsandautomationnews.com/2026/12/16/abb-launches-omnicore-robotdriver-for-physical-ai-developers/108826/\">ABB Robotics</a> rolled out OmniCore RobotDriver, a software library offering native C++ and Python APIs plus an official ROS 2 driver for its industrial and collaborative robots. The interface lets startups and foundation-model teams stream real-time commands via Externally Guided Motion, connect teleoperation and external AI inference, and log high-frequency motion data for training (<a href=\"https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/\">The Robot Report</a>).",
+          "stat": "Native C++ / Python / ROS 2 · real-time EGM streaming",
+          "byline": "Dec 16 · Zurich / Global · Web",
+          "refs": [
+            [
+              "Robotics & Automation News",
+              "https://roboticsandautomationnews.com/2026/12/16/abb-launches-omnicore-robotdriver-for-physical-ai-developers/108826/"
+            ],
+            [
+              "The Robot Report",
+              "https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Seres' AIROB unveils Brio, a wheeled-leg consumer quadruped built with ByteDance's Volcano Engine",
+          "url": "https://cnevpost.com/2026/12/17/seres-robotics-brand-airob-unveils-brio/",
+          "img": "https://cnevpost.com/wp-content/uploads/2026/12/2026121709292685.jpg",
+          "img_alt": "Seres AIROB Brio consumer quadruped robot",
+          "body": "Following its Dec 15 brand launch, Chinese automaker Seres' robotics unit <a href=\"https://cnevpost.com/2026/12/17/seres-robotics-brand-airob-unveils-brio/\">AIROB</a> debuted its first consumer product — Brio, a wheeled-leg quadruped with dual display eyes billed as an “all-around physical AI assistant” — at the 2026 Volcano Engine FORCE conference in Shanghai on Dec 17. Co-developed with ByteDance's Volcano Engine, Brio has no disclosed hardware specs, pricing or shipping date yet (<a href=\"https://cnevpost.com/2026/12/17/seres-robotics-brand-airob-unveils-brio/\">CnEVPost</a>).",
+          "stat": "Co-developed with ByteDance Volcano Engine · pricing TBD",
+          "byline": "Dec 17 · Shanghai, China · Web",
+          "refs": [
+            [
+              "CnEVPost",
+              "https://cnevpost.com/2026/12/17/seres-robotics-brand-airob-unveils-brio/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "UK's first robotic stone-carving factory prepares to open next year",
+          "url": "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
+          "img": "https://i.guim.co.uk/img/media/afa236bfe8a45f18d8ca6433ecba4efe1cf87f62/1388_228_3268_2616/master/3268.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=80f1118538245b487a93463da73c2238",
+          "img_alt": "Robotic stone carving arm",
+          "body": "Britain's first robot-powered stone-carving factory is slated to open next year to automate decorative architectural masonry that has largely priced itself out of modern construction, <a href=\"https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory\">The Guardian</a> reported on Dec 16 (<a href=\"https://news.ycombinator.com/item?id=50916818\">HN thread</a>). Backers argue industrial robotic carving can revive ornate stone facades at commercial scale while relieving severe craft-labor shortages.",
+          "stat": "UK's first automated architectural stone-carving plant · opens 2027",
+          "byline": "Dec 16 · UK · Web · HN",
+          "refs": [
+            [
+              "The Guardian",
+              "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory"
+            ],
+            [
+              "HN thread",
+              "https://news.ycombinator.com/item?id=50916818"
+            ]
+          ],
+          "tags": [
+            "Web",
+            "HN"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Policy, Defense & Security",
+      "items": [
+        {
+          "title": "European Parliament adopts its “Robotics in Europe” resolution on industrial deployment",
+          "url": "https://www.europarl.europa.eu/doceo/document/TA-10-2026-0450_EN.html",
+          "body": "Following this week's plenary debate, the <a href=\"https://www.europarl.europa.eu/doceo/document/TA-10-2026-0450_EN.html\">European Parliament</a> formally adopted resolution <a href=\"https://epvotes.com/dossiers/2026-2911-robotics-europe-research-innovation-industrial-deployment\">2026/2911(RSP)</a> (<em>Robotics in Europe: from research and innovation to industrial deployment</em>, text T10-0450/2026) on Dec 17. Led by the Industry, Research and Energy Committee (ITRE), the measure urges faster EU industrial robotics deployment and strategic autonomy across autonomous systems (<a href=\"https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F2911(RSP)\">Legislative Observatory</a>).",
+          "stat": "Adopted Dec 17 · T10-0450/2026 (ITRE)",
+          "byline": "Dec 17 · Strasbourg / EU · Policy",
+          "refs": [
+            [
+              "European Parliament text",
+              "https://www.europarl.europa.eu/doceo/document/TA-10-2026-0450_EN.html"
+            ],
+            [
+              "EPVotes dossier",
+              "https://epvotes.com/dossiers/2026-2911-robotics-europe-research-innovation-industrial-deployment"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Pentagon's Dugway “Laser Gauntlet” awards $1M counter-drone studies to 4 of 7 teams",
+          "url": "https://dronexl.co/2026/12/16/pentagon-laser-gauntlet-dugway-four-1-million-contracts/",
+          "img": "https://cdn.dronexl.co/wp-content/uploads/2026/12/directed-energy-gauntlet-laser-burned-drone-dugway.webp",
+          "img_alt": "Drone damaged by high-energy laser at Dugway Proving Ground",
+          "body": "Four of the seven vendors competing in the Pentagon's Dec 7–14 Directed Energy Gauntlet at Dugway Proving Ground, Utah — <a href=\"https://dronexl.co/2026/12/16/pentagon-laser-gauntlet-dugway-four-1-million-contracts/\">Lockheed Martin, Allen Control Systems (ACS), Aurelius Systems and KORD Technologies</a> — won $1 million engineering design review contracts each. Joint Interagency Task Force 401 (JIATF 401) tested high-energy lasers against single drones and swarms, with Golden Dome for America vice director Lt. Gen. Brian Gibson calling the systems “effective” (<a href=\"https://dronexl.co/2026/12/16/pentagon-laser-gauntlet-dugway-four-1-million-contracts/\">DroneXL</a>).",
+          "stat": "4 × $1M contracts · 7 teams tested against single & swarm drones",
+          "byline": "Dec 16 · Dugway, UT · Web",
+          "refs": [
+            [
+              "DroneXL",
+              "https://dronexl.co/2026/12/16/pentagon-laser-gauntlet-dugway-four-1-million-contracts/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Ondas' Cyberhawk wins nationwide FAA BVLOS waiver to fly up to four inspection drones per pilot",
+          "url": "https://www.ondas.com/post/cyberhawk-secures-nationwide-faa-waiver-to-fly-up-to-four-inspection-drones-per-pilot",
+          "img": "https://static.wixstatic.com/media/f1b5a0_6587f90b368546e0a0f67b82219ce46f~mv2.jpg/v1/fill/w_1200,h_764,al_c,q_85/f1b5a0_6587f90b368546e0a0f67b82219ce46f~mv2.jpg",
+          "img_alt": "Cyberhawk autonomous inspection drone",
+          "body": "<a href=\"https://www.ondas.com/post/cyberhawk-secures-nationwide-faa-waiver-to-fly-up-to-four-inspection-drones-per-pilot\">Cyberhawk</a>, an Ondas Holdings (NASDAQ: ONDS) subsidiary, received a nationwide Federal Aviation Administration waiver on Dec 17 allowing a single remote pilot to operate up to four autonomous inspection drones simultaneously beyond visual line of sight (BVLOS). The authorization covers both dock-based and non-dock deployments for US critical-infrastructure inspections.",
+          "stat": "1 pilot → up to 4 simultaneous BVLOS drones · nationwide FAA waiver",
+          "byline": "Dec 17 · US · Press",
+          "refs": [
+            [
+              "Ondas / Cyberhawk release",
+              "https://www.ondas.com/post/cyberhawk-secures-nationwide-faa-waiver-to-fly-up-to-four-inspection-drones-per-pilot"
+            ]
+          ],
+          "tags": [
+            "Press",
+            "Web"
+          ]
+        },
+        {
+          "title": "Indian Army showcases General Autonomy's rifle-holding Taara humanoid at Army House",
+          "url": "https://analyticsindiamag.com/ai-news/general-autonomy-shows-humanoid-robot-taara-at-army-house-event-ahead-of-vijay-diwas",
+          "img": "https://analyticsindiamag.com/og/image.jpg?src=https%3A%2F%2Fgspoceeuwjazjpplxtxe.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fimported-images%2F1797422435039-oio4e.webp&v=2",
+          "img_alt": "General Autonomy Taara humanoid robot showcased at Indian Army event",
+          "body": "Bengaluru startup <a href=\"https://analyticsindiamag.com/ai-news/general-autonomy-shows-humanoid-robot-taara-at-army-house-event-ahead-of-vijay-diwas\">General Autonomy</a> demonstrated its 1.43-meter bipedal humanoid <a href=\"https://idrw.org/indian-army-taara-humanoid-robot-general-autonomy/\">Taara</a> — including a unit holding a rifle — alongside robotic pack animals at an Indian Army House event ahead of Vijay Diwas (<a href=\"https://x.com/maji_talks/status/2133812218932167147\">X discussion</a>). <a href=\"https://analyticsindiamag.com/ai-news/general-autonomy-shows-humanoid-robot-taara-at-army-house-event-ahead-of-vijay-diwas\">Analytics India Magazine</a> notes the Indian Army has announced no procurement or deployment plans and is treating the showcase as R&D.",
+          "stat": "1.43 m bipedal prototype · R&D showcase only (no Army contract)",
+          "byline": "Dec 16 · New Delhi / Bengaluru, India · Web · X",
+          "refs": [
+            [
+              "Analytics India Magazine",
+              "https://analyticsindiamag.com/ai-news/general-autonomy-shows-humanoid-robot-taara-at-army-house-event-ahead-of-vijay-diwas"
+            ],
+            [
+              "IDRW",
+              "https://idrw.org/indian-army-taara-humanoid-robot-general-autonomy/"
+            ],
+            [
+              "X post",
+              "https://x.com/maji_talks/status/2133812218932167147"
+            ]
+          ],
+          "tags": [
+            "Web",
+            "X"
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": "Compiled Dec 18, 2026 (about 1:55 AM ET) for Latent Worlds DevRel, covering Wed Dec 16 to Fri Dec 18. Figures are as reported by the linked sources; company claims are labeled. Checked X, LinkedIn, YouTube, Reddit, Hacker News and the web; Slip Robotics' $60M Series C (resurfaced Dec 17) was omitted because it was already covered on Dec 11. Research papers live in the Research paper; maker builds, viral posts and videos live in the Viral & Project Ideas paper."
+}
