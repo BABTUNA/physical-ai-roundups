@@ -1,0 +1,920 @@
+{
+  "kind": "viral-recap",
+  "date": "2026-12-18",
+  "date_label": "Friday, December 18, 2026",
+  "title": "Physical AI Viral & Project Ideas Weekly Recap — Dec 11–18, 2026",
+  "description": "The week's viral Physical AI: Tesla's \"superhuman vision\" FSD V15.1.1 posts (3.88M views), EU approval of Tesla supervised FSD (3.43M), Physical Intelligence's π₁ (2.51M), Unitree RobotSkills (2.26M), and Persim Labs Human2Sim (1.80M), plus the best maker builds, DevRel ideas, and top videos.",
+  "og_image": "https://pbs.twimg.com/media/HZq3flpbUAA7dY5.jpg",
+  "lede": "<strong>The week in viral Physical AI and project ideas (Fri Dec 11 – Fri Dec 18):</strong> the biggest robot clips, the best maker builds, and the ideas worth turning into Latent Worlds content. Daily editions this week: <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-14/viral.html\">Mon Dec 14</a>, <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-16/viral.html\">Wed Dec 16</a> and <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Fri Dec 18</a>.",
+  "top3_heading": "Top 5 viral of the week",
+  "top3": [
+    {
+      "title": "1. Tesla's \"superhuman vision\" posts pass 3.88M views as FSD V15.1.1 rolls out",
+      "url": "https://x.com/elonmusk/status/2131301200020848782",
+      "body": "From <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-14/viral.html\">Mon Dec 14</a>: <a href=\"https://x.com/elonmusk\">@elonmusk</a>'s FSD V15.1.1 \"superhuman vision\" posts led the week in Physical AI reach as the Holiday Update began rolling out.",
+      "badges": [
+        [
+          "♥ 36,420 likes · 3,885,917 views",
+          "https://x.com/elonmusk/status/2131301200020848782",
+          "x"
+        ]
+      ],
+      "refs": [
+        [
+          "Musk post",
+          "https://x.com/elonmusk/status/2131301200020848782"
+        ],
+        [
+          "Mon Dec 14 edition",
+          "https://babtuna.github.io/physical-ai-roundups/2026-12-14/viral.html"
+        ]
+      ],
+      "meta": "X · Mon Dec 14 edition"
+    },
+    {
+      "title": "2. The EU approves Tesla's supervised FSD, and Musk's thank-you post passes 3.43M views",
+      "url": "https://x.com/elonmusk/status/2132871227039416589",
+      "body": "From <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-16/viral.html\">Wed Dec 16</a>: EU member states voted 22–0 (1 abstention) to approve supervised FSD (\"Assisted Driving\"), sending <a href=\"https://x.com/elonmusk\">@elonmusk</a>'s thank-you post past 3.43M views.",
+      "badges": [
+        [
+          "♥ 74,267 likes · 3,434,589 views",
+          "https://x.com/elonmusk/status/2132871227039416589",
+          "x"
+        ]
+      ],
+      "refs": [
+        [
+          "Musk post",
+          "https://x.com/elonmusk/status/2132871227039416589"
+        ],
+        [
+          "Wed Dec 16 edition",
+          "https://babtuna.github.io/physical-ai-roundups/2026-12-16/viral.html"
+        ]
+      ],
+      "meta": "X · Wed Dec 16 edition"
+    },
+    {
+      "title": "3. Physical Intelligence's π₁ long-horizon robot demo passes 2.51M views",
+      "url": "https://x.com/physical_int/status/2133217799464165405",
+      "body": "From <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Fri Dec 18</a>: <a href=\"https://x.com/physical_int\">@physical_int</a>'s 3:22 reel of <a href=\"https://www.pi.website/blog/pi1\">π₁</a> cooking, unloading groceries, and assembling wire harnesses became the week's biggest pure robotics model clip.",
+      "badges": [
+        [
+          "♥ 15,794 likes · 2,512,584 views",
+          "https://x.com/physical_int/status/2133217799464165405",
+          "x"
+        ]
+      ],
+      "refs": [
+        [
+          "Launch clip",
+          "https://x.com/physical_int/status/2133217799464165405"
+        ],
+        [
+          "Fri Dec 18 edition",
+          "https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html"
+        ]
+      ],
+      "meta": "X · Fri Dec 18 edition"
+    },
+    {
+      "title": "4. Unitree open-sources RobotSkills (2.26M views)",
+      "url": "https://x.com/UnitreeRobotics/status/2131336838388515136",
+      "body": "From <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-14/viral.html\">Mon Dec 14</a>: <a href=\"https://x.com/UnitreeRobotics\">@UnitreeRobotics</a> open-sourced its RobotSkills framework for autonomous robot tasks, drawing 2.26M views on X.",
+      "badges": [
+        [
+          "♥ 826 likes · 2,263,705 views",
+          "https://x.com/UnitreeRobotics/status/2131336838388515136",
+          "x"
+        ]
+      ],
+      "refs": [
+        [
+          "Launch clip",
+          "https://x.com/UnitreeRobotics/status/2131336838388515136"
+        ],
+        [
+          "Mon Dec 14 edition",
+          "https://babtuna.github.io/physical-ai-roundups/2026-12-14/viral.html"
+        ]
+      ],
+      "meta": "X · Mon Dec 14 edition"
+    },
+    {
+      "title": "5. Persim Labs exits stealth with Human2Sim (1.80M views)",
+      "url": "https://x.com/leo_chenghui/status/2133232181715796210",
+      "body": "From <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Fri Dec 18</a>: <a href=\"https://x.com/PersimLabs\">@PersimLabs</a>'s human-video-to-simulation engine trained robot hands to play piano, pipette, and screw in a lightbulb.",
+      "badges": [
+        [
+          "♥ 10,940 likes · 1,799,908 views",
+          "https://x.com/leo_chenghui/status/2133232181715796210",
+          "x"
+        ]
+      ],
+      "refs": [
+        [
+          "Launch clip",
+          "https://x.com/leo_chenghui/status/2133232181715796210"
+        ],
+        [
+          "Fri Dec 18 edition",
+          "https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html"
+        ]
+      ],
+      "meta": "X · Fri Dec 18 edition"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Best maker builds",
+      "intro": "Standout Arduino, ESP32, 3D-printed, and DIY robotics projects from Mon Dec 14, Wed Dec 16, and Fri Dec 18.",
+      "items": [
+        {
+          "title": "An AI-designed, 3D-printed cycling pelican",
+          "url": "https://www.youtube.com/watch?v=3ScidNM-2zo",
+          "body": "The Q's Meshy Agent desktop-app cycling pelican (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-16/viral.html\">Wed Dec 16</a>) was the most-viewed maker build of the week.",
+          "badges": [
+            [
+              "▶ 713,478 views",
+              "https://www.youtube.com/watch?v=3ScidNM-2zo",
+              "yt"
+            ]
+          ],
+          "byline": "YouTube · The Q · Wed Dec 16 edition · 5:33",
+          "tags": [
+            "YouTube"
+          ],
+          "refs": [
+            [
+              "Video",
+              "https://www.youtube.com/watch?v=3ScidNM-2zo"
+            ]
+          ],
+          "img": "https://img.youtube.com/vi/3ScidNM-2zo/hqdefault.jpg",
+          "img_alt": "3D-printed cycling pelican"
+        },
+        {
+          "title": "An Arduino Uno that's 7× bigger than the original",
+          "url": "https://www.reddit.com/r/arduino/comments/1yj5gzg/",
+          "body": "Oversized working Arduino Uno build (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-14/viral.html\">Mon Dec 14</a>) topped r/arduino for the week with over 2,100 upvotes.",
+          "badges": [
+            [
+              "▲ 2,106 upvotes · 151 comments (Arctic Shift)",
+              "https://www.reddit.com/r/arduino/comments/1yj5gzg/",
+              "reddit"
+            ]
+          ],
+          "byline": "Reddit · r/arduino · Mon Dec 14 edition",
+          "tags": [
+            "Reddit",
+            "Arduino"
+          ],
+          "refs": [
+            [
+              "r/arduino",
+              "https://www.reddit.com/r/arduino/comments/1yj5gzg/"
+            ]
+          ]
+        },
+        {
+          "title": "An RL-trained 8-DOF wheeled biped running on an ESP32",
+          "url": "https://www.reddit.com/r/robotics/comments/1yijuwm/",
+          "body": "A standout sim-to-real maker build (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-14/viral.html\">Mon Dec 14</a>) deploying an RL locomotion policy onto a cheap ESP32 wheeled biped.",
+          "badges": [
+            [
+              "▲ 617 upvotes · 52 comments (Arctic Shift)",
+              "https://www.reddit.com/r/robotics/comments/1yijuwm/",
+              "reddit"
+            ]
+          ],
+          "byline": "Reddit · r/robotics · Mon Dec 14 edition",
+          "tags": [
+            "Reddit",
+            "ESP32"
+          ],
+          "refs": [
+            [
+              "r/robotics",
+              "https://www.reddit.com/r/robotics/comments/1yijuwm/"
+            ]
+          ]
+        },
+        {
+          "title": "Arduino UNO Q desktop pet",
+          "url": "https://www.reddit.com/r/arduino/comments/1yiqx3m/",
+          "body": "Expressive Arduino UNO Q desk companion (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-14/viral.html\">Mon Dec 14</a>) that drew 476 upvotes on r/arduino.",
+          "badges": [
+            [
+              "▲ 476 upvotes · 24 comments (Arctic Shift)",
+              "https://www.reddit.com/r/arduino/comments/1yiqx3m/",
+              "reddit"
+            ]
+          ],
+          "byline": "Reddit · r/arduino · Mon Dec 14 edition",
+          "tags": [
+            "Reddit",
+            "Arduino"
+          ],
+          "refs": [
+            [
+              "r/arduino",
+              "https://www.reddit.com/r/arduino/comments/1yiqx3m/"
+            ]
+          ]
+        },
+        {
+          "title": "OpenGate gives old USB devices Wi-Fi with an ESP32-S3",
+          "url": "https://www.reddit.com/r/esp32/comments/1yli9ej/",
+          "body": "Clever ESP32-S3 USB-to-Wi-Fi bridge (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-16/viral.html\">Wed Dec 16</a>) that led r/esp32 mid-week.",
+          "badges": [
+            [
+              "▲ 333 upvotes · 28 comments (Arctic Shift)",
+              "https://www.reddit.com/r/esp32/comments/1yli9ej/",
+              "reddit"
+            ]
+          ],
+          "byline": "Reddit · r/esp32 · Wed Dec 16 edition",
+          "tags": [
+            "Reddit",
+            "ESP32"
+          ],
+          "refs": [
+            [
+              "r/esp32",
+              "https://www.reddit.com/r/esp32/comments/1yli9ej/"
+            ]
+          ]
+        },
+        {
+          "title": "Mini Desk Bot using ESP32",
+          "url": "https://www.youtube.com/watch?v=nIii_9SgCkw",
+          "body": "Harish Shorts' 63-second ESP32 desk bot (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Fri Dec 18</a>) crossed 64K views on YouTube.",
+          "badges": [
+            [
+              "▶ 64,117 views",
+              "https://www.youtube.com/watch?v=nIii_9SgCkw",
+              "yt"
+            ]
+          ],
+          "byline": "YouTube · Harish Shorts · Fri Dec 18 edition · 1:03",
+          "tags": [
+            "YouTube",
+            "ESP32"
+          ],
+          "refs": [
+            [
+              "Video",
+              "https://www.youtube.com/watch?v=nIii_9SgCkw"
+            ]
+          ],
+          "img": "https://img.youtube.com/vi/nIii_9SgCkw/hqdefault.jpg",
+          "img_alt": "Mini Desk Bot using ESP32"
+        },
+        {
+          "title": "figOS: open-source OS for round ESP32-S3 touchscreens",
+          "url": "https://github.com/lcoutodemos/figOS",
+          "body": "Drop-in OS (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Fri Dec 18</a>) for Waveshare AMOLED and CrowPanel 1.28\" ESP32-S3 touch displays (<a href=\"https://github.com/lcoutodemos/figOS\">GitHub</a>).",
+          "badges": [
+            [
+              "▲ 179 upvotes · 17 comments (Arctic Shift)",
+              "https://www.reddit.com/r/esp32/comments/1ymspbo/",
+              "reddit"
+            ]
+          ],
+          "byline": "Reddit · r/esp32 · Fri Dec 18 edition",
+          "tags": [
+            "Reddit",
+            "ESP32"
+          ],
+          "refs": [
+            [
+              "GitHub repo",
+              "https://github.com/lcoutodemos/figOS"
+            ],
+            [
+              "r/esp32",
+              "https://www.reddit.com/r/esp32/comments/1ymspbo/"
+            ]
+          ]
+        },
+        {
+          "title": "NoModem: LTE on a $5 ESP32-S3 with no modem chip and no SIM card",
+          "url": "https://github.com/jonathanmuller/NoModem",
+          "body": "Software-defined LTE on a $5 ESP32-S3 (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Fri Dec 18</a>), trending on both <a href=\"https://www.reddit.com/r/esp32/comments/1yn1op0/\">r/esp32</a> and <a href=\"https://news.ycombinator.com/item?id=50947421\">HN</a>.",
+          "badges": [
+            [
+              "▲ 157 upvotes · 16 comments (Arctic Shift)",
+              "https://www.reddit.com/r/esp32/comments/1yn1op0/",
+              "reddit"
+            ]
+          ],
+          "byline": "Reddit & HN · Fri Dec 18 edition",
+          "tags": [
+            "Reddit",
+            "ESP32"
+          ],
+          "refs": [
+            [
+              "GitHub repo",
+              "https://github.com/jonathanmuller/NoModem"
+            ],
+            [
+              "r/esp32",
+              "https://www.reddit.com/r/esp32/comments/1yn1op0/"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Best ideas for Latent Worlds DevRel",
+      "intro": "The strongest simulation, Real2Sim, and open-source content angles from across the week.",
+      "items": [
+        {
+          "title": "Port Unitree RobotSkills into a Latent Worlds scene",
+          "url": "https://x.com/UnitreeRobotics/status/2131336838388515136",
+          "body": "From <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-14/viral.html\">Mon Dec 14</a>: ride Unitree's 2.26M-view open-source skill framework with a clean sim demo in Latent Worlds.",
+          "badges": [
+            [
+              "♥ 826 likes · 2,263,705 views",
+              "https://x.com/UnitreeRobotics/status/2131336838388515136",
+              "x"
+            ]
+          ],
+          "byline": "Mon Dec 14 edition",
+          "tags": [
+            "Sim",
+            "DevRel"
+          ],
+          "refs": [
+            [
+              "Unitree clip",
+              "https://x.com/UnitreeRobotics/status/2131336838388515136"
+            ]
+          ]
+        },
+        {
+          "title": "Human2Sim dexterity challenge: phone video to Latent Worlds hand policy",
+          "url": "https://x.com/leo_chenghui/status/2133232181715796210",
+          "body": "From <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Fri Dec 18</a>: <a href=\"https://x.com/PersimLabs\">@PersimLabs</a> proved fine-motor dexterity reels hit 1.8M views—turn \"record your hand → train in sim\" into a Latent Worlds mini-series.",
+          "badges": [
+            [
+              "♥ 10,940 likes · 1,799,908 views",
+              "https://x.com/leo_chenghui/status/2133232181715796210",
+              "x"
+            ]
+          ],
+          "byline": "Fri Dec 18 edition",
+          "tags": [
+            "Sim",
+            "DevRel"
+          ],
+          "refs": [
+            [
+              "Persim Labs clip",
+              "https://x.com/leo_chenghui/status/2133232181715796210"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2133216004209864704/img/PTnCjEg-I8Aak41b.jpg",
+          "img_alt": "Persim Labs Human2Sim"
+        },
+        {
+          "title": "MuJoCo vs Isaac Sim, side by side on the same task",
+          "url": "https://x.com/AlloyRobotics/status/2131449263930409284",
+          "body": "From <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-14/viral.html\">Mon Dec 14</a>: <a href=\"https://x.com/AlloyRobotics\">@AlloyRobotics</a>'s split-screen comparison is directly in Ben's MuJoCo + NVIDIA Isaac focus.",
+          "badges": [
+            [
+              "♥ 516 likes · 27,768 views",
+              "https://x.com/AlloyRobotics/status/2131449263930409284",
+              "x"
+            ]
+          ],
+          "byline": "Mon Dec 14 edition",
+          "tags": [
+            "MuJoCo",
+            "Isaac Sim"
+          ],
+          "refs": [
+            [
+              "Comparison clip",
+              "https://x.com/AlloyRobotics/status/2131449263930409284"
+            ]
+          ]
+        },
+        {
+          "title": "Real2Sim2Real end-to-end with InSpatio",
+          "url": "https://x.com/InSpatio_AI/status/2132453047637098894",
+          "body": "From <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-16/viral.html\">Wed Dec 16</a>: <a href=\"https://x.com/InSpatio_AI\">@InSpatio_AI</a>'s open-source Real2Sim2Real system (92% real-robot success with zero real training data) is an ideal start-to-finish DevRel demo.",
+          "badges": [
+            [
+              "♥ 1,256 likes · 13,183 views",
+              "https://x.com/InSpatio_AI/status/2132453047637098894",
+              "x"
+            ]
+          ],
+          "byline": "Wed Dec 16 edition",
+          "tags": [
+            "Real2Sim",
+            "DevRel"
+          ],
+          "refs": [
+            [
+              "InSpatio post",
+              "https://x.com/InSpatio_AI/status/2132453047637098894"
+            ]
+          ]
+        },
+        {
+          "title": "NVIDIA DexScale dexterous skills walkthrough on Isaac Lab",
+          "url": "https://nvlabs.github.io/Dex",
+          "body": "From <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Fri Dec 18</a>: <a href=\"https://nvlabs.github.io/Dex\">NVIDIA Dex's open-source Isaac Lab stack</a> is ready for a crisp zero-to-demo tutorial.",
+          "badges": [
+            [
+              "♥ 202 likes · 12,565 views",
+              "https://x.com/Asif1253Asif/status/2133348949675384941",
+              "x"
+            ]
+          ],
+          "byline": "Fri Dec 18 edition",
+          "tags": [
+            "Isaac Lab",
+            "DevRel"
+          ],
+          "refs": [
+            [
+              "NVIDIA Dex",
+              "https://nvlabs.github.io/Dex"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2133348921577701376/img/CGXlnQw39PW-o-Qm.jpg",
+          "img_alt": "NVIDIA DexScale"
+        },
+        {
+          "title": "Phone-video-to-physics-scene with Proxima-1",
+          "url": "https://x.com/risingodegua/status/2133206065529475115",
+          "body": "From <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Fri Dec 18</a>: turning a phone walk-through into PBR materials, collision meshes, mass, and friction is a killer \"scan your room, drop a robot in\" demo.",
+          "badges": [
+            [
+              "♥ 100 likes · 12,057 views",
+              "https://x.com/risingodegua/status/2133206065529475115",
+              "x"
+            ]
+          ],
+          "byline": "Fri Dec 18 edition",
+          "tags": [
+            "Real2Sim",
+            "DevRel"
+          ],
+          "refs": [
+            [
+              "Proxima-1 clip",
+              "https://x.com/risingodegua/status/2133206065529475115"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2133205938026737666/img/d3AwE3RnuEHAdFh-.jpg",
+          "img_alt": "Proxima-1 world model"
+        }
+      ]
+    },
+    {
+      "heading": "More viral in Physical AI",
+      "intro": "Other high-reach robotics and AV stories from the week just outside the Top 5.",
+      "items": [
+        {
+          "title": "Cybercab's first Miami week & Musk's 1.15M-view post",
+          "url": "https://x.com/robotaxi/status/2132195769595949374",
+          "body": "From <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-14/viral.html\">Mon Dec 14</a>: Cybercab's Miami rollout drove over 1.14M views on Musk's post and 764K on <a href=\"https://x.com/robotaxi/status/2132195769595949374\">@robotaxi</a>.",
+          "badges": [
+            [
+              "♥ 6,501 likes · 1,147,716 views",
+              "https://x.com/robotaxi/status/2132195769595949374",
+              "x"
+            ]
+          ],
+          "byline": "X · Mon Dec 14 edition",
+          "tags": [
+            "X"
+          ],
+          "refs": [
+            [
+              "Mon Dec 14 edition",
+              "https://babtuna.github.io/physical-ai-roundups/2026-12-14/viral.html"
+            ]
+          ]
+        },
+        {
+          "title": "Ken Goldberg open-sources BART (Berkeley Agentic Robotics Toolkit)",
+          "url": "https://x.com/Ken_Goldberg/status/2133606213510410325",
+          "body": "From <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Fri Dec 18</a>: <a href=\"https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit\">UC Berkeley's agentic robotics repo</a> hit 890K views on X.",
+          "badges": [
+            [
+              "♥ 611 likes · 890,097 views",
+              "https://x.com/Ken_Goldberg/status/2133606213510410325",
+              "x"
+            ]
+          ],
+          "byline": "X · Fri Dec 18 edition",
+          "tags": [
+            "X"
+          ],
+          "refs": [
+            [
+              "BART GitHub",
+              "https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit"
+            ]
+          ]
+        },
+        {
+          "title": "\"Running errands with Cybercab\" hits 790K views as Robotaxi reaches 367K miles/day",
+          "url": "https://x.com/Tesla/status/2132598218299236812",
+          "body": "From <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-16/viral.html\">Wed Dec 16</a>: <a href=\"https://x.com/Tesla/status/2132598218299236812\">Tesla's errands reel</a> crossed 790K views alongside the daily mileage milestone.",
+          "badges": [
+            [
+              "♥ 4,216 likes · 790,709 views",
+              "https://x.com/Tesla/status/2132598218299236812",
+              "x"
+            ]
+          ],
+          "byline": "X · Wed Dec 16 edition",
+          "tags": [
+            "X"
+          ],
+          "refs": [
+            [
+              "Tesla clip",
+              "https://x.com/Tesla/status/2132598218299236812"
+            ]
+          ]
+        },
+        {
+          "title": "Tesla Reality View \"Flake it till you make it\" winter wonderland",
+          "url": "https://x.com/Tesla/status/2133782370855911829",
+          "body": "From <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Fri Dec 18</a>: <a href=\"https://x.com/Tesla/status/2133782370855911829\">8-second snowy visualization</a> hit 773K views (plus 650K on Musk's quote).",
+          "badges": [
+            [
+              "♥ 3,603 likes · 773,999 views",
+              "https://x.com/Tesla/status/2133782370855911829",
+              "x"
+            ]
+          ],
+          "byline": "X · Fri Dec 18 edition",
+          "tags": [
+            "X"
+          ],
+          "refs": [
+            [
+              "Tesla clip",
+              "https://x.com/Tesla/status/2133782370855911829"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2133782333358813184/img/PthBpeklneCh7cJP.jpg",
+          "img_alt": "Tesla Reality View winter wonderland"
+        },
+        {
+          "title": "Kodiak runs driverless trucks between Dallas and Houston for IKEA",
+          "url": "https://x.com/SawyerMerritt/status/2132671747178606935",
+          "body": "From <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-16/viral.html\">Wed Dec 16</a>: <a href=\"https://x.com/SawyerMerritt/status/2132671747178606935\">Kodiak's driverless freight clip</a> passed 301K views on X.",
+          "badges": [
+            [
+              "♥ 2,644 likes · 301,710 views",
+              "https://x.com/SawyerMerritt/status/2132671747178606935",
+              "x"
+            ]
+          ],
+          "byline": "X · Wed Dec 16 edition",
+          "tags": [
+            "X"
+          ],
+          "refs": [
+            [
+              "X clip",
+              "https://x.com/SawyerMerritt/status/2132671747178606935"
+            ]
+          ]
+        },
+        {
+          "title": "Boston Dynamics Atlas completes end-to-end sequencing pilot at Hyundai Metaplant",
+          "url": "https://www.youtube.com/watch?v=icy5PYYiqi8",
+          "body": "From <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Fri Dec 18</a>: <a href=\"https://www.youtube.com/watch?v=icy5PYYiqi8\">8:43 factory tech talk</a> hit 201K views on YouTube alongside 85.6K on X.",
+          "badges": [
+            [
+              "▶ 201,069 views",
+              "https://www.youtube.com/watch?v=icy5PYYiqi8",
+              "yt"
+            ],
+            [
+              "♥ 1,111 likes · 85,621 views",
+              "https://x.com/BostonDynamics/status/2133216674631303508",
+              "x"
+            ]
+          ],
+          "byline": "YouTube & X · Fri Dec 18 edition",
+          "tags": [
+            "YouTube",
+            "X"
+          ],
+          "refs": [
+            [
+              "YouTube video",
+              "https://www.youtube.com/watch?v=icy5PYYiqi8"
+            ]
+          ],
+          "img": "https://img.youtube.com/vi/icy5PYYiqi8/hqdefault.jpg",
+          "img_alt": "Boston Dynamics Atlas at Hyundai Metaplant"
+        }
+      ]
+    },
+    {
+      "heading": "Viral in tech",
+      "intro": "The week's biggest tech blowups outside Physical AI.",
+      "items": [
+        {
+          "title": "Musk: SpaceX shares for kids in America \"this week\"",
+          "url": "https://x.com/elonmusk/status/2132973758302548014",
+          "body": "From <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-16/viral.html\">Wed Dec 16</a>: <a href=\"https://x.com/elonmusk/status/2132973758302548014\">Musk's SpaceX shares post</a> passed 4.62M views.",
+          "badges": [
+            [
+              "♥ 76,700 likes · 4,624,739 views",
+              "https://x.com/elonmusk/status/2132973758302548014",
+              "x"
+            ]
+          ],
+          "byline": "X · Wed Dec 16 edition",
+          "tags": [
+            "X"
+          ],
+          "refs": [
+            [
+              "X post",
+              "https://x.com/elonmusk/status/2132973758302548014"
+            ]
+          ]
+        },
+        {
+          "title": "Anthropic's Claude Conjectures in molecular biology + $100M in grants",
+          "url": "https://www.anthropic.com/conjectures",
+          "body": "From <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Fri Dec 18</a>: <a href=\"https://x.com/AnthropicAI/status/2133613460378243115\">4.07M views on X</a> as Anthropic published hundreds of Claude-generated biology hypotheses.",
+          "badges": [
+            [
+              "♥ 21,943 likes · 4,069,428 views",
+              "https://x.com/AnthropicAI/status/2133613460378243115",
+              "x"
+            ]
+          ],
+          "byline": "X · Fri Dec 18 edition",
+          "tags": [
+            "X",
+            "AI"
+          ],
+          "refs": [
+            [
+              "Claude Conjectures",
+              "https://www.anthropic.com/conjectures"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg",
+          "img_alt": "Anthropic Claude Conjectures"
+        },
+        {
+          "title": "The end of Anna's Archive",
+          "url": "https://annas-archive.gl/",
+          "body": "From <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Fri Dec 18</a>: <a href=\"https://annas-archive.gl/\">shutdown notice</a> became the week's #1 Hacker News thread at 3,883 points.",
+          "badges": [
+            [
+              "▲ 3,883 points · 1,083 comments (HN)",
+              "https://news.ycombinator.com/item?id=50924202",
+              "hn"
+            ]
+          ],
+          "byline": "Hacker News · Fri Dec 18 edition",
+          "tags": [
+            "HN"
+          ],
+          "refs": [
+            [
+              "HN thread",
+              "https://news.ycombinator.com/item?id=50924202"
+            ]
+          ]
+        },
+        {
+          "title": "Canada passes Bill C-22 and privacy companies like Windscribe leave",
+          "url": "https://news.ycombinator.com/item?id=50927980",
+          "body": "From <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Fri Dec 18</a>: <a href=\"https://news.ycombinator.com/item?id=50927980\">2,453 points on HN</a> as VPN and privacy firms announced Canadian exits.",
+          "badges": [
+            [
+              "▲ 2,453 points · 1,042 comments (HN)",
+              "https://news.ycombinator.com/item?id=50927980",
+              "hn"
+            ]
+          ],
+          "byline": "Hacker News · Fri Dec 18 edition",
+          "tags": [
+            "HN"
+          ],
+          "refs": [
+            [
+              "HN thread",
+              "https://news.ycombinator.com/item?id=50927980"
+            ]
+          ]
+        },
+        {
+          "title": "Dario Amodei and the TRACE Act: a fight over open LLMs",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "body": "From <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-14/viral.html\">Mon Dec 14</a>: <a href=\"https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants\">open-weights policy clash</a> hit 2,093 points on HN.",
+          "badges": [
+            [
+              "▲ 2,093 points · 1,012 comments",
+              "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+              "hn"
+            ]
+          ],
+          "byline": "Hacker News · Mon Dec 14 edition",
+          "tags": [
+            "HN"
+          ],
+          "refs": [
+            [
+              "Article",
+              "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+            ]
+          ]
+        },
+        {
+          "title": "OpenAI releases GPT-6.3 Astra & Skydive",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "body": "From <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-14/viral.html\">Mon Dec 14</a> & <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-16/viral.html\">Wed Dec 16</a>: <a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">GPT-6.3 Astra</a> (1,749 HN pts) and <a href=\"https://openai.com/index/meet-skydive/\">Skydive</a> (1,674 HN pts) dominated developer feeds all week.",
+          "badges": [
+            [
+              "▲ 1,749 points · 998 comments",
+              "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "hn"
+            ],
+            [
+              "▲ 1,674 points · 1,445 comments (HN)",
+              "https://openai.com/index/meet-skydive/",
+              "hn"
+            ]
+          ],
+          "byline": "Hacker News · Mon & Wed editions",
+          "tags": [
+            "HN",
+            "AI"
+          ],
+          "refs": [
+            [
+              "GPT-6.3 Astra",
+              "https://openai.com/index/introducing-gpt-6-3-astra/"
+            ],
+            [
+              "Skydive",
+              "https://openai.com/index/meet-skydive/"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Top videos of the week",
+      "intro": "Six must-watch Physical AI and robotics clips from Mon Dec 14, Wed Dec 16, and Fri Dec 18.",
+      "items": [
+        {
+          "title": "Physical Intelligence π₁ full demo (3:22)",
+          "url": "https://x.com/physical_int/status/2133217799464165405",
+          "body": "Long-horizon autonomous cooking, grocery unloading, and wire-harness assembly (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Fri Dec 18</a>).",
+          "badges": [
+            [
+              "♥ 15,794 likes · 2,512,584 views",
+              "https://x.com/physical_int/status/2133217799464165405",
+              "x"
+            ]
+          ],
+          "byline": "X · @physical_int · Fri Dec 18 edition · 3:22",
+          "tags": [
+            "X"
+          ],
+          "refs": [
+            [
+              "Watch on X",
+              "https://x.com/physical_int/status/2133217799464165405"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/media/HZq3flpbUAA7dY5.jpg",
+          "img_alt": "Physical Intelligence pi1"
+        },
+        {
+          "title": "Unitree RobotSkills launch clip",
+          "url": "https://x.com/UnitreeRobotics/status/2131336838388515136",
+          "body": "Open-source autonomous task framework in action on Unitree hardware (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-14/viral.html\">Mon Dec 14</a>).",
+          "badges": [
+            [
+              "♥ 826 likes · 2,263,705 views",
+              "https://x.com/UnitreeRobotics/status/2131336838388515136",
+              "x"
+            ]
+          ],
+          "byline": "X · @UnitreeRobotics · Mon Dec 14 edition",
+          "tags": [
+            "X"
+          ],
+          "refs": [
+            [
+              "Watch on X",
+              "https://x.com/UnitreeRobotics/status/2131336838388515136"
+            ]
+          ]
+        },
+        {
+          "title": "Persim Labs Human2Sim dexterous hands (1:16)",
+          "url": "https://x.com/leo_chenghui/status/2133232181715796210",
+          "body": "Robot hands trained from human video playing piano, pipetting, and screwing in a lightbulb (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Fri Dec 18</a>).",
+          "badges": [
+            [
+              "♥ 10,940 likes · 1,799,908 views",
+              "https://x.com/leo_chenghui/status/2133232181715796210",
+              "x"
+            ]
+          ],
+          "byline": "X · @leo_chenghui · Fri Dec 18 edition · 1:16",
+          "tags": [
+            "X"
+          ],
+          "refs": [
+            [
+              "Watch on X",
+              "https://x.com/leo_chenghui/status/2133232181715796210"
+            ]
+          ]
+        },
+        {
+          "title": "OpenAI Skydive zero-shot controlling a robot",
+          "url": "https://x.com/joshgruenstein/status/2132690652102037679",
+          "body": "<a href=\"https://x.com/joshgruenstein\">@joshgruenstein</a>'s zero-shot robot control demo (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-16/viral.html\">Wed Dec 16</a>) hit 258K views.",
+          "badges": [
+            [
+              "♥ 1,095 likes · 258,161 views",
+              "https://x.com/joshgruenstein/status/2132690652102037679",
+              "x"
+            ]
+          ],
+          "byline": "X · @joshgruenstein · Wed Dec 16 edition",
+          "tags": [
+            "X"
+          ],
+          "refs": [
+            [
+              "Watch on X",
+              "https://x.com/joshgruenstein/status/2132690652102037679"
+            ]
+          ]
+        },
+        {
+          "title": "Atlas Doing End-to-End Work at HMGMA | Boston Dynamics (8:43)",
+          "url": "https://www.youtube.com/watch?v=icy5PYYiqi8",
+          "body": "Full factory sequencing walkthrough at Hyundai's Georgia plant (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Fri Dec 18</a>).",
+          "badges": [
+            [
+              "▶ 201,069 views",
+              "https://www.youtube.com/watch?v=icy5PYYiqi8",
+              "yt"
+            ]
+          ],
+          "byline": "YouTube · Boston Dynamics · Fri Dec 18 edition · 8:43",
+          "tags": [
+            "YouTube"
+          ],
+          "refs": [
+            [
+              "Watch on YouTube",
+              "https://www.youtube.com/watch?v=icy5PYYiqi8"
+            ]
+          ]
+        },
+        {
+          "title": "Sawyer Merritt's first 16-minute drive on FSD V15.1.1",
+          "url": "https://x.com/SawyerMerritt/status/2132305805550506361",
+          "body": "Uncut 16-minute FSD V15.1.1 drive (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-14/viral.html\">Mon Dec 14</a>) with 164K views.",
+          "badges": [
+            [
+              "♥ 1,455 likes · 164,078 views",
+              "https://x.com/SawyerMerritt/status/2132305805550506361",
+              "x"
+            ]
+          ],
+          "byline": "X · @SawyerMerritt · Mon Dec 14 edition",
+          "tags": [
+            "X"
+          ],
+          "refs": [
+            [
+              "Watch on X",
+              "https://x.com/SawyerMerritt/status/2132305805550506361"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": "Compiled Dec 18, 2026 for Latent Worlds DevRel from this week's three viral editions (Mon Dec 14, Wed Dec 16, Fri Dec 18). The Top 5 is ranked by the single biggest public Physical AI count (X views) per story; counts are the real reads taken when each daily edition was compiled (Reddit scores via the Arctic Shift archive), so they may have grown since."
+}
