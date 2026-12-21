@@ -1,0 +1,708 @@
+{
+  "kind": "news",
+  "date": "2026-12-21",
+  "date_label": "Monday, December 21, 2026",
+  "title": "Physical AI News Daily — Dec 21, 2026",
+  "description": "Amazon taps Zipline for 2027 drone deliveries; U.S. Army awards DZYNE $500M counter-drone contract; 1AU emerges with $325M at $1.6B valuation; Boston Dynamics Atlas hits 98% in Hyundai trial; Tesla tops Waymo in Texas registrations; WeRide rolls out RHD Robotaxi GXR. $351.4M in closed USD funding.",
+  "og_image": "https://a-us.storyblok.com/f/1003963/3432x1012/f526dd847d/axz_lockup_halfcolor.png/m/1200x630",
+  "top3_heading": "Top 3 headlines",
+  "top3": [
+    {
+      "title": "Amazon signs nationwide drone-delivery agreement with Zipline for 30-minute orders starting in 2027",
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement",
+      "body": "<a href=\"https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement\">Amazon</a> signed its first third-party drone delivery partnership with <a href=\"https://www.zipline.com/newsroom/zipline-amazon-sign-agreement-for-drone-delivery-across-the-country\">Zipline</a>, bringing Zipline infrastructure to smaller-footprint Amazon Now and select Same-Day sites starting in 2027 (<a href=\"https://www.bloomberg.com/news/articles/2026-12-18/amazon-taps-rival-zipline-for-drone-deliveries-starting-in-2027\">Bloomberg</a>, <a href=\"https://www.axios.com/2026/12/18/exclusive-amazon-zipline-first-drone-delivery-partnership\">Axios</a>). The deal complements Amazon’s in-house Prime Air program, which serves larger fulfillment centers.",
+      "refs": [
+        [
+          "Amazon",
+          "https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement"
+        ],
+        [
+          "Zipline",
+          "https://www.zipline.com/newsroom/zipline-amazon-sign-agreement-for-drone-delivery-across-the-country"
+        ],
+        [
+          "Bloomberg",
+          "https://www.bloomberg.com/news/articles/2026-12-18/amazon-taps-rival-zipline-for-drone-deliveries-starting-in-2027"
+        ],
+        [
+          "Axios",
+          "https://www.axios.com/2026/12/18/exclusive-amazon-zipline-first-drone-delivery-partnership"
+        ]
+      ],
+      "badges": [],
+      "meta": "Dec 18 · Web / Press"
+    },
+    {
+      "title": "U.S. Army awards DZYNE Technologies a $500M counter-drone IDIQ contract for Dronebuster",
+      "url": "https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster/",
+      "body": "The Pentagon awarded Ondas-owned <a href=\"https://dzyne.com/ondas-launches-dronebuster-reach-extending-non-kinetic-counter-uas-defeat-to-long-range/\">DZYNE Technologies</a> a <a href=\"https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster/\">$500 million</a> firm-fixed-price IDIQ contract for commercial counter-UAS systems through December 16, 2029, selected from 76 bids (<a href=\"https://www.marketwatch.com/story/ondas-dzyne-technologies-gets-500m-u-s-army-contract-to-provide-counter-drone-systems-62b02a02\">MarketWatch</a>). The award includes a delivery order for handheld Dronebuster systems for the Army’s Western Hemisphere Command.",
+      "refs": [
+        [
+          "DefenseScoop",
+          "https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster/"
+        ],
+        [
+          "MarketWatch",
+          "https://www.marketwatch.com/story/ondas-dzyne-technologies-gets-500m-u-s-army-contract-to-provide-counter-drone-systems-62b02a02"
+        ],
+        [
+          "DZYNE Technologies",
+          "https://dzyne.com/ondas-launches-dronebuster-reach-extending-non-kinetic-counter-uas-defeat-to-long-range/"
+        ]
+      ],
+      "badges": [],
+      "meta": "Dec 18 · Web"
+    },
+    {
+      "title": "1AU emerges from stealth with $325M at a $1.6B valuation for chip-based counter-drone weapons",
+      "url": "https://www.1autechnologies.com/news",
+      "body": "Austin defense startup <a href=\"https://www.1autechnologies.com/news\">1AU Technologies</a> emerged from stealth with $325 million in disclosed seed ($105M) and Series A ($220M) funding at a <a href=\"https://www.axios.com/pro/all-deals/2026/12/16/laser-defense-1au-1-6-billion\">$1.6 billion post-money valuation</a> led by B Capital with <a href=\"https://x.com/intelcapital/status/2133313647753773292\">Intel Capital</a>, Bessemer, and Lightspeed joining. The company builds semiconductor-based laser (APEX) and high-power microwave (ARC) systems under U.S. government prime contracts to defeat drones and missiles at dollar-scale cost per shot.",
+      "refs": [
+        [
+          "1AU announcement",
+          "https://www.1autechnologies.com/news"
+        ],
+        [
+          "Axios Pro",
+          "https://www.axios.com/pro/all-deals/2026/12/16/laser-defense-1au-1-6-billion"
+        ],
+        [
+          "Intel Capital on X",
+          "https://x.com/intelcapital/status/2133313647753773292"
+        ]
+      ],
+      "badges": [],
+      "meta": "Dec 16 · Web / X"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Funding",
+      "items": [
+        {
+          "title": "1AU Technologies emerges from stealth with $325M at a $1.6B valuation for directed-energy counter-drone defense",
+          "url": "https://www.1autechnologies.com/news",
+          "img": "https://images.prismic.io/1aut/lx9pyOJuA6twCdC4_opengraph-1200x628.png?auto=format,compress&rect=0,0,2400,1260&w=1200&h=630",
+          "img_alt": "1AU Technologies directed-energy counter-drone systems",
+          "caption": "1AU Technologies announcement.",
+          "body": "Austin-based <a href=\"https://www.1autechnologies.com/news\">1AU Technologies</a> disclosed $325 million across a $105 million seed co-led by Roelof Botha and Bessemer Venture Partners and a <a href=\"https://www.axios.com/pro/all-deals/2026/12/16/laser-defense-1au-1-6-billion\">$220 million Series A</a> led by B Capital at a $1.6 billion post-money valuation, with <a href=\"https://x.com/intelcapital/status/2133313647753773292\">Intel Capital</a>, Lightspeed, Texas Venture Partners, and Pershing Square participating. 1AU says its proprietary PCSEL laser and Diamond PCSS microwave chips shrink directed-energy counter-drone hardware while cutting cost per engagement to dollars.",
+          "badges": [
+            "Web",
+            "X"
+          ],
+          "stat": "$325M · $1.6B val.",
+          "byline": "Dec 16 · 1AU / Axios Pro",
+          "refs": [
+            [
+              "1AU",
+              "https://www.1autechnologies.com/news"
+            ],
+            [
+              "Axios Pro",
+              "https://www.axios.com/pro/all-deals/2026/12/16/laser-defense-1au-1-6-billion"
+            ],
+            [
+              "Intel Capital on X",
+              "https://x.com/intelcapital/status/2133313647753773292"
+            ]
+          ],
+          "tags": [
+            "Web",
+            "X"
+          ]
+        },
+        {
+          "title": "Medi Intech closes ₩43.8B Series C to scale AI-powered robotic endoscopes and surgical robots",
+          "url": "https://en.sedaily.com/business/2026/12/21/medi-intech-raises-438-billion-won-in-series-c-for-robotic",
+          "img": "https://wimg.sedaily.com/news/cms/2026/12/21/news-p.v1.20261221.9ff95c88b9984bfd83d85c4e1fe31911_P1.jpg",
+          "img_alt": "Medi Intech flexible robotic endoscope",
+          "caption": "Medi Intech flexible robotic endoscope. Photo: Medi Intech.",
+          "body": "South Korean medical robotics company <a href=\"https://en.sedaily.com/business/2026/12/21/medi-intech-raises-438-billion-won-in-series-c-for-robotic\">Medi Intech</a> closed a ₩43.8 billion Series C co-led by Atinum Investment and KB Investment, with ₩10 billion from Korea Development Bank alongside Smilegate Investment and SL Investment, bringing cumulative funding to about ₩72.2 billion (<a href=\"https://en.wowtale.net/2026/12/21/236606/\">WOWTALE</a>). Proceeds will fund overseas clinical trials and regulatory clearances in North America and Europe plus multi-joint surgical instruments.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "₩43.8B Series C",
+          "byline": "Dec 21 · Seoul Economic Daily",
+          "refs": [
+            [
+              "Seoul Economic Daily",
+              "https://en.sedaily.com/business/2026/12/21/medi-intech-raises-438-billion-won-in-series-c-for-robotic"
+            ],
+            [
+              "WOWTALE",
+              "https://en.wowtale.net/2026/12/21/236606/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Tera AI raises $16M Series A at a $96M valuation for GPS-free camera navigation",
+          "url": "https://www.felicis.com/blog/navigation-that-works-where-gps-doesnt-tera-ai",
+          "img": "https://cdn.sanity.io/images/ggsokyyr/production/4014f058e59fda2229d3a94ecb7c2fb81677c107-1920x1080.png?w=1200&h=630&fm=jpg&q=90&fit=crop&crop=top",
+          "img_alt": "Tera AI GPS-free spatial navigation",
+          "caption": "Tera AI spatial navigation. Image: Felicis.",
+          "body": "San Francisco spatial-AI startup <a href=\"https://www.felicis.com/blog/navigation-that-works-where-gps-doesnt-tera-ai\">Tera AI</a> raised a <a href=\"https://www.axios.com/pro/supply-chain-deals/2026/12/16/tera-raises-16m-series-a-96m-valuation\">$16 million Series A</a> at a $96 million valuation co-led by Tamarack and King River with Felicis participating, bringing total funding to $24 million. In an open-ocean Cessna test, Tera says its camera-only Mayfly software tracked GPS ground truth with 0.15% drift — matching roughly $250,000 military navigation sensors using commodity cameras and GPUs (<a href=\"https://smartmaritimenetwork.com/2026/12/17/tera-ai-raises-24m-to-develop-gps-independent-maritime-navigation/\">Smart Maritime Network</a>).",
+          "badges": [
+            "Web"
+          ],
+          "stat": "$16M Series A · $96M val.",
+          "byline": "Dec 16–17 · Axios Pro / Felicis",
+          "refs": [
+            [
+              "Axios Pro",
+              "https://www.axios.com/pro/supply-chain-deals/2026/12/16/tera-raises-16m-series-a-96m-valuation"
+            ],
+            [
+              "Felicis",
+              "https://www.felicis.com/blog/navigation-that-works-where-gps-doesnt-tera-ai"
+            ],
+            [
+              "Smart Maritime Network",
+              "https://smartmaritimenetwork.com/2026/12/17/tera-ai-raises-24m-to-develop-gps-independent-maritime-navigation/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Minoic Intelligence launches with $5.9M to run quarry and industrial plant machinery autonomously",
+          "url": "https://siliconangle.com/?p=858040",
+          "img": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/IMG_5238-800x533.png",
+          "img_alt": "Minoic Intelligence industrial plant autonomy",
+          "caption": "Minoic Intelligence founders. Photo: SiliconANGLE.",
+          "body": "Physical AI startup <a href=\"https://siliconangle.com/?p=858040\">Minoic Intelligence</a> launched with $5.9 million in pre-seed and seed funding from A*, Sunflower, Valkyrie Ventures, Karman Ventures, Bobcat, Aether VC, 1616 Ventures, and 33 East. The MIT spinout builds plant-wide AI to coordinate heavy extraction and material-processing machinery across quarries, mines, and industrial sites.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "$5.9M Pre-seed / Seed",
+          "byline": "Dec 17 · SiliconANGLE",
+          "refs": [
+            [
+              "SiliconANGLE",
+              "https://siliconangle.com/?p=858040"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Autofac Industries raises $4.5M pre-seed led by Root Ventures to automate welded fluid-line factories",
+          "url": "https://www.geekwire.com/2026/former-spacex-welder-raises-4-5m-to-automate-fluid-line-manufacturing-for-rockets-reactors-and-data-centers/",
+          "img": "https://cdn.geekwire.com/wp-content/uploads/2026/12/autofac-dd6bf025-40e6-4f31-acd0-4519a48e8bd2.jpeg",
+          "img_alt": "Autofac Industries co-founders Blake Mouser and Patrick Manser",
+          "caption": "Autofac co-founders Blake Mouser and Patrick Manser. Photo: Autofac.",
+          "body": "Kent, Washington startup <a href=\"https://www.geekwire.com/2026/former-spacex-welder-raises-4-5m-to-automate-fluid-line-manufacturing-for-rockets-reactors-and-data-centers/\">Autofac Industries</a> emerged from stealth with a $4.5 million pre-seed led by Root Ventures, joined by Discipulus Ventures, Acequia Capital, and Mana Ventures (<a href=\"https://finance.yahoo.com/technology/articles/autofac-raises-4-5m-build-100000812.html\">Yahoo Finance</a>). Founded by former SpaceX welder Blake Mouser and former Carbon Robotics engineer Patrick Manser, Autofac combines automated fabrication and continuous inspection for rocket, nuclear-reactor, and data-center tubing, claiming a 60% lead-time cut.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "$4.5M Pre-seed",
+          "byline": "Dec 18 · GeekWire",
+          "refs": [
+            [
+              "GeekWire",
+              "https://www.geekwire.com/2026/former-spacex-welder-raises-4-5m-to-automate-fluid-line-manufacturing-for-rockets-reactors-and-data-centers/"
+            ],
+            [
+              "Yahoo Finance",
+              "https://finance.yahoo.com/technology/articles/autofac-raises-4-5m-build-100000812.html"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "LatentVerse closes angel round of “several hundred million yuan” ahead of Versal embodied model",
+          "url": "https://autonews.gasgoo.com/articles/news/seeds-latentverse-closes-angel-round-first-embodied-foundation-model-versal-set-for-release-2133874005987491841",
+          "img": "https://gascloud.gasgoo.com/production/2026/12/5d1a478a-0a8f-4fcc-b57b-14693c331f37-1797618809.png",
+          "img_alt": "LatentVerse embodied foundation model",
+          "caption": "LatentVerse announcement. Image: Gasgoo.",
+          "body": "Six-month-old Beijing startup <a href=\"https://autonews.gasgoo.com/articles/news/seeds-latentverse-closes-angel-round-first-embodied-foundation-model-versal-set-for-release-2133874005987491841\">LatentVerse</a> (Beijing Qianjie Technology) closed an undisclosed angel round described as “several hundred million yuan” from Vertex Ventures, Linear Capital, and Source Code Capital-backed Ludong ahead of its Versal embodied foundation model release. Separately, Beijing robot-brain startup <a href=\"https://robottoday.com/industry-briefing/grid-robotics-adds-deepseek-affiliate-as-shareholder-in-registration-change/20807\">Grid Robotics</a> completed corporate registration adding a DeepSeek affiliate, Sequoia China, and LimX Dynamics alongside lead Monolith at a reported ~$70M valuation, while Tokyo’s <a href=\"https://robottoday.com/industry-briefing/hakuou-robotics-raises-600-million-in-series-a-to-expand-unmanned-forklift-production/20724\">Hakuou Robotics</a> closed a ¥600M Series A led by JIC Venture Growth with Prologis.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "Undisclosed (CNY) · Angel",
+          "byline": "Dec 18 · Gasgoo / RobotToday",
+          "refs": [
+            [
+              "Gasgoo",
+              "https://autonews.gasgoo.com/articles/news/seeds-latentverse-closes-angel-round-first-embodied-foundation-model-versal-set-for-release-2133874005987491841"
+            ],
+            [
+              "Grid Robotics (RobotToday)",
+              "https://robottoday.com/industry-briefing/grid-robotics-adds-deepseek-affiliate-as-shareholder-in-registration-change/20807"
+            ],
+            [
+              "Hakuou Robotics (RobotToday)",
+              "https://robottoday.com/industry-briefing/hakuou-robotics-raises-600-million-in-series-a-to-expand-unmanned-forklift-production/20724"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        }
+      ],
+      "ledger": {
+        "heading": "Funding ledger (Dec 16–21, newly disclosed)",
+        "rows": [
+          {
+            "company": "1AU Technologies",
+            "company_url": "https://www.1autechnologies.com/news",
+            "location": "Austin, TX, US",
+            "location_url": "https://www.1autechnologies.com/news",
+            "what": "Chip-based laser & microwave counter-drone defense",
+            "amount": "$325M",
+            "stage": "Seed ($105M) + Series A ($220M, $1.6B val.)",
+            "status": "Closed · Dec 16",
+            "counted": "Yes ($325M)",
+            "investors": "B Capital (Series A lead), Roelof Botha & Bessemer (Seed), Intel Capital, Lightspeed",
+            "source": "1AU / Axios Pro",
+            "source_url": "https://www.axios.com/pro/all-deals/2026/12/16/laser-defense-1au-1-6-billion"
+          },
+          {
+            "company": "Tera AI",
+            "company_url": "https://www.felicis.com/blog/navigation-that-works-where-gps-doesnt-tera-ai",
+            "location": "San Francisco, CA, US",
+            "location_url": "https://www.axios.com/pro/supply-chain-deals/2026/12/16/tera-raises-16m-series-a-96m-valuation",
+            "what": "Camera-based GPS-free navigation for ships & drones",
+            "amount": "$16M",
+            "stage": "Series A ($96M val.; $24M total)",
+            "status": "Closed · Dec 16",
+            "counted": "Yes ($16M)",
+            "investors": "Tamarack, King River (co-leads), Felicis",
+            "source": "Axios Pro / Felicis",
+            "source_url": "https://www.axios.com/pro/supply-chain-deals/2026/12/16/tera-raises-16m-series-a-96m-valuation"
+          },
+          {
+            "company": "Minoic Intelligence",
+            "company_url": "https://siliconangle.com/?p=858040",
+            "location": "US (MIT spinout)",
+            "location_url": "https://siliconangle.com/?p=858040",
+            "what": "Autonomous AI for quarry & industrial plant machinery",
+            "amount": "$5.9M",
+            "stage": "Pre-seed / Seed",
+            "status": "Closed · Dec 17",
+            "counted": "Yes ($5.9M)",
+            "investors": "A*, Sunflower, Valkyrie Ventures, Karman Ventures, Bobcat, Aether VC",
+            "source": "SiliconANGLE",
+            "source_url": "https://siliconangle.com/?p=858040"
+          },
+          {
+            "company": "Autofac Industries",
+            "company_url": "https://www.geekwire.com/2026/former-spacex-welder-raises-4-5m-to-automate-fluid-line-manufacturing-for-rockets-reactors-and-data-centers/",
+            "location": "Kent, WA, US",
+            "location_url": "https://www.geekwire.com/2026/former-spacex-welder-raises-4-5m-to-automate-fluid-line-manufacturing-for-rockets-reactors-and-data-centers/",
+            "what": "Automated welded fluid-line factories for rockets & reactors",
+            "amount": "$4.5M",
+            "stage": "Pre-seed",
+            "status": "Closed · Dec 17–18",
+            "counted": "Yes ($4.5M)",
+            "investors": "Root Ventures (lead), Discipulus Ventures, Acequia Capital, Mana Ventures",
+            "source": "GeekWire",
+            "source_url": "https://www.geekwire.com/2026/former-spacex-welder-raises-4-5m-to-automate-fluid-line-manufacturing-for-rockets-reactors-and-data-centers/"
+          },
+          {
+            "company": "Medi Intech (MedInTech)",
+            "company_url": "https://en.sedaily.com/business/2026/12/21/medi-intech-raises-438-billion-won-in-series-c-for-robotic",
+            "location": "South Korea",
+            "location_url": "https://en.sedaily.com/business/2026/12/21/medi-intech-raises-438-billion-won-in-series-c-for-robotic",
+            "what": "AI-powered electric robotic endoscopes & surgical robots",
+            "amount": "₩43.8B",
+            "stage": "Series C",
+            "status": "Closed · Dec 21",
+            "counted": "No (non-USD)",
+            "investors": "Atinum Investment, KB Investment (co-leads), Korea Development Bank, Smilegate, SL Investment",
+            "source": "Seoul Economic Daily",
+            "source_url": "https://en.sedaily.com/business/2026/12/21/medi-intech-raises-438-billion-won-in-series-c-for-robotic"
+          },
+          {
+            "company": "Hakuou Robotics",
+            "company_url": "https://prtimes.jp/main/html/rd/p/000000043.000128340.html",
+            "location": "Tokyo, Japan",
+            "location_url": "https://robottoday.com/industry-briefing/hakuou-robotics-raises-600-million-in-series-a-to-expand-unmanned-forklift-production/20724",
+            "what": "AutoFork autonomous unmanned warehouse forklifts",
+            "amount": "¥600M",
+            "stage": "Series A",
+            "status": "Closed · Dec 16",
+            "counted": "No (non-USD)",
+            "investors": "JIC Venture Growth Investments (lead), Prologis",
+            "source": "PR TIMES / RobotToday",
+            "source_url": "https://robottoday.com/industry-briefing/hakuou-robotics-raises-600-million-in-series-a-to-expand-unmanned-forklift-production/20724"
+          },
+          {
+            "company": "Grid Robotics (理格万物)",
+            "company_url": "https://robottoday.com/industry-briefing/grid-robotics-adds-deepseek-affiliate-as-shareholder-in-registration-change/20807",
+            "location": "Beijing, China",
+            "location_url": "https://robottoday.com/industry-briefing/grid-robotics-adds-deepseek-affiliate-as-shareholder-in-registration-change/20807",
+            "what": "General-purpose embodied intelligence / robot brains",
+            "amount": "Undisclosed",
+            "stage": "First round (~$70M val.)",
+            "status": "Closed · Dec 17–18",
+            "counted": "No (undisclosed)",
+            "investors": "Monolith / Lisi Capital (lead), DeepSeek affiliate, Sequoia China, LimX Dynamics",
+            "source": "RobotToday / BlockBeats",
+            "source_url": "https://robottoday.com/industry-briefing/grid-robotics-adds-deepseek-affiliate-as-shareholder-in-registration-change/20807"
+          },
+          {
+            "company": "LatentVerse (Beijing Qianjie Tech)",
+            "company_url": "https://autonews.gasgoo.com/articles/news/seeds-latentverse-closes-angel-round-first-embodied-foundation-model-versal-set-for-release-2133874005987491841",
+            "location": "Beijing, China",
+            "location_url": "https://autonews.gasgoo.com/articles/news/seeds-latentverse-closes-angel-round-first-embodied-foundation-model-versal-set-for-release-2133874005987491841",
+            "what": "Embodied foundation model (Versal)",
+            "amount": "Undisclosed (“hundreds of millions of yuan”)",
+            "stage": "Angel",
+            "status": "Closed · Dec 17–18",
+            "counted": "No (undisclosed)",
+            "investors": "Vertex Ventures, Linear Capital, Ludong",
+            "source": "Gasgoo",
+            "source_url": "https://autonews.gasgoo.com/articles/news/seeds-latentverse-closes-angel-round-first-embodied-foundation-model-versal-set-for-release-2133874005987491841"
+          }
+        ],
+        "total": "Period total: $351.4M in verified, closed rounds disclosed in USD (1AU Technologies $325M across Seed + Series A disclosed upon stealth emergence, Tera AI $16M, Minoic Intelligence $5.9M, Autofac Industries $4.5M). Non-USD and undisclosed rounds (Medi Intech ₩43.8B, Hakuou Robotics ¥600M, Grid Robotics, LatentVerse) are listed above and excluded from the USD total."
+      }
+    },
+    {
+      "heading": "Autonomous Vehicles",
+      "items": [
+        {
+          "title": "Tesla surpasses Waymo in Texas robotaxi registrations with 2,295 vehicles, while Waymo leads in driverless miles",
+          "url": "https://taxoport.com/en/tesla-passes-waymo-texas-robotaxi-fleet/",
+          "img": "https://taxoport.com/wp-content/uploads/2026/12/tesla-passes-waymo-texas-robotaxi-fleet-optimized.jpg",
+          "img_alt": "Waymo robotaxi in Austin, Texas",
+          "caption": "Waymo Jaguar I-Pace in Austin, TX. Photo: ajay_suresh / Wikimedia Commons.",
+          "body": "Texas DMV records reported by the San Antonio Express-News show <a href=\"https://taxoport.com/en/tesla-passes-waymo-texas-robotaxi-fleet/\">Tesla has registered 2,295 self-driving vehicles</a> in Texas — 1,561 purpose-built Cybercabs and 734 Robotaxi-branded Model Ys — overtaking Waymo’s 1,608 registered vehicles (934 Jaguar I-Paces and 674 Zeekr RT minivans). State filings do not indicate active rider-only cars; Waymo still leads in verified mileage with 33.66 million rider-only miles across four Texas cities (out of 339.1 million nationwide), versus Tesla’s self-reported 15 million+ autonomous miles total.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "2,295 vs. 1,608 TX regs",
+          "byline": "Dec 19–20 · Express-News / Taxoport",
+          "refs": [
+            [
+              "Taxoport summary",
+              "https://taxoport.com/en/tesla-passes-waymo-texas-robotaxi-fleet/"
+            ],
+            [
+              "Axios Austin",
+              "https://www.axios.com/local/austin/2026/12/19/austin-autonomous-vehicle-capital-driverless-cars"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "WeRide rolls out the world’s first factory-built, mass-produced right-hand-drive Robotaxi GXR",
+          "url": "https://www.globenewswire.com/news-release/2026/12/18/3424214/0/en/weride-unveils-the-world-s-first-mass-produced-right-hand-drive-robotaxi-expanding-its-global-market-reach.html",
+          "img": "https://ml.globenewswire.com/Resource/Download/5fb40e0d-4e0c-4911-8354-b3b1bd37c4cd",
+          "img_alt": "WeRide right-hand-drive Robotaxi GXR on production line",
+          "caption": "WeRide's mass-produced RHD Robotaxi GXR. Photo: WeRide / GlobeNewswire.",
+          "body": "<a href=\"https://www.globenewswire.com/news-release/2026/12/18/3424214/0/en/weride-unveils-the-world-s-first-mass-produced-right-hand-drive-robotaxi-expanding-its-global-market-reach.html\">WeRide</a> (NASDAQ: WRD) announced that its first factory-installed, mass-produced right-hand-drive Robotaxi GXR rolled off the production line, making it the first AV maker with mass-produced LHD and RHD robotaxis (<a href=\"https://x.com/WeRide_ai/status/2133864340285718889\">@WeRide_ai on X</a>). Initial deployments target Singapore and Hong Kong, with WeRide projecting 200–300 RHD vehicles in 2027 and eyeing the UK, Japan, and Australia next.",
+          "badges": [
+            "Web",
+            "X"
+          ],
+          "stat": "200–300 RHD cars in 2027",
+          "byline": "Dec 18 · GlobeNewswire / X",
+          "refs": [
+            [
+              "GlobeNewswire",
+              "https://www.globenewswire.com/news-release/2026/12/18/3424214/0/en/weride-unveils-the-world-s-first-mass-produced-right-hand-drive-robotaxi-expanding-its-global-market-reach.html"
+            ],
+            [
+              "@WeRide_ai on X",
+              "https://x.com/WeRide_ai/status/2133864340285718889"
+            ]
+          ],
+          "tags": [
+            "Web",
+            "X"
+          ]
+        },
+        {
+          "title": "Rivian’s D2 robotaxi for Uber keeps its steering wheel and doubles compute to four RAP1 chips",
+          "url": "https://insideevs.com/news/819453/why-rivian-r2-d2-robotaxi-keeps-steering-wheel/",
+          "img": "https://cdn.motor1.com/images/mgl/3WBeVR/s1/rivian-d2.jpg",
+          "img_alt": "Rivian D2 robotaxi for Uber",
+          "caption": "Rivian D2 robotaxi. Photo: Rivian / InsideEVs.",
+          "body": "Rivian autonomy SVP James Philbin told <a href=\"https://insideevs.com/news/819453/why-rivian-r2-d2-robotaxi-keeps-steering-wheel/\">InsideEVs</a> that the 2028 R2-based D2 robotaxi keeps a steering wheel partly at Uber’s request and to simplify roadside recovery after incidents like a flat tire. Compared with the consumer R2, the D2 adds extra sensors and four of Rivian’s RAP1 autonomy chips (double the R2’s), with steer-by-wire wheel removal possible later at Rivian’s Georgia plant.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "4× RAP1 chips · 2028 launch",
+          "byline": "Dec 19 · InsideEVs",
+          "refs": [
+            [
+              "InsideEVs",
+              "https://insideevs.com/news/819453/why-rivian-r2-d2-robotaxi-keeps-steering-wheel/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Pony.ai expands to four new Chinese cities and tops 100 km of driverless roads in Zagreb",
+          "url": "https://x.com/PonyAI_tech/status/2133851058007097715",
+          "body": "<a href=\"https://x.com/PonyAI_tech/status/2133834212067180829\">Pony.ai announced on X</a> that its Gen-7 robotaxis are expanding into Changsha, Hangzhou, Chongqing, and Hengqin (Zhuhai) to close out 2026. In Europe, Pony.ai and partner Verne expanded fully driverless invited-passenger coverage in <a href=\"https://x.com/PonyAI_tech/status/2133851058007097715\">Zagreb</a> from its initial 22 km airport route to more than 100 km of central city roads. Separately in London, <a href=\"https://www.uber.com/gb/en/newsroom/wayve-on-uber/\">Wayve and Uber’s</a> 15 supervised robotaxis drew ~140,000 rider opt-ins alongside union and black-cab pushback (<a href=\"https://avwhere.com/updates/\">AVwhere</a>).",
+          "badges": [
+            "X",
+            "Web"
+          ],
+          "stat": "4 CN cities · 100+ km Zagreb",
+          "byline": "Dec 18–20 · X / AVwhere",
+          "refs": [
+            [
+              "Pony.ai Zagreb on X",
+              "https://x.com/PonyAI_tech/status/2133851058007097715"
+            ],
+            [
+              "Pony.ai China expansion on X",
+              "https://x.com/PonyAI_tech/status/2133834212067180829"
+            ],
+            [
+              "Uber / Wayve London",
+              "https://www.uber.com/gb/en/newsroom/wayve-on-uber/"
+            ],
+            [
+              "AVwhere",
+              "https://avwhere.com/updates/"
+            ]
+          ],
+          "tags": [
+            "X",
+            "Web"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Robotics Labs",
+      "items": [
+        {
+          "title": "Amazon taps Zipline for 30-minute drone deliveries from smaller U.S. sites starting in 2027",
+          "url": "https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement",
+          "img": "https://a-us.storyblok.com/f/1003963/3432x1012/f526dd847d/axz_lockup_halfcolor.png/m/1200x630",
+          "img_alt": "Amazon and Zipline drone delivery partnership",
+          "caption": "Amazon and Zipline partnership announcement. Image: Zipline.",
+          "body": "<a href=\"https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement\">Amazon</a> and <a href=\"https://www.zipline.com/newsroom/zipline-amazon-sign-agreement-for-drone-delivery-across-the-country\">Zipline</a> signed a nationwide agreement to deploy Zipline drone delivery predominantly for Amazon Now 30-minute quick-commerce sites and select Same-Day locations beginning in 2027 (<a href=\"https://www.bloomberg.com/news/articles/2026-12-18/amazon-taps-rival-zipline-for-drone-deliveries-starting-in-2027\">Bloomberg</a>). Installing Zipline infrastructure directly at smaller Amazon hubs marks a major shift from Amazon relying solely on its internal Prime Air fleet.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "2027 launch · 30-min delivery",
+          "byline": "Dec 18 · Amazon / Zipline / Bloomberg",
+          "refs": [
+            [
+              "Amazon",
+              "https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement"
+            ],
+            [
+              "Zipline",
+              "https://www.zipline.com/newsroom/zipline-amazon-sign-agreement-for-drone-delivery-across-the-country"
+            ],
+            [
+              "Bloomberg",
+              "https://www.bloomberg.com/news/articles/2026-12-18/amazon-taps-rival-zipline-for-drone-deliveries-starting-in-2027"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Boston Dynamics targets 2x speed after Atlas hits 98% completion in week-long Hyundai factory trial",
+          "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+          "img": "https://www.therobotreport.com/wp-content/uploads/2026/12/boston-dynamics-atlas-HMGMA-featured.jpg",
+          "img_alt": "Boston Dynamics Atlas humanoid at Hyundai Georgia Metaplant",
+          "caption": "Atlas at Hyundai Motor Group Metaplant America. Photo: Boston Dynamics.",
+          "body": "New performance data from <a href=\"https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/\">Boston Dynamics’ week-long Atlas proof-of-concept</a> at Hyundai’s Georgia Metaplant shows the humanoid completed 98% of end-to-end automotive parts-sequencing jobs — reading MES orders, picking and scanning parts, loading dollies, and pausing near workers (<a href=\"https://roboticsandautomationnews.com/2026/12/20/boston-dynamics-reports-98-percent-parts-sequencing-completion-rate-in-atlas-factory-trial/109098/\">Robotics & Automation News</a>). However, Atlas ran at 1–2 minutes per part (about 2x slower than production tact time) and still needed human intervention roughly every 20 minutes.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "98% completion · 2x speed gap",
+          "byline": "Dec 18–20 · The Robot Report",
+          "refs": [
+            [
+              "The Robot Report",
+              "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/"
+            ],
+            [
+              "Robotics & Automation News",
+              "https://roboticsandautomationnews.com/2026/12/20/boston-dynamics-reports-98-percent-parts-sequencing-completion-rate-in-atlas-factory-trial/109098/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Amazon-owned Fauna Robotics ships hundreds of $50,000 Sprout humanoids despite live-demo stumbles",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming",
+          "img": "https://media.thenextweb.com/2026/10/amazon-logo-sign-building-facade-blue-sky.jpg",
+          "img_alt": "Amazon building signage",
+          "caption": "Amazon-owned Fauna Robotics has quadrupled its team since acquisition.",
+          "body": "According to <a href=\"https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming\">Bloomberg</a>, Amazon-owned Fauna Robotics has shipped hundreds of its $50,000 Sprout humanoid robots to researchers and companies including Nvidia and Disney, and has quadrupled its headcount since Amazon acquired it (<a href=\"https://thenextweb.com/news/amazon-fauna-sprout-humanoid-hundreds-shipped-demo\">TNW</a>). In a live New York demonstration, Sprout collapsed several times and required a nearby human operator, with CEO Rob Cochran acknowledging mass-market home use remains years away.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "Hundreds shipped · $50K/unit",
+          "byline": "Dec 18 · Bloomberg / TNW",
+          "refs": [
+            [
+              "Bloomberg",
+              "https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming"
+            ],
+            [
+              "TNW",
+              "https://thenextweb.com/news/amazon-fauna-sprout-humanoid-hundreds-shipped-demo"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Teradyne Robotics opens Bengaluru R&D hub for Universal Robots and MiR; GXO deploys 38 Locus robots for Reebok",
+          "url": "https://www.prnewswire.com/in/news-releases/teradyne-robotics-opens-bengaluru-rd-hub-bringing-its-robotics-and-ai-technology-closer-to-customers-and-partners-in-india-302971717.html",
+          "img": "https://mmx.prnewswire.com/media/MS2056523/12_2026_R-and-Dhub_India_04.jpg?id=OA3138483&p=facebook",
+          "img_alt": "Teradyne Robotics Bengaluru R&D hub opening",
+          "caption": "Teradyne Robotics Bengaluru R&D hub. Photo: Teradyne Robotics / PR Newswire.",
+          "body": "<a href=\"https://www.prnewswire.com/in/news-releases/teradyne-robotics-opens-bengaluru-rd-hub-bringing-its-robotics-and-ai-technology-closer-to-customers-and-partners-in-india-302971717.html\">Teradyne Robotics</a> (parent of Universal Robots and MiR) opened a new R&D and customer hub at Bengaluru’s Manyata Tech Park combining global AI/software engineering with local Indian manufacturing support. In European logistics, <a href=\"https://roboticsandautomationnews.com/2026/12/19/gxo-installs-38-locus-robotics-robots-to-support-reeboks-european-operations/109083/\">GXO Logistics installed 38 Locus Robotics AMRs</a> (30 picking, 8 put-away) across 4,800 sq m in Roermond, Netherlands to fulfill Reebok’s European orders.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "Bengaluru R&D · 38 Locus AMRs",
+          "byline": "Dec 18–19 · PR Newswire / R&A News",
+          "refs": [
+            [
+              "Teradyne (PR Newswire)",
+              "https://www.prnewswire.com/in/news-releases/teradyne-robotics-opens-bengaluru-rd-hub-bringing-its-robotics-and-ai-technology-closer-to-customers-and-partners-in-india-302971717.html"
+            ],
+            [
+              "GXO / Locus (R&A News)",
+              "https://roboticsandautomationnews.com/2026/12/19/gxo-installs-38-locus-robotics-robots-to-support-reeboks-european-operations/109083/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "South Korea’s IL deploys its ILBOT humanoid on an auto-parts line; Pudu sets CES 2027 humanoid debut",
+          "url": "https://en.sedaily.com/business/2026/12/18/il-deploys-humanoid-robot-to-stack-auto-parts-expands",
+          "img": "https://wimg.sedaily.com/news/cms/2026/12/18/news-p.v1.20261218.d2cefaec115447dbb9739574eaab8ef7_P1.jpg",
+          "img_alt": "ILBOT humanoid robot stacking automotive parts",
+          "caption": "IL's ILBOT humanoid stacking auto parts at IL Mobility's Hwaseong plant. Photo: IL.",
+          "body": "Korean physical-AI firm <a href=\"https://en.sedaily.com/business/2026/12/18/il-deploys-humanoid-robot-to-stack-auto-parts-expands\">IL</a> released factory footage of its ILBOT humanoid picking automotive stop-lamp housings from a conveyor and stacking them in boxes at IL Mobility’s Hwaseong plant while capturing production data for its PHYDATUM platform. Meanwhile, Shenzhen’s <a href=\"https://www.prnewswire.com/news-releases/pudu-robotics-to-return-to-ces-2027-with-north-american-debuts-of-humanoid-and-semi-humanoid-robots-showcasing-expanded-robotics-portfolio-302970633.html\">Pudu Robotics</a> announced North American debuts of its humanoid and semi-humanoid robots at CES 2027.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "Live auto-parts line · CES 2027",
+          "byline": "Dec 17–18 · Seoul Economic Daily / PR Newswire",
+          "refs": [
+            [
+              "Seoul Economic Daily",
+              "https://en.sedaily.com/business/2026/12/18/il-deploys-humanoid-robot-to-stack-auto-parts-expands"
+            ],
+            [
+              "Pudu (PR Newswire)",
+              "https://www.prnewswire.com/news-releases/pudu-robotics-to-return-to-ces-2027-with-north-american-debuts-of-humanoid-and-semi-humanoid-robots-showcasing-expanded-robotics-portfolio-302970633.html"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Policy, Defense & Security",
+      "items": [
+        {
+          "title": "U.S. Army awards DZYNE Technologies a $500M counter-drone IDIQ contract for Dronebuster",
+          "url": "https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster/",
+          "img": "https://defensescoop.com/wp-content/uploads/sites/8/2026/12/Counter-UAS.jpg",
+          "img_alt": "U.S. Army soldiers operating Dronebuster counter-UAS system",
+          "caption": "U.S. Army soldiers test Dronebuster during Exercise Liberty Dawn. Photo: U.S. Army / Steven Roussel.",
+          "body": "U.S. Army Contracting Command awarded Ondas subsidiary <a href=\"https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster/\">DZYNE Technologies</a> a $500 million firm-fixed-price IDIQ contract through December 2029 for commercial counter-UAS systems, beating 75 competing bids (<a href=\"https://www.marketwatch.com/story/ondas-dzyne-technologies-gets-500m-u-s-army-contract-to-provide-counter-drone-systems-62b02a02\">MarketWatch</a>). The initial order covers handheld Dronebuster units for the Army’s Western Hemisphere Command.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "$500M IDIQ · 76 bids",
+          "byline": "Dec 18 · DefenseScoop",
+          "refs": [
+            [
+              "DefenseScoop",
+              "https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster/"
+            ],
+            [
+              "MarketWatch",
+              "https://www.marketwatch.com/story/ondas-dzyne-technologies-gets-500m-u-s-army-contract-to-provide-counter-drone-systems-62b02a02"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Shield AI begins ground testing its X-BAT autonomous VTOL combat jet in Kansas with a GE F110 engine",
+          "url": "https://www.thedefensenews.com/news-details/Shield-AI-Begins-Ground-Testing-of-X-BAT-Autonomous-VTOL-Combat-Aircraft-in-Kansas/",
+          "img": "https://www.thedefensenews.com/postimages/Shield-AI-Begins-Ground-Testing-of-X-BAT-Autonomous-VTOL-Combat-Aircraft-in-Kansas.jpg",
+          "img_alt": "Shield AI X-BAT autonomous VTOL combat aircraft",
+          "caption": "Shield AI X-BAT autonomous VTOL combat jet. Image: The Defense News.",
+          "body": "<a href=\"https://x.com/shieldaitech/status/2133925353928175785\">Shield AI</a> began ground testing prototype 1 of its runway-independent <a href=\"https://www.thedefensenews.com/news-details/Shield-AI-Begins-Ground-Testing-of-X-BAT-Autonomous-VTOL-Combat-Aircraft-in-Kansas/\">X-BAT autonomous VTOL combat aircraft</a> in Newton, Kansas, running a GE Aerospace F110 engine ahead of crane-suspended flight-control validation and free flight. Separately on Dec 18, <a href=\"https://x.com/shieldaitech/status/2133989189528252758\">Shield AI highlighted</a> that U.S. Air Force Chief of Staff Gen. Ken Wilsbach flew an F-15EX that teamed with and tasked a YFQ-44 Fury via Shield AI’s Mission Autonomy to fire a live AIM-120 for the first time.",
+          "badges": [
+            "Web",
+            "X"
+          ],
+          "stat": "F110 engine runs · live AIM-120 teaming",
+          "byline": "Dec 18 · The Defense News / X",
+          "refs": [
+            [
+              "The Defense News",
+              "https://www.thedefensenews.com/news-details/Shield-AI-Begins-Ground-Testing-of-X-BAT-Autonomous-VTOL-Combat-Aircraft-in-Kansas/"
+            ],
+            [
+              "@shieldaitech X-BAT on X",
+              "https://x.com/shieldaitech/status/2133925353928175785"
+            ],
+            [
+              "@shieldaitech F-15EX/YFQ-44 on X",
+              "https://x.com/shieldaitech/status/2133989189528252758"
+            ]
+          ],
+          "tags": [
+            "Web",
+            "X"
+          ]
+        },
+        {
+          "title": "FCC publishes final 800 MHz cellular-band spectrum rule for drones, effective January 19, 2027",
+          "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25770/unleashing-american-drone-dominance-spectrum-rules-and-policies-for-the-operation-of-unmanned",
+          "img": "https://www.federalregister.gov/assets/open_graph_site_banner.png",
+          "img_alt": "Federal Register FCC 800 MHz drone spectrum rule",
+          "caption": "Federal Register publication 91 FR 83777 (Dec 18, 2026).",
+          "body": "The Federal Communications Commission published its final rule <a href=\"https://www.federalregister.gov/documents/2026/12/18/2026-25770/unleashing-american-drone-dominance-spectrum-rules-and-policies-for-the-operation-of-unmanned\">“Unleashing American Drone Dominance”</a> (91 FR 83777, FCC 26-72) in the Federal Register on Dec 18, lifting airborne restrictions so unmanned aircraft systems can operate on a primary mobile-service basis in the 800 MHz cellular band (824–849 MHz and 869–894 MHz). The rule takes effect January 19, 2027, aligning cellular UAS rules with other flexible-use bands.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "800 MHz UAS · eff. Jan 19, 2027",
+          "byline": "Dec 18 · Federal Register / FCC",
+          "refs": [
+            [
+              "Federal Register (91 FR 83777)",
+              "https://www.federalregister.gov/documents/2026/12/18/2026-25770/unleashing-american-drone-dominance-spectrum-rules-and-policies-for-the-operation-of-unmanned"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": "Compiled Dec 21, 2026 (about 1:50 AM ET) for Latent Worlds DevRel, covering Fri Dec 18 to Mon Dec 21 (plus newly verified Dec 16–17 disclosures not in the Dec 18 edition). Figures are as reported by the linked sources; company claims are labeled. Checked X, LinkedIn, YouTube, Reddit, Hacker News and the web; rounds already covered in the Dec 16–18 editions (including Westmag, Grip Robotics, and Slip Robotics) were omitted. Research papers live in the Research paper; maker builds, viral posts and videos live in the Viral & Project Ideas paper."
+}
