@@ -1,0 +1,1249 @@
+{
+  "kind": "viral",
+  "date": "2026-12-21",
+  "date_label": "Monday, December 21, 2026",
+  "title": "Physical AI Viral & Project Ideas — Dec 21, 2026",
+  "description": "Hyper-realistic humanoid split clip hits 4.1M views, NVIDIA GEAR drops SuperSONIC (300K+ views), Amazon's $50K Sprout home robot demos go viral, and EngineAI T800 lands a world-first 1080° triple backflip — plus ESP32/Arduino maker builds, Latent Worlds DevRel ideas, and the Anthropic research-safeguards storm. Real engagement counts, every item linked.",
+  "og_image": "https://pbs.twimg.com/amplify_video_thumb/2133983432481112064/img/k6a3N6qOPuTBv34I.jpg",
+  "top3_heading": "Top 3 viral",
+  "top3": [
+    {
+      "title": "Hyper-realistic female humanoid robot's natural gait and impossible final split crosses 4.1M views on X",
+      "url": "https://x.com/RT_Visual_on_X/status/2133898380581740641",
+      "body": "A 29-second exhibition clip posted by <a href=\"https://x.com/RT_Visual_on_X\">@RT_Visual_on_X</a> showing a lifelike female humanoid robot's legs moving with eerie realism before pulling off an impossible split <a href=\"https://x.com/RT_Visual_on_X/status/2133898380581740641\">raced past 3.99M views</a> over the weekend. Reposts from <a href=\"https://x.com/MarioNawfal\">@MarioNawfal</a> (<a href=\"https://x.com/MarioNawfal/status/2133940361185591643\">125K views</a>) and <a href=\"https://x.com/TansuYegen\">@TansuYegen</a> (<a href=\"https://x.com/TansuYegen/status/2134016031093932126\">54.9K views</a>) pushed the clip above 4.17M views and sparked an <a href=\"https://x.com/i/trending/2134025551891320923\">X trending topic</a> on China's hyper-realistic humanoid production.",
+      "badges": [
+        [
+          "♥ 6,738 likes · 3,991,841 views",
+          "https://x.com/RT_Visual_on_X/status/2133898380581740641",
+          "x"
+        ],
+        [
+          "♥ 569 likes · 125,775 views",
+          "https://x.com/MarioNawfal/status/2133940361185591643",
+          "x"
+        ],
+        [
+          "♥ 117 likes · 54,902 views",
+          "https://x.com/TansuYegen/status/2134016031093932126",
+          "x"
+        ]
+      ],
+      "refs": [
+        [
+          "Viral clip",
+          "https://x.com/RT_Visual_on_X/status/2133898380581740641"
+        ],
+        [
+          "Mario Nawfal repost",
+          "https://x.com/MarioNawfal/status/2133940361185591643"
+        ],
+        [
+          "Tansu Yegen repost",
+          "https://x.com/TansuYegen/status/2134016031093932126"
+        ],
+        [
+          "X Trending",
+          "https://x.com/i/trending/2134025551891320923"
+        ]
+      ],
+      "meta": "X · Dec 18 · 0:29 · read 2:04 AM ET Dec 21"
+    },
+    {
+      "title": "NVIDIA GEAR's SuperSONIC ('FSD for humanoids') passes 300K views across launch & uncut 9-minute stair demo",
+      "url": "https://x.com/zhengyiluo/status/2133984763841241525",
+      "body": "<a href=\"https://x.com/zhengyiluo\">@zhengyiluo</a> and the NVIDIA GEAR team unveiled <a href=\"https://x.com/zhengyiluo/status/2133984763841241525\">SuperSONIC</a>, a single vision-driven humanoid foundation policy climbing unseen staircases, opening drawers, and picking chopsticks off the floor on a $13.5K Unitree G1. Boosted by <a href=\"https://x.com/DrJimFan\">@DrJimFan</a> (<a href=\"https://x.com/DrJimFan/status/2134010475092566277\">64.6K views</a>) and <a href=\"https://x.com/TheHumanoidHub\">@TheHumanoidHub</a>'s <a href=\"https://x.com/TheHumanoidHub/status/2134020367346008374\">uncut 9:27 multi-floor loco-manipulation video</a>.",
+      "badges": [
+        [
+          "♥ 1,422 likes · 228,286 views",
+          "https://x.com/zhengyiluo/status/2133984763841241525",
+          "x"
+        ],
+        [
+          "♥ 928 likes · 64,690 views",
+          "https://x.com/DrJimFan/status/2134010475092566277",
+          "x"
+        ],
+        [
+          "♥ 242 likes · 24,961 views",
+          "https://x.com/TheHumanoidHub/status/2134020367346008374",
+          "x"
+        ]
+      ],
+      "refs": [
+        [
+          "Zhengyi Luo launch",
+          "https://x.com/zhengyiluo/status/2133984763841241525"
+        ],
+        [
+          "Jim Fan quote",
+          "https://x.com/DrJimFan/status/2134010475092566277"
+        ],
+        [
+          "9-min uncut demo",
+          "https://x.com/TheHumanoidHub/status/2134020367346008374"
+        ]
+      ],
+      "meta": "X · Dec 18 · 3:05 / 9:27 · read 2:05 AM ET Dec 21"
+    },
+    {
+      "title": "Amazon's $50,000 Sprout home humanoid robot (Fauna Robotics) demos draw 275K+ views on X",
+      "url": "https://x.com/unusual_whales/status/2133995963995791800",
+      "body": "Early demos of Amazon-owned Fauna Robotics' 3.5-foot, $50,000 household humanoid Sprout blew up across <a href=\"https://x.com/unusual_whales/status/2133995963995791800\">@unusual_whales</a> (175K views) and <a href=\"https://x.com/StockSavvyShay/status/2133950885206376693\">@StockSavvyShay</a> (96.8K views), while <a href=\"https://x.com/bamitav/status/2134296200803479572\">@bamitav</a> shared the viral clip of Sprout asked to fetch a Red Bull—grabbing a coffee instead and dropping it.",
+      "badges": [
+        [
+          "♥ 789 likes · 175,159 views",
+          "https://x.com/unusual_whales/status/2133995963995791800",
+          "x"
+        ],
+        [
+          "♥ 662 likes · 96,889 views",
+          "https://x.com/StockSavvyShay/status/2133950885206376693",
+          "x"
+        ],
+        [
+          "♥ 27 likes · 1,689 views",
+          "https://x.com/bamitav/status/2134296200803479572",
+          "x"
+        ]
+      ],
+      "refs": [
+        [
+          "unusual_whales",
+          "https://x.com/unusual_whales/status/2133995963995791800"
+        ],
+        [
+          "StockSavvyShay",
+          "https://x.com/StockSavvyShay/status/2133950885206376693"
+        ],
+        [
+          "Red Bull demo clip",
+          "https://x.com/bamitav/status/2134296200803479572"
+        ]
+      ],
+      "meta": "X · Dec 18–19 · 1:03 · read 2:04 AM ET Dec 21"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Maker / Arduino / ESP32 projects",
+      "intro": "Hands-on hardware, ESP32, Arduino, 3D-printed bipeds, and DIY robotics builds from the Fri–Mon weekend (counts read 2:02–2:08 AM ET, Dec 21; Reddit scores from the Arctic Shift archive, which currently indexes through Dec 17 while reddit.com blocks direct JSON requests).",
+      "items": [
+        {
+          "title": "Voice-activated Grok Bot desk robot on an ESP32-S3 brass-wire frame",
+          "url": "https://x.com/junomech/status/2134695160516645353",
+          "body": "<a href=\"https://x.com/junomech\">@junomech</a> built a <a href=\"https://x.com/junomech/status/2134695160516645353\">tiny brass-wire desk companion</a> with two oversized gear wheels, an ESP32-S3 brain, an INMP441 MEMS microphone, and a 0.96-inch OLED displaying cyan eyes that close while it thinks and roll toward you on wake word.",
+          "badges": [
+            [
+              "♥ 180 likes · 7,784 views",
+              "https://x.com/junomech/status/2134695160516645353",
+              "x"
+            ]
+          ],
+          "byline": "X · @junomech · Dec 20 · 0:14",
+          "tags": [
+            "X",
+            "ESP32-S3"
+          ],
+          "refs": [
+            [
+              "Build clip",
+              "https://x.com/junomech/status/2134695160516645353"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2134694995739258880/img/tuXQ7gkFCnGmk8RP.jpg",
+          "img_alt": "Voice-activated ESP32-S3 brass-wire desk robot"
+        },
+        {
+          "title": "XGO-BD: open-source 3D-printed bipedal robot powered by Arduino UNO Q",
+          "url": "https://x.com/IlirAliu_/status/2134333262210245107",
+          "body": "<a href=\"https://x.com/IlirAliu_\">@IlirAliu_</a> spotlighted <a href=\"https://x.com/IlirAliu_/status/2134333262210245107\">XGO-BD by @luwu_dynamics</a>, an open-source desktop-printable biped inspired by Disney's BDX droids and Open Duck Mini that runs on an Arduino UNO Q so makers can train their own walking policy on a workbench.",
+          "badges": [
+            [
+              "♥ 106 likes · 6,181 views",
+              "https://x.com/IlirAliu_/status/2134333262210245107",
+              "x"
+            ]
+          ],
+          "byline": "X · @IlirAliu_ / @luwu_dynamics · Dec 19 · 0:33",
+          "tags": [
+            "X",
+            "Arduino",
+            "3D Printed"
+          ],
+          "refs": [
+            [
+              "Demo clip",
+              "https://x.com/IlirAliu_/status/2134333262210245107"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/ext_tw_video_thumb/2134333246053756928/pu/img/tXlKOQtdekQQXeqP.jpg",
+          "img_alt": "XGO-BD open-source 3D-printed Arduino bipedal robot"
+        },
+        {
+          "title": "Next episode of 'the ESP32 as an SDR': turning an ESP32 into an LTE modem",
+          "url": "https://www.reddit.com/r/esp32/comments/1yn1op0/next_episode_of_the_esp32_as_an_sdr_its_an_lte/",
+          "body": "<a href=\"https://www.reddit.com/r/esp32/comments/1yn1op0/next_episode_of_the_esp32_as_an_sdr_its_an_lte/\">u/johny1281 on r/esp32</a> pushed the ESP32-as-an-SDR series another step further, demonstrating LTE modem functionality directly on Espressif's inexpensive Wi-Fi microcontroller.",
+          "badges": [
+            [
+              "▲ 157 upvotes · 16 comments (Arctic Shift)",
+              "https://www.reddit.com/r/esp32/comments/1yn1op0/next_episode_of_the_esp32_as_an_sdr_its_an_lte/",
+              "reddit"
+            ]
+          ],
+          "byline": "Reddit · r/esp32 · u/johny1281 · Dec 17 (Arctic Shift)",
+          "tags": [
+            "Reddit",
+            "ESP32"
+          ],
+          "refs": [
+            [
+              "r/esp32 thread",
+              "https://www.reddit.com/r/esp32/comments/1yn1op0/next_episode_of_the_esp32_as_an_sdr_its_an_lte/"
+            ]
+          ]
+        },
+        {
+          "title": "Color e-ink Pokémon card on a custom ESP32-C3 PCB",
+          "url": "https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/",
+          "body": "Featured on <a href=\"https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/\">Hackaday</a> (and shared by <a href=\"https://x.com/hackaday/status/2134665317586498012\">@hackaday</a>), builder Zeroshot designed a custom PCB wiring every GPIO pin on an ESP32-C3 to a color e-ink driver, microSD slot, and accelerometer for ultra-low-power dithered art.",
+          "badges": [
+            [
+              "♥ 33 likes · 7,050 views",
+              "https://x.com/hackaday/status/2134665317586498012",
+              "x"
+            ]
+          ],
+          "byline": "Hackaday · Dec 20",
+          "tags": [
+            "Hackaday",
+            "ESP32-C3",
+            "PCB"
+          ],
+          "refs": [
+            [
+              "Hackaday write-up",
+              "https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/"
+            ],
+            [
+              "@hackaday post",
+              "https://x.com/hackaday/status/2134665317586498012"
+            ]
+          ],
+          "img": "https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg",
+          "img_alt": "Color e-ink Pokemon card on custom ESP32-C3 PCB"
+        },
+        {
+          "title": "Line-following robot trained with reinforcement learning on a single-dot sensor",
+          "url": "https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/",
+          "body": "<a href=\"https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/\">Hackaday</a> highlighted PeithonKing's minimal RL experiment: instead of a classic PID array, a simulated line-follower learns to track curves while seeing only a single dot.",
+          "badges": [
+            [
+              "Hackaday feature · Dec 18",
+              "https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/",
+              "web"
+            ]
+          ],
+          "byline": "Hackaday · PeithonKing · Dec 18",
+          "tags": [
+            "Hackaday",
+            "RL",
+            "Sim"
+          ],
+          "refs": [
+            [
+              "Hackaday article",
+              "https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/"
+            ]
+          ],
+          "img": "https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png",
+          "img_alt": "Line follower trained with reinforcement learning on one-dot sensor"
+        },
+        {
+          "title": "DIY 6-DOF Arduino robotic arm with claw gripper & Android control",
+          "url": "https://x.com/ahm3dhub/status/2133998229075169728",
+          "body": "<a href=\"https://x.com/ahm3dhub\">@ahm3dhub</a> demoed an <a href=\"https://x.com/ahm3dhub/status/2133998229075169728\">Arduino-compatible 6-DOF desktop robotic arm</a> with a claw gripper and Android app control, pulling 2.6K views over the weekend.",
+          "badges": [
+            [
+              "♥ 68 likes · 2,681 views",
+              "https://x.com/ahm3dhub/status/2133998229075169728",
+              "x"
+            ]
+          ],
+          "byline": "X · @ahm3dhub · Dec 18 · 0:28",
+          "tags": [
+            "X",
+            "Arduino",
+            "Robot Arm"
+          ],
+          "refs": [
+            [
+              "Demo clip",
+              "https://x.com/ahm3dhub/status/2133998229075169728"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/media/HZ12DwzWkAAuB6t.jpg",
+          "img_alt": "DIY 6-DOF Arduino robotic arm"
+        },
+        {
+          "title": "EVO-Rex: why this Microduck-inspired biped switched to the ESP32-S31",
+          "url": "https://x.com/ahm3dhub/status/2134321610093949303",
+          "body": "In a follow-up build log, <a href=\"https://x.com/ahm3dhub/status/2134321610093949303\">@ahm3dhub introduced EVO-Rex</a>, a compact two-legged robot inspired by Pollen Robotics' Microduck, breaking down why the team picked Espressif's newer ESP32-S31 over the ESP32-S3.",
+          "badges": [
+            [
+              "♥ 25 likes · 1,104 views",
+              "https://x.com/ahm3dhub/status/2134321610093949303",
+              "x"
+            ]
+          ],
+          "byline": "X · @ahm3dhub · Dec 19 · 0:15",
+          "tags": [
+            "X",
+            "ESP32-S31",
+            "Biped"
+          ],
+          "refs": [
+            [
+              "Build clip",
+              "https://x.com/ahm3dhub/status/2134321610093949303"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2134305091435819009/img/IKdf8LfBt13hm6n4.jpg",
+          "img_alt": "EVO-Rex ESP32-S31 bipedal robot"
+        },
+        {
+          "title": "Build an Arduino robot car in your browser first, then for real",
+          "url": "https://www.youtube.com/watch?v=tqjsGo8zuh0",
+          "body": "<a href=\"https://www.youtube.com/watch?v=tqjsGo8zuh0\">Legends on YouTube</a> walked through simulating an Arduino rover in the browser with robomatrics.com and AI-generated code before flashing the physical chassis—a neat miniature sim-to-real loop for beginners.",
+          "badges": [
+            [
+              "▶ 105 views",
+              "https://www.youtube.com/watch?v=tqjsGo8zuh0",
+              "yt"
+            ]
+          ],
+          "byline": "YouTube · Legends · Dec 19 · 10:04",
+          "tags": [
+            "YouTube",
+            "Arduino",
+            "Sim-to-Real"
+          ],
+          "refs": [
+            [
+              "Video",
+              "https://www.youtube.com/watch?v=tqjsGo8zuh0"
+            ]
+          ],
+          "img": "https://img.youtube.com/vi/tqjsGo8zuh0/hqdefault.jpg",
+          "img_alt": "Build an Arduino robot car in your browser first, then for real"
+        },
+        {
+          "title": "I Built My Own Desk Buddy Robot Using ESP32-S3 (21-minute full build)",
+          "url": "https://www.youtube.com/watch?v=aFSYaGpEKqU",
+          "body": "<a href=\"https://www.youtube.com/watch?v=aFSYaGpEKqU\">Electro Code</a> published a full 21:49 step-by-step wiring, enclosure, and firmware walkthrough for an interactive ESP32-S3 desk companion.",
+          "badges": [
+            [
+              "▶ 358 views",
+              "https://www.youtube.com/watch?v=aFSYaGpEKqU",
+              "yt"
+            ]
+          ],
+          "byline": "YouTube · Electro Code · Dec 19 · 21:49",
+          "tags": [
+            "YouTube",
+            "ESP32-S3"
+          ],
+          "refs": [
+            [
+              "Build video",
+              "https://www.youtube.com/watch?v=aFSYaGpEKqU"
+            ]
+          ],
+          "img": "https://img.youtube.com/vi/aFSYaGpEKqU/hqdefault.jpg",
+          "img_alt": "ESP32-S3 Desk Buddy Robot full build"
+        },
+        {
+          "title": "Custom FOC driver for stepper motors & Otto no-soldering walking bot",
+          "url": "https://www.reddit.com/r/robotics/comments/1ymxkkv/i_built_an_foc_driver_for_stepper_motors/",
+          "body": "On <a href=\"https://www.reddit.com/r/robotics/comments/1ymxkkv/i_built_an_foc_driver_for_stepper_motors/\">r/robotics</a>, u/roborobosam shared a homemade Field-Oriented Control (FOC) stepper driver (40 upvotes on Arctic Shift), while on X <a href=\"https://x.com/ArvenMind/status/2133878698247877097\">@ArvenMind</a> showcased the 10-part, zero-soldering Otto 3D-printed walking &amp; obstacle-avoiding bot (1,873 views).",
+          "badges": [
+            [
+              "▲ 40 upvotes · 15 comments (Arctic Shift)",
+              "https://www.reddit.com/r/robotics/comments/1ymxkkv/i_built_an_foc_driver_for_stepper_motors/",
+              "reddit"
+            ],
+            [
+              "♥ 43 likes · 1,873 views",
+              "https://x.com/ArvenMind/status/2133878698247877097",
+              "x"
+            ]
+          ],
+          "byline": "Reddit & X · u/roborobosam & @ArvenMind · Dec 17–18",
+          "tags": [
+            "Reddit",
+            "X",
+            "Motor Control"
+          ],
+          "refs": [
+            [
+              "FOC stepper driver",
+              "https://www.reddit.com/r/robotics/comments/1ymxkkv/i_built_an_foc_driver_for_stepper_motors/"
+            ],
+            [
+              "Otto no-solder bot",
+              "https://x.com/ArvenMind/status/2133878698247877097"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Viral in Physical AI",
+      "intro": "Grouped by platform (X, YouTube, Reddit, Hacker News) with real engagement counts read 2:02–2:08 AM ET, Dec 21. LinkedIn public search returned no verifiable engagement counts for this Dec 18–21 window, so it is omitted rather than estimated.",
+      "items": [
+        {
+          "title": "X: EngineAI T800 lands world-first standing 1080° triple backflip & triple front flip",
+          "url": "https://x.com/engineairobot/status/2133988047868092624",
+          "body": "<a href=\"https://x.com/engineairobot\">@engineairobot</a> dropped footage of its 173 cm mass-produced <a href=\"https://x.com/engineairobot/status/2133988047868092624\">T800 humanoid launching from a standstill into a 1080° triple backflip and triple front flip</a> (59.4K views), echoed by <a href=\"https://x.com/Sinical_C/status/2134464551638679716\">@Sinical_C</a> (1,747 likes · 42.3K views) and <a href=\"https://www.youtube.com/watch?v=a5CpqmIbmbY\">CGTN on YouTube</a> (6,384 views).",
+          "badges": [
+            [
+              "♥ 619 likes · 59,497 views",
+              "https://x.com/engineairobot/status/2133988047868092624",
+              "x"
+            ],
+            [
+              "♥ 1,747 likes · 42,354 views",
+              "https://x.com/Sinical_C/status/2134464551638679716",
+              "x"
+            ],
+            [
+              "▶ 6,384 views",
+              "https://www.youtube.com/watch?v=a5CpqmIbmbY",
+              "yt"
+            ]
+          ],
+          "byline": "X & YouTube · @engineairobot, @Sinical_C & CGTN · Dec 18–19 · 0:23",
+          "tags": [
+            "X",
+            "YouTube",
+            "Humanoids"
+          ],
+          "refs": [
+            [
+              "EngineAI official clip",
+              "https://x.com/engineairobot/status/2133988047868092624"
+            ],
+            [
+              "@Sinical_C repost",
+              "https://x.com/Sinical_C/status/2134464551638679716"
+            ],
+            [
+              "CGTN YouTube",
+              "https://www.youtube.com/watch?v=a5CpqmIbmbY"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2133987812320149504/img/xKtE3rYvbpCQXj6t.jpg",
+          "img_alt": "EngineAI T800 standing 1080-degree triple backflip"
+        },
+        {
+          "title": "X: Elon Musk boosts 3:52 Tesla FSD clip ('All Teslas made in the last ~5 years can do this') to 15M+ combined views",
+          "url": "https://x.com/elonmusk/status/2134477091307446503",
+          "body": "<a href=\"https://x.com/elonmusk\">@elonmusk</a> quote-posted <a href=\"https://x.com/yabbanx/status/2133660836862308455\">@yabbanx's 232-second Tesla FSD video</a> (7.52M views) with <a href=\"https://x.com/elonmusk/status/2134477091307446503\">\"All Teslas made in the last ~5 years can do this\"</a>, adding another 7.61M views and 55.5K likes over the weekend.",
+          "badges": [
+            [
+              "♥ 55,504 likes · 7,610,125 views",
+              "https://x.com/elonmusk/status/2134477091307446503",
+              "x"
+            ],
+            [
+              "♥ 13,733 likes · 7,520,296 views",
+              "https://x.com/yabbanx/status/2133660836862308455",
+              "x"
+            ]
+          ],
+          "byline": "X · @elonmusk & @yabbanx · Dec 17–19 · 3:52",
+          "tags": [
+            "X",
+            "Autonomous Driving"
+          ],
+          "refs": [
+            [
+              "Musk quote",
+              "https://x.com/elonmusk/status/2134477091307446503"
+            ],
+            [
+              "Original clip",
+              "https://x.com/yabbanx/status/2133660836862308455"
+            ]
+          ]
+        },
+        {
+          "title": "X: DexTutor — coding agents teach two 5-fingered robot hands 150+ tasks, beating human teleoperators 58 vs. 40",
+          "url": "https://x.com/gan_chuang/status/2134006689942704281",
+          "body": "<a href=\"https://x.com/gan_chuang\">@gan_chuang</a> unveiled <a href=\"https://x.com/gan_chuang/status/2134006689942704281\">DexTutor</a> (UMass / Genesis AI), where coding agents write success criteria and train dual 5-fingered hands on pen spinning, coin rolling, and 150+ tasks—solving 58 of 66 generated tasks vs. 40 for human teleoperators (echoed by <a href=\"https://x.com/Ske_Vinci/status/2134009243900489937\">@Ske_Vinci</a>).",
+          "badges": [
+            [
+              "♥ 179 likes · 27,811 views",
+              "https://x.com/gan_chuang/status/2134006689942704281",
+              "x"
+            ],
+            [
+              "♥ 44 likes · 4,268 views",
+              "https://x.com/Ske_Vinci/status/2134009243900489937",
+              "x"
+            ]
+          ],
+          "byline": "X · @gan_chuang & @Ske_Vinci · Dec 18 · 1:18",
+          "tags": [
+            "X",
+            "Dexterous Hands",
+            "Sim"
+          ],
+          "refs": [
+            [
+              "Chuang Gan launch",
+              "https://x.com/gan_chuang/status/2134006689942704281"
+            ],
+            [
+              "@Ske_Vinci thread",
+              "https://x.com/Ske_Vinci/status/2134009243900489937"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2134004246865436672/img/8bc4WYdnleaVglKy.jpg",
+          "img_alt": "DexTutor coding agents teaching dual 5-fingered robot hands"
+        },
+        {
+          "title": "X: Physical Intelligence's π₁ deep-dive thread & Brett Adcock's 'Humanoid robots are the next H100'",
+          "url": "https://x.com/physical_int/status/2134054876179206566",
+          "body": "Following last week's launch, <a href=\"https://x.com/physical_int/status/2134054876179206566\">@physical_int's technical deep-dive on π₁</a> (action-native pre-training, RL, cross-embodiment transfer) pulled 186K views, while Figure founder <a href=\"https://x.com/adcock_brett/status/2134352977989431458\">@adcock_brett's one-liner \"Humanoid robots are the next H100\"</a> crossed 109K views and 2.2K likes.",
+          "badges": [
+            [
+              "♥ 1,877 likes · 186,611 views",
+              "https://x.com/physical_int/status/2134054876179206566",
+              "x"
+            ],
+            [
+              "♥ 2,207 likes · 109,214 views",
+              "https://x.com/adcock_brett/status/2134352977989431458",
+              "x"
+            ]
+          ],
+          "byline": "X · @physical_int & @adcock_brett · Dec 18–19",
+          "tags": [
+            "X",
+            "Humanoids"
+          ],
+          "refs": [
+            [
+              "π₁ deep dive",
+              "https://x.com/physical_int/status/2134054876179206566"
+            ],
+            [
+              "Brett Adcock post",
+              "https://x.com/adcock_brett/status/2134352977989431458"
+            ]
+          ]
+        },
+        {
+          "title": "X: Waymo's 2026 9-city expansion (~250 sq mi) & ATEC2026's rainy Hong Kong mountainside robot challenge",
+          "url": "https://x.com/Waymo/status/2134408436372656462",
+          "body": "<a href=\"https://x.com/Waymo/status/2134408436372656462\">@Waymo recapped 2026's nine new autonomous cities</a> (53.3K views) alongside its <a href=\"https://x.com/Waymo/status/2133970551076995134\">FIA 5-Star safety rating</a>. Meanwhile, <a href=\"https://x.com/TheHumanoidHub/status/2133967995877880135\">@TheHumanoidHub covered ATEC2026</a>—447 teams narrowed to 20 finalists competing for $150K in the rain on Hong Kong's MacLehose Trail—and posted a viral 22-second <a href=\"https://x.com/TheHumanoidHub/status/2134137420576862259\">\"Simultaneously awesome and terrifying!\"</a> clip (26.5K views).",
+          "badges": [
+            [
+              "♥ 590 likes · 53,343 views",
+              "https://x.com/Waymo/status/2134408436372656462",
+              "x"
+            ],
+            [
+              "♥ 519 likes · 26,521 views",
+              "https://x.com/TheHumanoidHub/status/2134137420576862259",
+              "x"
+            ],
+            [
+              "♥ 66 likes · 17,158 views",
+              "https://x.com/TheHumanoidHub/status/2133967995877880135",
+              "x"
+            ]
+          ],
+          "byline": "X · @Waymo & @TheHumanoidHub · Dec 18–19",
+          "tags": [
+            "X",
+            "AV",
+            "Field Robotics"
+          ],
+          "refs": [
+            [
+              "Waymo 2026 map",
+              "https://x.com/Waymo/status/2134408436372656462"
+            ],
+            [
+              "ATEC2026 challenge",
+              "https://x.com/TheHumanoidHub/status/2133967995877880135"
+            ],
+            [
+              "Awesome & terrifying clip",
+              "https://x.com/TheHumanoidHub/status/2134137420576862259"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2133967646874071040/img/5jwd1srhxU-_dJmL.jpg",
+          "img_alt": "ATEC2026 outdoor robotics challenge in Hong Kong rain"
+        },
+        {
+          "title": "YouTube: Indian Army's weapon-wielding robot soldier 'Taara' crosses 1.11M views & Beijing winter-festival panda robot dogs",
+          "url": "https://www.youtube.com/watch?v=NgNceFjlxYc",
+          "body": "<a href=\"https://www.youtube.com/watch?v=NgNceFjlxYc\">Firstpost's Vantage segment on India's 1.43 m rifle-bearing humanoid Taara</a> surged past 1.11M views over the weekend, while <a href=\"https://www.youtube.com/watch?v=eEPxGEzhn-8\">The Daily Jagran</a> captured dancing humanoids and panda-costumed quadrupeds taking over Beijing's Winter Festival.",
+          "badges": [
+            [
+              "▶ 1,119,173 views",
+              "https://www.youtube.com/watch?v=NgNceFjlxYc",
+              "yt"
+            ],
+            [
+              "▶ 629 views",
+              "https://www.youtube.com/watch?v=eEPxGEzhn-8",
+              "yt"
+            ]
+          ],
+          "byline": "YouTube · Firstpost & The Daily Jagran · Dec 16–20",
+          "tags": [
+            "YouTube",
+            "Humanoids"
+          ],
+          "refs": [
+            [
+              "Firstpost Vantage",
+              "https://www.youtube.com/watch?v=NgNceFjlxYc"
+            ],
+            [
+              "Beijing Winter Festival",
+              "https://www.youtube.com/watch?v=eEPxGEzhn-8"
+            ]
+          ],
+          "img": "https://img.youtube.com/vi/NgNceFjlxYc/hqdefault.jpg",
+          "img_alt": "Indian Army unveils weapon-wielding humanoid robot Taara"
+        },
+        {
+          "title": "Reddit: Shanghai DQ where Sharpa's robot makes Blizzards & topological-optimization robot arm",
+          "url": "https://www.reddit.com/r/robotics/comments/1yn3atn/visited_the_shanghai_dq_where_sharpas_robot_makes/",
+          "body": "In <a href=\"https://www.reddit.com/r/robotics/comments/1yn3atn/visited_the_shanghai_dq_where_sharpas_robot_makes/\">r/robotics</a>, u/Crystal1248 shared field footage from a Shanghai Dairy Queen where Sharpa's robot blends Blizzards (24 upvotes · 27 comments), alongside u/ApartmentEntire9245's <a href=\"https://www.reddit.com/r/robotics/comments/1ymuiph/topological_optimization_robotic_arm/\">topologically optimized robotic arm</a> (24 upvotes).",
+          "badges": [
+            [
+              "▲ 24 upvotes · 27 comments (Arctic Shift)",
+              "https://www.reddit.com/r/robotics/comments/1yn3atn/visited_the_shanghai_dq_where_sharpas_robot_makes/",
+              "reddit"
+            ],
+            [
+              "▲ 24 upvotes · 5 comments (Arctic Shift)",
+              "https://www.reddit.com/r/robotics/comments/1ymuiph/topological_optimization_robotic_arm/",
+              "reddit"
+            ]
+          ],
+          "byline": "Reddit · r/robotics · Dec 17 (Arctic Shift)",
+          "tags": [
+            "Reddit",
+            "Manipulation"
+          ],
+          "refs": [
+            [
+              "Shanghai DQ robot",
+              "https://www.reddit.com/r/robotics/comments/1yn3atn/visited_the_shanghai_dq_where_sharpas_robot_makes/"
+            ],
+            [
+              "Topology-optimized arm",
+              "https://www.reddit.com/r/robotics/comments/1ymuiph/topological_optimization_robotic_arm/"
+            ]
+          ]
+        },
+        {
+          "title": "Hacker News: Show HN — Rumio Assets (physics layer for SIM-ready objects) & PCB-part-picking agent benchmark",
+          "url": "https://news.ycombinator.com/item?id=50957728",
+          "body": "While the Anthropic safeguard backlash dominated the HN front page, two niche hardware/sim Show HNs stood out: <a href=\"https://tryrumio.com/assets\">Rumio Assets</a> (<a href=\"https://news.ycombinator.com/item?id=50957728\">HN thread</a>), a physics layer for sim-ready 3D objects, and <a href=\"https://socketindex.com/\">SocketIndex</a> (<a href=\"https://news.ycombinator.com/item?id=50953568\">HN thread</a>), measuring which PCB components AI coding agents pick from memory.",
+          "badges": [
+            [
+              "▲ 3 points · 1 comment",
+              "https://news.ycombinator.com/item?id=50957728",
+              "hn"
+            ],
+            [
+              "▲ 2 points · 0 comments",
+              "https://news.ycombinator.com/item?id=50953568",
+              "hn"
+            ]
+          ],
+          "byline": "Hacker News · Dec 18–19",
+          "tags": [
+            "Hacker News",
+            "Sim Assets",
+            "Hardware"
+          ],
+          "refs": [
+            [
+              "Rumio Assets",
+              "https://tryrumio.com/assets"
+            ],
+            [
+              "Rumio HN",
+              "https://news.ycombinator.com/item?id=50957728"
+            ],
+            [
+              "SocketIndex",
+              "https://socketindex.com/"
+            ],
+            [
+              "SocketIndex HN",
+              "https://news.ycombinator.com/item?id=50953568"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cool Ideas & Concepts",
+      "intro": "Simulation workflows, agentic robotics pipelines, and hardware-to-sim hooks worth turning into Latent Worlds demos, environments, or DevRel videos.",
+      "items": [
+        {
+          "title": "One-sentence dexterity challenge: coding agent → Latent Worlds 5-fingered hand policy",
+          "url": "https://x.com/gan_chuang/status/2134006689942704281",
+          "body": "<a href=\"https://x.com/gan_chuang/status/2134006689942704281\">DexTutor's 58-vs-40 win over human teleoperators</a> is catnip for robotics builders. <strong>DevRel angle:</strong> film a 60-second Latent Worlds challenge where a coding agent writes the reward and trains a MuJoCo / Isaac Lab 5-fingered hand to spin a pen or roll a coin from a single prompt.",
+          "badges": [
+            [
+              "♥ 179 likes · 27,811 views",
+              "https://x.com/gan_chuang/status/2134006689942704281",
+              "x"
+            ]
+          ],
+          "byline": "Idea · Dexterous Sim · Inspired by @gan_chuang",
+          "tags": [
+            "DevRel Idea",
+            "MuJoCo",
+            "Isaac Lab"
+          ],
+          "refs": [
+            [
+              "DexTutor thread",
+              "https://x.com/gan_chuang/status/2134006689942704281"
+            ]
+          ]
+        },
+        {
+          "title": "Uncut multi-floor loco-manipulation benchmark scene (SuperSONIC style)",
+          "url": "https://x.com/TheHumanoidHub/status/2134020367346008374",
+          "body": "Viewers watched <a href=\"https://x.com/TheHumanoidHub/status/2134020367346008374\">SuperSONIC's uncut 9-minute stair + bin + chopstick run</a> because single-clip lab tricks feel staged. <strong>DevRel angle:</strong> publish a downloadable multi-story apartment/office Latent Worlds scene (two staircases, drawers, floor clutter) so creators can benchmark continuous humanoid policies.",
+          "badges": [
+            [
+              "♥ 242 likes · 24,961 views",
+              "https://x.com/TheHumanoidHub/status/2134020367346008374",
+              "x"
+            ]
+          ],
+          "byline": "Idea · Humanoid Benchmarks · Inspired by NVIDIA GEAR",
+          "tags": [
+            "DevRel Idea",
+            "Humanoids",
+            "Environments"
+          ],
+          "refs": [
+            [
+              "9-min uncut demo",
+              "https://x.com/TheHumanoidHub/status/2134020367346008374"
+            ]
+          ]
+        },
+        {
+          "title": "Parallelizing Isaac Sim sweeps on serverless GPUs",
+          "url": "https://x.com/nebiusai/status/2134000753996124164",
+          "body": "Nebius Field CTO Jonathan Lwowski shared a <a href=\"https://x.com/nebiusai/status/2134000753996124164\">serverless GPU cookbook</a> that runs each NVIDIA Isaac Sim sweep case as its own cloud GPU job instead of tying up a local workstation. <strong>DevRel angle:</strong> tutorial showing how to fan out Latent Worlds domain-randomization sweeps in parallel.",
+          "badges": [
+            [
+              "♥ 52 likes · 4,815 views",
+              "https://x.com/nebiusai/status/2134000753996124164",
+              "x"
+            ]
+          ],
+          "byline": "Idea · Cloud Sim · @nebiusai · Dec 18",
+          "tags": [
+            "DevRel Idea",
+            "Isaac Sim",
+            "Workflow"
+          ],
+          "refs": [
+            [
+              "Nebius cookbook post",
+              "https://x.com/nebiusai/status/2134000753996124164"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/media/HZ0eT5JbcAA9Jyj.jpg",
+          "img_alt": "Serverless GPU sweeps for NVIDIA Isaac Sim"
+        },
+        {
+          "title": "LOCI: 4D (x, y, z, t) spatial memory that cuts robot VLM calls by 94%",
+          "url": "https://x.com/_saryd_/status/2134596770483040362",
+          "body": "<a href=\"https://x.com/_saryd_/status/2134596770483040362\">@_saryd_ is building LOCI</a>, open-source 4D spatial memory that lets a Unitree G1 remember what it saw, where, and when—only waking the VLM when the scene changes (2 VLM calls vs. 33, 12/12 recall). <strong>DevRel angle:</strong> build a \"moving-mug\" dynamic room in Latent Worlds to test temporal-memory policies.",
+          "badges": [
+            [
+              "♥ 28 likes · 850 views",
+              "https://x.com/_saryd_/status/2134596770483040362",
+              "x"
+            ]
+          ],
+          "byline": "Idea · Spatial Memory · @_saryd_ · Dec 20",
+          "tags": [
+            "DevRel Idea",
+            "Spatial Memory",
+            "Unitree G1"
+          ],
+          "refs": [
+            [
+              "LOCI thread",
+              "https://x.com/_saryd_/status/2134596770483040362"
+            ]
+          ]
+        },
+        {
+          "title": "12 GitHub repos to turn coding agents into robotics engineers + 3DGS in Antigravity",
+          "url": "https://x.com/AKhomssi/status/2134303743160283347",
+          "body": "<a href=\"https://x.com/AKhomssi/status/2134303743160283347\">@AKhomssi curated 12 agentic-robotics repos</a> (Berkeley Agentic Robotics Toolkit, LeRobot, motion planning, sim), while <a href=\"https://x.com/sunset_evm/status/2133840958303207740\">@sunset_evm demoed Gemini 4 Neon + Nano Banana 3 generating 3DGS scenes</a> in Antigravity. <strong>DevRel angle:</strong> livestream \"Can a coding agent build a playable MuJoCo world in 10 minutes?\"",
+          "badges": [
+            [
+              "♥ 56 likes · 2,216 views",
+              "https://x.com/AKhomssi/status/2134303743160283347",
+              "x"
+            ],
+            [
+              "♥ 32 likes · 1,366 views",
+              "https://x.com/sunset_evm/status/2133840958303207740",
+              "x"
+            ]
+          ],
+          "byline": "Idea · Agentic Sim · @AKhomssi & @sunset_evm · Dec 18–19",
+          "tags": [
+            "DevRel Idea",
+            "3DGS",
+            "Coding Agents"
+          ],
+          "refs": [
+            [
+              "12 robotics repos",
+              "https://x.com/AKhomssi/status/2134303743160283347"
+            ],
+            [
+              "3DGS in Antigravity",
+              "https://x.com/sunset_evm/status/2133840958303207740"
+            ]
+          ]
+        },
+        {
+          "title": "Browser-first sim-to-real template for $100–$300 desktop walkers (XGO-BD & Arduino rover angle)",
+          "url": "https://x.com/IlirAliu_/status/2134333262210245107",
+          "body": "Pairing the interest in <a href=\"https://x.com/IlirAliu_/status/2134333262210245107\">3D-printed Arduino UNO Q bipeds (XGO-BD)</a> with <a href=\"https://www.youtube.com/watch?v=tqjsGo8zuh0\">browser-first Arduino simulation</a> points to a killer onboarding funnel: ship a ready-to-run Latent Worlds workbench template for cheap maker robots so hobbyists hit their first sim-to-real transfer in an afternoon.",
+          "badges": [
+            [
+              "♥ 106 likes · 6,181 views",
+              "https://x.com/IlirAliu_/status/2134333262210245107",
+              "x"
+            ]
+          ],
+          "byline": "Idea · Maker Funnel · Inspired by XGO-BD & robomatrics",
+          "tags": [
+            "DevRel Idea",
+            "Maker",
+            "Sim-to-Real"
+          ],
+          "refs": [
+            [
+              "XGO-BD clip",
+              "https://x.com/IlirAliu_/status/2134333262210245107"
+            ],
+            [
+              "Browser-first Arduino video",
+              "https://www.youtube.com/watch?v=tqjsGo8zuh0"
+            ]
+          ]
+        },
+        {
+          "title": "Rainy mountainside 'Turing Test' outdoor terrain pack (ATEC2026 angle)",
+          "url": "https://x.com/TheHumanoidHub/status/2133967995877880135",
+          "body": "<a href=\"https://x.com/TheHumanoidHub/status/2133967995877880135\">ATEC2026's rainy Hong Kong MacLehose Trail course</a> proved how compelling messy outdoor terrain is compared to sterile lab floors. <strong>DevRel angle:</strong> drop a wet-rock, mud, and steep-trail Latent Worlds environment pack for quadruped and humanoid locomotion demos.",
+          "badges": [
+            [
+              "♥ 66 likes · 17,158 views",
+              "https://x.com/TheHumanoidHub/status/2133967995877880135",
+              "x"
+            ]
+          ],
+          "byline": "Idea · Outdoor Terrain · Inspired by ATEC2026",
+          "tags": [
+            "DevRel Idea",
+            "Terrain",
+            "Quadrupeds"
+          ],
+          "refs": [
+            [
+              "ATEC2026 clip",
+              "https://x.com/TheHumanoidHub/status/2133967995877880135"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Viral in Tech",
+      "intro": "Posts and threads that exploded anywhere in tech over the Fri–Mon weekend (counts read 2:02–2:08 AM ET, Dec 21).",
+      "items": [
+        {
+          "title": "Anthropic's Claude AI-research safeguard restrictions trigger massive developer revolt across X & HN",
+          "url": "https://x.com/Sam_McCandlish/status/2134118897267728668",
+          "body": "<a href=\"https://x.com/Sam_McCandlish/status/2134118897267728668\">@Sam_McCandlish's announcement</a> (29M views) that upcoming Opus models will block LLM-pretraining research—while internal Anthropic models stay unrestricted—ignited a weekend-long firestorm. <a href=\"https://x.com/mark_k/status/2134189805395120497\">@mark_k's rebuttal</a> hit 38.1K likes on X and <a href=\"https://news.ycombinator.com/item?id=50965083\">2,886 points on HN</a>, alongside the <a href=\"https://github.com/the-shop/mitnc\">MIT + NO CLAUDE License</a> (<a href=\"https://news.ycombinator.com/item?id=50966598\">2,104 pts</a>), <a href=\"https://news.ycombinator.com/item?id=50968353\">Opus 5.5 refusing biology-adjacent code</a> (1,847 pts), and <a href=\"https://github.com/LEXUGE/robotic\">LEXUGE/robotic</a> blocking Anthropic crawlers (<a href=\"https://news.ycombinator.com/item?id=50976255\">1,515 pts</a>).",
+          "badges": [
+            [
+              "♥ 17,852 likes · 29,013,505 views",
+              "https://x.com/Sam_McCandlish/status/2134118897267728668",
+              "x"
+            ],
+            [
+              "♥ 38,165 likes · 1,213,082 views",
+              "https://x.com/mark_k/status/2134189805395120497",
+              "x"
+            ],
+            [
+              "▲ 2,886 points · 943 comments",
+              "https://news.ycombinator.com/item?id=50965083",
+              "hn"
+            ],
+            [
+              "▲ 2,104 points · 510 comments",
+              "https://news.ycombinator.com/item?id=50966598",
+              "hn"
+            ]
+          ],
+          "byline": "X & Hacker News · Dec 19–20",
+          "tags": [
+            "X",
+            "Hacker News",
+            "AI Policy"
+          ],
+          "refs": [
+            [
+              "Sam McCandlish post",
+              "https://x.com/Sam_McCandlish/status/2134118897267728668"
+            ],
+            [
+              "mark_k rebuttal",
+              "https://x.com/mark_k/status/2134189805395120497"
+            ],
+            [
+              "HN top thread",
+              "https://news.ycombinator.com/item?id=50965083"
+            ],
+            [
+              "MITNC-1.0 license",
+              "https://github.com/the-shop/mitnc"
+            ]
+          ]
+        },
+        {
+          "title": "NVIDIA trolls Anthropic with a 25-second clip: 'Trying to restrict research confuses us.'",
+          "url": "https://x.com/NVIDIAAI/status/2134458337437864235",
+          "body": "<a href=\"https://x.com/NVIDIAAI\">@NVIDIAAI</a> poured fuel on the fire with a deadpan 25-second video captioned <a href=\"https://x.com/NVIDIAAI/status/2134458337437864235\">\"Trying to restrict research confuses us.\"</a>—racking up 64.2K likes and 4.79M views—hours after releasing its open-research <a href=\"https://x.com/NVIDIAAI/status/2134419454968971293\">NVIDIA-Labs Open Computer Agent (NOCA)</a> (820K views).",
+          "badges": [
+            [
+              "♥ 64,258 likes · 4,791,444 views",
+              "https://x.com/NVIDIAAI/status/2134458337437864235",
+              "x"
+            ],
+            [
+              "♥ 8,448 likes · 820,256 views",
+              "https://x.com/NVIDIAAI/status/2134419454968971293",
+              "x"
+            ]
+          ],
+          "byline": "X · @NVIDIAAI · Dec 19 · 0:25",
+          "tags": [
+            "X",
+            "NVIDIA",
+            "Open Research"
+          ],
+          "refs": [
+            [
+              "NVIDIA clip",
+              "https://x.com/NVIDIAAI/status/2134458337437864235"
+            ],
+            [
+              "NOCA release",
+              "https://x.com/NVIDIAAI/status/2134419454968971293"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/media/HZ8eV80asAA-GXa.jpg",
+          "img_alt": "NVIDIA AI post: Trying to restrict research confuses us"
+        },
+        {
+          "title": "OpenAI launches GPT-Live-1.2: simultaneous listening, speaking, and live video",
+          "url": "https://x.com/OpenAI/status/2133960979360985268",
+          "body": "<a href=\"https://x.com/OpenAI\">@OpenAI</a> unveiled <a href=\"https://x.com/OpenAI/status/2133960979360985268\">GPT-Live-1.2</a>, a real-time multimodal voice and live-video model that pulled 4.73M views and 24.9K likes in a 76-second launch clip.",
+          "badges": [
+            [
+              "♥ 24,956 likes · 4,736,789 views",
+              "https://x.com/OpenAI/status/2133960979360985268",
+              "x"
+            ]
+          ],
+          "byline": "X · @OpenAI · Dec 18 · 1:16",
+          "tags": [
+            "X",
+            "Multimodal"
+          ],
+          "refs": [
+            [
+              "Launch video",
+              "https://x.com/OpenAI/status/2133960979360985268"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2133954462444339200/img/yT7FOc2xrEOLB1Er.jpg",
+          "img_alt": "OpenAI GPT-Live-1.2 live video and voice launch"
+        },
+        {
+          "title": "Google DeepMind drops Gemini Helium & 25-subagent Antigravity game QA demo",
+          "url": "https://x.com/GoogleDeepMind/status/2133963958016999919",
+          "body": "<a href=\"https://x.com/GoogleDeepMind/status/2133963958016999919\">Gemini Helium</a> launched for speed and coding workflows (2.13M views on X, <a href=\"https://news.ycombinator.com/item?id=50953587\">826 points on HN</a> via the <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\">Google blog</a>), followed by a crowd-favorite <a href=\"https://x.com/GoogleDeepMind/status/2134045838598893973\">25-subagent QA demo</a> playing a pelican game and filing bugs for Gemini Neon to fix (116K views).",
+          "badges": [
+            [
+              "♥ 15,197 likes · 2,137,855 views",
+              "https://x.com/GoogleDeepMind/status/2133963958016999919",
+              "x"
+            ],
+            [
+              "▲ 826 points · 671 comments",
+              "https://news.ycombinator.com/item?id=50953587",
+              "hn"
+            ]
+          ],
+          "byline": "X & Hacker News · @GoogleDeepMind · Dec 18",
+          "tags": [
+            "X",
+            "Hacker News",
+            "Models"
+          ],
+          "refs": [
+            [
+              "Gemini Helium post",
+              "https://x.com/GoogleDeepMind/status/2133963958016999919"
+            ],
+            [
+              "Google blog",
+              "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+            ],
+            [
+              "HN thread",
+              "https://news.ycombinator.com/item?id=50953587"
+            ],
+            [
+              "25-subagent QA demo",
+              "https://x.com/GoogleDeepMind/status/2134045838598893973"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/media/HZ1V85FXwAAxy-9.png",
+          "img_alt": "Google DeepMind Gemini Helium launch"
+        },
+        {
+          "title": "Elon Musk's Grok Bot usage-limits & break-even post crosses 8.2M views",
+          "url": "https://x.com/elonmusk/status/2134430783687499789",
+          "body": "<a href=\"https://x.com/elonmusk/status/2134430783687499789\">@elonmusk explained Grok Bot's usage limits</a> around a revenue break-even principle, drawing 85K likes and 8.26M views over the weekend.",
+          "badges": [
+            [
+              "♥ 85,094 likes · 8,260,674 views",
+              "https://x.com/elonmusk/status/2134430783687499789",
+              "x"
+            ]
+          ],
+          "byline": "X · @elonmusk · Dec 19",
+          "tags": [
+            "X",
+            "AI Agents"
+          ],
+          "refs": [
+            [
+              "Post",
+              "https://x.com/elonmusk/status/2134430783687499789"
+            ]
+          ]
+        },
+        {
+          "title": "Anna's Archive Torrent Swarm Triage & Private Self-Hosted 5G on Consumer Hardware",
+          "url": "https://news.ycombinator.com/item?id=50955002",
+          "body": "On Hacker News, <a href=\"https://project-elyx.github.io/ATor/\">Anna's Archive Torrent Swarm Triage</a> (<a href=\"https://news.ycombinator.com/item?id=50955002\">1,486 pts</a>) and <a href=\"https://murugappan.com/long-live-annas-archive/\">Long Live Anna's Archive</a> (<a href=\"https://news.ycombinator.com/item?id=50951237\">1,287 pts</a>) topped non-Anthropic discussion, while <a href=\"https://x.com/hackaday/status/2134439404869435659\">Hackaday's private self-hosted 5G network on consumer hardware</a> hit 45.1K views on X.",
+          "badges": [
+            [
+              "▲ 1,486 points · 394 comments",
+              "https://news.ycombinator.com/item?id=50955002",
+              "hn"
+            ],
+            [
+              "▲ 1,287 points · 341 comments",
+              "https://news.ycombinator.com/item?id=50951237",
+              "hn"
+            ],
+            [
+              "♥ 975 likes · 45,198 views",
+              "https://x.com/hackaday/status/2134439404869435659",
+              "x"
+            ]
+          ],
+          "byline": "Hacker News & X · Dec 18–19",
+          "tags": [
+            "Hacker News",
+            "X",
+            "Infra"
+          ],
+          "refs": [
+            [
+              "Torrent Swarm Triage",
+              "https://project-elyx.github.io/ATor/"
+            ],
+            [
+              "Triage HN",
+              "https://news.ycombinator.com/item?id=50955002"
+            ],
+            [
+              "Long Live Anna's Archive",
+              "https://murugappan.com/long-live-annas-archive/"
+            ],
+            [
+              "Self-hosted 5G",
+              "https://x.com/hackaday/status/2134439404869435659"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Videos",
+      "intro": "The weekend's best watchable robotics, sim, and hardware clips (counts read 2:02–2:08 AM ET, Dec 21).",
+      "items": [
+        {
+          "title": "NVIDIA SuperSONIC — 3:05 launch reel & 9:27 uncut multi-floor stair-climbing run",
+          "url": "https://x.com/zhengyiluo/status/2133984763841241525",
+          "body": "Watch <a href=\"https://x.com/zhengyiluo/status/2133984763841241525\">@zhengyiluo's 3:05 launch overview</a> for the architecture, then jump to <a href=\"https://x.com/TheHumanoidHub/status/2134020367346008374\">@TheHumanoidHub's uncut 9:27 video</a> to see the $13.5K Unitree G1 make four bin trips and climb two flights of stairs autonomously.",
+          "badges": [
+            [
+              "♥ 1,422 likes · 228,286 views",
+              "https://x.com/zhengyiluo/status/2133984763841241525",
+              "x"
+            ],
+            [
+              "♥ 242 likes · 24,961 views",
+              "https://x.com/TheHumanoidHub/status/2134020367346008374",
+              "x"
+            ]
+          ],
+          "byline": "X · @zhengyiluo & @TheHumanoidHub · Dec 18 · 3:05 / 9:27",
+          "tags": [
+            "Video",
+            "Humanoids",
+            "NVIDIA"
+          ],
+          "refs": [
+            [
+              "Launch reel (3:05)",
+              "https://x.com/zhengyiluo/status/2133984763841241525"
+            ],
+            [
+              "Uncut run (9:27)",
+              "https://x.com/TheHumanoidHub/status/2134020367346008374"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2133983432481112064/img/k6a3N6qOPuTBv34I.jpg",
+          "img_alt": "NVIDIA SuperSONIC humanoid launch video"
+        },
+        {
+          "title": "EngineAI T800 — World-first standing 1080° triple backflip & triple front flip (0:20)",
+          "url": "https://www.youtube.com/watch?v=a5CpqmIbmbY",
+          "body": "From a dead stop, the 173 cm T800 crouches, rotates three full turns mid-air, and sticks the landing on two feet (<a href=\"https://www.youtube.com/watch?v=a5CpqmIbmbY\">CGTN YouTube</a>; <a href=\"https://x.com/engineairobot/status/2133988047868092624\">EngineAI X clip</a>).",
+          "badges": [
+            [
+              "▶ 6,384 views",
+              "https://www.youtube.com/watch?v=a5CpqmIbmbY",
+              "yt"
+            ],
+            [
+              "♥ 619 likes · 59,497 views",
+              "https://x.com/engineairobot/status/2133988047868092624",
+              "x"
+            ]
+          ],
+          "byline": "YouTube & X · CGTN / @engineairobot · Dec 18–19 · 0:20",
+          "tags": [
+            "Video",
+            "Humanoids"
+          ],
+          "refs": [
+            [
+              "CGTN YouTube",
+              "https://www.youtube.com/watch?v=a5CpqmIbmbY"
+            ],
+            [
+              "EngineAI X",
+              "https://x.com/engineairobot/status/2133988047868092624"
+            ]
+          ],
+          "img": "https://img.youtube.com/vi/a5CpqmIbmbY/hqdefault.jpg",
+          "img_alt": "EngineAI T800 triple aerial flip"
+        },
+        {
+          "title": "Hyper-realistic female humanoid robot's gait and impossible final split (0:29)",
+          "url": "https://x.com/RT_Visual_on_X/status/2133898380581740641",
+          "body": "The weekend's biggest robotics clip at nearly 4M views on <a href=\"https://x.com/RT_Visual_on_X/status/2133898380581740641\">@RT_Visual_on_X</a> alone—29 seconds of uncanny-valley walking punctuated by a mechanically impossible split.",
+          "badges": [
+            [
+              "♥ 6,738 likes · 3,991,841 views",
+              "https://x.com/RT_Visual_on_X/status/2133898380581740641",
+              "x"
+            ]
+          ],
+          "byline": "X · @RT_Visual_on_X · Dec 18 · 0:29",
+          "tags": [
+            "Video",
+            "Humanoids"
+          ],
+          "refs": [
+            [
+              "Watch clip",
+              "https://x.com/RT_Visual_on_X/status/2133898380581740641"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2133898354015014912/img/8v9UVpEscwYG4nxM.jpg",
+          "img_alt": "Female humanoid robot realistic legs and split clip"
+        },
+        {
+          "title": "Camera lens that physically changes shape to adjust focus (Hackaday)",
+          "url": "https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/",
+          "body": "A clever optical-hardware demo featured on <a href=\"https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/\">Hackaday</a> (<a href=\"https://x.com/hackaday/status/2134757101331152911\">4,426 views on X</a>) showing a deformable lens adjusting focus without traditional sliding glass elements—relevant for compact robot vision rigs.",
+          "badges": [
+            [
+              "♥ 18 likes · 4,426 views",
+              "https://x.com/hackaday/status/2134757101331152911",
+              "x"
+            ]
+          ],
+          "byline": "Hackaday · Dec 20",
+          "tags": [
+            "Video",
+            "Optics",
+            "Hardware"
+          ],
+          "refs": [
+            [
+              "Hackaday post",
+              "https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/"
+            ],
+            [
+              "@hackaday X",
+              "https://x.com/hackaday/status/2134757101331152911"
+            ]
+          ],
+          "img": "https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png",
+          "img_alt": "Deforming camera lens that changes shape to adjust focus"
+        }
+      ]
+    }
+  ],
+  "footer": "Compiled Monday, Dec 21, 2026 (2:02–2:12 AM ET) for Latent Worlds DevRel. Engagement counts were read live between 2:02 and 2:08 AM ET on Dec 21; Reddit scores come from the Arctic Shift archive (indexed through Dec 17 while reddit.com blocks direct JSON requests), and LinkedIn is omitted where public search returned no verifiable counts."
+}
