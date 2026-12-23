@@ -1,0 +1,656 @@
+{
+  "kind": "news",
+  "date": "2026-12-23",
+  "date_label": "Wednesday, December 23, 2026",
+  "title": "Physical AI News Daily — Dec 23, 2026",
+  "description": "Figure opens 400-robot fleet-learning facility The Loop; Mujin secures $168M Series D extension; Quantum Systems hits $11B valuation; Uber and WeRide expand to London; Zoox seeks paid SF robotaxi rides; California proposes $2.5M Waymo penalty. $198M+ in closed USD funding.",
+  "og_image": "https://images.ctfassets.net/qx5k8y1u9drj/6wIP07DhNASJtHhhJP7IIY/f34112716eecc690b3e6c79ed63880a7/Open_Graph_Image_-_1200x630.png",
+  "top3_heading": "Top 3 headlines",
+  "top3": [
+    {
+      "title": "Figure AI launches “The Loop,” putting 400 F.03 humanoids on continuous real-world reinforcement learning",
+      "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+      "body": "<a href=\"https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale\">Figure AI</a> unveiled The Loop, a fleet-scale research facility where 400 Figure 03 humanoids run autonomously around the clock on home-style sink and dishwasher stations (<a href=\"https://x.com/Figure_robot/status/2135405145169047564\">Figure on X</a>). Every five minutes, the fleet uploads successes and failures so Figure can fine-tune its models and push updated policies back over the air (<a href=\"https://robotics.world/news/figure-loop-400-robots-fleet-learning\">Robotics.world</a>).",
+      "refs": [
+        [
+          "Figure AI",
+          "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+        ],
+        [
+          "Figure on X",
+          "https://x.com/Figure_robot/status/2135405145169047564"
+        ],
+        [
+          "Robotics.world",
+          "https://robotics.world/news/figure-loop-400-robots-fleet-learning"
+        ]
+      ],
+      "badges": [],
+      "meta": "Dec 22 · Web / X"
+    },
+    {
+      "title": "Mujin secures $168M Series D extension ($70M equity, $98M debt) to scale MujinOS physical AI globally",
+      "url": "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation",
+      "body": "Industrial physical AI company <a href=\"https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation\">Mujin</a> closed $168 million in Series D extension financing—$70 million in equity from DENSO, Hulic, Mizuho Capital, Artemis Ventures, SK Square–backed TGC Square, Tokyo Century, and Sumitomo Mitsui Trust Bank, plus $98 million in debt from Japanese financial institutions (<a href=\"https://dealroom.co/news/184215-mujin-raises-69-9m-series-d-extension-for-its-robot-platform/\">Dealroom</a>). Cumulative capital raised now reaches roughly $579 million.",
+      "refs": [
+        [
+          "Mujin",
+          "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation"
+        ],
+        [
+          "Dealroom",
+          "https://dealroom.co/news/184215-mujin-raises-69-9m-series-d-extension-for-its-robot-platform/"
+        ]
+      ],
+      "badges": [],
+      "meta": "Dec 22 · Web / Press"
+    },
+    {
+      "title": "German drone maker Quantum Systems hits $11B valuation in Series D extension on path to IPO",
+      "url": "https://www.autonomyglobal.co/quantum-systems-raises-additional-capital-to-accelerate-global-growth-and-become-the-global-leader-in-hardware-software-and-ai-for-unmanned-systems/",
+      "body": "Munich-based <a href=\"https://www.autonomyglobal.co/quantum-systems-raises-additional-capital-to-accelerate-global-growth-and-become-the-global-leader-in-hardware-software-and-ai-for-unmanned-systems/\">Quantum Systems</a> signed the first closing of its Series D extension at an $11 billion valuation (<a href=\"https://www.reuters.com/business/aerospace-defense/drone-maker-quantum-systems-says-fresh-funding-values-it-11-billion-2026-12-22/\">Reuters</a>, <a href=\"https://www.bloomberg.com/news/articles/2026-12-22/dronemaker-quantum-systems-extends-round-to-hit-11-billion-value-on-path-to-ipo\">Bloomberg</a>), more than tripling its late-2025 valuation. The company did not disclose the round size; final closing is slated for early Q1 2027 as it scales air, land, and sea unmanned systems.",
+      "refs": [
+        [
+          "Autonomy Global",
+          "https://www.autonomyglobal.co/quantum-systems-raises-additional-capital-to-accelerate-global-growth-and-become-the-global-leader-in-hardware-software-and-ai-for-unmanned-systems/"
+        ],
+        [
+          "Reuters",
+          "https://www.reuters.com/business/aerospace-defense/drone-maker-quantum-systems-says-fresh-funding-values-it-11-billion-2026-12-22/"
+        ],
+        [
+          "Bloomberg",
+          "https://www.bloomberg.com/news/articles/2026-12-22/dronemaker-quantum-systems-extends-round-to-hit-11-billion-value-on-path-to-ipo"
+        ]
+      ],
+      "badges": [],
+      "meta": "Dec 22 · Web / Press"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Funding",
+      "items": [
+        {
+          "title": "Mujin secures $168M Series D extension ($70M equity, $98M debt) to expand MujinOS worldwide",
+          "url": "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation",
+          "img": "https://framerusercontent.com/images/MHOQ3rzQV4E5PZkI5191KmzvSFk.png?width=1600&height=900",
+          "img_alt": "Mujin industrial robotics and MujinOS Series D extension",
+          "caption": "Mujin Series D extension announcement.",
+          "body": "<a href=\"https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation\">Mujin</a> announced $168 million in Series D extension financing—$70 million in equity from DENSO, Hulic, Mizuho Capital, Artemis Ventures, SK Square–backed TGC Square, Tokyo Century, and Sumitomo Mitsui Trust Bank, alongside $98 million in debt from Japanese financial institutions (<a href=\"https://dealroom.co/news/184215-mujin-raises-69-9m-series-d-extension-for-its-robot-platform/\">Dealroom</a>). Cumulative capital raised now totals about $579 million to scale MujinOS across factories and warehouses.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "$168M · $579M total",
+          "byline": "Dec 22 · Mujin / Dealroom",
+          "refs": [
+            [
+              "Mujin",
+              "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation"
+            ],
+            [
+              "Dealroom",
+              "https://dealroom.co/news/184215-mujin-raises-69-9m-series-d-extension-for-its-robot-platform/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Quantum Systems signs Series D extension first close at $11B valuation on path to IPO",
+          "url": "https://www.autonomyglobal.co/quantum-systems-raises-additional-capital-to-accelerate-global-growth-and-become-the-global-leader-in-hardware-software-and-ai-for-unmanned-systems/",
+          "img": "https://www.autonomyglobal.co/wp-content/uploads/2026/12/unnamed-3-2.jpg",
+          "img_alt": "Quantum Systems unmanned aerial systems",
+          "caption": "Quantum Systems Series D extension announcement.",
+          "body": "German defense drone maker <a href=\"https://www.autonomyglobal.co/quantum-systems-raises-additional-capital-to-accelerate-global-growth-and-become-the-global-leader-in-hardware-software-and-ai-for-unmanned-systems/\">Quantum Systems</a> signed the first close of its Series D extension at an $11 billion valuation (<a href=\"https://www.reuters.com/business/aerospace-defense/drone-maker-quantum-systems-says-fresh-funding-values-it-11-billion-2026-12-22/\">Reuters</a>, <a href=\"https://www.bloomberg.com/news/articles/2026-12-22/dronemaker-quantum-systems-extends-round-to-hit-11-billion-value-on-path-to-ipo\">Bloomberg</a>). The round size was not disclosed; final closing is scheduled for early Q1 2027 to fund global production of software-defined air, land, and sea unmanned systems.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "$11B valuation",
+          "byline": "Dec 22 · Reuters / Bloomberg",
+          "refs": [
+            [
+              "Autonomy Global",
+              "https://www.autonomyglobal.co/quantum-systems-raises-additional-capital-to-accelerate-global-growth-and-become-the-global-leader-in-hardware-software-and-ai-for-unmanned-systems/"
+            ],
+            [
+              "Reuters",
+              "https://www.reuters.com/business/aerospace-defense/drone-maker-quantum-systems-says-fresh-funding-values-it-11-billion-2026-12-22/"
+            ],
+            [
+              "Bloomberg",
+              "https://www.bloomberg.com/news/articles/2026-12-22/dronemaker-quantum-systems-extends-round-to-hit-11-billion-value-on-path-to-ipo"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Asylon Robotics secures $30M+ in follow-on funding after automated USAF C-130 inspection",
+          "url": "https://www.prnewswire.com/news-releases/asylon-robotics-completes-first-fully-automated-air-and-ground-inspection-of-a-us-air-force-c-130-secures-over-30-million-in-funding-302972249.html",
+          "img": "https://cdn.dronexl.co/wp-content/uploads/2026/12/asylon-guardian-drone-base-station-warner-robins.webp",
+          "img_alt": "Asylon autonomous drone on its base station at Warner Robins",
+          "caption": "Asylon drone base station at Warner Robins (file photo via DroneXL / SBCC).",
+          "body": "<a href=\"https://www.prnewswire.com/news-releases/asylon-robotics-completes-first-fully-automated-air-and-ground-inspection-of-a-us-air-force-c-130-secures-over-30-million-in-funding-302972249.html\">Asylon Robotics</a> disclosed over $30 million in follow-on funding alongside completing a fully automated air-and-ground visual inspection of a U.S. Air Force C-130 in under three hours at Warner Robins Air Logistics Complex using DroneIQ and ExynAI (<a href=\"https://www.finsmes.com/2026/12/asylon-robotics-raises-over-30m-in-funding.html\">FinSMEs</a>, <a href=\"https://dronexl.co/2026/12/22/asylon-c-130-drone-ground-robot-inspection-warner-robins/\">DroneXL</a>). The release did not break out investor names or whether government contract funds are included; proceeds will expand robotic inspections to more USAF bases and U.S. Navy warships.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "$30M+ · <3 hr C-130 scan",
+          "byline": "Dec 21 · PR Newswire / DroneXL",
+          "refs": [
+            [
+              "PR Newswire",
+              "https://www.prnewswire.com/news-releases/asylon-robotics-completes-first-fully-automated-air-and-ground-inspection-of-a-us-air-force-c-130-secures-over-30-million-in-funding-302972249.html"
+            ],
+            [
+              "FinSMEs",
+              "https://www.finsmes.com/2026/12/asylon-robotics-raises-over-30m-in-funding.html"
+            ],
+            [
+              "DroneXL",
+              "https://dronexl.co/2026/12/22/asylon-c-130-drone-ground-robot-inspection-warner-robins/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "BionIT Labs raises €6.7M Series A to scale its Adam’s Hand Plus for robotic arms and humanoids",
+          "url": "https://www.finsmes.com/2026/12/bionit-labs-raises-e6-7m-in-series-a-funding.html",
+          "img": "https://bionitlabs.com/wp-content/uploads/2026/09/Immagine-Evidenza_General-5.webp",
+          "img_alt": "BionIT Labs Adam's Hand bionic and robotic hand",
+          "caption": "BionIT Labs adaptive bionic hand (via BionIT Labs).",
+          "body": "Italy-based <a href=\"https://bionitlabs.com/\">BionIT Labs</a> raised €6.7 million via a SAFE convertible instrument as part of its Series A (<a href=\"https://www.finsmes.com/2026/12/bionit-labs-raises-e6-7m-in-series-a-funding.html\">FinSMEs</a>), backed by CDP Venture Capital, Simest, Sefea Impact, Eureka! Venture SGR, RIF-T, and Faro-affiliated investors. Capital will support its Adam’s Hand Plus dexterous hand for robotic arms and humanoids, which debuted at IEEE Humanoids 2026.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "€6.7M Series A",
+          "byline": "Dec 22 · FinSMEs",
+          "refs": [
+            [
+              "BionIT Labs",
+              "https://bionitlabs.com/"
+            ],
+            [
+              "FinSMEs",
+              "https://www.finsmes.com/2026/12/bionit-labs-raises-e6-7m-in-series-a-funding.html"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "RoboTruck raises ¥700M (~$4.33M) Series A second close for Level 4 autonomous heavy trucks",
+          "url": "https://dealroom.co/news/183867-robotruck-raises-4-33m-adds-tokio-marine-to-self-driving-truck-round/",
+          "img": "https://sg-imgs.dealroom.co/c9049b9d9d9074589358d6932069afa0.jpeg?cs=origin&w=1200&h=630&fit=crop&crop=faces%2Ccenter&q=85",
+          "img_alt": "RoboTruck autonomous heavy-duty truck funding",
+          "caption": "RoboTruck Series A second close (via Dealroom).",
+          "body": "Tokyo-based <a href=\"https://dealroom.co/news/183867-robotruck-raises-4-33m-adds-tokio-marine-to-self-driving-truck-round/\">RoboTruck</a> raised ¥700 million (approximately $4.33 million) in equity in the second close of its Series A, adding Tokio Marine & Nichido Fire Insurance alongside NTT DOCOMO Ventures, Dentsu Ventures SGP Fund, and DBJ Capital to build Level 4 autonomous driving systems for heavy-duty trucks.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "¥700M (~$4.33M)",
+          "byline": "Dec 21 · Dealroom",
+          "refs": [
+            [
+              "Dealroom",
+              "https://dealroom.co/news/183867-robotruck-raises-4-33m-adds-tokio-marine-to-self-driving-truck-round/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "FiveAges closes Series A3 and Pre-B rounds as its Jiling wheeled humanoid earns EU CE certification",
+          "url": "https://equalocean.com/news/2026122222488-fiveages-completes-two-funding-rounds-as-humanoid-robot-secures-european",
+          "img": "https://diting-hetu-en.iyiou.com/17979210856923.jpg?imageView2/1/w/900/h/600/format/jpg",
+          "img_alt": "FiveAges Jiling wheeled humanoid robot",
+          "caption": "FiveAges Jiling wheeled humanoid (via EqualOcean).",
+          "body": "Chinese embodied AI startup <a href=\"https://equalocean.com/news/2026122222488-fiveages-completes-two-funding-rounds-as-humanoid-robot-secures-european\">FiveAges</a> (中科第五纪) completed consecutive undisclosed Series A3 and Pre-B financing rounds, with UBTECH Robotics joining both and co-leading the Pre-B alongside CICC Capital. The announcement follows European industrial CE certification for its Jiling wheeled humanoid and a testing partnership with SGS.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "Undisclosed · EU CE cert.",
+          "byline": "Dec 21–22 · EqualOcean",
+          "refs": [
+            [
+              "EqualOcean",
+              "https://equalocean.com/news/2026122222488-fiveages-completes-two-funding-rounds-as-humanoid-robot-secures-european"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        }
+      ],
+      "ledger": {
+        "heading": "Funding ledger (Dec 21–23)",
+        "rows": [
+          {
+            "company": "Mujin",
+            "company_url": "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation",
+            "location": "Suwanee, GA, US / Tokyo, Japan",
+            "location_url": "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation",
+            "what": "MujinOS physical AI & intelligent industrial robotics",
+            "amount": "$168M",
+            "stage": "Series D ext. ($70M equity + $98M debt)",
+            "status": "Closed · Dec 22",
+            "counted": "Yes ($168M)",
+            "investors": "DENSO, Hulic, Mizuho Capital, Artemis Ventures, TGC Square (SK Square), Tokyo Century, Sumitomo Mitsui Trust Bank; Japanese debt lenders",
+            "source": "Mujin / Dealroom",
+            "source_url": "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation"
+          },
+          {
+            "company": "Asylon Robotics",
+            "company_url": "https://www.prnewswire.com/news-releases/asylon-robotics-completes-first-fully-automated-air-and-ground-inspection-of-a-us-air-force-c-130-secures-over-30-million-in-funding-302972249.html",
+            "location": "Pennsylvania / Warner Robins, GA, US",
+            "location_url": "https://www.finsmes.com/2026/12/asylon-robotics-raises-over-30m-in-funding.html",
+            "what": "Autonomous aerial & ground security and aircraft-inspection robots",
+            "amount": "$30M+",
+            "stage": "Follow-on funding (equity/contract split undisclosed)",
+            "status": "Closed · Dec 21",
+            "counted": "Yes ($30M)",
+            "investors": "Undisclosed",
+            "source": "PR Newswire / FinSMEs",
+            "source_url": "https://www.prnewswire.com/news-releases/asylon-robotics-completes-first-fully-automated-air-and-ground-inspection-of-a-us-air-force-c-130-secures-over-30-million-in-funding-302972249.html"
+          },
+          {
+            "company": "Quantum Systems",
+            "company_url": "https://www.autonomyglobal.co/quantum-systems-raises-additional-capital-to-accelerate-global-growth-and-become-the-global-leader-in-hardware-software-and-ai-for-unmanned-systems/",
+            "location": "Munich, Germany",
+            "location_url": "https://www.reuters.com/business/aerospace-defense/drone-maker-quantum-systems-says-fresh-funding-values-it-11-billion-2026-12-22/",
+            "what": "Software-defined AI drones & multi-domain unmanned systems",
+            "amount": "Undisclosed",
+            "stage": "Series D ext. first close ($11B val.)",
+            "status": "Closed (1st close) · Dec 22",
+            "counted": "No (undisclosed)",
+            "investors": "New & existing investors (unnamed)",
+            "source": "Autonomy Global / Reuters",
+            "source_url": "https://www.reuters.com/business/aerospace-defense/drone-maker-quantum-systems-says-fresh-funding-values-it-11-billion-2026-12-22/"
+          },
+          {
+            "company": "BionIT Labs",
+            "company_url": "https://bionitlabs.com/",
+            "location": "Soleto (Lecce), Italy",
+            "location_url": "https://www.finsmes.com/2026/12/bionit-labs-raises-e6-7m-in-series-a-funding.html",
+            "what": "Adaptive bionic & dexterous robotic hands (Adam’s Hand Plus)",
+            "amount": "€6.7M",
+            "stage": "Series A (SAFE convertible)",
+            "status": "Closed · Dec 22",
+            "counted": "No (non-USD)",
+            "investors": "CDP Venture Capital, Simest, Sefea Impact, Eureka! Venture SGR, RIF-T, Faro-affiliated investors",
+            "source": "FinSMEs",
+            "source_url": "https://www.finsmes.com/2026/12/bionit-labs-raises-e6-7m-in-series-a-funding.html"
+          },
+          {
+            "company": "RoboTruck",
+            "company_url": "https://dealroom.co/news/183867-robotruck-raises-4-33m-adds-tokio-marine-to-self-driving-truck-round/",
+            "location": "Tokyo, Japan",
+            "location_url": "https://dealroom.co/news/183867-robotruck-raises-4-33m-adds-tokio-marine-to-self-driving-truck-round/",
+            "what": "Level 4 autonomous driving systems for heavy-duty trucks",
+            "amount": "¥700M (≈$4.33M)",
+            "stage": "Series A (2nd close)",
+            "status": "Closed · Dec 21",
+            "counted": "No (non-USD)",
+            "investors": "Tokio Marine & Nichido Fire Insurance, NTT DOCOMO Ventures, Dentsu Ventures SGP Fund, DBJ Capital",
+            "source": "Dealroom",
+            "source_url": "https://dealroom.co/news/183867-robotruck-raises-4-33m-adds-tokio-marine-to-self-driving-truck-round/"
+          },
+          {
+            "company": "FiveAges (中科第五纪)",
+            "company_url": "https://equalocean.com/news/2026122222488-fiveages-completes-two-funding-rounds-as-humanoid-robot-secures-european",
+            "location": "China",
+            "location_url": "https://equalocean.com/news/2026122222488-fiveages-completes-two-funding-rounds-as-humanoid-robot-secures-european",
+            "what": "Embodied AI models & Jiling wheeled humanoid robot",
+            "amount": "Undisclosed",
+            "stage": "Series A3 + Pre-B",
+            "status": "Closed · Dec 21",
+            "counted": "No (undisclosed)",
+            "investors": "UBTECH Robotics, CICC Capital (Pre-B co-leads)",
+            "source": "EqualOcean",
+            "source_url": "https://equalocean.com/news/2026122222488-fiveages-completes-two-funding-rounds-as-humanoid-robot-secures-european"
+          }
+        ],
+        "total": "Period total: $198M+ in verified, closed rounds disclosed in USD (Mujin $168M [$70M equity + $98M debt], Asylon Robotics $30M+ follow-on funding [equity/contract split undisclosed]). Non-USD and undisclosed rounds (Quantum Systems at $11B val., BionIT Labs €6.7M, RoboTruck ¥700M, FiveAges) are listed above and excluded from the USD total."
+      }
+    },
+    {
+      "heading": "Autonomous Vehicles",
+      "items": [
+        {
+          "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+          "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+          "img": "https://techcrunch.com/wp-content/uploads/2024/12/Image-1.jpg?resize=1200,700",
+          "img_alt": "Uber and WeRide autonomous vehicle partnership",
+          "caption": "Uber and WeRide vehicle (Image Credits: Uber / TechCrunch).",
+          "body": "<a href=\"https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/\">Uber and WeRide</a> announced Tuesday that WeRide will begin mapping and testing its GXR autonomous vehicles in London in the coming weeks under the U.K. government’s self-driving vehicle trial framework (<a href=\"https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/\">TechCrunch</a>). The move extends their multi-city rollout into a key European market that still lacks a commercial robotaxi service.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "London GXR pilot",
+          "byline": "Dec 22 · TechCrunch",
+          "refs": [
+            [
+              "TechCrunch",
+              "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Zoox applies to California regulators to charge for driverless robotaxi rides across San Francisco",
+          "url": "https://driveteslacanada.ca/news/zoox-cpuc-paid-driverless-rides-san-francisco/",
+          "img": "https://driveteslacanada.ca/wp-content/uploads/2026/12/zoox-robotaxi-factory-california.jpg",
+          "img_alt": "Zoox autonomous robotaxis at California facility",
+          "caption": "Zoox robotaxis (Credit: Zoox / Drive Tesla).",
+          "body": "Amazon-owned <a href=\"https://driveteslacanada.ca/news/zoox-cpuc-paid-driverless-rides-san-francisco/\">Zoox</a> filed with the California Public Utilities Commission (CPUC) for driverless deployment authorization to collect fares from public riders citywide in San Francisco, after previously offering only free rides. Protests and responses to the CPUC filing are due January 7, 2027.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "CPUC fare filing · Jan 7 deadline",
+          "byline": "Dec 22 · Drive Tesla / CPUC",
+          "refs": [
+            [
+              "Drive Tesla",
+              "https://driveteslacanada.ca/news/zoox-cpuc-paid-driverless-rides-san-francisco/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Waymo triples its U.S. footprint in 2026 to 15 cities, 7,000+ vehicles, and 925,000 weekly rides",
+          "url": "https://waymo.com/blog/2026/12/2026-year-in-review/",
+          "img": "https://lh3.googleusercontent.com/CtJKdraip5IUyqRbeiJHx6wJpMziI9dEniWopR4d-ORmIzUQyyUmNjNNKH1jOilHljxR630MUnTAONlH-HNxqNW8ogOscr9phx2O",
+          "img_alt": "Waymo 2026 expansion across 15 US cities",
+          "caption": "Waymo 2026 year-in-review (Credit: Waymo).",
+          "body": "In its year-end recap, <a href=\"https://waymo.com/blog/2026/12/2026-year-in-review/\">Waymo</a> reported growing commercial service from 5 to 15 U.S. cities in 2026—adding Dallas, Denver, Houston, Las Vegas, Miami, Nashville, Orlando, San Antonio, San Diego, and Tampa—while expanding to over 7,000 vehicles and 925,000+ weekly rides (<a href=\"https://www.theverge.com/transportation/1061127/waymo-says-it-tripled-its-footprint-in-2026\">The Verge</a>). Lifetime driverless mileage topped 420 million miles, over half logged in 2026, ahead of co-CEO Tekedra Mawakana’s CES 2027 keynote.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "15 cities · 925K rides/wk · 420M+ mi",
+          "byline": "Dec 22 · Waymo / The Verge",
+          "refs": [
+            [
+              "Waymo Blog",
+              "https://waymo.com/blog/2026/12/2026-year-in-review/"
+            ],
+            [
+              "The Verge",
+              "https://www.theverge.com/transportation/1061127/waymo-says-it-tripled-its-footprint-in-2026"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Hyundai Motor Group pairs Boston Dynamics’ Atlas with Motional’s IONIQ 5 robotaxi ahead of CES 2027",
+          "url": "https://motional.com/news/motional-ioniq-5-robotaxi-boston-dynamics-atlasr-team-ces-marketing-campaign",
+          "img": "https://motional.com/sites/default/files/inline-images/%28Image%202%29%20Hyundai%20Motor%20Group%20Teases%20CES%20Campaign%20Celebrating%20Motional%20Driverless%20Operations%20in%20Las%20Vegas%20%281%29.jpg",
+          "img_alt": "Boston Dynamics Atlas and Motional IONIQ 5 robotaxi in Las Vegas",
+          "caption": "Atlas and Motional IONIQ 5 robotaxi teaser (Credit: Hyundai Motor Group / Motional).",
+          "body": "<a href=\"https://motional.com/news/motional-ioniq-5-robotaxi-boston-dynamics-atlasr-team-ces-marketing-campaign\">Hyundai Motor Group</a> released a “Robot Meets Robotaxi” teaser pairing Boston Dynamics’ Atlas humanoid with Motional’s IONIQ 5 robotaxi to spotlight Motional’s Las Vegas driverless operations ahead of CES 2027 on January 6–9 (<a href=\"https://www.prnewswire.com/news-releases/robot-meets-robotaxi-hyundai-motor-group-teases-campaign-celebrating-motional-driverless-operations-in-las-vegas-302974079.html\">PR Newswire</a>).",
+          "badges": [
+            "Web"
+          ],
+          "stat": "CES 2027 · Las Vegas",
+          "byline": "Dec 22 · Motional / PR Newswire",
+          "refs": [
+            [
+              "Motional",
+              "https://motional.com/news/motional-ioniq-5-robotaxi-boston-dynamics-atlasr-team-ces-marketing-campaign"
+            ],
+            [
+              "PR Newswire",
+              "https://www.prnewswire.com/news-releases/robot-meets-robotaxi-hyundai-motor-group-teases-campaign-celebrating-motional-driverless-operations-in-las-vegas-302974079.html"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Robotics Labs",
+      "items": [
+        {
+          "title": "Figure AI opens “The Loop,” a 400-robot fleet-learning facility for real-world reinforcement learning",
+          "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+          "img": "https://images.ctfassets.net/qx5k8y1u9drj/6wIP07DhNASJtHhhJP7IIY/f34112716eecc690b3e6c79ed63880a7/Open_Graph_Image_-_1200x630.png",
+          "img_alt": "Figure AI The Loop 400-robot research facility",
+          "caption": "Figure AI’s The Loop fleet-learning facility.",
+          "body": "<a href=\"https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale\">Figure AI</a> introduced The Loop, a research facility where 400 F.03 humanoids operate autonomously around the clock at home-style sink and dishwasher stations (<a href=\"https://x.com/Figure_robot/status/2135405145169047564\">Figure on X</a>). Every five minutes, the entire fleet uploads trial-and-error outcomes so Figure can fine-tune its largest models and push updated policies over the air (<a href=\"https://robotics.world/news/figure-loop-400-robots-fleet-learning\">Robotics.world</a>).",
+          "badges": [
+            "Web",
+            "X"
+          ],
+          "stat": "400 F.03 robots · 5-min sync",
+          "byline": "Dec 22 · Figure AI",
+          "refs": [
+            [
+              "Figure AI",
+              "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+            ],
+            [
+              "Figure on X",
+              "https://x.com/Figure_robot/status/2135405145169047564"
+            ],
+            [
+              "Robotics.world",
+              "https://robotics.world/news/figure-loop-400-robots-fleet-learning"
+            ]
+          ],
+          "tags": [
+            "Web",
+            "X"
+          ]
+        },
+        {
+          "title": "SoftBank and Daiwa House begin testing a Japanese-made humanoid robot for construction flooring",
+          "url": "https://thenextweb.com/news/softbank-daiwa-house-humanoid-robot-construction-flooring",
+          "img": "https://media.thenextweb.com/2026/12/humanoid-robot-raised-floor-pedestals-office.jpg",
+          "img_alt": "Illustration of a humanoid robot fitting raised-floor pedestals",
+          "caption": "Concept illustration of raised-floor pedestal work (Credit: SoftBank Corp. / TNW).",
+          "body": "<a href=\"https://thenextweb.com/news/softbank-daiwa-house-humanoid-robot-construction-flooring\">SoftBank Corp. and Daiwa House Industry</a> started testing an unnamed Japanese-made humanoid on gluing and fitting raised-floor pedestals to tackle Japan’s construction labor shortage. Initial trials combine 3D-scanned site simulation with teleoperation in a mock-up test area to train AI policies before moving to live building sites.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "Sim + mock-up trials",
+          "byline": "Dec 22 · The Next Web",
+          "refs": [
+            [
+              "The Next Web",
+              "https://thenextweb.com/news/softbank-daiwa-house-humanoid-robot-construction-flooring"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Humanoid logs 222,000+ real-world task runs on Alpha Wheeled and teases a Q1 2027 successor",
+          "url": "https://www.humanoidsdaily.com/news/humanoid-alpha-wheeled-222000-task-runs-new-robot-q1-2027",
+          "img": "https://img.youtube.com/vi/dbXW5Tx4H9o/hqdefault.jpg",
+          "img_alt": "Humanoid One Year of Alpha Wheeled video thumbnail",
+          "caption": "One Year of Alpha Wheeled (0:54, YouTube / Humanoid).",
+          "body": "UK startup <a href=\"https://www.youtube.com/watch?v=dbXW5Tx4H9o\">Humanoid</a> reported 222,000+ real-world task runs on its Alpha Wheeled robot since September 2025—100,000+ bottle picks, 91,000+ metal-ring picks, and 31,000+ metal-tote runs (<a href=\"https://www.humanoidsdaily.com/news/humanoid-alpha-wheeled-222000-task-runs-new-robot-q1-2027\">Humanoids Daily</a>). Backing its Schaeffler deal for thousands of robots by 2032 and Bosch manufacturing pact, the company teased a new generation of wheeled robots for Q1 2027 (<a href=\"https://x.com/TheHumanoidAI/status/2135325450553397569\">Humanoid on X</a>).",
+          "badges": [
+            "YouTube",
+            "X",
+            "Web"
+          ],
+          "stat": "222K+ runs · Q1 2027 gen-2",
+          "byline": "Dec 22 · Humanoid / Humanoids Daily",
+          "refs": [
+            [
+              "YouTube (0:54)",
+              "https://www.youtube.com/watch?v=dbXW5Tx4H9o"
+            ],
+            [
+              "Humanoid on X",
+              "https://x.com/TheHumanoidAI/status/2135325450553397569"
+            ],
+            [
+              "Humanoids Daily",
+              "https://www.humanoidsdaily.com/news/humanoid-alpha-wheeled-222000-task-runs-new-robot-q1-2027"
+            ]
+          ],
+          "tags": [
+            "YouTube",
+            "X",
+            "Web"
+          ]
+        },
+        {
+          "title": "Unitree Robotics calls on chipmakers for higher onboard compute and lower power consumption",
+          "url": "https://autonews.gasgoo.com/articles/news/unitree-robotics-calls-on-chipmakers-for-higher-computing-power-and-lower-power-consumption-2135256131379138560",
+          "img": "https://imagecn.gasgoo.com/moblogo/News/UEditor/image/20261219/6393329774431099035635486.png",
+          "img_alt": "Unitree Robotics Industrial Director Xie Yipeng speaking",
+          "caption": "Unitree’s Xie Yipeng at Horizon Robotics Tech Ecosystem Conference (via Gasgoo).",
+          "body": "Speaking at the 2026 Horizon Robotics Tech Ecosystem Conference, <a href=\"https://autonews.gasgoo.com/articles/news/unitree-robotics-calls-on-chipmakers-for-higher-computing-power-and-lower-power-consumption-2135256131379138560\">Unitree Robotics</a> Industrial Director Xie Yipeng urged semiconductor suppliers to deliver higher-compute, lower-power edge chips over the next three years as humanoid robots scale onboard AI workloads (<a href=\"https://autonews.gasgoo.com/articles/news/unitree-robotics-calls-on-chipmakers-for-higher-computing-power-and-lower-power-consumption-2135256131379138560\">Gasgoo</a>).",
+          "badges": [
+            "Web"
+          ],
+          "stat": "Edge silicon bottleneck",
+          "byline": "Dec 22 · Gasgoo",
+          "refs": [
+            [
+              "Gasgoo",
+              "https://autonews.gasgoo.com/articles/news/unitree-robotics-calls-on-chipmakers-for-higher-computing-power-and-lower-power-consumption-2135256131379138560"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Lumotive and onsemi launch ON140 programmable long-range 3D sensing kit for autonomous robots",
+          "url": "https://roboticsandautomationnews.com/2026/12/21/lumotive-and-onsemi-develop-long-range-3d-sensing-kit-for-autonomous-robots/109184/",
+          "img": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Lumotive-ON140-image2.png",
+          "img_alt": "Lumotive and onsemi ON140 3D sensing evaluation kit",
+          "caption": "Lumotive and onsemi ON140 3D sensing kit.",
+          "body": "<a href=\"https://roboticsandautomationnews.com/2026/12/21/lumotive-and-onsemi-develop-long-range-3d-sensing-kit-for-autonomous-robots/109184/\">Lumotive and onsemi</a> introduced the ON140 programmable 3D sensing evaluation kit pairing Lumotive’s TX10 illumination module with onsemi’s Hyperlux ID AF0130 iToF depth sensor for warehouse robot navigation, mapping, and ground-plane obstacle detection.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "TX10 + AF0130 iToF kit",
+          "byline": "Dec 21 · Robotics & Automation News",
+          "refs": [
+            [
+              "Robotics & Automation News",
+              "https://roboticsandautomationnews.com/2026/12/21/lumotive-and-onsemi-develop-long-range-3d-sensing-kit-for-autonomous-robots/109184/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Policy, Defense & Security",
+      "items": [
+        {
+          "title": "California CPUC staff propose $2.5M penalty against Waymo over transporting unaccompanied minors",
+          "url": "https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-staff-issue-proposal-penalizing-waymo-millions-for-violations",
+          "body": "The <a href=\"https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-staff-issue-proposal-penalizing-waymo-millions-for-violations\">California Public Utilities Commission</a> Consumer Protection and Enforcement Division proposed a $2.5 million penalty against Waymo citing 387 alleged violations of rules prohibiting unaccompanied passengers under 18 (<a href=\"https://www.reuters.com/legal/litigation/california-proposes-25-million-penalty-waymo-over-transporting-minors-2026-12-23/\">Reuters</a>, <a href=\"https://www.rttnews.com/3725119/cpuc-enforcement-order-proposes-penalty-of-2-5-mln-on-waymo-for-387-violations-of-cpuc-regulations.aspx\">RTTNews</a>). The enforcement order awaits a vote by CPUC Commissioners and runs separately from California’s pending rulemaking on future unaccompanied-minor AV rides.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "$2.5M fine · 387 violations",
+          "byline": "Dec 22–23 · CPUC / Reuters",
+          "refs": [
+            [
+              "CPUC",
+              "https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-staff-issue-proposal-penalizing-waymo-millions-for-violations"
+            ],
+            [
+              "Reuters",
+              "https://www.reuters.com/legal/litigation/california-proposes-25-million-penalty-waymo-over-transporting-minors-2026-12-23/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Pentagon’s JIATF-401 counter-drone handbook warns attackers still hold the edge",
+          "url": "https://dronexl.co/2026/12/22/jiatf-401-counter-drone-fundamentals-handbook/",
+          "img": "https://cdn.dronexl.co/wp-content/uploads/2026/12/soldier-drone-jammer-counter-uas-training-korea.webp",
+          "img_alt": "U.S. Army soldier aiming DroneDefender jammer during counter-drone training",
+          "caption": "U.S. Army counter-drone training in South Korea (Credit: U.S. Army / DroneXL).",
+          "body": "The Pentagon’s <a href=\"https://dronexl.co/2026/12/22/jiatf-401-counter-drone-fundamentals-handbook/\">Joint Interagency Task Force 401 (JIATF-401)</a> published a 96-page Counter-Small UAS Fundamentals Handbook telling U.S. commanders that while the balance “may be shifting,” “the attacker still has the advantage” with low-cost small drones (<a href=\"https://dronexl.co/2026/12/22/jiatf-401-counter-drone-fundamentals-handbook/\">DroneXL</a>).",
+          "badges": [
+            "Web"
+          ],
+          "stat": "96-page C-sUAS handbook",
+          "byline": "Dec 22 · DroneXL",
+          "refs": [
+            [
+              "DroneXL",
+              "https://dronexl.co/2026/12/22/jiatf-401-counter-drone-fundamentals-handbook/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Pivotal and Havoc complete seven autonomous electric aircraft sorties in U.S. Army Pegasus Charge 4",
+          "url": "https://thedefensepost.com/2026/12/22/pivotal-havoc-autonomous-aircraft-us-army/",
+          "img": "https://thedefensepost.com/wp-content/uploads/2026/12/news-havoc-and-pivotal-join-forces.webp",
+          "img_alt": "Pivotal BlackFly electric aircraft powered by Havoc autonomy",
+          "caption": "Pivotal BlackFly during Pegasus Charge 4 testing (Photo: Havoc / The Defense Post).",
+          "body": "Two <a href=\"https://thedefensepost.com/2026/12/22/pivotal-havoc-autonomous-aircraft-us-army/\">Pivotal BlackFly</a> electric aircraft running collaborative autonomy software from Havoc completed seven autonomous sorties at Fort Hood, Texas during the U.S. Army 1st Cavalry Division’s Pegasus Charge 4 exercise under Project Overwatch (<a href=\"https://thedefensepost.com/2026/12/22/pivotal-havoc-autonomous-aircraft-us-army/\">The Defense Post</a>).",
+          "badges": [
+            "Web"
+          ],
+          "stat": "7 autonomous sorties",
+          "byline": "Dec 22 · The Defense Post",
+          "refs": [
+            [
+              "The Defense Post",
+              "https://thedefensepost.com/2026/12/22/pivotal-havoc-autonomous-aircraft-us-army/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "FCC tells Ninth Circuit it plans to act on DJI drone ban challenge by end of February 2027",
+          "url": "https://dig.watch/updates/fcc-dji-drone-ban-challenge",
+          "img": "https://diplo-media.s3.eu-central-1.amazonaws.com/2026/12/fcc-dji-drone-ban-challenge-february-action.jpg",
+          "img_alt": "FCC DJI drone ban challenge",
+          "caption": "FCC Covered List challenge timeline (via DigWatch).",
+          "body": "In a court filing asking the Ninth Circuit to reject DJI’s bid to compel an immediate ruling, the <a href=\"https://dig.watch/updates/fcc-dji-drone-ban-challenge\">FCC</a> told the federal appeals court it intends to act on DJI’s challenge to Covered List restrictions on new drone authorizations before the end of February 2027 (<a href=\"https://dig.watch/updates/fcc-dji-drone-ban-challenge\">DigWatch</a>).",
+          "badges": [
+            "Web"
+          ],
+          "stat": "Action slated by Feb 2027",
+          "byline": "Dec 22 · DigWatch",
+          "refs": [
+            [
+              "DigWatch",
+              "https://dig.watch/updates/fcc-dji-drone-ban-challenge"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": "Compiled Dec 23, 2026 (about 1:50 AM ET) for Latent Worlds DevRel, covering Mon Dec 21 to Wed Dec 23. Figures are as reported by the linked sources; company claims are labeled. Checked X, LinkedIn, YouTube, Reddit, Hacker News and the web; items already covered in the Dec 16–21 editions (including 1AU, Physical Intelligence, LionsBot, Tesla Texas registrations, and Boston Dynamics’ Hyundai trial) were omitted. Research papers live in the Research paper; maker builds, viral posts and videos live in the Viral & Project Ideas paper. Sources: Figure AI, Mujin, Quantum Systems / Autonomy Global, Reuters, Bloomberg, PR Newswire, FinSMEs, Dealroom, EqualOcean, TechCrunch, Drive Tesla, Waymo, The Verge, Motional, The Next Web, Humanoids Daily, Gasgoo, Robotics & Automation News, CPUC, DroneXL, The Defense Post, DigWatch, X, YouTube."
+}
