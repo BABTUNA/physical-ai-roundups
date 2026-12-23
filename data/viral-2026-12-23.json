@@ -1,0 +1,860 @@
+{
+  "kind": "viral",
+  "date": "2026-12-23",
+  "date_label": "Wednesday, December 23, 2026",
+  "title": "Physical AI Viral & Project Ideas — Dec 23, 2026",
+  "description": "Figure unveils 'The Loop' 400-humanoid RL facility (3.08M views), Lucky RL claims 6× faster training than MuJoCo Warp & Isaac Lab (1.18M views), and Anthropic drops Claude 3D Builds with built-in simulation (765K views) — plus ESP32 VIO & glove-teleop builds, Latent Worlds DevRel ideas, SpaceX's first full orbital rocket recovery, and the Opus 5.6 safeguards storm.",
+  "og_image": "https://pbs.twimg.com/amplify_video_thumb/2135403280939294721/img/xCf_G6YdCkxYRreM.jpg",
+  "top3_heading": "Top 3 viral",
+  "top3": [
+    {
+      "title": "Figure unveils 'The Loop': 400 F.03 humanoids running nonstop real-world RL crosses 3.08M views on X",
+      "url": "https://x.com/Figure_robot/status/2135405145169047564",
+      "body": "<a href=\"https://x.com/Figure_robot\">@Figure_robot</a> unveiled <a href=\"https://x.com/Figure_robot/status/2135405145169047564\">The Loop</a>, billed as the largest research facility of its kind for real-world reinforcement learning at fleet scale — 400 Figure F.03 humanoids running autonomously at home-style sink and dishwasher stations (with a companion <a href=\"https://x.com/Figure_robot/status/2135405431258489063\">write-up thread</a> and <a href=\"https://x.com/TheHumanoidHub/status/2135413969334776216\">@TheHumanoidHub breakdown</a> that drew 35.9K views). The 3:12 launch film hit 3.08M views and 21.5K likes in under 15 hours.",
+      "refs": [
+        [
+          "@Figure_robot launch video",
+          "https://x.com/Figure_robot/status/2135405145169047564"
+        ],
+        [
+          "Write-up thread",
+          "https://x.com/Figure_robot/status/2135405431258489063"
+        ],
+        [
+          "@TheHumanoidHub clip",
+          "https://x.com/TheHumanoidHub/status/2135413969334776216"
+        ]
+      ],
+      "badges": [
+        "X",
+        "3.08M views (1:56 AM ET)",
+        "21.5K likes",
+        "2.6K reposts"
+      ],
+      "meta": "X · Dec 22 · 3:12 video"
+    },
+    {
+      "title": "Lucky RL claims 6× faster policy training than MuJoCo Warp 4.1.0, Newton, and Isaac Lab (1.18M views)",
+      "url": "https://x.com/luckyrobots/status/2135450297283563684",
+      "body": "<a href=\"https://x.com/luckyrobots\">@luckyrobots</a> lit up sim-Twitter with a <a href=\"https://x.com/luckyrobots/status/2135450297283563684\">2:55 head-to-head benchmark clip</a> claiming Lucky RL trained a robot policy in 4 min 53 s on a single RTX 5070 Ti — 6.7× faster than MuJoCo Warp 4.1.0 and 25× faster than Isaac Lab with PhysX on the same seed. Whether or not the exact speedup holds across tasks, 1.18M views in 12 hours shows how hungry robotics devs are for faster RL iteration loops.",
+      "refs": [
+        [
+          "@luckyrobots benchmark post",
+          "https://x.com/luckyrobots/status/2135450297283563684"
+        ]
+      ],
+      "badges": [
+        "X",
+        "1.18M views (1:56 AM ET)",
+        "65 likes",
+        "12 reposts"
+      ],
+      "meta": "X · Dec 22 · 2:55 video"
+    },
+    {
+      "title": "Anthropic launches Claude 3D Builds in beta: describe an object, test it in simulation, then 3D print it (765K views)",
+      "url": "https://x.com/claudeai/status/2135497794446372898",
+      "body": "<a href=\"https://x.com/claudeai\">@claudeai</a> launched <a href=\"https://x.com/claudeai/status/2135497794446372898\">Claude 3D Builds</a> in beta: prompt a physical object (like a geared winged unicorn whose legs trot and wings flap when pushed, or a <a href=\"https://x.com/claudeai/status/2135497796354556313\">pop-up Christmas card</a>), test its mechanics in a built-in simulation, then export to 3D print or build by hand. Creator <a href=\"https://www.youtube.com/watch?v=IVl_aaBqCnU\">Bart Slodyczka's 13-minute stress test</a> already crossed 370.4K YouTube views.",
+      "refs": [
+        [
+          "@claudeai launch post",
+          "https://x.com/claudeai/status/2135497794446372898"
+        ],
+        [
+          "Bart Slodyczka YouTube review",
+          "https://www.youtube.com/watch?v=IVl_aaBqCnU"
+        ]
+      ],
+      "badges": [
+        "X + YouTube",
+        "765K X views (1:56 AM ET)",
+        "11.5K likes",
+        "370.4K YT views"
+      ],
+      "meta": "X · Dec 22 · 0:28 video"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Maker / Arduino / ESP32 projects",
+      "intro": "Hands-on ESP32, Arduino, 3D-printed robotics, and DIY hardware builds from Mon–Wed (Dec 21–23). All engagement counts were read live 1:53–1:57 AM ET on Dec 23. Reddit is omitted here because reddit.com returned HTTP 403 and the Arctic Shift archive returned HTTP 500 during this run.",
+      "items": [
+        {
+          "title": "Synchronized animatronic robot eyes on two round displays and two ESP32s",
+          "url": "https://x.com/fusehacks/status/2135051734112252181",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135051655938703361/img/bX0n9NcvtEAxOi2w.jpg",
+          "img_alt": "Two round ESP32 screens acting as synchronized robot eyes",
+          "caption": "Two round displays + two ESP32 chips looking around in sync.",
+          "body": "<a href=\"https://x.com/fusehacks\">@fusehacks</a> shared a <a href=\"https://x.com/fusehacks/status/2135051734112252181\">14-second demo</a> of a pair of robot eyes built from two round displays and two ESP32 boards: plug in one cable and one eye wakes up; plug in the second and both glance left, right, and up in sync.",
+          "badges": [
+            "ESP32",
+            "21.5K views (X, 1:56 AM ET)",
+            "92 likes"
+          ],
+          "stat": "21.5K views · 92 likes",
+          "byline": "@fusehacks · Dec 21",
+          "refs": [
+            [
+              "X post",
+              "https://x.com/fusehacks/status/2135051734112252181"
+            ]
+          ],
+          "tags": [
+            "ESP32",
+            "Maker",
+            "X"
+          ]
+        },
+        {
+          "title": "Wireless glove-controlled robot hand using two ESP32 boards",
+          "url": "https://x.com/fusehacks/status/2135409572978282560",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135409544058585104/img/VXK-W-sBqai1TaQc.jpg",
+          "img_alt": "Wireless ESP32 glove controlling a 3D-printed robot hand",
+          "caption": "Flex-sensor glove to wireless ESP32 robot hand teleop.",
+          "body": "A follow-up <a href=\"https://x.com/fusehacks/status/2135409572978282560\">wireless hand-teleop build</a> from <a href=\"https://x.com/fusehacks\">@fusehacks</a>: a flex-sensor glove paired with two ESP32 boards mirrors every finger curl and open-palm gesture onto a robot hand with zero cables between them.",
+          "badges": [
+            "ESP32",
+            "6.7K views (X, 1:56 AM ET)",
+            "67 likes"
+          ],
+          "stat": "6.7K views · 67 likes",
+          "byline": "@fusehacks · Dec 22",
+          "refs": [
+            [
+              "X post",
+              "https://x.com/fusehacks/status/2135409572978282560"
+            ]
+          ],
+          "tags": [
+            "ESP32",
+            "Teleop",
+            "Maker"
+          ]
+        },
+        {
+          "title": "Monocular VIO running natively on an ESP32-P4 + ESP32-C5 Wi-Fi 6 module (~25 g)",
+          "url": "https://x.com/LooperRobotics/status/2134997331535974534",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2134928961788649472/img/CGDtOOvCeAPbKhNe.jpg",
+          "img_alt": "Compact 25g ESP32-P4 monocular VIO sensor module",
+          "caption": "Full monocular VIO running on ESP32-P4 with wireless 6DoF pose output.",
+          "body": "<a href=\"https://x.com/LooperRobotics\">@LooperRobotics</a> demoed a <a href=\"https://x.com/LooperRobotics/status/2134997331535974534\">25-gram monocular visual-inertial odometry unit</a>: a single camera and IMU feed the entire VIO pipeline directly on an ESP32-P4, while an ESP32-C5 streams 6DoF pose over Wi-Fi 6 for real-time trajectory visualization.",
+          "badges": [
+            "ESP32-P4",
+            "2.2K views (X, 1:56 AM ET)",
+            "52 likes"
+          ],
+          "stat": "2.2K views · 52 likes",
+          "byline": "@LooperRobotics · Dec 21",
+          "refs": [
+            [
+              "X demo",
+              "https://x.com/LooperRobotics/status/2134997331535974534"
+            ]
+          ],
+          "tags": [
+            "ESP32",
+            "VIO",
+            "Hardware"
+          ]
+        },
+        {
+          "title": "SO-ARM1016: ~$30 open-source, reversible upgrade turning SO-101 into a 6-DOF arm",
+          "url": "https://x.com/ahm3dhub/status/2134911748851245482",
+          "img": "https://pbs.twimg.com/media/HaCvTYVWgAAqGLi.jpg",
+          "img_alt": "SO-ARM1016 6-DOF upgrade for the SO-101 robotic arm",
+          "caption": "One Feetech STS3215 servo + four 3D-printed parts upgrade SO-101 to 6-DOF.",
+          "body": "<a href=\"https://x.com/ahm3dhub\">@ahm3dhub</a> published <a href=\"https://x.com/ahm3dhub/status/2134911748851245482\">SO-ARM1016</a>, a fully reversible ~$30 open-source mod that converts the popular LeRobot SO-101 arm into a 6-DOF arm with gripper using one extra Feetech STS3215 servo and four 3D-printed parts.",
+          "badges": [
+            "3D Printed",
+            "1.2K views (X, 1:56 AM ET)",
+            "28 likes"
+          ],
+          "stat": "~$30 · 1.2K views",
+          "byline": "@ahm3dhub · Dec 21",
+          "refs": [
+            [
+              "X post",
+              "https://x.com/ahm3dhub/status/2134911748851245482"
+            ]
+          ],
+          "tags": [
+            "LeRobot",
+            "Robot Arm",
+            "3D Printing"
+          ]
+        },
+        {
+          "title": "Show HN: BreadPilot v0.6.1 — 3D electronics lab for Raspberry Pi Pico 2W & Arduino Uno R3",
+          "url": "https://github.com/Prestical/BreadPilot",
+          "body": "<a href=\"https://github.com/Prestical/BreadPilot\">BreadPilot v0.6.1</a> landed on <a href=\"https://news.ycombinator.com/item?id=50995450\">Show HN</a> with updated 3D component models and interactive circuit lessons for both Arduino Uno R3 and Raspberry Pi Pico 2W — a neat browser/3D-first way to prototype breadboard builds before wiring hardware.",
+          "badges": [
+            "Arduino",
+            "17 pts (HN, 1:56 AM ET)",
+            "Open Source"
+          ],
+          "stat": "17 pts · 1 comment",
+          "byline": "Prestical · Dec 21",
+          "refs": [
+            [
+              "GitHub repo",
+              "https://github.com/Prestical/BreadPilot"
+            ],
+            [
+              "HN thread",
+              "https://news.ycombinator.com/item?id=50995450"
+            ]
+          ],
+          "tags": [
+            "Arduino",
+            "Simulator",
+            "HN"
+          ]
+        },
+        {
+          "title": "Custom ESP32-S3 + TI AFE4490 DIY pulse oximeter PCB & Hackaday's 3D-printed working train",
+          "url": "https://x.com/JLCPCB/status/2135301658766909570",
+          "body": "Two crisp hardware builds: <a href=\"https://x.com/JLCPCB\">@JLCPCB</a> highlighted a <a href=\"https://x.com/JLCPCB/status/2135301658766909570\">from-scratch ESP32-S3 + TI AFE4490 pulse oximeter PCB</a> with a 4-inch TFT live PPG/SpO2 readout (837 views on X, 1:54 AM ET), while <a href=\"https://hackaday.com/2026/12/22/3d-printing-a-proper-train/\">Hackaday featured a fully 3D-printed working scale train</a> alongside <a href=\"https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/\">WebUSB MiniDisc writing from a browser</a>.",
+          "badges": [
+            "ESP32-S3",
+            "837 views (X, 1:54 AM ET)",
+            "Hackaday"
+          ],
+          "stat": "837 views · Hackaday Dec 22",
+          "byline": "@JLCPCB & Hackaday · Dec 22",
+          "refs": [
+            [
+              "ESP32-S3 oximeter PCB",
+              "https://x.com/JLCPCB/status/2135301658766909570"
+            ],
+            [
+              "Hackaday 3D-printed train",
+              "https://hackaday.com/2026/12/22/3d-printing-a-proper-train/"
+            ]
+          ],
+          "tags": [
+            "ESP32",
+            "PCB",
+            "Hackaday"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Viral in Physical AI",
+      "intro": "Grouped by platform (X, YouTube, Hacker News) with real engagement counts read 1:53–1:57 AM ET on Dec 23. Reddit (reddit.com returned HTTP 403; Arctic Shift archive returned HTTP 500) and LinkedIn (public search returned no verifiable engagement counts for Dec 21–23) are omitted rather than guessed.",
+      "items": [
+        {
+          "title": "X: NVIDIA Robotics ships Newton 1.9 physics simulation update (38K views)",
+          "url": "https://x.com/NVIDIARobotics/status/2135187364024664284",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135187351919796224/img/CZDb-IMxQZdSwYtU.jpg",
+          "img_alt": "NVIDIA Newton 1.9 physics simulation demo clip",
+          "caption": "Newton 1.9 brings faster vision/tactile sim, new actuator models, and deformables.",
+          "body": "<a href=\"https://x.com/NVIDIARobotics\">@NVIDIARobotics</a> announced <a href=\"https://x.com/NVIDIARobotics/status/2135187364024664284\">Newton 1.9</a> with faster vision and tactile simulation, new actuator and deformable-object models, and quicker model initialization — directly relevant to Ben's NVIDIA/Newton sim stack.",
+          "badges": [
+            "X",
+            "38.0K views (1:56 AM ET)",
+            "821 likes",
+            "93 reposts"
+          ],
+          "stat": "38.0K views · 821 likes",
+          "byline": "@NVIDIARobotics · Dec 22",
+          "refs": [
+            [
+              "X announcement",
+              "https://x.com/NVIDIARobotics/status/2135187364024664284"
+            ]
+          ],
+          "tags": [
+            "X",
+            "NVIDIA",
+            "Newton"
+          ]
+        },
+        {
+          "title": "X: $699 all-metal Finnish MAKIINA robot arm goes viral across European builders (38K+ combined views)",
+          "url": "https://x.com/LinusEkenstam/status/2135059822219526561",
+          "img": "https://pbs.twimg.com/ext_tw_video_thumb/2135269128336265216/pu/img/Yi5AMG7oJ6vB0QsV.jpg",
+          "img_alt": "MAKIINA $699 all-metal robot arm machined in Finland",
+          "caption": "MAKIINA 6-axis all-metal arm with in-house cycloidal actuators.",
+          "body": "<a href=\"https://x.com/LinusEkenstam\">@LinusEkenstam</a>'s <a href=\"https://x.com/LinusEkenstam/status/2135059822219526561\">'ordering a Makiina robotic arm for Christmas' post</a> hit 32.1K views and 453 likes, while <a href=\"https://x.com/IlirAliu_\">@IlirAliu_</a> broke down <a href=\"https://x.com/IlirAliu_/status/2135269153560809783\">@fayezsalka's zero-teleop autonomous demo</a> (6.1K views, 107 likes): 2.4 kg all-metal arm, 720 mm reach, 22 Nm peak torque cycloidal actuators, machined in Finland for $699.",
+          "badges": [
+            "X",
+            "32.1K + 6.1K views (1:56 AM ET)",
+            "560 combined likes"
+          ],
+          "stat": "$699 · 38.2K combined views",
+          "byline": "@LinusEkenstam & @IlirAliu_ · Dec 21–22",
+          "refs": [
+            [
+              "@LinusEkenstam post",
+              "https://x.com/LinusEkenstam/status/2135059822219526561"
+            ],
+            [
+              "@IlirAliu_ breakdown",
+              "https://x.com/IlirAliu_/status/2135269153560809783"
+            ]
+          ],
+          "tags": [
+            "X",
+            "Robot Arm",
+            "Hardware"
+          ]
+        },
+        {
+          "title": "X: X Square Robot unveils 45-DOF XCOCOBOT powered by WALL-B (25.4K views) & OpenAI GPT-Ada robotics demos (12K views)",
+          "url": "https://x.com/TheHumanoidHub/status/2135470538739081550",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135469962999521280/img/_7WkKcOHd6Kh4gwk.jpg",
+          "img_alt": "X Square Robot XCOCOBOT dual-arm service robot",
+          "caption": "XCOCOBOT clearing a table with dual arms and WALL-B embodied AI.",
+          "body": "<a href=\"https://x.com/TheHumanoidHub\">@TheHumanoidHub</a> posted two big robot-model clips: <a href=\"https://x.com/TheHumanoidHub/status/2135470538739081550\">X Square Robot's 45-DOF XCOCOBOT</a> clearing tables from voice prompts via its WALL-B model (25.4K views), and <a href=\"https://x.com/TheHumanoidHub/status/2135145554661593091\">OpenAI's first official robotics demos using GPT-Ada</a> from the new Voyager program (12.0K views, 205 likes) — plus <a href=\"https://x.com/TheHumanoidHub/status/2135127250924417137\">SuperSafe on a real Unitree G1</a> dodging moving obstacles (5.7K views).",
+          "badges": [
+            "X",
+            "25.4K & 12.0K views (1:56 AM ET)"
+          ],
+          "stat": "25.4K + 12.0K views",
+          "byline": "@TheHumanoidHub · Dec 21–22",
+          "refs": [
+            [
+              "XCOCOBOT clip",
+              "https://x.com/TheHumanoidHub/status/2135470538739081550"
+            ],
+            [
+              "GPT-Ada robotics clip",
+              "https://x.com/TheHumanoidHub/status/2135145554661593091"
+            ],
+            [
+              "SuperSafe Unitree G1",
+              "https://x.com/TheHumanoidHub/status/2135127250924417137"
+            ]
+          ],
+          "tags": [
+            "X",
+            "Humanoids",
+            "Embodied AI"
+          ]
+        },
+        {
+          "title": "YouTube: Boston Dynamics 2026 holiday video — Spot walks on two legs to hand Atlas a gift",
+          "url": "https://www.youtube.com/shorts/jEkPH-bhyNg",
+          "img": "https://i.ytimg.com/vi/jEkPH-bhyNg/hqdefault.jpg",
+          "img_alt": "Boston Dynamics 2026 holiday video featuring Spot walking on two legs",
+          "caption": "Spot rears up on two legs to deliver a wrapped gift to Atlas (0:29).",
+          "body": "<a href=\"https://www.youtube.com/shorts/jEkPH-bhyNg\">Boston Dynamics' 2026 holiday Short</a> (published Dec 21, 0:29) shows quadruped Spot balancing and walking on two legs to deliver a wrapped gift to humanoid Atlas, sparking widespread reposts on X (<a href=\"https://x.com/DigitalTrends/status/2135181668541694454\">@DigitalTrends</a>, 3.5K views). Note: YouTube's watch page omitted a machine-readable live view count in this run.",
+          "badges": [
+            "YouTube",
+            "0:29 Short",
+            "Published Dec 21"
+          ],
+          "stat": "0:29 · Dec 21 upload",
+          "byline": "Boston Dynamics · Dec 21",
+          "refs": [
+            [
+              "YouTube Short",
+              "https://www.youtube.com/shorts/jEkPH-bhyNg"
+            ],
+            [
+              "@DigitalTrends X clip",
+              "https://x.com/DigitalTrends/status/2135181668541694454"
+            ]
+          ],
+          "tags": [
+            "YouTube",
+            "Boston Dynamics",
+            "Spot"
+          ]
+        },
+        {
+          "title": "YouTube: 'One Year of Alpha Wheeled' — 818,000+ simulated test episodes & 222K real runs",
+          "url": "https://www.youtube.com/watch?v=dbXW5Tx4H9o",
+          "img": "https://i.ytimg.com/vi/dbXW5Tx4H9o/hqdefault.jpg",
+          "img_alt": "Humanoid Alpha Wheeled one-year recap video thumbnail",
+          "caption": "Humanoid recaps 818K+ sim episodes and 222K+ real-world task runs.",
+          "body": "<a href=\"https://www.youtube.com/watch?v=dbXW5Tx4H9o\">Humanoid's 54-second year-in-review</a> (published Dec 22) highlights how a 12-robot R&D fleet logged 818,000+ simulated test episodes, 10,000+ policy checkpoints, and 222,000+ real-world task runs ahead of Q1 2027 commercial deployments.",
+          "badges": [
+            "YouTube",
+            "0:54 video",
+            "818K+ sim episodes"
+          ],
+          "stat": "818K+ sim episodes",
+          "byline": "Humanoid · Dec 22",
+          "refs": [
+            [
+              "YouTube video",
+              "https://www.youtube.com/watch?v=dbXW5Tx4H9o"
+            ]
+          ],
+          "tags": [
+            "YouTube",
+            "Simulation",
+            "Humanoid"
+          ]
+        },
+        {
+          "title": "Hacker News: Brain adapts to robotic 'Third Thumb' almost instantly (367 pts) & Google GNM 3D human head engine (170 pts)",
+          "url": "https://news.ycombinator.com/item?id=50989948",
+          "body": "Top Physical AI & 3D threads on Hacker News (read 1:56 AM ET, Dec 23): Cambridge's <a href=\"https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds\">robotic 'Third Thumb' motor-adaptation study</a> (<a href=\"https://news.ycombinator.com/item?id=50989948\">367 pts, 136 comments</a>), <a href=\"https://google.github.io/GNM/\">Google's open-source GNM 3D digital human head engine</a> (<a href=\"https://news.ycombinator.com/item?id=50997015\">170 pts, 22 comments</a>), and <a href=\"https://actionmeshv2.rsabathier.com/\">ActionMeshV2 for long 4D generation</a> (<a href=\"https://news.ycombinator.com/item?id=50989370\">146 pts, 28 comments</a>).",
+          "badges": [
+            "Hacker News",
+            "367 pts (1:56 AM ET)",
+            "170 pts",
+            "146 pts"
+          ],
+          "stat": "367 / 170 / 146 pts",
+          "byline": "Hacker News · Dec 21",
+          "refs": [
+            [
+              "Third Thumb HN",
+              "https://news.ycombinator.com/item?id=50989948"
+            ],
+            [
+              "Google GNM HN",
+              "https://news.ycombinator.com/item?id=50997015"
+            ],
+            [
+              "ActionMeshV2 HN",
+              "https://news.ycombinator.com/item?id=50989370"
+            ]
+          ],
+          "tags": [
+            "HN",
+            "Robotics",
+            "3D"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cool Ideas & Concepts",
+      "intro": "Simulation workflows, phone-to-sim pipelines, and agentic robotics demos framed as concrete project or content ideas for Latent Worlds DevRel.",
+      "items": [
+        {
+          "title": "Phone video → MCP-queryable 3D scene → MuJoCo / Isaac Sim export (Open Reality)",
+          "url": "https://github.com/reality-opened/openreality",
+          "body": "<a href=\"https://x.com/hsianghui\">@hsianghui</a> spotlighted <a href=\"https://github.com/reality-opened/openreality\">Open Reality</a> (BSD-2-Clause; <a href=\"https://x.com/hsianghui/status/2135099318243864643\">1.97K views, 56 likes</a>): capture a room on your phone, turn it into a 3D scene with 42 MCP tools for measuring, path planning, and object listing, and export straight to MuJoCo, Isaac Sim, or LeRobot/GR00T. <strong>Latent Worlds DevRel idea:</strong> shoot a 60-second 'film your desk → drop it into a simulated world → run a robot policy' reel.",
+          "badges": [
+            "Open Source",
+            "MCP",
+            "1.97K views (X, 1:56 AM ET)"
+          ],
+          "stat": "42 MCP tools · BSD-2-Clause",
+          "byline": "@hsianghui / Open Reality · Dec 21",
+          "refs": [
+            [
+              "GitHub repo",
+              "https://github.com/reality-opened/openreality"
+            ],
+            [
+              "X post",
+              "https://x.com/hsianghui/status/2135099318243864643"
+            ]
+          ],
+          "tags": [
+            "DevRel Idea",
+            "MuJoCo",
+            "Isaac Sim"
+          ]
+        },
+        {
+          "title": "Prompt-to-sim-to-3D-print: riding the Claude 3D Builds wave for Latent Worlds",
+          "url": "https://x.com/claudeai/status/2135497794446372898",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135496167093850113/img/x4hpRrGxVgDLpvDR.jpg",
+          "img_alt": "Claude 3D Builds geared unicorn simulation demo",
+          "caption": "Claude 3D Builds lets users test mechanisms in simulation before printing.",
+          "body": "<a href=\"https://x.com/claudeai/status/2135497794446372898\">Claude 3D Builds</a> (765K views) proved mainstream devs love 'describe it → test physics in simulation → build it.' <strong>Latent Worlds DevRel idea:</strong> take a Claude-generated 3D mechanism or gripper, import it into a Latent Worlds MuJoCo/Newton environment, and stress-test it with an actual manipulation policy — showing where toy browser physics ends and real robotics simulation begins.",
+          "badges": [
+            "DevRel Idea",
+            "765K views (X, 1:56 AM ET)"
+          ],
+          "stat": "765K views · 11.5K likes",
+          "byline": "@claudeai · Dec 22",
+          "refs": [
+            [
+              "@claudeai launch",
+              "https://x.com/claudeai/status/2135497794446372898"
+            ]
+          ],
+          "tags": [
+            "DevRel Idea",
+            "Simulation",
+            "3D"
+          ]
+        },
+        {
+          "title": "3D Gaussian Splatting + compressed .spz in PlayCanvas for lightweight browser worlds",
+          "url": "https://x.com/wquguru/status/2135044438225526790",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135041883634294785/img/dIAPSFloDUWdyvE-.jpg",
+          "img_alt": "3D Gaussian Splatting rendered in PlayCanvas using .spz format",
+          "caption": "Fast browser-side 3DGS rendering via .spz and PlayCanvas.",
+          "body": "<a href=\"https://x.com/wquguru\">@wquguru</a>'s <a href=\"https://x.com/wquguru/status/2135044438225526790\">3DGS + .spz + PlayCanvas clip</a> racked up 34.4K views and 568 likes. <strong>Latent Worlds DevRel idea:</strong> pair compressed <code>.spz</code> splat backdrops with interactive rigid-body physics in a shareable browser preview so visitors can orbit and click into Latent Worlds scenes with zero install.",
+          "badges": [
+            "3DGS",
+            "34.4K views (X, 1:56 AM ET)",
+            "568 likes"
+          ],
+          "stat": "34.4K views · 568 likes",
+          "byline": "@wquguru · Dec 21",
+          "refs": [
+            [
+              "X demo",
+              "https://x.com/wquguru/status/2135044438225526790"
+            ]
+          ],
+          "tags": [
+            "DevRel Idea",
+            "3DGS",
+            "WebGL"
+          ]
+        },
+        {
+          "title": "Microduck vision agent in Isaac Sim with Cosmos + Nemotron Bolt on Jetson Orin Nano",
+          "url": "https://x.com/NVIDIARobotics/status/2135071764832977218",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135071743010070528/img/1mPre9i43QflNu8z.jpg",
+          "img_alt": "NVIDIA Microduck vision agent walking to a blue ball in Isaac Sim",
+          "caption": "Test prompts in Isaac Sim, reset, and deploy to Jetson Orin Nano.",
+          "body": "<a href=\"https://x.com/NVIDIARobotics\">@NVIDIARobotics</a> shared a <a href=\"https://x.com/NVIDIARobotics/status/2135071764832977218\">'Walk to the blue ball' Microduck tutorial</a> (16.3K views, 376 likes; companion <a href=\"https://www.youtube.com/watch?v=ARoK73JT8-M\">1:15:50 NVIDIA Omniverse walkthrough</a>) showing prompt-driven sim-to-real iteration in Isaac Sim + Isaac Lab + Newton. <strong>Latent Worlds DevRel idea:</strong> build a bite-sized 90-second 'prompt → reset → iterate' Microduck challenge showcasing fast world swaps.",
+          "badges": [
+            "Isaac Sim",
+            "16.3K views (X, 1:56 AM ET)",
+            "376 likes"
+          ],
+          "stat": "16.3K views · 376 likes",
+          "byline": "@NVIDIARobotics · Dec 21",
+          "refs": [
+            [
+              "X demo",
+              "https://x.com/NVIDIARobotics/status/2135071764832977218"
+            ],
+            [
+              "Full YouTube walkthrough",
+              "https://www.youtube.com/watch?v=ARoK73JT8-M"
+            ]
+          ],
+          "tags": [
+            "DevRel Idea",
+            "Isaac Sim",
+            "Sim2Real"
+          ]
+        },
+        {
+          "title": "Computer-use agents controlling real robot arms: Seeed Skydive & Opus 5.6 tool use on YAM / SO-101",
+          "url": "https://x.com/seeedstudio/status/2135012427896910042",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2134976120118484992/img/eL7W2PcNIJl_IAl8.jpg",
+          "img_alt": "Seeed Studio SenseCraft Robotics connecting Skydive to a real robotic arm",
+          "caption": "One prompt, one real-world manipulation task via web teleop.",
+          "body": "Two crisp agentic-arm demos: <a href=\"https://x.com/seeedstudio\">@seeedstudio</a> hooked OpenAI Skydive to a real arm via <a href=\"https://x.com/seeedstudio/status/2135012427896910042\">SenseCraft Robotics</a> (2.6K views, 25 likes), while <a href=\"https://x.com/IlirAliu_\">@IlirAliu_</a> highlighted <a href=\"https://x.com/IlirAliu_/status/2135459142793839052\">@DJiafei & @RoboColosseum running Claude Opus 5.6 on YAM and SO-101 arms</a> — where the arm grabbed a USB hub as a tool to push a banana (1.2K views). <strong>Latent Worlds DevRel idea:</strong> pit frontier VLMs against each other in a standardized simulated tabletop 'improvised tool-use' arena.",
+          "badges": [
+            "Agentic Robotics",
+            "2.6K + 1.2K views (X, 1:56 AM ET)"
+          ],
+          "stat": "2.6K + 1.2K views",
+          "byline": "@seeedstudio & @IlirAliu_ · Dec 21–22",
+          "refs": [
+            [
+              "@seeedstudio Skydive hands",
+              "https://x.com/seeedstudio/status/2135012427896910042"
+            ],
+            [
+              "@IlirAliu_ Opus 5.6 tool use",
+              "https://x.com/IlirAliu_/status/2135459142793839052"
+            ]
+          ],
+          "tags": [
+            "DevRel Idea",
+            "VLA",
+            "Robot Arm"
+          ]
+        },
+        {
+          "title": "Real-time SAM 3.1 text-prompted tracking on live robotics camera streams",
+          "url": "https://x.com/vlmrun/status/2135504549326848046",
+          "body": "<a href=\"https://x.com/vlmrun\">@vlmrun</a> demoed <a href=\"https://x.com/vlmrun/status/2135504549326848046\">streaming live robotics video through Meta's SAM 3.1</a> with text prompts like 'mug' or 'robotic arm' while the robot moves (433 views, Dec 22). <strong>Latent Worlds DevRel idea:</strong> show zero-shot SAM 3.1 segmentation running on synthetic multi-camera streams straight out of a Latent Worlds environment.",
+          "badges": [
+            "Vision",
+            "433 views (X, 1:54 AM ET)"
+          ],
+          "stat": "433 views · Dec 22",
+          "byline": "@vlmrun · Dec 22",
+          "refs": [
+            [
+              "X demo",
+              "https://x.com/vlmrun/status/2135504549326848046"
+            ]
+          ],
+          "tags": [
+            "DevRel Idea",
+            "SAM 3.1",
+            "Perception"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Viral in Tech",
+      "intro": "The biggest stories and posts that exploded across tech on X and Hacker News from Mon–Wed (counts read 1:53–1:57 AM ET, Dec 23).",
+      "items": [
+        {
+          "title": "SpaceX achieves history's first full orbital rocket recovery — both Starship ship and booster intact (4.95M + 3.15M views)",
+          "url": "https://x.com/elonmusk/status/2135465970013499459",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135461960460242945/img/nUUAyMR4035AW6qJ.jpg",
+          "img_alt": "SpaceX Starship catch video frame posted by Elon Musk",
+          "caption": "'Catch as catch can' — 3.15M views on the catch clip alone.",
+          "body": "<a href=\"https://x.com/elonmusk\">@elonmusk</a> announced <a href=\"https://x.com/elonmusk/status/2135465970013499459\">the first complete orbital rocket recovery in history</a> (4.95M views, 224K likes, 27.7K reposts) — both Starship and Super Heavy booster recovered in good shape to be reflown — followed by his <a href=\"https://x.com/elonmusk/status/2135474433292898325\">'Catch as catch can' video</a> (3.15M views, 54.7K likes).",
+          "badges": [
+            "X",
+            "4.95M views (1:56 AM ET)",
+            "224K likes",
+            "3.15M catch video"
+          ],
+          "stat": "4.95M views · 224K likes",
+          "byline": "@elonmusk · Dec 22",
+          "refs": [
+            [
+              "Announcement post",
+              "https://x.com/elonmusk/status/2135465970013499459"
+            ],
+            [
+              "Catch video",
+              "https://x.com/elonmusk/status/2135474433292898325"
+            ]
+          ],
+          "tags": [
+            "SpaceX",
+            "X",
+            "Viral"
+          ]
+        },
+        {
+          "title": "Anthropic's Claude Opus 5.6 safeguards & data-retention storm dominates Hacker News (4 simultaneous front-page hits)",
+          "url": "https://news.ycombinator.com/item?id=51000903",
+          "body": "Anthropic's Dec 21 release of Claude Opus 5.6 and Sonnet 5.6 triggered a massive HN backlash over aggressive refusal classifiers and default data retention: <a href=\"https://news.ycombinator.com/item?id=51000903\">safeguards blocking family-tree research</a> (842 pts, 134 comments), <a href=\"https://x.com/littmath/status/2135122318204526837\">@littmath's post</a> on Opus 5.6 blocking arithmetic geometry (<a href=\"https://news.ycombinator.com/item?id=50999499\">705 pts on HN</a>; 112.5K views & 2.1K likes on X), <a href=\"https://simonwillison.net/2026/Dec/21/claude-5-6/\">Simon Willison's write-up</a> (<a href=\"https://news.ycombinator.com/item?id=50999634\">705 pts</a>), and <a href=\"https://claude.com/changelog/claude-opus-5-6-data-retention\">Opus 5.6 default data retention</a> (<a href=\"https://news.ycombinator.com/item?id=51009951\">644 pts, 273 comments</a>).",
+          "badges": [
+            "Hacker News + X",
+            "842 pts (1:53 AM ET)",
+            "705 pts",
+            "112.5K X views"
+          ],
+          "stat": "842 / 705 / 705 / 644 pts",
+          "byline": "HN & @littmath · Dec 21–22",
+          "refs": [
+            [
+              "Family tree HN",
+              "https://news.ycombinator.com/item?id=51000903"
+            ],
+            [
+              "@littmath X post",
+              "https://x.com/littmath/status/2135122318204526837"
+            ],
+            [
+              "Simon Willison HN",
+              "https://news.ycombinator.com/item?id=50999634"
+            ],
+            [
+              "Data retention HN",
+              "https://news.ycombinator.com/item?id=51009951"
+            ]
+          ],
+          "tags": [
+            "AI",
+            "HN",
+            "Anthropic"
+          ]
+        },
+        {
+          "title": "Linux on Apple Silicon M1–M6 (Aurora Silicon) explodes on Hacker News (817 pts, 673 comments)",
+          "url": "https://aurorasilicon.org/",
+          "body": "<a href=\"https://aurorasilicon.org/\">Aurora Silicon</a> — bringing Linux support across Apple Silicon M1 through M6 — sparked one of the week's busiest engineering debates on <a href=\"https://news.ycombinator.com/item?id=51006486\">Hacker News</a> with 817 points and 673 comments in under 13 hours.",
+          "badges": [
+            "Hacker News",
+            "817 pts (1:53 AM ET)",
+            "673 comments"
+          ],
+          "stat": "817 pts · 673 comments",
+          "byline": "aurorasilicon.org · Dec 22",
+          "refs": [
+            [
+              "Aurora Silicon",
+              "https://aurorasilicon.org/"
+            ],
+            [
+              "HN discussion",
+              "https://news.ycombinator.com/item?id=51006486"
+            ]
+          ],
+          "tags": [
+            "Linux",
+            "Apple Silicon",
+            "HN"
+          ]
+        },
+        {
+          "title": "OpenAI launches Voyager & GPT-Ada, building two Unreal Engine games in two weeks (539K X views, 642 HN pts)",
+          "url": "https://openai.com/index/voyager/",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135495825954590720/img/frd4OACiDQ9Ka_JL.jpg",
+          "img_alt": "OpenAI GPT-Ada game development demo in Unreal Engine",
+          "caption": "GPT-Ada built two full games in Unreal Engine in two weeks.",
+          "body": "<a href=\"https://x.com/OpenAI\">@OpenAI</a> unveiled the <a href=\"https://openai.com/index/voyager/\">Voyager program</a> (<a href=\"https://news.ycombinator.com/item?id=50990681\">642 pts, 423 comments on HN</a>) and showcased its first model, GPT-Ada, <a href=\"https://x.com/OpenAI/status/2135495906405532006\">building two Unreal Engine games in two weeks</a> (<a href=\"https://openai.com/index/next-generation-game-development/\">blog post</a>; 538.8K views, 6.6K likes on X).",
+          "badges": [
+            "X + HN",
+            "539K views (1:56 AM ET)",
+            "6.6K likes",
+            "642 HN pts"
+          ],
+          "stat": "539K views · 642 HN pts",
+          "byline": "@OpenAI · Dec 21–22",
+          "refs": [
+            [
+              "OpenAI Voyager",
+              "https://openai.com/index/voyager/"
+            ],
+            [
+              "GPT-Ada game dev X post",
+              "https://x.com/OpenAI/status/2135495906405532006"
+            ],
+            [
+              "HN thread",
+              "https://news.ycombinator.com/item?id=50990681"
+            ]
+          ],
+          "tags": [
+            "OpenAI",
+            "Unreal Engine",
+            "Viral"
+          ]
+        },
+        {
+          "title": "Andrej Karpathy's candid reflection on how X changed from 2009 to 2026 hits 592K views",
+          "url": "https://x.com/karpathy/status/2135423469009678683",
+          "body": "<a href=\"https://x.com/karpathy\">@karpathy</a> drew <a href=\"https://x.com/karpathy/status/2135423469009678683\">592.4K views and 5,178 likes</a> reflecting on how his 2009-era timeline of friends and colleagues discussing technical ideas transformed as big accounts scaled up — resonating heavily across AI/tech Twitter.",
+          "badges": [
+            "X",
+            "592K views (1:56 AM ET)",
+            "5.2K likes"
+          ],
+          "stat": "592K views · 5.2K likes",
+          "byline": "@karpathy · Dec 22",
+          "refs": [
+            [
+              "X post",
+              "https://x.com/karpathy/status/2135423469009678683"
+            ]
+          ],
+          "tags": [
+            "Tech Culture",
+            "X"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Videos",
+      "intro": "Must-watch Physical AI, simulation, and maker videos from Mon–Wed with verified durations and live view counts (read 1:54–1:57 AM ET, Dec 23).",
+      "items": [
+        {
+          "title": "Figure — Introducing The Loop (3:12)",
+          "url": "https://x.com/Figure_robot/status/2135405145169047564",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135403280939294721/img/xCf_G6YdCkxYRreM.jpg",
+          "img_alt": "Figure The Loop 400-humanoid RL facility launch video",
+          "caption": "400 Figure F.03 humanoids training autonomously inside The Loop.",
+          "body": "Inside <a href=\"https://x.com/Figure_robot/status/2135405145169047564\">Figure's 400-humanoid real-world RL facility</a> — uncut fleet-scale manipulation at home-style kitchen stations.",
+          "badges": [
+            "X Video",
+            "3:12",
+            "3.08M views (1:56 AM ET)"
+          ],
+          "stat": "3:12 · 3.08M views",
+          "byline": "@Figure_robot · Dec 22",
+          "refs": [
+            [
+              "Watch on X",
+              "https://x.com/Figure_robot/status/2135405145169047564"
+            ]
+          ],
+          "tags": [
+            "Video",
+            "Humanoids"
+          ]
+        },
+        {
+          "title": "Lucky RL vs. MuJoCo Warp 4.1.0, Newton & Isaac Lab benchmark (2:55)",
+          "url": "https://x.com/luckyrobots/status/2135450297283563684",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135290980358291456/img/lvtxGb8t06eJq_Vw.jpg",
+          "img_alt": "Lucky RL speed benchmark video against MuJoCo Warp and Isaac Lab",
+          "caption": "Side-by-side policy training speed comparison on one RTX 5070 Ti.",
+          "body": "<a href=\"https://x.com/luckyrobots/status/2135450297283563684\">2:55 benchmark reel</a> pitting Lucky RL against MuJoCo Warp 4.1.0, Newton, and Isaac Lab on identical seeds.",
+          "badges": [
+            "X Video",
+            "2:55",
+            "1.18M views (1:56 AM ET)"
+          ],
+          "stat": "2:55 · 1.18M views",
+          "byline": "@luckyrobots · Dec 22",
+          "refs": [
+            [
+              "Watch on X",
+              "https://x.com/luckyrobots/status/2135450297283563684"
+            ]
+          ],
+          "tags": [
+            "Video",
+            "Simulation"
+          ]
+        },
+        {
+          "title": "Anthropic Just Launched Claude 3D Builds — hands-on stress test (13:12)",
+          "url": "https://www.youtube.com/watch?v=IVl_aaBqCnU",
+          "img": "https://i.ytimg.com/vi/IVl_aaBqCnU/hqdefault.jpg",
+          "img_alt": "Bart Slodyczka YouTube review of Claude 3D Builds",
+          "caption": "Testing sketch-to-3D, physics simulation, stress testing, and STEP import.",
+          "body": "<a href=\"https://www.youtube.com/watch?v=IVl_aaBqCnU\">Bart Slodyczka's 13-minute walkthrough</a> puts Claude 3D Builds through a sketched shoe rack, a 3-in-1 charging dock, and a gear-motor STEP file.",
+          "badges": [
+            "YouTube",
+            "13:12",
+            "370.4K views (Dec 23)",
+            "4.0K likes"
+          ],
+          "stat": "13:12 · 370.4K views",
+          "byline": "Bart Slodyczka · Dec 22",
+          "refs": [
+            [
+              "Watch on YouTube",
+              "https://www.youtube.com/watch?v=IVl_aaBqCnU"
+            ]
+          ],
+          "tags": [
+            "Video",
+            "3D",
+            "Simulation"
+          ]
+        },
+        {
+          "title": "OpenAI GPT-Ada robotics demos — first frontier-model robot footage (1:09)",
+          "url": "https://x.com/TheHumanoidHub/status/2135145554661593091",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135138835881447424/img/AXin8TvTtNLsXsqS.jpg",
+          "img_alt": "OpenAI GPT-Ada robotics demo clip",
+          "caption": "GPT-Ada practicing piano from researcher feedback and real-world tasks.",
+          "body": "<a href=\"https://x.com/TheHumanoidHub/status/2135145554661593091\">1:09 clip</a> compiling OpenAI's first official robotics demos powered by GPT-Ada under the Voyager program.",
+          "badges": [
+            "X Video",
+            "1:09",
+            "12.0K views (1:56 AM ET)",
+            "205 likes"
+          ],
+          "stat": "1:09 · 12.0K views",
+          "byline": "@TheHumanoidHub · Dec 21",
+          "refs": [
+            [
+              "Watch on X",
+              "https://x.com/TheHumanoidHub/status/2135145554661593091"
+            ]
+          ],
+          "tags": [
+            "Video",
+            "OpenAI",
+            "Robotics"
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": "Compiled Wednesday, Dec 23, 2026 (1:51–1:59 AM ET) for Latent Worlds DevRel. Engagement counts were read live between 1:53 and 1:57 AM ET on Dec 23; reddit.com returned HTTP 403 and the Arctic Shift archive returned HTTP 500 during this run, and LinkedIn public search returned no verifiable engagement counts, so both are omitted rather than estimated."
+}
