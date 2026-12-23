@@ -1,0 +1,1099 @@
+{
+  "kind": "research",
+  "date": "2026-12-23",
+  "date_label": "Wednesday, December 23, 2026",
+  "title": "Physical AI Research Daily — Dec 23, 2026",
+  "description": "Top 3: Figure's The Loop 400-humanoid fleet-scale real-world RL facility (21,010 X likes, 2.98M views), OpenAI Voyager & GPT-Ada controlling real robots without action heads or teleop data (5,581 X likes, 60.8% BEHAVIOR-1K), and NVIDIA Newton 1.9 physics sim with faster vision/tactile sim and electrical actuators (6,228 GitHub stars, 820 X likes). Plus Isaac Lab 3.1 (13× compiled MDPs), Genesis 1.7, Project SuperDex 1.2, Delta3R (85 HF upvotes), SIMON, AsyncRUA, CoSiT and DexHOI: 27 papers and launches from Mon–Wed.",
+  "og_image": "https://pbs.twimg.com/amplify_video_thumb/2135403280939294721/img/xCf_G6YdCkxYRreM.jpg",
+  "top3_heading": "Top 3 today",
+  "lede": "<strong>Papers and launches only:</strong> 27 releases from Monday through Wednesday morning, ranked by <a href=\"https://huggingface.co/papers\">HF Daily Papers</a> upvotes, GitHub stars and X engagement. Fleet-scale real-world RL (<a href=\"https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale\">Figure's The Loop</a>) and frontier general-model robot control (<a href=\"https://openai.com/index/voyager/\">OpenAI GPT-Ada</a>) headlined alongside major GPU physics drops (<a href=\"https://github.com/newton-physics/newton/releases/tag/v1.9.0\">Newton 1.9</a>, <a href=\"https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0\">Isaac Lab 3.1</a>, <a href=\"https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.7.0\">Genesis 1.7</a>) and a wave of native Robot-Use Agents.",
+  "top3": [
+    {
+      "title": "Figure \"The Loop\": real-world reinforcement learning at 400-humanoid fleet scale",
+      "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+      "body": "Figure unveiled <a href=\"https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale\">The Loop</a>, a dedicated fleet-scale real-world RL research facility where <a href=\"https://x.com/Figure_robot/status/2135405145169047564\">400 autonomous F.03 humanoids</a> continuously wash dishes and load dishwashers, uploading successes and failures every 5 minutes to fine-tune models and push updated policies back over the air.",
+      "refs": [
+        [
+          "Write-up",
+          "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+        ],
+        [
+          "X launch",
+          "https://x.com/Figure_robot/status/2135405145169047564"
+        ]
+      ],
+      "meta": "Dec 22 · Figure · fleet-scale real-world RL",
+      "badges": [
+        [
+          "♥ 21,010 likes · 2.98M views on X · @Figure_robot",
+          "https://x.com/Figure_robot/status/2135405145169047564",
+          "x"
+        ],
+        [
+          "♥ 402 likes · 35,066 views on X · @TheHumanoidHub",
+          "https://x.com/TheHumanoidHub/status/2135413969334776216",
+          "x"
+        ]
+      ]
+    },
+    {
+      "title": "OpenAI Voyager & GPT-Ada: frontier general model controls real robots without action heads or teleop data",
+      "url": "https://openai.com/index/voyager/",
+      "body": "OpenAI introduced <a href=\"https://openai.com/index/voyager/\">Voyager</a> and its first partner-access model, <a href=\"https://deploymentsafety.openai.com/gpt-ada\">GPT-Ada</a>, showing <a href=\"https://x.com/OpenAI/status/2135014457265009092\">household and manufacturing robot control</a> without robot-specific fine-tuning: <a href=\"https://robottoday.com/industry-briefing/openai-s-gpt-ada-robot-results-challenge-the-case-for-specialized-embodied-ai-models/21061\">60.8% on BEHAVIOR-1K 2026</a> (vs. 40.4% for GPT-6.3 Astra), 83.1 vs. 62.7 on OpenAI's internal real-robot benchmark, and a <a href=\"https://x.com/TheHumanoidHub/status/2135145554661593091\">59-note piano passage learned in under 20 minutes</a>.",
+      "refs": [
+        [
+          "OpenAI Voyager",
+          "https://openai.com/index/voyager/"
+        ],
+        [
+          "System Card",
+          "https://deploymentsafety.openai.com/gpt-ada"
+        ],
+        [
+          "X demo",
+          "https://x.com/OpenAI/status/2135014457265009092"
+        ],
+        [
+          "Benchmarks",
+          "https://robottoday.com/industry-briefing/openai-s-gpt-ada-robot-results-challenge-the-case-for-specialized-embodied-ai-models/21061"
+        ]
+      ],
+      "meta": "Dec 21 · OpenAI · general multimodal robot control",
+      "badges": [
+        [
+          "♥ 5,581 likes · 1.51M views on X · @OpenAI",
+          "https://x.com/OpenAI/status/2135014457265009092",
+          "x"
+        ],
+        [
+          "♥ 205 likes · 11,966 views on X · @TheHumanoidHub",
+          "https://x.com/TheHumanoidHub/status/2135145554661593091",
+          "x"
+        ]
+      ]
+    },
+    {
+      "title": "NVIDIA Newton 1.9: faster vision & tactile sim, electrical actuators, docked ViewerGL and MuJoCo 4.1 deformables",
+      "url": "https://github.com/newton-physics/newton/releases/tag/v1.9.0",
+      "body": "<a href=\"https://github.com/newton-physics/newton/releases/tag/v1.9.0\">Newton v1.9.0</a>—highlighted by <a href=\"https://x.com/NVIDIARobotics/status/2135187364024664284\">@NVIDIARobotics</a>—ships faster vision and tactile simulation, experimental electrical actuator models with motors and shared power supplies, a docked ViewerGL inspection workspace, faster model initialization, and a move to MuJoCo 4.1 so <code>SolverMuJoCo</code> simulates deformables as flexes alongside rigid bodies.",
+      "refs": [
+        [
+          "Release v1.9.0",
+          "https://github.com/newton-physics/newton/releases/tag/v1.9.0"
+        ],
+        [
+          "GitHub",
+          "https://github.com/newton-physics/newton"
+        ],
+        [
+          "X launch",
+          "https://x.com/NVIDIARobotics/status/2135187364024664284"
+        ]
+      ],
+      "meta": "Dec 22 · NVIDIA / Newton Physics · open-source simulator",
+      "badges": [
+        [
+          "★ 6,228 GitHub stars",
+          "https://github.com/newton-physics/newton",
+          "gh"
+        ],
+        [
+          "♥ 820 likes · 37,906 views on X · @NVIDIARobotics",
+          "https://x.com/NVIDIARobotics/status/2135187364024664284",
+          "x"
+        ],
+        [
+          "Open-source release",
+          "https://github.com/newton-physics/newton/releases/tag/v1.9.0",
+          "code"
+        ]
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "World Models / 3D / SLAM",
+      "items": [
+        {
+          "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+          "url": "https://dekuliutesla.github.io/delta3r.github.io/",
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.31363.png",
+          "img_alt": "Delta3R paper thumbnail",
+          "caption": "Delta3R streaming 3D reconstruction (HF Daily Papers thumbnail)",
+          "body": "CASIA's <a href=\"https://dekuliutesla.github.io/delta3r.github.io/\">Delta3R</a> (<a href=\"https://arxiv.org/abs/2612.31363\">arXiv:2612.31363</a>, <a href=\"https://huggingface.co/papers/2612.31363\">HF Daily Papers</a>) introduces a delta-memory representation for online streaming 3D reconstruction from video, preserving both long- and short-range geometric evidence with bounded memory and per-frame compute while limiting drift over long trajectories.",
+          "refs": [
+            [
+              "Project page",
+              "https://dekuliutesla.github.io/delta3r.github.io/"
+            ],
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.31363"
+            ],
+            [
+              "HF Papers",
+              "https://huggingface.co/papers/2612.31363"
+            ]
+          ],
+          "meta": "Dec 21 · CASIA · streaming 3D reconstruction",
+          "badges": [
+            [
+              "▲ 85 HF upvotes",
+              "https://huggingface.co/papers/2612.31363",
+              "hf"
+            ]
+          ]
+        },
+        {
+          "title": "Angelo 3.2: open-source Blender 5.3.1 fork with native 3D Gaussian Splatting, B-Rep CAD & engine Live-Link",
+          "url": "https://github.com/call-me-sensei-app/angelo",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135003035244142592/img/K6RZciHS9bZBwlwY.jpg",
+          "img_alt": "Angelo 3.2 open-source Blender fork with 3DGS and CAD",
+          "caption": "Angelo 3.2 native 3DGS, CAD and Live-Link suite (X thumbnail, @juminoz)",
+          "body": "<a href=\"https://github.com/call-me-sensei-app/angelo\">Angelo 3.2</a> (<a href=\"https://x.com/juminoz/status/2135004079701275063\">X launch</a>) forks Blender 5.3.1 to bundle native 3D Gaussian Splatting (crop, prune, Principled BSDF relighting, Splat ↔ Mesh), OpenCASCADE 8.0 parametric B-Rep/NURBS CAD (STEP/IGES/3DM), and two-way Unreal/Unity/Godot Live-Link at 458 MiB on disk (52% smaller than stock Blender's 953 MiB) with 1.46× faster EEVEE Metal and 21% faster startup.",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/call-me-sensei-app/angelo"
+            ],
+            [
+              "X thread",
+              "https://x.com/juminoz/status/2135004079701275063"
+            ]
+          ],
+          "meta": "Dec 21 · @juminoz · GPL open-source 3DGS + CAD suite",
+          "badges": [
+            [
+              "♥ 664 likes · 47,345 views on X · @juminoz",
+              "https://x.com/juminoz/status/2135004079701275063",
+              "x"
+            ],
+            [
+              "★ 639 GitHub stars",
+              "https://github.com/call-me-sensei-app/angelo",
+              "gh"
+            ],
+            [
+              "Open-source GPL",
+              "https://github.com/call-me-sensei-app/angelo",
+              "code"
+            ]
+          ]
+        },
+        {
+          "title": "LLScenes: 1,000+ high-fidelity editable 3D scenes modeled agentically from real-world scans",
+          "url": "https://lllab.org/project/llscenes",
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.34577.png",
+          "img_alt": "LLScenes paper thumbnail",
+          "caption": "LLScenes agentically modeled editable 3D scenes (HF Daily Papers thumbnail)",
+          "body": "LLLab's <a href=\"https://lllab.org/project/llscenes\">LLScenes</a> (<a href=\"https://arxiv.org/abs/2612.34577\">arXiv:2612.34577</a>, <a href=\"https://github.com/lllab-org/llscenes\">GitHub</a>) releases editable 3D scenes reconstructed agentically from real-world image scans—starting with 1,000 outdoor scenes from DL3DV—designed to reproduce captured views while serving directly as starting points for physical simulation.",
+          "refs": [
+            [
+              "Project page",
+              "https://lllab.org/project/llscenes"
+            ],
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.34577"
+            ],
+            [
+              "GitHub",
+              "https://github.com/lllab-org/llscenes"
+            ],
+            [
+              "HF Papers",
+              "https://huggingface.co/papers/2612.34577"
+            ]
+          ],
+          "meta": "Dec 22 · LLLab · 3D scene dataset for physical sim",
+          "badges": [
+            [
+              "▲ 43 HF upvotes",
+              "https://huggingface.co/papers/2612.34577",
+              "hf"
+            ],
+            [
+              "★ 15 GitHub stars",
+              "https://github.com/lllab-org/llscenes",
+              "gh"
+            ],
+            [
+              "Open-source code",
+              "https://github.com/lllab-org/llscenes",
+              "code"
+            ]
+          ]
+        },
+        {
+          "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+          "url": "https://actionmeshv2.rsabathier.com/",
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29558.png",
+          "img_alt": "ActionMeshV2 paper thumbnail",
+          "caption": "ActionMeshV2 self-supervised 3D shape factorization for 4D generation (HF Daily Papers thumbnail)",
+          "body": "AI at Meta's <a href=\"https://actionmeshv2.rsabathier.com/\">ActionMeshV2</a> (<a href=\"https://arxiv.org/abs/2612.29558\">arXiv:2612.29558</a>, <a href=\"https://github.com/facebookresearch/ActionMeshV2\">GitHub</a>) factorizes static 3D asset identity from temporal motion via self-supervision, avoiding per-frame 3D latent regeneration so long 4D animations stay fast without degrading asset geometry.",
+          "refs": [
+            [
+              "Project page",
+              "https://actionmeshv2.rsabathier.com/"
+            ],
+            [
+              "GitHub",
+              "https://github.com/facebookresearch/ActionMeshV2"
+            ],
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.29558"
+            ],
+            [
+              "HF Papers",
+              "https://huggingface.co/papers/2612.29558"
+            ]
+          ],
+          "meta": "Dec 21 · AI at Meta · 4D generation",
+          "badges": [
+            [
+              "★ 269 GitHub stars",
+              "https://github.com/facebookresearch/ActionMeshV2",
+              "gh"
+            ],
+            [
+              "▲ 11 HF upvotes",
+              "https://huggingface.co/papers/2612.29558",
+              "hf"
+            ],
+            [
+              "Open-source code",
+              "https://github.com/facebookresearch/ActionMeshV2",
+              "code"
+            ]
+          ]
+        },
+        {
+          "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+          "url": "https://wang-pengfei.github.io/WorldMirror3_page/",
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.30758.png",
+          "img_alt": "WorldMirror 3 paper thumbnail",
+          "caption": "WorldMirror 3 geometry-aware sparse attention for large-scale 3D reconstruction (HF Daily Papers thumbnail)",
+          "body": "Hong Kong Polytechnic University's <a href=\"https://wang-pengfei.github.io/WorldMirror3_page/\">WorldMirror 3</a> (<a href=\"https://arxiv.org/abs/2612.30758\">arXiv:2612.30758</a>, <a href=\"https://github.com/Wang-pengfei/WorldMirror-3\">GitHub</a>) replaces quadratic global attention in feed-forward reconstruction models like VGGT with geometry-aware sparse attention, scaling accuracy and efficiency to large-scale multi-view scenes.",
+          "refs": [
+            [
+              "Project page",
+              "https://wang-pengfei.github.io/WorldMirror3_page/"
+            ],
+            [
+              "GitHub",
+              "https://github.com/Wang-pengfei/WorldMirror-3"
+            ],
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.30758"
+            ],
+            [
+              "HF Papers",
+              "https://huggingface.co/papers/2612.30758"
+            ]
+          ],
+          "meta": "Dec 21 · PolyU · feed-forward 3D reconstruction",
+          "badges": [
+            [
+              "★ 128 GitHub stars",
+              "https://github.com/Wang-pengfei/WorldMirror-3",
+              "gh"
+            ],
+            [
+              "▲ 23 HF upvotes",
+              "https://huggingface.co/papers/2612.30758",
+              "hf"
+            ],
+            [
+              "Open-source code",
+              "https://github.com/Wang-pengfei/WorldMirror-3",
+              "code"
+            ]
+          ]
+        },
+        {
+          "title": "AutoCOLMAP: LLM agentic harness for tuning COLMAP's ~100 SfM parameters for 3DGS",
+          "url": "https://arxiv.org/abs/2612.25372",
+          "img": "https://pbs.twimg.com/media/HaFMjnUbwAAfSU0.jpg",
+          "img_alt": "AutoCOLMAP agentic SfM tuning for 3D Gaussian Splatting",
+          "caption": "AutoCOLMAP diagnosing captures and tuning COLMAP SfM hyperparameters (X, @genrobotics_ai)",
+          "body": "General Robotics and Purdue University introduced <a href=\"https://arxiv.org/abs/2612.25372\">AutoCOLMAP</a> (<a href=\"https://x.com/genrobotics_ai/status/2135071879484620846\">X thread</a>), an agentic LLM harness that diagnoses each scene capture and tunes COLMAP's roughly 100 feature-extraction, matching and incremental-mapping parameters instead of relying on brittle defaults for 3D Gaussian Splatting and robot navigation maps.",
+          "refs": [
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.25372"
+            ],
+            [
+              "X thread",
+              "https://x.com/genrobotics_ai/status/2135071879484620846"
+            ]
+          ],
+          "meta": "Dec 21 · General Robotics & Purdue · agentic SfM / 3DGS",
+          "badges": [
+            [
+              "♥ 82 likes · 3,958 views on X · @genrobotics_ai",
+              "https://x.com/genrobotics_ai/status/2135071879484620846",
+              "x"
+            ]
+          ]
+        },
+        {
+          "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+          "url": "https://spatial-agi.github.io/",
+          "body": "A comprehensive survey on <a href=\"https://spatial-agi.github.io/\">Spatial Intelligence</a> (<a href=\"https://arxiv.org/abs/2612.31362\">arXiv:2612.31362</a>) paired with the curated <a href=\"https://github.com/spatial-agi/awesome-spatial-intelligence\">awesome-spatial-intelligence</a> repo, mapping embodied perception, 3D scene representation, world models and spatial reasoning architectures.",
+          "refs": [
+            [
+              "Project page",
+              "https://spatial-agi.github.io/"
+            ],
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.31362"
+            ],
+            [
+              "GitHub",
+              "https://github.com/spatial-agi/awesome-spatial-intelligence"
+            ],
+            [
+              "HF Papers",
+              "https://huggingface.co/papers/2612.31362"
+            ]
+          ],
+          "meta": "Dec 22 · survey + curated repo",
+          "badges": [
+            [
+              "▲ 34 HF upvotes",
+              "https://huggingface.co/papers/2612.31362",
+              "hf"
+            ],
+            [
+              "★ 23 GitHub stars",
+              "https://github.com/spatial-agi/awesome-spatial-intelligence",
+              "gh"
+            ]
+          ]
+        },
+        {
+          "title": "WorldFlow & StateFlow: representation-space video world states and out-of-sight state evolution",
+          "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+          "body": "Two complementary video world-model papers landed back-to-back: KlingAI Research's <a href=\"https://tianxingwu.github.io/pages/WorldFlow/\">WorldFlow (States Before Pixels)</a> (<a href=\"https://arxiv.org/abs/2612.35523\">arXiv:2612.35523</a>, <a href=\"https://github.com/KlingAIResearch/WorldFlow\">GitHub</a>) generates spatiotemporal world states in representation space before decoding pixels, while Adobe's <a href=\"https://sihuiji.github.io/StateFlow.github.io/\">StateFlow</a> (<a href=\"https://arxiv.org/abs/2612.31529\">arXiv:2612.31529</a>) explicitly models how previously observed objects evolve while out of sight.",
+          "refs": [
+            [
+              "WorldFlow",
+              "https://tianxingwu.github.io/pages/WorldFlow/"
+            ],
+            [
+              "WorldFlow GitHub",
+              "https://github.com/KlingAIResearch/WorldFlow"
+            ],
+            [
+              "StateFlow",
+              "https://sihuiji.github.io/StateFlow.github.io/"
+            ],
+            [
+              "StateFlow arXiv",
+              "https://arxiv.org/abs/2612.31529"
+            ]
+          ],
+          "meta": "Dec 22–23 · KlingAI Research & Adobe · video world models",
+          "badges": [
+            [
+              "★ 14 GitHub stars (WorldFlow)",
+              "https://github.com/KlingAIResearch/WorldFlow",
+              "gh"
+            ],
+            [
+              "▲ 9 HF upvotes (WorldFlow)",
+              "https://huggingface.co/papers/2612.35523",
+              "hf"
+            ],
+            [
+              "▲ 8 HF upvotes (StateFlow)",
+              "https://huggingface.co/papers/2612.31529",
+              "hf"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "VLAs & Robot Policies",
+      "items": [
+        {
+          "title": "OpenAI GPT-Ada (Voyager): general multimodal model controls real robots without action heads or teleop data",
+          "url": "https://openai.com/index/voyager/",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135011539891683328/img/06OEGCaJq395tpe4.jpg",
+          "img_alt": "OpenAI GPT-Ada real-robot manipulation demo",
+          "caption": "GPT-Ada controlling a real robot on household and manufacturing tasks (X thumbnail, @OpenAI)",
+          "body": "OpenAI launched its <a href=\"https://openai.com/index/voyager/\">Voyager</a> early-access program with <a href=\"https://deploymentsafety.openai.com/gpt-ada\">GPT-Ada</a>, demonstrating <a href=\"https://x.com/OpenAI/status/2135014457265009092\">general-purpose robot control</a> without large-scale teleop datasets or separate action heads. According to <a href=\"https://robottoday.com/industry-briefing/openai-s-gpt-ada-robot-results-challenge-the-case-for-specialized-embodied-ai-models/21061\">reported benchmarks</a>, GPT-Ada hit 60.8% on BEHAVIOR-1K 2026 (vs. 40.4% for GPT-6.3 Astra), 83.1 vs. 62.7 on OpenAI's internal real-robot suite, 58.4 on RoboColiseum II, and <a href=\"https://x.com/TheHumanoidHub/status/2135145554661593091\">improved from missing 12/59 piano notes to playing all 59 cleanly in under 20 minutes</a> from verbal feedback.",
+          "refs": [
+            [
+              "OpenAI Voyager",
+              "https://openai.com/index/voyager/"
+            ],
+            [
+              "System Card",
+              "https://deploymentsafety.openai.com/gpt-ada"
+            ],
+            [
+              "X demo",
+              "https://x.com/OpenAI/status/2135014457265009092"
+            ],
+            [
+              "Benchmark recap",
+              "https://robottoday.com/industry-briefing/openai-s-gpt-ada-robot-results-challenge-the-case-for-specialized-embodied-ai-models/21061"
+            ]
+          ],
+          "meta": "Dec 21 · OpenAI · frontier model for robotics",
+          "badges": [
+            [
+              "♥ 5,581 likes · 1.51M views on X · @OpenAI",
+              "https://x.com/OpenAI/status/2135014457265009092",
+              "x"
+            ],
+            [
+              "♥ 205 likes · 11,966 views on X · @TheHumanoidHub",
+              "https://x.com/TheHumanoidHub/status/2135145554661593091",
+              "x"
+            ]
+          ]
+        },
+        {
+          "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+          "url": "https://simon-agentic-humanoid.github.io/",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135362523289575426/img/ge1FxGfwlKbBs2x5.jpg",
+          "img_alt": "SIMON humanoid opening a fridge and self-correcting via executable code",
+          "caption": "SIMON humanoid rewriting its own motion code after closed-loop physical verification (X thumbnail, @RunpeiDong)",
+          "body": "Amazon Frontier AI & Robotics' <a href=\"https://simon-agentic-humanoid.github.io/\">SIMON</a> (<a href=\"https://arxiv.org/abs/2612.35514\">arXiv:2612.35514</a>, <a href=\"https://x.com/RunpeiDong/status/2135362720912523702\">X demo</a>) expresses high-DoF whole-body humanoid motion as editable executable code, letting coding agents diagnose physical execution bugs—like accidentally closing a fridge it just opened—and rewrite the motion code through closed-loop verification without updating a single neural weight.",
+          "refs": [
+            [
+              "Project page",
+              "https://simon-agentic-humanoid.github.io/"
+            ],
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.35514"
+            ],
+            [
+              "HF Papers",
+              "https://huggingface.co/papers/2612.35514"
+            ],
+            [
+              "X thread",
+              "https://x.com/RunpeiDong/status/2135362720912523702"
+            ]
+          ],
+          "meta": "Dec 22–23 · Amazon Frontier AI & Robotics · agentic humanoid motion",
+          "badges": [
+            [
+              "♥ 178 likes · 14,419 views on X · @RunpeiDong",
+              "https://x.com/RunpeiDong/status/2135362720912523702",
+              "x"
+            ],
+            [
+              "▲ 33 HF upvotes",
+              "https://huggingface.co/papers/2612.35514",
+              "hf"
+            ]
+          ]
+        },
+        {
+          "title": "Keep Moving, Robot (AsyncRUA): asynchronous execution for native Robot-Use Agents",
+          "url": "https://suhzhang.github.io/AsyncRUA/",
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.35234.png",
+          "img_alt": "Keep Moving, Robot AsyncRUA paper thumbnail",
+          "caption": "AsyncRUA asynchronous Robot-Use Agent loop (HF Daily Papers thumbnail)",
+          "body": "National University of Singapore's <a href=\"https://suhzhang.github.io/AsyncRUA/\">Keep Moving, Robot (AsyncRUA)</a> (<a href=\"https://arxiv.org/abs/2612.35234\">arXiv:2612.35234</a>, <a href=\"https://github.com/SuhZhang/AsyncRUA\">GitHub</a>) eliminates the stop-and-wait bottleneck of synchronous VLM Robot-Use Agents, decoupling slow VLM inference from continuous end-effector execution so robots keep moving fluidly between commands.",
+          "refs": [
+            [
+              "Project page",
+              "https://suhzhang.github.io/AsyncRUA/"
+            ],
+            [
+              "GitHub",
+              "https://github.com/SuhZhang/AsyncRUA"
+            ],
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.35234"
+            ],
+            [
+              "HF Papers",
+              "https://huggingface.co/papers/2612.35234"
+            ]
+          ],
+          "meta": "Dec 22 · NUS · asynchronous Robot-Use Agent",
+          "badges": [
+            [
+              "▲ 41 HF upvotes",
+              "https://huggingface.co/papers/2612.35234",
+              "hf"
+            ],
+            [
+              "★ 37 GitHub stars",
+              "https://github.com/SuhZhang/AsyncRUA",
+              "gh"
+            ],
+            [
+              "Open-source code",
+              "https://github.com/SuhZhang/AsyncRUA",
+              "code"
+            ]
+          ]
+        },
+        {
+          "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+          "url": "https://dagroup-pku.github.io/SwiftWAM/",
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29342.png",
+          "img_alt": "SwiftWAM paper thumbnail",
+          "caption": "SwiftWAM rolling multi-horizon latent world-action model (HF Daily Papers thumbnail)",
+          "body": "Peking University's <a href=\"https://dagroup-pku.github.io/SwiftWAM/\">SwiftWAM</a> (<a href=\"https://arxiv.org/abs/2612.29342\">arXiv:2612.29342</a>, <a href=\"https://github.com/DAGroup-PKU/SwiftWAM\">GitHub</a>) trains compact rolling multi-horizon latent world-action models from scratch for real-time manipulation—avoiding multi-billion-parameter pretrained video/VLM backbones while preserving fast, closed-loop execution.",
+          "refs": [
+            [
+              "Project page",
+              "https://dagroup-pku.github.io/SwiftWAM/"
+            ],
+            [
+              "GitHub",
+              "https://github.com/DAGroup-PKU/SwiftWAM"
+            ],
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.29342"
+            ],
+            [
+              "HF Papers",
+              "https://huggingface.co/papers/2612.29342"
+            ]
+          ],
+          "meta": "Dec 22 · DAGroup-PKU · real-time world-action model",
+          "badges": [
+            [
+              "▲ 34 HF upvotes",
+              "https://huggingface.co/papers/2612.29342",
+              "hf"
+            ],
+            [
+              "★ 4 GitHub stars",
+              "https://github.com/DAGroup-PKU/SwiftWAM",
+              "gh"
+            ],
+            [
+              "Open-source code",
+              "https://github.com/DAGroup-PKU/SwiftWAM",
+              "code"
+            ]
+          ]
+        },
+        {
+          "title": "Native-RUA: Learning to Use Robots Beyond Short-Horizon Action Policies",
+          "url": "https://wzdthu.github.io/NativeRUA/",
+          "body": "Riemann Dynamics' <a href=\"https://wzdthu.github.io/NativeRUA/\">Native-RUA</a> (<a href=\"https://arxiv.org/abs/2612.28879\">arXiv:2612.28879</a>, <a href=\"https://github.com/WZDTHU/NativeRUA\">GitHub</a>) extends pretrained VLMs into native Robot-Use Agents that pair precise motion control with explicit plan revision when scenes change or an execution step fails—bridging short-horizon VLAs/WAMs and long-horizon reasoning.",
+          "refs": [
+            [
+              "Project page",
+              "https://wzdthu.github.io/NativeRUA/"
+            ],
+            [
+              "GitHub",
+              "https://github.com/WZDTHU/NativeRUA"
+            ],
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.28879"
+            ],
+            [
+              "HF Papers",
+              "https://huggingface.co/papers/2612.28879"
+            ]
+          ],
+          "meta": "Dec 21 · Riemann Dynamics · native Robot-Use Agent",
+          "badges": [
+            [
+              "▲ 21 HF upvotes",
+              "https://huggingface.co/papers/2612.28879",
+              "hf"
+            ],
+            [
+              "★ 13 GitHub stars",
+              "https://github.com/WZDTHU/NativeRUA",
+              "gh"
+            ],
+            [
+              "Open-source code",
+              "https://github.com/WZDTHU/NativeRUA",
+              "code"
+            ]
+          ]
+        },
+        {
+          "title": "Datum-4B: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+          "url": "https://bennidict23.github.io/Datum-4B/",
+          "body": "The University of Hong Kong's <a href=\"https://bennidict23.github.io/Datum-4B/\">Datum-4B</a> (<a href=\"https://arxiv.org/abs/2612.35146\">arXiv:2612.35146</a>, <a href=\"https://github.com/bennidict23/Datum-4B\">GitHub</a>) investigates lightweight post-training recipes for turning compact 4B open-weight VLMs into native Robot-Use Agents that output text robot commands directly from images, robot state and instructions—contrasting with 27B online-RL setups like PEAR.",
+          "refs": [
+            [
+              "Project page",
+              "https://bennidict23.github.io/Datum-4B/"
+            ],
+            [
+              "GitHub",
+              "https://github.com/bennidict23/Datum-4B"
+            ],
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.35146"
+            ],
+            [
+              "HF Papers",
+              "https://huggingface.co/papers/2612.35146"
+            ]
+          ],
+          "meta": "Dec 22 · HKU · 4B open-weight Robot-Use Agent",
+          "badges": [
+            [
+              "★ 22 GitHub stars",
+              "https://github.com/bennidict23/Datum-4B",
+              "gh"
+            ],
+            [
+              "▲ 15 HF upvotes",
+              "https://huggingface.co/papers/2612.35146",
+              "hf"
+            ],
+            [
+              "Open-source code",
+              "https://github.com/bennidict23/Datum-4B",
+              "code"
+            ]
+          ]
+        },
+        {
+          "title": "NVIDIA Microduck Vision Agent: Cosmos + Nemotron Bolt running locally on Jetson Orin Nano & Isaac Sim",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135071743010070528/img/1mPre9i43QflNu8z.jpg",
+          "img_alt": "Microduck vision agent walking to a blue ball with Cosmos and Nemotron Bolt",
+          "caption": "Prompt-to-action Microduck agent running Cosmos + Nemotron Bolt locally on Jetson Orin Nano (X thumbnail, @NVIDIARobotics)",
+          "body": "NVIDIA and Hugging Face published a new <a href=\"https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck\">from-prompt-to-action tutorial</a> (<a href=\"https://x.com/NVIDIARobotics/status/2135071764832977218\">X demo</a>) pairing NVIDIA Cosmos and Nemotron Bolt locally on a Jetson Orin Nano to drive the open-source Microduck biped from natural-language prompts like \"Walk to the blue ball,\" with full reset-and-iterate testing in Isaac Sim.",
+          "refs": [
+            [
+              "HF Blog Tutorial",
+              "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+            ],
+            [
+              "X demo",
+              "https://x.com/NVIDIARobotics/status/2135071764832977218"
+            ]
+          ],
+          "meta": "Dec 21 · NVIDIA + Hugging Face · edge VLM robot control",
+          "badges": [
+            [
+              "♥ 376 likes · 16,314 views on X · @NVIDIARobotics",
+              "https://x.com/NVIDIARobotics/status/2135071764832977218",
+              "x"
+            ],
+            [
+              "Open tutorial",
+              "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+              "code"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Sim & Robot Learning / Data",
+      "items": [
+        {
+          "title": "Figure \"The Loop\": 400 autonomous F.03 humanoids running continuous fleet-scale real-world RL",
+          "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135403280939294721/img/xCf_G6YdCkxYRreM.jpg",
+          "img_alt": "Figure The Loop 400 humanoid fleet-scale RL facility",
+          "caption": "400 F.03 humanoids at home-style sink and dishwasher stations inside Figure's The Loop (X thumbnail, @Figure_robot)",
+          "body": "Figure's <a href=\"https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale\">The Loop</a> (<a href=\"https://x.com/Figure_robot/status/2135405145169047564\">X video</a>) operates 400 F.03 humanoids around the clock at home-style sink and dishwasher stations to study fleet-scale real-world reinforcement learning: every 5 minutes the entire fleet uploads successes and failures, fine-tunes Figure's largest models, and pushes updated policies back OTA.",
+          "refs": [
+            [
+              "Write-up",
+              "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+            ],
+            [
+              "X video",
+              "https://x.com/Figure_robot/status/2135405145169047564"
+            ]
+          ],
+          "meta": "Dec 22 · Figure · real-world fleet RL",
+          "badges": [
+            [
+              "♥ 21,010 likes · 2.98M views on X · @Figure_robot",
+              "https://x.com/Figure_robot/status/2135405145169047564",
+              "x"
+            ],
+            [
+              "♥ 402 likes · 35,066 views on X · @TheHumanoidHub",
+              "https://x.com/TheHumanoidHub/status/2135413969334776216",
+              "x"
+            ]
+          ]
+        },
+        {
+          "title": "NVIDIA Newton 1.9: faster vision & tactile sim, electrical actuators, ViewerGL inspector & MuJoCo 4.1 flexes",
+          "url": "https://github.com/newton-physics/newton/releases/tag/v1.9.0",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135187351919796224/img/CZDb-IMxQZdSwYtU.jpg",
+          "img_alt": "NVIDIA Newton 1.9 physics simulation update",
+          "caption": "Newton 1.9 faster vision/tactile sim and actuator updates (X thumbnail, @NVIDIARobotics)",
+          "body": "<a href=\"https://github.com/newton-physics/newton/releases/tag/v1.9.0\">Newton v1.9.0</a> (<a href=\"https://x.com/NVIDIARobotics/status/2135187364024664284\">@NVIDIARobotics announcement</a>) makes a docked inspection workspace the default ViewerGL UI, adds experimental electrical actuator models (motors + shared power supplies), speeds up vision/tactile simulation and model initialization, and upgrades to MuJoCo 4.1 so <code>SolverMuJoCo</code> simulates deformables as flexes alongside rigid bodies.",
+          "refs": [
+            [
+              "Release v1.9.0",
+              "https://github.com/newton-physics/newton/releases/tag/v1.9.0"
+            ],
+            [
+              "GitHub",
+              "https://github.com/newton-physics/newton"
+            ],
+            [
+              "X post",
+              "https://x.com/NVIDIARobotics/status/2135187364024664284"
+            ]
+          ],
+          "meta": "Dec 22 · NVIDIA / Newton Physics · GPU physics engine",
+          "badges": [
+            [
+              "★ 6,228 GitHub stars",
+              "https://github.com/newton-physics/newton",
+              "gh"
+            ],
+            [
+              "♥ 820 likes · 37,906 views on X · @NVIDIARobotics",
+              "https://x.com/NVIDIARobotics/status/2135187364024664284",
+              "x"
+            ],
+            [
+              "Open-source release",
+              "https://github.com/newton-physics/newton/releases/tag/v1.9.0",
+              "code"
+            ]
+          ]
+        },
+        {
+          "title": "NVIDIA Isaac Lab 3.1: up to 13× faster compiled MDPs, 14× Newton OptiX rendering, hydroelastic tactile & RTX LiDAR",
+          "url": "https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0",
+          "body": "<a href=\"https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0\">Isaac Lab v3.1.0</a> ships experimental compiled MDPs (up to 13× faster MDP execution), Newton OptiX camera rendering (up to 14× higher rendering throughput), heterogeneous tasks and evaluation, neural dynamics models for simulation, foveated cameras, hydroelastic tactile sensing, standalone RTX LiDAR, kit-less XR teleoperation, and native RSL-RL SAC.",
+          "refs": [
+            [
+              "Release v3.1.0",
+              "https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0"
+            ],
+            [
+              "GitHub",
+              "https://github.com/isaac-sim/IsaacLab"
+            ]
+          ],
+          "meta": "Dec 19 · NVIDIA · robot learning framework",
+          "badges": [
+            [
+              "★ 8,939 GitHub stars",
+              "https://github.com/isaac-sim/IsaacLab",
+              "gh"
+            ],
+            [
+              "Open-source release",
+              "https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0",
+              "code"
+            ]
+          ]
+        },
+        {
+          "title": "Genesis v1.7.0: batched GPU motion planner with continuous-time collision certification & overhauled non-convex collision",
+          "url": "https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.7.0",
+          "body": "<a href=\"https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.7.0\">Genesis v1.7.0</a> introduces a batched, GPU-first motion planner for joint-space and Cartesian goals with continuous-time collision certification, an end-to-end overhaul of non-convex rigid collision (robust mesh preprocessing + faster, lower-memory narrowphase), and a redesigned sensor framework with faster CPU/GPU stepping and full sensor preservation across exports and checkpoints.",
+          "refs": [
+            [
+              "Release v1.7.0",
+              "https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.7.0"
+            ],
+            [
+              "GitHub",
+              "https://github.com/Genesis-Embodied-AI/genesis-world"
+            ]
+          ],
+          "meta": "Dec 19 · Genesis Embodied AI · GPU physics & motion planning",
+          "badges": [
+            [
+              "★ 30,512 GitHub stars",
+              "https://github.com/Genesis-Embodied-AI/genesis-world",
+              "gh"
+            ],
+            [
+              "Open-source release",
+              "https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.7.0",
+              "code"
+            ]
+          ]
+        },
+        {
+          "title": "Project SuperDex v1.2 + SuperDex Lab: open-source contact-rich dexterous simulator & RL policy trainer",
+          "url": "https://projectsuperdex.com/news/whats-new-in-superdex-1-2-0/",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135139072838643712/img/q0T2TaSKKxR6ck49.jpg",
+          "img_alt": "Project SuperDex 1.2 dexterous manipulation contact simulator",
+          "caption": "SuperDex 1.2 simulating non-convex links, soft fingertips and M4 threads with live browser RL policies (X thumbnail, @ForrestTheWoods)",
+          "body": "<a href=\"https://projectsuperdex.com/news/whats-new-in-superdex-1-2-0/\">SuperDex 1.2</a> (<a href=\"https://x.com/ForrestTheWoods/status/2135139168758239315\">X launch</a>) targets the hard contact physics behind dexterous hands like the Wuji Hand—M4 screw threads, concave links, soft deformable pads/fingertips and latching connectors—adding SuperDex Lab to train and evaluate RL policies, sleeping islands for speed, and interactive trained policies running live in the browser.",
+          "refs": [
+            [
+              "Release notes",
+              "https://projectsuperdex.com/news/whats-new-in-superdex-1-2-0/"
+            ],
+            [
+              "X demo",
+              "https://x.com/ForrestTheWoods/status/2135139168758239315"
+            ]
+          ],
+          "meta": "Dec 21 · Project SuperDex · contact-rich dexterous sim",
+          "badges": [
+            [
+              "♥ 43 likes · 2,408 views on X · @ForrestTheWoods",
+              "https://x.com/ForrestTheWoods/status/2135139168758239315",
+              "x"
+            ],
+            [
+              "Open-source + browser demo",
+              "https://projectsuperdex.com/news/whats-new-in-superdex-1-2-0/",
+              "code"
+            ]
+          ]
+        },
+        {
+          "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+          "url": "https://cyw-3d.github.io/projects/CoSiT/",
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.34071.png",
+          "img_alt": "CoSiT paper thumbnail",
+          "caption": "CoSiT Real-to-Sim-to-Real manipulation pipeline (HF Daily Papers thumbnail)",
+          "body": "Nanyang Technological University's <a href=\"https://cyw-3d.github.io/projects/CoSiT/\">CoSiT</a> (<a href=\"https://arxiv.org/abs/2612.34071\">arXiv:2612.34071</a>, <a href=\"https://github.com/cyw-3d/CoSiT\">GitHub</a>) builds a Real-to-Sim-to-Real loop where an agent constructs simulation twins, evolves its policy across varied simulated trials, and transfers the resulting trial record back onto real hardware to avoid costly physical trial-and-error.",
+          "refs": [
+            [
+              "Project page",
+              "https://cyw-3d.github.io/projects/CoSiT/"
+            ],
+            [
+              "GitHub",
+              "https://github.com/cyw-3d/CoSiT"
+            ],
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.34071"
+            ],
+            [
+              "HF Papers",
+              "https://huggingface.co/papers/2612.34071"
+            ]
+          ],
+          "meta": "Dec 22 · NTU · Real2Sim2Real manipulation",
+          "badges": [
+            [
+              "▲ 39 HF upvotes",
+              "https://huggingface.co/papers/2612.34071",
+              "hf"
+            ],
+            [
+              "★ 12 GitHub stars",
+              "https://github.com/cyw-3d/CoSiT",
+              "gh"
+            ],
+            [
+              "Open-source code",
+              "https://github.com/cyw-3d/CoSiT",
+              "code"
+            ]
+          ]
+        },
+        {
+          "title": "Embodied Studio: agent-driven physics task generation & automatic scoring for Robot-Use Agents",
+          "url": "https://ys-imtech.github.io/projects/EmbodiedStudio/",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135484365769764864/img/DBeZSUQ0Sqyp6VD_.jpg",
+          "img_alt": "Embodied Studio task generation into physics simulation",
+          "caption": "Embodied Studio turning natural-language task descriptions into scored physics sims (X thumbnail, @ShaotengLiu)",
+          "body": "Adobe's open-source <a href=\"https://ys-imtech.github.io/projects/EmbodiedStudio/\">Embodied Studio</a> (<a href=\"https://arxiv.org/abs/2612.33569\">arXiv:2612.33569</a>, <a href=\"https://github.com/YS-IMTech/EmbodiedStudio\">GitHub</a>, <a href=\"https://x.com/ShaotengLiu/status/2135484606724116677\">X demo</a>) tackles benchmark saturation for MLLM Robot-Use Agents by converting natural-language task descriptions into executable physics-based robot simulations with automatic scoring.",
+          "refs": [
+            [
+              "Project page",
+              "https://ys-imtech.github.io/projects/EmbodiedStudio/"
+            ],
+            [
+              "GitHub",
+              "https://github.com/YS-IMTech/EmbodiedStudio"
+            ],
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.33569"
+            ],
+            [
+              "X demo",
+              "https://x.com/ShaotengLiu/status/2135484606724116677"
+            ]
+          ],
+          "meta": "Dec 22 · Adobe · agentic sim benchmark generator",
+          "badges": [
+            [
+              "♥ 18 likes · 2,220 views on X · @ShaotengLiu",
+              "https://x.com/ShaotengLiu/status/2135484606724116677",
+              "x"
+            ],
+            [
+              "★ 10 GitHub stars",
+              "https://github.com/YS-IMTech/EmbodiedStudio",
+              "gh"
+            ],
+            [
+              "▲ 8 HF upvotes",
+              "https://huggingface.co/papers/2612.33569",
+              "hf"
+            ],
+            [
+              "Open-source code",
+              "https://github.com/YS-IMTech/EmbodiedStudio",
+              "code"
+            ]
+          ]
+        },
+        {
+          "title": "LabAtlas: benchmarking embodied AI for autonomous scientific experimentation",
+          "url": "https://csu-jpg.github.io/LabAtlas.github.io",
+          "body": "<a href=\"https://csu-jpg.github.io/LabAtlas.github.io\">LabAtlas</a> (<a href=\"https://arxiv.org/abs/2612.35038\">arXiv:2612.35038</a>, <a href=\"https://github.com/CSU-JPG/LabAtlas\">GitHub</a>) bridges computational AI scientists and physical self-driving labs with an open benchmark evaluating whether embodied agents can execute prescribed multi-step laboratory protocols.",
+          "refs": [
+            [
+              "Project page",
+              "https://csu-jpg.github.io/LabAtlas.github.io"
+            ],
+            [
+              "GitHub",
+              "https://github.com/CSU-JPG/LabAtlas"
+            ],
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.35038"
+            ],
+            [
+              "HF Papers",
+              "https://huggingface.co/papers/2612.35038"
+            ]
+          ],
+          "meta": "Dec 22 · Jinpeng Group · embodied science benchmark",
+          "badges": [
+            [
+              "★ 38 GitHub stars",
+              "https://github.com/CSU-JPG/LabAtlas",
+              "gh"
+            ],
+            [
+              "▲ 9 HF upvotes",
+              "https://huggingface.co/papers/2612.35038",
+              "hf"
+            ],
+            [
+              "Open-source code",
+              "https://github.com/CSU-JPG/LabAtlas",
+              "code"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Hardware & Sensors",
+      "items": [
+        {
+          "title": "X Square Robot XCOCOBOT + WALL-B: wheeled 7-axis bimanual manipulator with optional 3-finger dexterous hand",
+          "url": "https://x.com/XSquareRobot/status/2135298777929904190",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135295139996426240/img/wLy4Pu06qb0oz8A6.jpg",
+          "img_alt": "X Square Robot XCOCOBOT bimanual mobile manipulator",
+          "caption": "XCOCOBOT bimanual service robot powered by WALL-B (X thumbnail, @XSquareRobot)",
+          "body": "X Square Robot unveiled <a href=\"https://x.com/XSquareRobot/status/2135298777929904190\">XCOCOBOT</a> (<a href=\"https://x.com/DataChaz/status/2135306284106694817\">spec breakdown</a>), a wheeled service manipulator powered by its WALL-B embodied foundation model: dual 7-axis arms on a front-mounted lift reaching floors to shelves, an omnidirectional base that clears 60 cm doorways and 4 cm obstacles, BEV surround-view navigation, and an optional Three-Finger Dexterous Hand for small or deformable objects.",
+          "refs": [
+            [
+              "X launch",
+              "https://x.com/XSquareRobot/status/2135298777929904190"
+            ],
+            [
+              "Spec thread",
+              "https://x.com/DataChaz/status/2135306284106694817"
+            ]
+          ],
+          "meta": "Dec 22 · X Square Robot · bimanual mobile manipulator",
+          "badges": [
+            [
+              "♥ 186 likes · 53,937 views on X · @DataChaz",
+              "https://x.com/DataChaz/status/2135306284106694817",
+              "x"
+            ],
+            [
+              "♥ 64 likes · 109,414 views on X · @XSquareRobot",
+              "https://x.com/XSquareRobot/status/2135298777929904190",
+              "x"
+            ]
+          ]
+        },
+        {
+          "title": "Xapture Studio 01 (XS01) & DexHOI: 8-camera 400 Hz markerless rig and 11M-frame 3D dexterous hand-object dataset",
+          "url": "https://arxiv.org/abs/2611.39826",
+          "img": "https://pbs.twimg.com/media/HaI5VWUbIAA70Qh.jpg",
+          "img_alt": "Xapture Studio 01 8-camera 400 Hz hand-object capture rig and DexHOI dataset",
+          "caption": "Xapture Studio 01 400 Hz multi-view rig capturing markerless human dexterity for DexHOI (X, @futurelab_hec)",
+          "body": "<a href=\"https://x.com/futurelab_hec/status/2135344605130600548\">Xapture Studio 01 (XS01) and DexHOI</a> (<a href=\"https://arxiv.org/abs/2611.39826\">arXiv:2611.39826</a>) pair an 8-camera synchronized 400 Hz RGB capture platform with 11M frames across 17 dexterous manipulation tasks (including high-speed pen spinning), delivering millimeter-level 3D hand-object annotations every 2.5 ms without gloves or markers via SilHand (ICLR 2027).",
+          "refs": [
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2611.39826"
+            ],
+            [
+              "X thread",
+              "https://x.com/futurelab_hec/status/2135344605130600548"
+            ]
+          ],
+          "meta": "Dec 22 · FutureLab · 400 Hz capture rig + 11M-frame dataset",
+          "badges": [
+            [
+              "♥ 56 likes · 3,096 views on X · @futurelab_hec",
+              "https://x.com/futurelab_hec/status/2135344605130600548",
+              "x"
+            ]
+          ]
+        },
+        {
+          "title": "RoboSense Space Camera & Safety Airy 3D LiDAR: RGB-D spatial perception camera for robot learning",
+          "url": "https://roboticsandautomationnews.com/2026/12/23/robosense-to-unveil-3d-spatial-perception-camera-for-robot-learning-at-ces-2027/",
+          "img": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/RoboSense-1.png",
+          "img_alt": "RoboSense Space Camera 3D spatial perception sensor",
+          "caption": "RoboSense Space Camera RGB-D spatial perception sensor (Robotics & Automation News)",
+          "body": "Shenzhen LiDAR maker RoboSense announced it will unveil its next-generation <a href=\"https://roboticsandautomationnews.com/2026/12/23/robosense-to-unveil-3d-spatial-perception-camera-for-robot-learning-at-ces-2027/\">Space Camera</a> RGB-D sensor at CES 2027—built specifically for spatial data collection in robot learning and object/human perception during physical tasks—alongside its Safety Airy 3D LiDAR combining industrial safety monitoring, navigation and obstacle detection in one unit.",
+          "refs": [
+            [
+              "Report",
+              "https://roboticsandautomationnews.com/2026/12/23/robosense-to-unveil-3d-spatial-perception-camera-for-robot-learning-at-ces-2027/"
+            ]
+          ],
+          "meta": "Dec 23 · RoboSense · RGB-D camera & 3D LiDAR"
+        },
+        {
+          "title": "Futronic Next-Gen Humanoid Robot Actuator Lineup: automotive-grade modular actuators & FC100-B safety actuator",
+          "url": "https://www.prnewswire.com/news-releases/futronic-to-unveil-the-next-generation-humanoid-robot-actuator-lineup-for-the-first-time-at-ces-2027-302972621.html",
+          "img": "https://mmx.prnewswire.com/media/MS2057009/20261221000207EST_image_1.jpg?id=OA3139999&p=facebook",
+          "img_alt": "Futronic next-generation humanoid robot actuator lineup",
+          "caption": "Futronic modular humanoid robot actuator lineup for CES 2027 (PRNewswire)",
+          "body": "South Korean automotive actuator supplier Futronic announced its first <a href=\"https://www.prnewswire.com/news-releases/futronic-to-unveil-the-next-generation-humanoid-robot-actuator-lineup-for-the-first-time-at-ces-2027-302972621.html\">next-generation humanoid robot actuator lineup</a> for CES 2027, bringing automotive-grade precision manufacturing to modular humanoid joints—including its <a href=\"https://us.aving.net/news/articleView.html?idxno=55724\">FC100-B AI predictive safety actuator</a>.",
+          "refs": [
+            [
+              "PRNewswire",
+              "https://www.prnewswire.com/news-releases/futronic-to-unveil-the-next-generation-humanoid-robot-actuator-lineup-for-the-first-time-at-ces-2027-302972621.html"
+            ],
+            [
+              "FC100-B overview",
+              "https://us.aving.net/news/articleView.html?idxno=55724"
+            ]
+          ],
+          "meta": "Dec 21 · Futronic · humanoid actuators"
+        }
+      ]
+    }
+  ],
+  "footer": "Compiled December 23, 2026 (about 1:15 AM ET) for Latent Worlds DevRel from Hugging Face Daily Papers, arXiv, GitHub, X, Hacker News, YouTube, Reddit, LinkedIn, project pages and vendor/press releases; counts as fetched then. Hacker News and Reddit had no qualifying new Physical AI technical items this window."
+}
