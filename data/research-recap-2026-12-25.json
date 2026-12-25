@@ -1,0 +1,735 @@
+{
+  "kind": "research-recap",
+  "date": "2026-12-25",
+  "date_label": "Week of December 21–25, 2026",
+  "title": "Physical AI Research Weekly Recap — Dec 21–25, 2026",
+  "description": "Top 5 of the week: Figure \"The Loop\" (400-humanoid RL), OpenAI Voyager & GPT-Ada, NVIDIA Newton 1.9 & Isaac Lab 3.1, Angelo 3.2 (open-source Blender + 3DGS), and STRING World + STRING Agent.",
+  "og_image": "https://pbs.twimg.com/amplify_video_thumb/2135403280939294721/img/xCf_G6YdCkxYRreM.jpg",
+  "lede": "<strong>The week in papers and launches (Mon Dec 21 – Fri Dec 25):</strong> fleet-scale real-world RL (<a href=\"https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale\">Figure The Loop</a>), action-head-free robot control (<a href=\"https://x.com/OpenAI/status/2135014457265009092\">OpenAI GPT-Ada</a>), and a major simulation leap (<a href=\"https://github.com/newton-physics/newton/releases/tag/v1.9.0\">NVIDIA Newton 1.9</a>, <a href=\"https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0\">Isaac Lab 3.1</a>, <a href=\"https://github.com/google-deepmind/mujoco/releases/tag/4.2.0\">MuJoCo 4.2.0</a>). Daily editions this week: <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-21/research.html\">Mon Dec 21</a>, <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-23/research.html\">Wed Dec 23</a> and <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-25/research.html\">Fri Dec 25</a>.",
+  "top3_heading": "Top 5 of the week",
+  "top3": [
+    {
+      "title": "Figure \"The Loop\": real-world reinforcement learning at 400-humanoid fleet scale",
+      "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+      "body": "Figure unveiled <a href=\"https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale\">The Loop</a>, a dedicated fleet-scale real-world RL facility where <a href=\"https://x.com/Figure_robot/status/2135405145169047564\">400 autonomous F.03 humanoids</a> wash dishes and load dishwashers, uploading outcomes every 5 minutes to fine-tune and push updated policies OTA.",
+      "refs": [
+        [
+          "Write-up",
+          "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+        ],
+        [
+          "X launch",
+          "https://x.com/Figure_robot/status/2135405145169047564"
+        ],
+        [
+          "Wed Dec 23 edition",
+          "https://babtuna.github.io/physical-ai-roundups/2026-12-23/research.html"
+        ]
+      ],
+      "meta": "Wed Dec 23 · Figure · fleet-scale real-world RL",
+      "badges": [
+        [
+          "♥ 21,010 likes · 2.98M views on X · @Figure_robot",
+          "https://x.com/Figure_robot/status/2135405145169047564",
+          "x"
+        ],
+        [
+          "♥ 402 likes · 35,066 views on X · @TheHumanoidHub",
+          "https://x.com/TheHumanoidHub/status/2135413969334776216",
+          "x"
+        ]
+      ]
+    },
+    {
+      "title": "OpenAI Voyager & GPT-Ada: frontier general model controls real robots without action heads",
+      "url": "https://x.com/OpenAI/status/2135014457265009092",
+      "body": "OpenAI showed <a href=\"https://x.com/OpenAI/status/2135014457265009092\">GPT-Ada (Voyager)</a>, a general multimodal model controlling real robots directly without specialized action heads or teleoperation data, triggering a wave of Robot-Use Agent (RUA) follow-ups across the week.",
+      "refs": [
+        [
+          "X launch",
+          "https://x.com/OpenAI/status/2135014457265009092"
+        ],
+        [
+          "Wed Dec 23 edition",
+          "https://babtuna.github.io/physical-ai-roundups/2026-12-23/research.html"
+        ]
+      ],
+      "meta": "Wed Dec 23 · OpenAI · generalist robot control",
+      "badges": [
+        [
+          "♥ 5,581 likes · 1.51M views on X · @OpenAI",
+          "https://x.com/OpenAI/status/2135014457265009092",
+          "x"
+        ],
+        [
+          "♥ 205 likes · 11,966 views on X · @TheHumanoidHub",
+          "https://x.com/TheHumanoidHub/status/2135145554661593091",
+          "x"
+        ]
+      ]
+    },
+    {
+      "title": "NVIDIA Newton 1.9 & Isaac Lab 3.1: compiled MDPs, OptiX rendering, tactile sim & MJWarp",
+      "url": "https://github.com/newton-physics/newton/releases/tag/v1.9.0",
+      "body": "NVIDIA shipped <a href=\"https://github.com/newton-physics/newton/releases/tag/v1.9.0\">Newton 1.9</a> (faster vision & tactile sim, electrical actuators, docked ViewerGL, MuJoCo 4.1 flexes) alongside <a href=\"https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0\">Isaac Lab 3.1</a> (up to 13× faster compiled MDPs, 14× Newton OptiX rendering, hydroelastic tactile & RTX LiDAR).",
+      "refs": [
+        [
+          "Newton 1.9",
+          "https://github.com/newton-physics/newton/releases/tag/v1.9.0"
+        ],
+        [
+          "Isaac Lab 3.1",
+          "https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0"
+        ],
+        [
+          "X launch",
+          "https://x.com/NVIDIARobotics/status/2135187364024664284"
+        ]
+      ],
+      "meta": "Wed Dec 23 · NVIDIA · open-source sim stack",
+      "badges": [
+        [
+          "★ 8,939 GitHub stars (IsaacLab)",
+          "https://github.com/isaac-sim/IsaacLab",
+          "gh"
+        ],
+        [
+          "★ 6,228 GitHub stars (Newton)",
+          "https://github.com/newton-physics/newton",
+          "gh"
+        ],
+        [
+          "♥ 820 likes · 37,906 views on X · @NVIDIARobotics",
+          "https://x.com/NVIDIARobotics/status/2135187364024664284",
+          "x"
+        ]
+      ]
+    },
+    {
+      "title": "Angelo 3.2: open-source Blender 5.3.1 fork with native 3DGS, B-Rep CAD & engine Live-Link",
+      "url": "https://github.com/call-me-sensei-app/angelo",
+      "body": "<a href=\"https://github.com/call-me-sensei-app/angelo\">Angelo 3.2</a> (<a href=\"https://x.com/juminoz/status/2135004079701275063\">@juminoz</a>) brought native 3D Gaussian Splatting, B-Rep CAD modeling and real-time engine Live-Link directly into an open-source GPL Blender 5.3.1 fork.",
+      "refs": [
+        [
+          "GitHub",
+          "https://github.com/call-me-sensei-app/angelo"
+        ],
+        [
+          "X launch",
+          "https://x.com/juminoz/status/2135004079701275063"
+        ],
+        [
+          "Wed Dec 23 edition",
+          "https://babtuna.github.io/physical-ai-roundups/2026-12-23/research.html"
+        ]
+      ],
+      "meta": "Wed Dec 23 · Open-source GPL · 3DGS + CAD",
+      "badges": [
+        [
+          "♥ 664 likes · 47,345 views on X · @juminoz",
+          "https://x.com/juminoz/status/2135004079701275063",
+          "x"
+        ],
+        [
+          "★ 639 GitHub stars",
+          "https://github.com/call-me-sensei-app/angelo",
+          "gh"
+        ]
+      ]
+    },
+    {
+      "title": "STRING World + STRING Agent: self-evolving multi-physics simulator & 56-DoF direct-action agent",
+      "url": "https://github.com/ExcitedButter/String",
+      "body": "<a href=\"https://github.com/ExcitedButter/String\">STRING World + STRING Agent</a> (<a href=\"https://x.com/ZhiCao01756604/status/2134114890662936598\">@ZhiCao01756604</a>) open-sourced a self-evolving multi-physics simulation environment paired with a 56-DoF direct-action embodied agent.",
+      "refs": [
+        [
+          "GitHub",
+          "https://github.com/ExcitedButter/String"
+        ],
+        [
+          "X launch",
+          "https://x.com/ZhiCao01756604/status/2134114890662936598"
+        ],
+        [
+          "Mon Dec 21 edition",
+          "https://babtuna.github.io/physical-ai-roundups/2026-12-21/research.html"
+        ]
+      ],
+      "meta": "Mon Dec 21 · Open-source · multi-physics sim + agent",
+      "badges": [
+        [
+          "♥ 659 likes · 38,846 views on X · @ZhiCao01756604",
+          "https://x.com/ZhiCao01756604/status/2134114890662936598",
+          "x"
+        ],
+        [
+          "★ 78 GitHub stars",
+          "https://github.com/ExcitedButter/String",
+          "gh"
+        ]
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "World Models / 3D / SLAM",
+      "items": [
+        {
+          "title": "Angelo 3.2: open-source Blender 5.3.1 fork with native 3DGS, B-Rep CAD & Live-Link",
+          "url": "https://github.com/call-me-sensei-app/angelo",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135003035244142592/img/K6RZciHS9bZBwlwY.jpg",
+          "img_alt": "Angelo 3.2 native 3DGS in Blender",
+          "caption": "Angelo 3.2 native 3DGS & B-Rep CAD in Blender 5.3.1 (X thumbnail, @juminoz)",
+          "body": "<a href=\"https://github.com/call-me-sensei-app/angelo\">Angelo 3.2</a> integrates native 3D Gaussian Splatting editing, parametric B-Rep CAD and engine Live-Link into an open-source Blender fork (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-23/research.html\">Wed Dec 23</a>).",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/call-me-sensei-app/angelo"
+            ],
+            [
+              "X launch",
+              "https://x.com/juminoz/status/2135004079701275063"
+            ]
+          ],
+          "meta": "Wed Dec 23 · Open-source GPL · 3DGS + CAD",
+          "badges": [
+            [
+              "♥ 664 likes · 47,345 views on X · @juminoz",
+              "https://x.com/juminoz/status/2135004079701275063",
+              "x"
+            ],
+            [
+              "★ 639 GitHub stars",
+              "https://github.com/call-me-sensei-app/angelo",
+              "gh"
+            ]
+          ]
+        },
+        {
+          "title": "Roll-JEPA: Compressing the World Without Losing Control",
+          "url": "https://github.com/teee000/Roll-JEPA",
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37438.png",
+          "img_alt": "Roll-JEPA paper thumbnail",
+          "caption": "Roll-JEPA JEPA world compression for control (HF Daily Papers thumbnail)",
+          "body": "Tianjin University, HKUST and SUAT's <a href=\"https://github.com/teee000/Roll-JEPA\">Roll-JEPA</a> (<a href=\"https://arxiv.org/abs/2612.37438\">arXiv:2612.37438</a>) combines future-prediction compression with action supervision for compact, control-preserving robot vision (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-25/research.html\">Fri Dec 25</a>).",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/teee000/Roll-JEPA"
+            ],
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.37438"
+            ]
+          ],
+          "meta": "Fri Dec 25 · Tianjin Univ / HKUST / SUAT · JEPA",
+          "badges": [
+            [
+              "★ 627 GitHub stars",
+              "https://github.com/teee000/Roll-JEPA",
+              "gh"
+            ],
+            [
+              "▲ 7 HF upvotes",
+              "https://huggingface.co/papers/2612.37438",
+              "hf"
+            ]
+          ]
+        },
+        {
+          "title": "visloc-rs: pure-Rust visual-inertial SLAM, SfM, 3DGS and multi-drone localization",
+          "url": "https://github.com/rsasaki0109/visloc-rs",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2134460645555019777/img/6pi3w8zmGiZbw_ws.jpg",
+          "img_alt": "visloc-rs pure-Rust SLAM and 3DGS",
+          "caption": "visloc-rs pure-Rust SLAM, SfM and 3DGS localization (X thumbnail, @rsasaki0109)",
+          "body": "<a href=\"https://github.com/rsasaki0109/visloc-rs\">visloc-rs</a> (<a href=\"https://x.com/rsasaki0109/status/2134460808231002569\">@rsasaki0109</a>) packages visual-inertial SLAM, SfM, 3D Gaussian Splatting and multi-drone localization in pure Rust (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-21/research.html\">Mon Dec 21</a>).",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/rsasaki0109/visloc-rs"
+            ],
+            [
+              "X demo",
+              "https://x.com/rsasaki0109/status/2134460808231002569"
+            ]
+          ],
+          "meta": "Mon Dec 21 · Open-source Rust · SLAM + 3DGS",
+          "badges": [
+            [
+              "★ 507 GitHub stars",
+              "https://github.com/rsasaki0109/visloc-rs",
+              "gh"
+            ],
+            [
+              "♥ 163 likes · 9,624 views on X · @rsasaki0109",
+              "https://x.com/rsasaki0109/status/2134460808231002569",
+              "x"
+            ]
+          ]
+        },
+        {
+          "title": "Meta FAIR Memor: open-source foundation model for spatial intelligence",
+          "url": "https://facebookresearch.github.io/memor/",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135474698649501696/img/MyePMqLKfedDSMp0.jpg",
+          "img_alt": "Meta FAIR Memor spatial intelligence",
+          "caption": "Meta FAIR Memor shared 3D visual memory across tasks (X thumbnail, @Nik__V__)",
+          "body": "Meta FAIR's <a href=\"https://facebookresearch.github.io/memor/\">Memor</a> (<a href=\"https://arxiv.org/abs/2612.38632\">arXiv:2612.38632</a>, <a href=\"https://github.com/facebookresearch/memor\">GitHub</a>) pretrains one scene memory purely on pose and geometry to serve 3D reconstruction, 4D tracking, grounding, NVS and robot navigation (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-25/research.html\">Fri Dec 25</a>).",
+          "refs": [
+            [
+              "Project page",
+              "https://facebookresearch.github.io/memor/"
+            ],
+            [
+              "GitHub",
+              "https://github.com/facebookresearch/memor"
+            ]
+          ],
+          "meta": "Fri Dec 25 · Meta FAIR · spatial foundation model",
+          "badges": [
+            [
+              "♥ 321 likes · 24,855 views on X · @Nik__V__",
+              "https://x.com/Nik__V__/status/2135484631084331108",
+              "x"
+            ],
+            [
+              "★ 85 GitHub stars",
+              "https://github.com/facebookresearch/memor",
+              "gh"
+            ]
+          ]
+        },
+        {
+          "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+          "url": "https://dekuliutesla.github.io/delta3r.github.io/",
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.31363.png",
+          "img_alt": "Delta3R streaming 3D reconstruction",
+          "caption": "Delta3R bounded-memory streaming 3D reconstruction (HF Daily Papers thumbnail)",
+          "body": "CASIA's <a href=\"https://dekuliutesla.github.io/delta3r.github.io/\">Delta3R</a> (<a href=\"https://arxiv.org/abs/2612.31363\">arXiv:2612.31363</a>) led HF Daily Papers in 3D reconstruction this week with bounded-memory delta representations for low-drift online video reconstruction (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-23/research.html\">Wed Dec 23</a>).",
+          "refs": [
+            [
+              "Project page",
+              "https://dekuliutesla.github.io/delta3r.github.io/"
+            ],
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.31363"
+            ]
+          ],
+          "meta": "Wed Dec 23 · CASIA · streaming 3D",
+          "badges": [
+            [
+              "▲ 85 HF upvotes",
+              "https://huggingface.co/papers/2612.31363",
+              "hf"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "VLAs & Robot Policies",
+      "items": [
+        {
+          "title": "OpenAI GPT-Ada (Voyager): general multimodal model controls real robots without action heads",
+          "url": "https://x.com/OpenAI/status/2135014457265009092",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135011539891683328/img/06OEGCaJq395tpe4.jpg",
+          "img_alt": "OpenAI GPT-Ada Voyager robot control",
+          "caption": "OpenAI GPT-Ada controlling real hardware without action heads (X thumbnail, @OpenAI)",
+          "body": "OpenAI's <a href=\"https://x.com/OpenAI/status/2135014457265009092\">GPT-Ada (Voyager)</a> demonstrated direct real-robot control from a general multimodal model with no dedicated action head or teleoperation dataset (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-23/research.html\">Wed Dec 23</a>).",
+          "refs": [
+            [
+              "X launch",
+              "https://x.com/OpenAI/status/2135014457265009092"
+            ]
+          ],
+          "meta": "Wed Dec 23 · OpenAI · generalist policy",
+          "badges": [
+            [
+              "♥ 5,581 likes · 1.51M views on X · @OpenAI",
+              "https://x.com/OpenAI/status/2135014457265009092",
+              "x"
+            ]
+          ]
+        },
+        {
+          "title": "Harmonic-Reasoning: open-source asynchronous reactive VLA policies on OpenPI",
+          "url": "https://github.com/houlong-xiong/Harmonic-Reasoning",
+          "body": "<a href=\"https://github.com/houlong-xiong/Harmonic-Reasoning\">Harmonic-Reasoning</a> brought GEN-0–inspired continuous-time rolling denoising to <a href=\"https://github.com/Physical-Intelligence/openpi\">openpi</a> (π0 / π0.5) so flow VLAs think and act asynchronously in one unified model (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-25/research.html\">Fri Dec 25</a>).",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/houlong-xiong/Harmonic-Reasoning"
+            ]
+          ],
+          "meta": "Fri Dec 25 · Open-source · reactive VLA",
+          "badges": [
+            [
+              "★ 548 GitHub stars",
+              "https://github.com/houlong-xiong/Harmonic-Reasoning",
+              "gh"
+            ]
+          ]
+        },
+        {
+          "title": "OneFlow: Parallelizing Flows for One-Pass Action Generation",
+          "url": "https://ky-ji.github.io/oneflow/",
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37079.png",
+          "img_alt": "OneFlow paper thumbnail",
+          "caption": "OneFlow one-pass flow action generation (HF Daily Papers thumbnail)",
+          "body": "<a href=\"https://ky-ji.github.io/oneflow/\">OneFlow</a> (<a href=\"https://arxiv.org/abs/2612.37079\">arXiv:2612.37079</a>, <a href=\"https://github.com/ky-ji/OneFlow\">GitHub</a>) was the week's highest-upvoted Physical AI paper on Hugging Face, parallelizing flow denoising into one forward pass without sacrificing policy quality (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-25/research.html\">Fri Dec 25</a>).",
+          "refs": [
+            [
+              "Project page",
+              "https://ky-ji.github.io/oneflow/"
+            ],
+            [
+              "GitHub",
+              "https://github.com/ky-ji/OneFlow"
+            ]
+          ],
+          "meta": "Fri Dec 25 · Flow policies · 1-pass generation",
+          "badges": [
+            [
+              "▲ 93 HF upvotes",
+              "https://huggingface.co/papers/2612.37079",
+              "hf"
+            ],
+            [
+              "★ 68 GitHub stars",
+              "https://github.com/ky-ji/OneFlow",
+              "gh"
+            ]
+          ]
+        },
+        {
+          "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoids",
+          "url": "https://huggingface.co/papers/2612.35514",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135362523289575426/img/ge1FxGfwlKbBs2x5.jpg",
+          "img_alt": "SIMON humanoid motion synthesis",
+          "caption": "SIMON agentic self-improving humanoid motion synthesis (X thumbnail, @RunpeiDong)",
+          "body": "<a href=\"https://huggingface.co/papers/2612.35514\">SIMON</a> (<a href=\"https://x.com/RunpeiDong/status/2135362720912523702\">@RunpeiDong</a>) introduced an agentic self-improvement loop for synthesizing and refining whole-body humanoid skills (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-23/research.html\">Wed Dec 23</a>).",
+          "refs": [
+            [
+              "HF Papers",
+              "https://huggingface.co/papers/2612.35514"
+            ],
+            [
+              "X launch",
+              "https://x.com/RunpeiDong/status/2135362720912523702"
+            ]
+          ],
+          "meta": "Wed Dec 23 · Humanoid motion synthesis",
+          "badges": [
+            [
+              "♥ 178 likes · 14,419 views on X · @RunpeiDong",
+              "https://x.com/RunpeiDong/status/2135362720912523702",
+              "x"
+            ],
+            [
+              "▲ 33 HF upvotes",
+              "https://huggingface.co/papers/2612.35514",
+              "hf"
+            ]
+          ]
+        },
+        {
+          "title": "DexFly: sparse wrist-and-intent interface for dexterous hand control",
+          "url": "https://ruoqu.cc/dexfly/",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2134664895199350784/img/ElGVIpHYJpyfHpPs.jpg",
+          "img_alt": "DexFly dexterous hand interface",
+          "caption": "DexFly steering dexterous hands via sparse wrist-and-intent inputs (X thumbnail, @RuoquC6276)",
+          "body": "<a href=\"https://ruoqu.cc/dexfly/\">DexFly</a> (<a href=\"https://x.com/RuoquC6276/status/2134666686385312117\">@RuoquC6276</a>) lets humans, planners and foundation agents control multi-fingered dexterous hands through a sparse wrist-pose and intent interface (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-21/research.html\">Mon Dec 21</a>).",
+          "refs": [
+            [
+              "Project page",
+              "https://ruoqu.cc/dexfly/"
+            ],
+            [
+              "X launch",
+              "https://x.com/RuoquC6276/status/2134666686385312117"
+            ]
+          ],
+          "meta": "Mon Dec 21 · Dexterous manipulation",
+          "badges": [
+            [
+              "♥ 174 likes · 12,354 views on X · @RuoquC6276",
+              "https://x.com/RuoquC6276/status/2134666686385312117",
+              "x"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Sim & Robot Learning / Data",
+      "items": [
+        {
+          "title": "Figure \"The Loop\": 400 autonomous F.03 humanoids running continuous fleet-scale RL",
+          "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135403280939294721/img/xCf_G6YdCkxYRreM.jpg",
+          "img_alt": "Figure The Loop 400-humanoid RL facility",
+          "caption": "Figure's 400-humanoid real-world RL facility (X thumbnail, @Figure_robot)",
+          "body": "<a href=\"https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale\">The Loop</a> puts 400 F.03 humanoids into a closed 5-minute upload-train-deploy loop in the real world (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-23/research.html\">Wed Dec 23</a>).",
+          "refs": [
+            [
+              "Write-up",
+              "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+            ],
+            [
+              "X launch",
+              "https://x.com/Figure_robot/status/2135405145169047564"
+            ]
+          ],
+          "meta": "Wed Dec 23 · Figure · real-world RL",
+          "badges": [
+            [
+              "♥ 21,010 likes · 2.98M views on X · @Figure_robot",
+              "https://x.com/Figure_robot/status/2135405145169047564",
+              "x"
+            ]
+          ]
+        },
+        {
+          "title": "NVIDIA Newton 1.9, Isaac Lab 3.1 & MuJoCo 4.2.0: a banner week for open physics sims",
+          "url": "https://github.com/newton-physics/newton/releases/tag/v1.9.0",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135187351919796224/img/CZDb-IMxQZdSwYtU.jpg",
+          "img_alt": "NVIDIA Newton 1.9 simulation release",
+          "caption": "NVIDIA Newton 1.9 with tactile sim, electrical actuators & ViewerGL (X thumbnail, @NVIDIARobotics)",
+          "body": "In one week, <a href=\"https://github.com/newton-physics/newton/releases/tag/v1.9.0\">NVIDIA Newton 1.9</a>, <a href=\"https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0\">Isaac Lab 3.1</a> (13× faster compiled MDPs, 14× OptiX rendering, hydroelastic tactile) and <a href=\"https://github.com/google-deepmind/mujoco/releases/tag/4.2.0\">MuJoCo 4.2.0</a> (capstan friction on spatial tendons across CPU, MJX and MuJoCo Warp) all shipped (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-21/research.html\">Mon</a>, <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-23/research.html\">Wed</a>).",
+          "refs": [
+            [
+              "Newton 1.9",
+              "https://github.com/newton-physics/newton/releases/tag/v1.9.0"
+            ],
+            [
+              "Isaac Lab 3.1",
+              "https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0"
+            ],
+            [
+              "MuJoCo 4.2.0",
+              "https://github.com/google-deepmind/mujoco/releases/tag/4.2.0"
+            ]
+          ],
+          "meta": "Mon–Wed Dec 21–23 · NVIDIA & DeepMind · sim engines",
+          "badges": [
+            [
+              "★ 8,939 GitHub stars (IsaacLab)",
+              "https://github.com/isaac-sim/IsaacLab",
+              "gh"
+            ],
+            [
+              "★ 6,228 GitHub stars (Newton)",
+              "https://github.com/newton-physics/newton",
+              "gh"
+            ],
+            [
+              "♥ 820 likes · 37,906 views on X · @NVIDIARobotics",
+              "https://x.com/NVIDIARobotics/status/2135187364024664284",
+              "x"
+            ]
+          ]
+        },
+        {
+          "title": "UWLab SGS + OmniReset on Isaac Lab 3.1 + Newton MJWarp (~3× faster)",
+          "url": "https://github.com/UW-Lab/UWLab",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135793216997998592/img/Z6qtRo_ro0hG_G6D.jpg",
+          "img_alt": "UWLab on Isaac Lab 3.1 + MJWarp",
+          "caption": "UWLab 12 contact-rich assembly tasks on Isaac Lab 3.1 + MJWarp (X thumbnail, @patrickhyin)",
+          "body": "<a href=\"https://github.com/UW-Lab/UWLab\">UWLab</a> immediately validated the Isaac Lab 3.1 + Newton MJWarp stack with 12 contact-rich assembly tasks running ~3× faster than PhysX, releasing full RL, DAgger and sim2real checkpoints (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-25/research.html\">Fri Dec 25</a>).",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/UW-Lab/UWLab"
+            ],
+            [
+              "X launch",
+              "https://x.com/patrickhyin/status/2135795188320899478"
+            ]
+          ],
+          "meta": "Fri Dec 25 · UWLab · MJWarp sim2real",
+          "badges": [
+            [
+              "★ 386 GitHub stars",
+              "https://github.com/UW-Lab/UWLab",
+              "gh"
+            ],
+            [
+              "♥ 263 likes · 22,057 views on X · @patrickhyin",
+              "https://x.com/patrickhyin/status/2135795188320899478",
+              "x"
+            ]
+          ]
+        },
+        {
+          "title": "Dexterity 1K & solvesim2real: closing the real-to-sim-to-real loop",
+          "url": "https://solvesim2real.com/",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135808882996080640/img/VDlA5_YQYRPj3o3s.jpg",
+          "img_alt": "Dexterity 1K real-to-sim replay",
+          "caption": "Dexterity 1K 1:1 real-and-sim dexterous replay (X thumbnail, @PalatialSim)",
+          "body": "<a href=\"https://x.com/PalatialSim/status/2135815130386710879\">Dexterity 1K</a> (PalatialSim × Origami Robotics) open-sourced 100 evaluation-grade scanned assets with zero-retargeting sim replay, while <a href=\"https://solvesim2real.com/\">solvesim2real</a> (<a href=\"https://x.com/ido_zuk/status/2136145636688793670\">@ido_zuk</a>) launched 2,332 physics-gap test cases with 4 fixes already sent upstream (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-25/research.html\">Fri Dec 25</a>).",
+          "refs": [
+            [
+              "Dexterity 1K",
+              "https://x.com/PalatialSim/status/2135815130386710879"
+            ],
+            [
+              "solvesim2real",
+              "https://solvesim2real.com/"
+            ]
+          ],
+          "meta": "Fri Dec 25 · Real2Sim2Real data & physics audits",
+          "badges": [
+            [
+              "♥ 257 likes · 21,499 views on X · @PalatialSim",
+              "https://x.com/PalatialSim/status/2135815130386710879",
+              "x"
+            ],
+            [
+              "♥ 103 likes · 7,761 views on X · @ido_zuk",
+              "https://x.com/ido_zuk/status/2136145636688793670",
+              "x"
+            ]
+          ]
+        },
+        {
+          "title": "ARC-AGI-3D: 12-scene, 48-task physics benchmark for embodied abstract goals",
+          "url": "https://huggingface.co/papers/2612.28817",
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.28817.png",
+          "img_alt": "ARC-AGI-3D benchmark thumbnail",
+          "caption": "ARC-AGI-3D physics-based embodied reasoning benchmark (HF Daily Papers thumbnail)",
+          "body": "<a href=\"https://huggingface.co/papers/2612.28817\">ARC-AGI-3D</a> (<a href=\"https://github.com/Tulirous/ARC-AGI-3D\">GitHub</a>) was Monday's top HF paper, testing embodied task execution from abstract goals across 12 physics scenes and 48 tasks (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-21/research.html\">Mon Dec 21</a>).",
+          "refs": [
+            [
+              "HF Papers",
+              "https://huggingface.co/papers/2612.28817"
+            ],
+            [
+              "GitHub",
+              "https://github.com/Tulirous/ARC-AGI-3D"
+            ]
+          ],
+          "meta": "Mon Dec 21 · Embodied benchmark",
+          "badges": [
+            [
+              "▲ 89 HF upvotes",
+              "https://huggingface.co/papers/2612.28817",
+              "hf"
+            ],
+            [
+              "★ 9 GitHub stars",
+              "https://github.com/Tulirous/ARC-AGI-3D",
+              "gh"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Hardware & Sensors",
+      "items": [
+        {
+          "title": "Unitree RobotSkills: open-source Agent Skills library for LLM control of R1 & G1",
+          "url": "https://github.com/unitreerobotics/unitree_robotskills",
+          "body": "Unitree open-sourced <a href=\"https://github.com/unitreerobotics/unitree_robotskills\">unitree_robotskills</a>, an Agent Skills SDK giving LLM agents structured control over R1-D, R1-7a and G1-D humanoids (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-21/research.html\">Mon Dec 21</a>).",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/unitreerobotics/unitree_robotskills"
+            ]
+          ],
+          "meta": "Mon Dec 21 · Unitree · open-source SDK",
+          "badges": [
+            [
+              "★ 363 GitHub stars",
+              "https://github.com/unitreerobotics/unitree_robotskills",
+              "gh"
+            ]
+          ]
+        },
+        {
+          "title": "EmbodiedRT: Rust-first deterministic inference engine & 50 Hz RTC runtime",
+          "url": "https://github.com/wikieden/EmbodiedRT",
+          "img": "https://raw.githubusercontent.com/wikieden/EmbodiedRT/main/benchmarks/embodiedrt_v010_benchmark_en.png",
+          "img_alt": "EmbodiedRT Jetson Thor benchmark",
+          "caption": "EmbodiedRT v0.1.0 Jetson Thor benchmark overview (GitHub)",
+          "body": "<a href=\"https://github.com/wikieden/EmbodiedRT\">EmbodiedRT</a> brings deterministic 50 Hz Rust runtime orchestration and zero-copy vision/tactile/KV loops to Jetson Thor across SmolVLA, π0.5, OpenVLA-OFT, Motus 2.0 and GR00T N1.7 (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-25/research.html\">Fri Dec 25</a>).",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/wikieden/EmbodiedRT"
+            ]
+          ],
+          "meta": "Fri Dec 25 · Open-source Rust · edge runtime",
+          "badges": [
+            [
+              "★ 197 GitHub stars",
+              "https://github.com/wikieden/EmbodiedRT",
+              "gh"
+            ]
+          ]
+        },
+        {
+          "title": "X Square Robot XCOCOBOT + WALL-B: wheeled 7-axis bimanual manipulator",
+          "url": "https://x.com/XSquareRobot/status/2135298777929904190",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135295139996426240/img/wLy4Pu06qb0oz8A6.jpg",
+          "img_alt": "X Square Robot XCOCOBOT bimanual manipulator",
+          "caption": "X Square Robot XCOCOBOT wheeled 7-axis bimanual platform (X thumbnail, @XSquareRobot)",
+          "body": "X Square Robot unveiled <a href=\"https://x.com/XSquareRobot/status/2135298777929904190\">XCOCOBOT + WALL-B</a> (<a href=\"https://x.com/DataChaz/status/2135306284106694817\">@DataChaz</a>), a wheeled 7-axis bimanual manipulator with an optional 3-finger dexterous hand (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-23/research.html\">Wed Dec 23</a>).",
+          "refs": [
+            [
+              "X launch",
+              "https://x.com/XSquareRobot/status/2135298777929904190"
+            ]
+          ],
+          "meta": "Wed Dec 23 · X Square Robot · bimanual hardware",
+          "badges": [
+            [
+              "♥ 186 likes · 53,937 views on X · @DataChaz",
+              "https://x.com/DataChaz/status/2135306284106694817",
+              "x"
+            ],
+            [
+              "♥ 64 likes · 109,414 views on X · @XSquareRobot",
+              "https://x.com/XSquareRobot/status/2135298777929904190",
+              "x"
+            ]
+          ]
+        },
+        {
+          "title": "RobStride × STMicroelectronics: fully open-source actuator driver (Code, Schematic & BOM)",
+          "url": "https://x.com/RobStride_com/status/2136305761680834771",
+          "img": "https://pbs.twimg.com/media/HaWk1NtbIAAh4a-.jpg",
+          "img_alt": "RobStride x STMicroelectronics open-source actuator driver",
+          "caption": "RobStride × STMicroelectronics open-source actuator driver (X photo, @RobStride_com)",
+          "body": "<a href=\"https://x.com/RobStride_com/status/2136305761680834771\">RobStride and STMicroelectronics</a> open-sourced a complete actuator driver—firmware source code, hardware schematic and BOM—for custom robotics builds (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-25/research.html\">Fri Dec 25</a>).",
+          "refs": [
+            [
+              "X launch",
+              "https://x.com/RobStride_com/status/2136305761680834771"
+            ]
+          ],
+          "meta": "Fri Dec 25 · RobStride × STMicroelectronics · open hardware",
+          "badges": [
+            [
+              "♥ 74 likes · 3,822 views on X · @RobStride_com",
+              "https://x.com/RobStride_com/status/2136305761680834771",
+              "x"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Trend notes",
+      "items": [],
+      "notes": [
+        "<strong>Real-world RL at fleet scale and GPU-native simulation are advancing together.</strong> <a href=\"https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale\">Figure's 400-humanoid Loop</a> showed 5-minute OTA policy cycles in hardware, while <a href=\"https://github.com/newton-physics/newton/releases/tag/v1.9.0\">NVIDIA Newton 1.9</a>, <a href=\"https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0\">Isaac Lab 3.1</a>, <a href=\"https://github.com/google-deepmind/mujoco/releases/tag/4.2.0\">MuJoCo 4.2.0</a> and <a href=\"https://github.com/UW-Lab/UWLab\">UWLab on MJWarp</a> pushed contact-rich sim throughput 3×–14× higher.",
+        "<strong>Robot-Use Agents (RUAs) broke out as a distinct paradigm alongside VLAs.</strong> Following <a href=\"https://x.com/OpenAI/status/2135014457265009092\">OpenAI's GPT-Ada (Voyager)</a>, a wave of papers—<a href=\"https://huggingface.co/papers/2612.35234\">AsyncRUA</a>, <a href=\"https://wuro-ai.github.io/WorldRUA/\">WorldRUA</a>, <a href=\"https://aigeeksgroup.github.io/JevBot/\">JevBot</a> and <a href=\"https://github.com/unitreerobotics/unitree_robotskills\">Unitree RobotSkills</a>—focused on making general-purpose agents control robots asynchronously without teleop datasets.",
+        "<strong>Flow-based VLAs are killing iterative denoising latency.</strong> <a href=\"https://github.com/houlong-xiong/Harmonic-Reasoning\">Harmonic-Reasoning</a> (asynchronous rolling denoising on openpi), <a href=\"https://ky-ji.github.io/oneflow/\">OneFlow</a> (one-pass parallelized flows) and Monday's <a href=\"https://huggingface.co/papers/2612.29037\">DirectAct</a> all target reactive closed-loop control without multi-step wait times.",
+        "<strong>Shared 3D scene memory and compact JEPA encoders are replacing per-task vision stacks.</strong> Meta FAIR's <a href=\"https://facebookresearch.github.io/memor/\">Memor</a>, <a href=\"https://github.com/teee000/Roll-JEPA\">Roll-JEPA</a> and <a href=\"https://dekuliutesla.github.io/delta3r.github.io/\">Delta3R</a> all compress streaming video into reusable geometric or control-relevant latent memories.",
+        "<strong>The sim2real gap is finally getting unit-tested.</strong> <a href=\"https://solvesim2real.com/\">solvesim2real</a> (2,332 physics discrepancy cases), <a href=\"https://x.com/PalatialSim/status/2135815130386710879\">Dexterity 1K</a> (1:1 scanned real-and-sim replay) and <a href=\"https://fovi-dex.github.io\">FOVI-Dex</a> (~9× leaner foveated ray tracing) attack the exact physics and perception mismatches that stall sim-trained policies."
+      ]
+    }
+  ],
+  "footer": "Compiled December 25, 2026 (about 1:25 AM ET) for Latent Worlds DevRel from the Mon Dec 21, Wed Dec 23 and Fri Dec 25 Physical AI Research editions; counts as fetched in each edition."
+}
