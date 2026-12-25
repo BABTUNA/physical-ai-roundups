@@ -1,0 +1,902 @@
+{
+  "kind": "viral",
+  "date": "2026-12-25",
+  "date_label": "Friday, December 25, 2026",
+  "title": "Physical AI Viral & Project Ideas — Dec 25, 2026",
+  "description": "The first private Tesla Cybercab delivers itself (11.92M views), Tesla previews tap-to-park Reality View (2.88M views), a $5.28 ESP32 VR haptic glove crosses 1.2M YouTube views, NVIDIA ships Isaac Lab 3.1, and Hyundai pairs Atlas with a Motional robotaxi.",
+  "og_image": "https://pbs.twimg.com/amplify_video_thumb/2135781798172925952/img/tpVTVLHaevOV-toy.jpg",
+  "top3_heading": "Top 3 viral",
+  "top3": [
+    {
+      "title": "First private Tesla Cybercab delivers itself to its owner — 11.92M views on X",
+      "url": "https://x.com/MattHolm3/status/2135781925860110636",
+      "body": "Owner <a href=\"https://x.com/MattHolm3\">@MattHolm3</a> posted a <a href=\"https://x.com/MattHolm3/status/2135781925860110636\">52-second arrival clip</a> showing a steering-wheel-free Cybercab pulling up autonomously on Dec 23 — hitting 11.92M views and 22.6K likes. Tesla VP of AI <a href=\"https://x.com/aelluswamy\">@aelluswamy</a> <a href=\"https://x.com/aelluswamy/status/2135787140839551427\">quoted it</a> ('Beginning of a new era', 562.4K views, 10.5K likes) and followed up with the <a href=\"https://x.com/aelluswamy/status/2135888810974298267\">second privately owned Cybercab</a> (110.2K views, 6.6K likes).",
+      "refs": [
+        [
+          "@MattHolm3 arrival video",
+          "https://x.com/MattHolm3/status/2135781925860110636"
+        ],
+        [
+          "@aelluswamy quote-post",
+          "https://x.com/aelluswamy/status/2135787140839551427"
+        ],
+        [
+          "Second private Cybercab",
+          "https://x.com/aelluswamy/status/2135888810974298267"
+        ]
+      ],
+      "badges": [
+        "X",
+        "11.92M views (1:57 AM ET)",
+        "22.6K likes",
+        "+562.4K @aelluswamy"
+      ],
+      "meta": "X · Dec 23 · 0:52 video"
+    },
+    {
+      "title": "Tesla previews tap-to-park Reality View for FSD v15 — 2.88M views on X",
+      "url": "https://x.com/Tesla/status/2136175152350286205",
+      "body": "<a href=\"https://x.com/Tesla\">@Tesla</a> shared a <a href=\"https://x.com/Tesla/status/2136175152350286205\">32-second Reality View demo</a> showing drivers tapping anywhere on the 3D surroundings to drop a holographic car — and tapping again to flip which way it faces — for spot parking, curb pull-overs, or exiting a garage in FSD v15. The clip crossed 2.88M views and 15.3K likes in six hours.",
+      "refs": [
+        [
+          "@Tesla Reality View demo",
+          "https://x.com/Tesla/status/2136175152350286205"
+        ]
+      ],
+      "badges": [
+        "X",
+        "2.88M views (1:57 AM ET)",
+        "15.3K likes",
+        "1.5K reposts"
+      ],
+      "meta": "X · Dec 24 · 0:32 video"
+    },
+    {
+      "title": "DIY $5.28 ESP32 force-feedback VR haptic glove crosses 1.2M views on YouTube",
+      "url": "https://www.youtube.com/watch?v=eax7zgx3JAM",
+      "body": "Maker <a href=\"https://www.youtube.com/watch?v=eax7zgx3JAM\">MinikPide</a> spent four months building a single-finger force-feedback VR glove that actually pushes back against virtual objects using an ESP32, 5 g of 3D-printed PLA (4-bar linkage + bevel gears), an N20 micro gearmotor, a DRV8833 driver, and dual linear potentiometers — missing a $5 budget by 28 cents while hitting 1.2M views and 25.2K likes.",
+      "refs": [
+        [
+          "YouTube build video (5:34)",
+          "https://www.youtube.com/watch?v=eax7zgx3JAM"
+        ]
+      ],
+      "badges": [
+        "YouTube",
+        "1.2M views (read Dec 24)",
+        "25.2K likes",
+        "$5.28 BOM"
+      ],
+      "meta": "YouTube · Dec 22 · 5:34 video"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Maker / Arduino / ESP32 projects",
+      "intro": "Hands-on microcontroller, 3D-printed robotics, and hardware hacks from Dec 23–25.",
+      "items": [
+        {
+          "title": "ChipCell: a single ESP32-S31 pretending to be a 4G LTE cell tower (1,172 GitHub stars)",
+          "url": "https://github.com/whstudio123/ChipCell",
+          "img": "https://pbs.twimg.com/media/HaWuE6bbgAASJ2p.jpg",
+          "img_alt": "ChipCell ESP32-S31 single-chip 4G LTE base station setup",
+          "caption": "No SDR, no Raspberry Pi — one ESP32-S31 authenticating a test SIM over Band 41 LTE.",
+          "body": "<a href=\"https://github.com/whstudio123/ChipCell\">ChipCell</a> reverse-engineered an undocumented TX filter register on the ESP32-S31 to squeeze a 5 MHz Band 41 LTE carrier straight out of its Wi-Fi radio, authenticating a test SIM and serving a web page to an iPhone 16 and vivo S17t in a shielded lab (highlighted by <a href=\"https://x.com/BrianMiller_8/status/2136305011835777474\">@BrianMiller_8</a>, 534 views).",
+          "badges": [
+            "ESP32-S31",
+            "1,172 GitHub stars (1:59 AM ET)",
+            "534 X views"
+          ],
+          "stat": "1,172 GitHub stars",
+          "byline": "whstudio123 · @BrianMiller_8 · Dec 24–25",
+          "refs": [
+            [
+              "GitHub repo",
+              "https://github.com/whstudio123/ChipCell"
+            ],
+            [
+              "@BrianMiller_8 thread",
+              "https://x.com/BrianMiller_8/status/2136305011835777474"
+            ]
+          ],
+          "tags": [
+            "ESP32",
+            "RF",
+            "Open Source"
+          ]
+        },
+        {
+          "title": "Feeling an Object That Doesn't Exist: $5.28 ESP32 force-feedback VR glove",
+          "url": "https://www.youtube.com/watch?v=eax7zgx3JAM",
+          "img": "https://img.youtube.com/vi/eax7zgx3JAM/hqdefault.jpg",
+          "img_alt": "MinikPide $5.28 ESP32 3D-printed force-feedback VR glove thumbnail",
+          "caption": "5 grams of PLA (6 cents/finger) + ESP32 + N20 gearmotor fighting back in VR.",
+          "body": "<a href=\"https://www.youtube.com/watch?v=eax7zgx3JAM\">MinikPide's 5:34 build log</a> breaks down the Fusion 360 / Bambu Lab A1 mini 4-bar linkage, bevel gears, DRV8833 motor driver, and dual linear potentiometers that turn an ESP32 into a low-cost haptic teleop/VR finger prototype — next up is scaling it to a full 5-finger glove.",
+          "badges": [
+            "ESP32",
+            "1.2M YT views (read Dec 24)",
+            "25.2K likes"
+          ],
+          "stat": "1.2M views · $5.28 BOM",
+          "byline": "MinikPide · Dec 22",
+          "refs": [
+            [
+              "YouTube video",
+              "https://www.youtube.com/watch?v=eax7zgx3JAM"
+            ]
+          ],
+          "tags": [
+            "ESP32",
+            "Haptics",
+            "3D Printed"
+          ]
+        },
+        {
+          "title": "MicroLab 3D v0.3.0: browser 3D ESP32 circuit simulation workbench",
+          "url": "https://x.com/ahm3dhub/status/2135829559291355354",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135829512310886400/img/TAlQJ1C9NDWExmPi.jpg",
+          "img_alt": "MicroLab 3D v0.3.0 virtual ESP32 circuit workbench",
+          "caption": "Wire virtual ESP32 circuits and run Arduino-style sketches in 3D without hardware.",
+          "body": "Shared by <a href=\"https://x.com/ahm3dhub\">@ahm3dhub</a>, the <a href=\"https://x.com/ahm3dhub/status/2135829559291355354\">28-second MicroLab 3D v0.3.0 clip</a> shows a 3D workbench for wiring virtual ESP32 circuits, attaching components, and running Arduino-style sketches before touching a physical breadboard.",
+          "badges": [
+            "ESP32",
+            "629 X views (1:57 AM ET)",
+            "9 likes"
+          ],
+          "stat": "629 views · 0:28 demo",
+          "byline": "@ahm3dhub · Dec 23",
+          "refs": [
+            [
+              "X demo",
+              "https://x.com/ahm3dhub/status/2135829559291355354"
+            ]
+          ],
+          "tags": [
+            "ESP32",
+            "Simulation",
+            "Maker"
+          ]
+        },
+        {
+          "title": "Waveshare ESP32-P4 + ESP32-C5 dual-band Wi-Fi 6 board with optional 10.1\" touchscreen & camera",
+          "url": "https://www.cnx-software.com/2026/12/23/waveshare-esp32-p4-wifi6-db-board-gains-dual-band-wifi-6-ships-with-optional-touch-display-camera-and-speaker/",
+          "img": "https://pbs.twimg.com/media/HaN_k5abYAAghcm.jpg",
+          "img_alt": "Waveshare ESP32-P4-WIFI6-DB board with optional touchscreen, camera and speaker",
+          "caption": "Upgrades the ESP32-P4 board with an ESP32-C5 dual-band Wi-Fi 6 radio + optional display/cam kit.",
+          "body": "<a href=\"https://x.com/cnxsoft\">@cnxsoft</a> (<a href=\"https://x.com/cnxsoft/status/2135690984038301824\">2.3K views, 54 likes</a>) covered Waveshare's <a href=\"https://www.cnx-software.com/2026/12/23/waveshare-esp32-p4-wifi6-db-board-gains-dual-band-wifi-6-ships-with-optional-touch-display-camera-and-speaker/\">ESP32-P4-WIFI6-DB</a>, pairing the ESP32-P4 vision/edge MCU with an ESP32-C5 dual-band Wi-Fi 6 module and an optional 10.1-inch touch display, camera, and speaker — a tidy all-in-one teleop or robot dashboard controller.",
+          "badges": [
+            "ESP32-P4",
+            "2.3K X views (1:57 AM ET)",
+            "54 likes"
+          ],
+          "stat": "2.3K views · 54 likes",
+          "byline": "@cnxsoft · CNX Software · Dec 23",
+          "refs": [
+            [
+              "CNX Software write-up",
+              "https://www.cnx-software.com/2026/12/23/waveshare-esp32-p4-wifi6-db-board-gains-dual-band-wifi-6-ships-with-optional-touch-display-camera-and-speaker/"
+            ],
+            [
+              "X post",
+              "https://x.com/cnxsoft/status/2135690984038301824"
+            ]
+          ],
+          "tags": [
+            "ESP32",
+            "Hardware",
+            "Vision"
+          ]
+        },
+        {
+          "title": "First 3D-printed ESP32 robot arm skeleton & a browser-playable 3D-printed open robot",
+          "url": "https://x.com/SagiRobo/status/2136192417988837850",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2136192342763745280/img/34xhdebKOSLTnh-l.jpg",
+          "img_alt": "3D-printed robot arm skeleton with two micro servos wired to an ESP32 on a breadboard",
+          "caption": "@SagiRobo's first 3D-printed ESP32 arm skeleton; plus @open_robotx's browser-playable 3D-printed bot.",
+          "body": "Builder <a href=\"https://x.com/SagiRobo\">@SagiRobo</a> shared a <a href=\"https://x.com/SagiRobo/status/2136192417988837850\">6-second desk test</a> of a 3D-printed robot arm skeleton driven by two micro servos and a breadboard ESP32 (939 views, 16 likes). Meanwhile <a href=\"https://x.com/open_robotx\">@open_robotx</a> <a href=\"https://x.com/open_robotx/status/2135727443352981757\">dropped a 3D-printed open-source robot</a> you can test directly in your web browser before printing (835 views, 10 likes).",
+          "badges": [
+            "ESP32",
+            "939 + 835 X views (1:57 AM ET)"
+          ],
+          "stat": "939 + 835 views",
+          "byline": "@SagiRobo · @open_robotx · Dec 23–24",
+          "refs": [
+            [
+              "@SagiRobo ESP32 arm",
+              "https://x.com/SagiRobo/status/2136192417988837850"
+            ],
+            [
+              "@open_robotx browser bot",
+              "https://x.com/open_robotx/status/2135727443352981757"
+            ]
+          ],
+          "tags": [
+            "ESP32",
+            "3D Printed",
+            "Open Source"
+          ]
+        },
+        {
+          "title": "Modular 3D-printed FPV dual-claw drop rig & Hackaday's stock-STM32 DOOM pregnancy tester",
+          "url": "https://x.com/Alacritic_Super/status/2135955794957107262",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135747186579423232/img/nj1M7P2X2wH1wUvv.jpg",
+          "img_alt": "Carbon-fiber FPV quadcopter with 3D-printed dual-claw servo drop rig",
+          "caption": "FPV quadcopter + micro-servo 3D-printed dual-claw drop rig (2.9K views), plus Hackaday holiday builds.",
+          "body": "<a href=\"https://x.com/Alacritic_Super\">@Alacritic_Super</a> posted a <a href=\"https://x.com/Alacritic_Super/status/2135955794957107262\">9-second clip</a> of a carbon-fiber FPV quadcopter fitted with a 3D-printed dual-claw micro-servo drop rig (2.9K views, 33 likes). Over on Hackaday, <a href=\"https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/\">atc1441 got DOOM running on an unmodified STM32F103VCT6 fertility-tracker base station</a> (Dec 23), and <a href=\"https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/\">3D-printer stepper holiday music</a> rounded out Christmas Eve.",
+          "badges": [
+            "3D Printed",
+            "2.9K X views (1:57 AM ET)",
+            "Hackaday Dec 23–24"
+          ],
+          "stat": "2.9K views · Hackaday",
+          "byline": "@Alacritic_Super · Hackaday · Dec 23–24",
+          "refs": [
+            [
+              "@Alacritic_Super FPV rig",
+              "https://x.com/Alacritic_Super/status/2135955794957107262"
+            ],
+            [
+              "Hackaday stock-STM32 DOOM",
+              "https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/"
+            ],
+            [
+              "Hackaday 3D-printer music",
+              "https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/"
+            ]
+          ],
+          "tags": [
+            "Drone",
+            "STM32",
+            "Hackaday"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Viral in Physical AI",
+      "intro": "Grouped by platform with live engagement reads (ET). Note: reddit.com returned HTTP 403 and the Arctic Shift archive returned HTTP 500 during this run, and LinkedIn public search returned no verifiable Dec 23–25 engagement counts, so both are omitted rather than estimated.",
+      "items": [
+        {
+          "title": "X: Hyundai CES 2027 teaser pairs Boston Dynamics' Atlas with a Motional IONIQ 5 robotaxi (88.4K views)",
+          "url": "https://x.com/HMGnewsroom/status/2135641612902715713",
+          "img": "https://pbs.twimg.com/media/HaNNWLzaIAE8-MX.jpg",
+          "img_alt": "Boston Dynamics Atlas greeting a Motional IONIQ 5 robotaxi in Hyundai's CES 2027 teaser",
+          "caption": "Two worlds of Physical AI meet in Boston ahead of CES 2027.",
+          "body": "<a href=\"https://x.com/HMGnewsroom\">@HMGnewsroom</a> dropped a <a href=\"https://x.com/HMGnewsroom/status/2135641612902715713\">25-second CES 2027 teaser</a> showing Boston Dynamics' electric Atlas greeting a Motional IONIQ 5 robotaxi on a Boston street — 'The best robot knows the best robotaxi' — drawing 88.4K views and 225 likes.",
+          "badges": [
+            "X",
+            "88.4K views (1:57 AM ET)",
+            "225 likes",
+            "41 reposts"
+          ],
+          "stat": "88.4K views · 225 likes",
+          "byline": "@HMGnewsroom · Dec 23",
+          "refs": [
+            [
+              "X teaser video",
+              "https://x.com/HMGnewsroom/status/2135641612902715713"
+            ]
+          ],
+          "tags": [
+            "X",
+            "Atlas",
+            "Robotaxi"
+          ]
+        },
+        {
+          "title": "X: NVIDIA Robotics ships Isaac Lab 3.1 — up to 13× faster task logic & 14× faster camera rendering (41.4K views)",
+          "url": "https://x.com/NVIDIARobotics/status/2135767390172729720",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135564976551297024/img/ef_LgANYhY1ZB_3Q.jpg",
+          "img_alt": "NVIDIA Isaac Lab 3.1 launch demo video",
+          "caption": "MDP2 compiled task logic, heterogeneous parallel environments, and faster camera rendering.",
+          "body": "<a href=\"https://x.com/NVIDIARobotics\">@NVIDIARobotics</a> announced <a href=\"https://x.com/NVIDIARobotics/status/2135767390172729720\">Isaac Lab 3.1</a> (<a href=\"https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0\">GitHub v3.1.0</a>, 8,960 stars), introducing MDP2 compiled task logic (up to 13× faster), 14× faster camera rendering, and <a href=\"https://x.com/NVIDIARobotics/status/2135767391271542962\">heterogeneous parallel environments</a> for multi-task training. The 67-second launch clip drew 41.4K views and 741 likes.",
+          "badges": [
+            "X",
+            "41.4K views (1:57 AM ET)",
+            "741 likes",
+            "8,960 GH stars"
+          ],
+          "stat": "41.4K views · 741 likes",
+          "byline": "@NVIDIARobotics · Dec 23",
+          "refs": [
+            [
+              "X announcement",
+              "https://x.com/NVIDIARobotics/status/2135767390172729720"
+            ],
+            [
+              "GitHub v3.1.0 release",
+              "https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0"
+            ],
+            [
+              "Heterogeneous envs post",
+              "https://x.com/NVIDIARobotics/status/2135767391271542962"
+            ]
+          ],
+          "tags": [
+            "X",
+            "NVIDIA",
+            "Isaac Lab"
+          ]
+        },
+        {
+          "title": "X: Elon Musk's FSD 'singing cat' post (1.37M views) & Cybertruck FSD v15.1.3 in snowy Whistler, BC (566K + 531K views)",
+          "url": "https://x.com/elonmusk/status/2136256778761535687",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135822725574987776/img/V1dp-SI0o_gOWmJE.jpg",
+          "img_alt": "Cybertruck running FSD v15.1.3 on snowy mountain roads toward Whistler, BC",
+          "caption": "Cybertruck FSD v15.1.3 handling snowy British Columbia mountain roads.",
+          "body": "<a href=\"https://x.com/elonmusk\">@elonmusk</a>'s <a href=\"https://x.com/elonmusk/status/2136256778761535687\">FSD analogy</a> ('telling them your car can drive itself better than humans is like saying you have a cat that can sing & dance: has to be seen') hit 1.37M views and 12.6K likes. Alongside it, <a href=\"https://x.com/Tesla\">@Tesla</a> boosted <a href=\"https://x.com/eip1559/status/2135822832047456698\">@eip1559's 29-second snowy Whistler Cybertruck FSD v15.1.3 clip</a> (531.4K views) to another <a href=\"https://x.com/Tesla/status/2136158688385892615\">566.2K views and 4.2K likes</a>.",
+          "badges": [
+            "X",
+            "1.37M + 566.2K views (1:57 AM ET)",
+            "12.6K + 4.2K likes"
+          ],
+          "stat": "1.37M + 566K views",
+          "byline": "@elonmusk · @Tesla · @eip1559 · Dec 23–24",
+          "refs": [
+            [
+              "@elonmusk post",
+              "https://x.com/elonmusk/status/2136256778761535687"
+            ],
+            [
+              "@Tesla quote-post",
+              "https://x.com/Tesla/status/2136158688385892615"
+            ],
+            [
+              "@eip1559 snowy clip",
+              "https://x.com/eip1559/status/2135822832047456698"
+            ]
+          ],
+          "tags": [
+            "X",
+            "FSD",
+            "Autonomous Driving"
+          ]
+        },
+        {
+          "title": "X: 28 U.S. humanoids side-by-side ('half don't have legs') & Tesla's in-house Optimus drive push (19.6K + 17.7K views)",
+          "url": "https://x.com/techniahqrobot/status/2135898733149581788",
+          "img": "https://pbs.twimg.com/media/HaQ8klxWgAAuDoh.jpg",
+          "img_alt": "Chart comparing 28 U.S. humanoid robots side by side",
+          "caption": "Half of 28 U.S. 'humanoid' robots use wheels rather than legs.",
+          "body": "<a href=\"https://x.com/techniahqrobot\">@techniahqrobot</a> sparked a wheeled-vs-legged debate with a <a href=\"https://x.com/techniahqrobot/status/2135898733149581788\">28-robot U.S. lineup</a> (17.7K views, 154 likes) and a companion <a href=\"https://x.com/techniahqrobot/status/2135727802670338290\">robot-brain race graphic</a> (22.8K views). Separately, <a href=\"https://x.com/TheHumanoidHub\">@TheHumanoidHub</a>'s <a href=\"https://x.com/TheHumanoidHub/status/2135832841191841905\">15-second clip</a> on Germany clearing Tesla to acquire parts of EMAG for Optimus drive subsystems drew 19.6K views and 276 likes.",
+          "badges": [
+            "X",
+            "19.6K + 17.7K views (1:57 AM ET)",
+            "276 + 154 likes"
+          ],
+          "stat": "19.6K + 17.7K views",
+          "byline": "@TheHumanoidHub · @techniahqrobot · Dec 23–24",
+          "refs": [
+            [
+              "28 U.S. humanoids post",
+              "https://x.com/techniahqrobot/status/2135898733149581788"
+            ],
+            [
+              "@TheHumanoidHub Optimus clip",
+              "https://x.com/TheHumanoidHub/status/2135832841191841905"
+            ],
+            [
+              "Robot-brain race graphic",
+              "https://x.com/techniahqrobot/status/2135727802670338290"
+            ]
+          ],
+          "tags": [
+            "X",
+            "Humanoids",
+            "Optimus"
+          ]
+        },
+        {
+          "title": "YouTube: Linus Tech Tips tours Unitree HQ ('Each Robot Gets Crazier') & JSK's RL Giant Swing dual-arm robot",
+          "url": "https://www.youtube.com/watch?v=Teld-6wky0I",
+          "img": "https://img.youtube.com/vi/Teld-6wky0I/hqdefault.jpg",
+          "img_alt": "Linus Tech Tips Unitree headquarters tour thumbnail",
+          "caption": "LTT goes hands-on at Unitree HQ with firefighting quadrupeds, B2, and humanoids (9:30).",
+          "body": "<a href=\"https://www.youtube.com/watch?v=Teld-6wky0I\">Linus Tech Tips</a> published a 9:30 tour of Unitree's headquarters (Dec 23, 21.7K views and 2.0K likes when indexed Dec 23; YouTube returned HTTP 429 on live box re-check) covering emergency-rescue quadrupeds, B2, and humanoids. On the lab side, JSK / EVARL / Kento Kawaharazuka uploaded a <a href=\"https://www.youtube.com/watch?v=XTHxq5QIg0E\">1:44 RL giant-swing demo</a> on a life-sized dual-arm robot (Dec 23).",
+          "badges": [
+            "YouTube",
+            "21.7K views (indexed Dec 23)",
+            "2.0K likes",
+            "9:30 + 1:44"
+          ],
+          "stat": "21.7K views · 9:30 tour",
+          "byline": "Linus Tech Tips · JSK/EVARL · Dec 23",
+          "refs": [
+            [
+              "LTT Unitree HQ tour",
+              "https://www.youtube.com/watch?v=Teld-6wky0I"
+            ],
+            [
+              "JSK RL Giant Swing demo",
+              "https://www.youtube.com/watch?v=XTHxq5QIg0E"
+            ]
+          ],
+          "tags": [
+            "YouTube",
+            "Unitree",
+            "RL"
+          ]
+        },
+        {
+          "title": "Hacker News: Finnish Air Force shoots down suspected drone violating airspace (350 pts, 409 comments)",
+          "url": "https://yle.fi/a/74-20263893",
+          "body": "The top Physical AI / autonomous-systems thread on Hacker News over the holiday window was <a href=\"https://yle.fi/a/74-20263893\">Yle's report</a> that the Finnish Air Force shot down a probable drone suspected of violating Finnish airspace, sparking a <a href=\"https://news.ycombinator.com/item?id=51023153\">409-comment HN discussion</a> (350 points) on counter-UAS detection and autonomy.",
+          "badges": [
+            "Hacker News",
+            "350 pts (1:56 AM ET)",
+            "409 comments"
+          ],
+          "stat": "350 pts · 409 comments",
+          "byline": "Yle · Hacker News · Dec 23",
+          "refs": [
+            [
+              "Yle report",
+              "https://yle.fi/a/74-20263893"
+            ],
+            [
+              "HN thread",
+              "https://news.ycombinator.com/item?id=51023153"
+            ]
+          ],
+          "tags": [
+            "Hacker News",
+            "Drones"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cool Ideas & Concepts",
+      "intro": "Simulation releases, 3D world-building tricks, and robotics concepts worth turning into Latent Worlds DevRel demos or content.",
+      "items": [
+        {
+          "title": "Isaac Lab 3.1 heterogeneous environments + MDP2: multi-arena sim showcases",
+          "url": "https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135564976551297024/img/ef_LgANYhY1ZB_3Q.jpg",
+          "img_alt": "NVIDIA Isaac Lab 3.1 multi-environment simulation clip",
+          "caption": "Train and evaluate policies across different tasks and scenes in parallel.",
+          "body": "<a href=\"https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0\">Isaac Lab 3.1</a>'s <a href=\"https://x.com/NVIDIARobotics/status/2135767391271542962\">heterogeneous environments</a> and 14× faster camera rendering let a single grid render completely different scenes side-by-side. <strong>Latent Worlds DevRel angle:</strong> film a split-grid '10 worlds, 1 policy' showcase running one robot across 10 Latent Worlds environments simultaneously.",
+          "badges": [
+            "Isaac Lab 3.1",
+            "13× logic / 14× camera",
+            "41.4K X views (1:57 AM ET)"
+          ],
+          "stat": "13× logic · 14× camera",
+          "byline": "NVIDIA Robotics · Dec 23",
+          "refs": [
+            [
+              "Isaac Lab v3.1.0",
+              "https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0"
+            ],
+            [
+              "Heterogeneous envs clip",
+              "https://x.com/NVIDIARobotics/status/2135767391271542962"
+            ]
+          ],
+          "tags": [
+            "Isaac Lab",
+            "DevRel Idea",
+            "Sim"
+          ]
+        },
+        {
+          "title": "FOVI-Dex: human-eye foveated ray tracing cuts robot vision tokens by 9× in Isaac Lab 3.1",
+          "url": "https://nvlabs.github.io/Dex/tutorial-fovidex/",
+          "img": "https://pbs.twimg.com/ext_tw_video_thumb/2136099715934466048/pu/img/C1OR_rRmMISibLZm.jpg",
+          "img_alt": "FOVI-Dex foveated ray-tracing robot hand simulation",
+          "caption": "Active gaze control keeps high resolution only where the robot hand is looking.",
+          "body": "Open-sourced by <a href=\"https://research.nvidia.com/publication/2026-11_fovi-dex-foveation-enables-efficient-perceptive-learning-dexterous-manipulation\">NVIDIA Research</a> inside <a href=\"https://github.com/NVlabs/DEXTRAH\">NVlabs/Dex</a> (<a href=\"https://nvlabs.github.io/Dex/tutorial-fovidex/\">FOVI-Dex tutorial</a>; highlighted by <a href=\"https://x.com/IlirAliu_/status/2136099739674247320\">@IlirAliu_</a>, 2.0K views), FOVI-Dex pairs foveated ray tracing with active gaze control to cut vision tokens 9×. <strong>DevRel angle:</strong> a visual 'what the robot sees' side-by-side clip inside a cluttered Latent Worlds kitchen or workbench.",
+          "badges": [
+            "Isaac Lab 3.1",
+            "9× fewer vision tokens",
+            "2.0K X views (1:57 AM ET)"
+          ],
+          "stat": "9× fewer vision tokens",
+          "byline": "NVIDIA Research · @IlirAliu_ · Dec 24",
+          "refs": [
+            [
+              "FOVI-Dex tutorial",
+              "https://nvlabs.github.io/Dex/tutorial-fovidex/"
+            ],
+            [
+              "NVlabs/DEXTRAH repo",
+              "https://github.com/NVlabs/DEXTRAH"
+            ],
+            [
+              "@IlirAliu_ demo",
+              "https://x.com/IlirAliu_/status/2136099739674247320"
+            ]
+          ],
+          "tags": [
+            "Isaac Lab",
+            "Dexterous Hands",
+            "Vision"
+          ]
+        },
+        {
+          "title": "Show HN: 5.3 km of the 1984 Berlin Wall rebuilt in 3D with historical graffiti (252 pts)",
+          "url": "https://mackgrenfell.com/berlin-wall",
+          "body": "Developer <a href=\"https://mackgrenfell.com/berlin-wall\">Mack Grenfell</a> rebuilt 5.3 km of the Berlin Wall in 3D complete with its 1984 graffiti, hitting 252 points and 91 comments on <a href=\"https://news.ycombinator.com/item?id=51035998\">Hacker News</a>. <strong>DevRel angle:</strong> iconic, story-rich real-world places earn organic shares far beyond sterile gray test rooms — shipping a recognizable city-block or landmark sim arena on Latent Worlds is instant viral bait.",
+          "badges": [
+            "Show HN",
+            "252 pts (1:56 AM ET)",
+            "91 comments"
+          ],
+          "stat": "5.3 km in 3D · 252 HN pts",
+          "byline": "Mack Grenfell · HN · Dec 24",
+          "refs": [
+            [
+              "3D Berlin Wall",
+              "https://mackgrenfell.com/berlin-wall"
+            ],
+            [
+              "HN thread",
+              "https://news.ycombinator.com/item?id=51035998"
+            ]
+          ],
+          "tags": [
+            "3D Worlds",
+            "DevRel Idea",
+            "HN"
+          ]
+        },
+        {
+          "title": "Volumetric GPU fire & smoke for Three.js (WebGPU + WebGL 2) — hazard-response sim visuals",
+          "url": "https://github.com/mrdoob/three.js/pull/36137",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135841278751346688/img/Zh5vrji3Yk1Gpy0L.jpg",
+          "img_alt": "Volumetric GPU particle fire and smoke in Three.js",
+          "caption": "Light-reactive, shadow-casting volumetric GPU fire & smoke running in WebGPU/WebGL 2.",
+          "body": "<a href=\"https://x.com/sea3dformat\">@sea3dformat</a> shared a <a href=\"https://x.com/sea3dformat/status/2135841553537232896\">25-second clip</a> (7.7K views, 119 likes) of volumetric GPU-particle fire and smoke for <a href=\"https://github.com/mrdoob/three.js/pull/36137\">Three.js PR #36137</a> that reacts to scene lights and casts shadows. <strong>DevRel angle:</strong> pair realistic smoke/fire shaders with Unitree-style firefighting quadruped demos for dramatic browser-previewable hazard environments.",
+          "badges": [
+            "Three.js / WebGPU",
+            "7.7K X views (1:57 AM ET)",
+            "119 likes"
+          ],
+          "stat": "7.7K views · WebGPU",
+          "byline": "@sea3dformat · Dec 23",
+          "refs": [
+            [
+              "Three.js PR #36137",
+              "https://github.com/mrdoob/three.js/pull/36137"
+            ],
+            [
+              "X demo",
+              "https://x.com/sea3dformat/status/2135841553537232896"
+            ]
+          ],
+          "tags": [
+            "Three.js",
+            "WebGPU",
+            "DevRel Idea"
+          ]
+        },
+        {
+          "title": "TrackWAM: 100 ms RGB-only predictive person-following on Unitree Go2 + Jetson AGX Thor",
+          "url": "https://x.com/crazyMLguy/status/2135878519859413437",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135878486950871040/img/X-IFc6IMyu6J1ZHQ.jpg",
+          "img_alt": "Unitree Go2 robot dog running TrackWAM predictive person-following",
+          "caption": "367M-parameter onboard world-action model predicting human motion 100 ms ahead.",
+          "body": "Highlighted by <a href=\"https://x.com/crazyMLguy\">@crazyMLguy</a> (<a href=\"https://x.com/crazyMLguy/status/2135878519859413437\">2.0K views, 24 likes</a>), HKUST and OmAI's TrackWAM runs a 367M-parameter model onboard a Unitree Go2 with Jetson AGX Thor, predicting human trajectories in 100 ms from a single RGB camera (80% real-world success). <strong>DevRel angle:</strong> build a 'dynamic pedestrian crowd' Latent Worlds benchmark specifically for predictive quadruped/humanoid navigation.",
+          "badges": [
+            "Unitree Go2",
+            "100 ms / 80% success",
+            "2.0K X views (1:57 AM ET)"
+          ],
+          "stat": "100 ms · 80% real-world",
+          "byline": "HKUST & OmAI · @crazyMLguy · Dec 23",
+          "refs": [
+            [
+              "X demo clip",
+              "https://x.com/crazyMLguy/status/2135878519859413437"
+            ]
+          ],
+          "tags": [
+            "Quadruped",
+            "World Models",
+            "DevRel Idea"
+          ]
+        },
+        {
+          "title": "Interactive 3DGS driver gallery & zero-install browser robot previews",
+          "url": "https://f1-ring.cgboy.workers.dev",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135673461381136384/img/W9IOtSH7JA3OW6zE.jpg",
+          "img_alt": "Interactive 3D Gaussian Splatting F1 driver portrait ring website",
+          "caption": "22 F1 drivers as interactive 3D Gaussian Splats in a browser ring.",
+          "body": "<a href=\"https://x.com/CGboy_3D\">@CGboy_3D</a> built an <a href=\"https://f1-ring.cgboy.workers.dev\">interactive 3D Gaussian Splatting ring</a> of all 22 F1 drivers (<a href=\"https://x.com/CGboy_3D/status/2135673741514604710\">635 views</a>), echoing <a href=\"https://x.com/open_robotx/status/2135727443352981757\">@open_robotx's browser-playable 3D-printed robot</a>. <strong>DevRel angle:</strong> let visitors spin and inspect every Latent Worlds sim environment as a fast 3DGS web preview right inside docs and X embeds before downloading a single USD or MJCF file.",
+          "badges": [
+            "3DGS",
+            "635 X views (1:57 AM ET)",
+            "Web Preview"
+          ],
+          "stat": "22 3DGS models in browser",
+          "byline": "@CGboy_3D · Dec 23",
+          "refs": [
+            [
+              "Interactive 3DGS site",
+              "https://f1-ring.cgboy.workers.dev"
+            ],
+            [
+              "X demo",
+              "https://x.com/CGboy_3D/status/2135673741514604710"
+            ]
+          ],
+          "tags": [
+            "3DGS",
+            "Web",
+            "DevRel Idea"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Viral in Tech",
+      "intro": "The biggest non-robotics stories dominating Hacker News and tech X from Dec 23–25.",
+      "items": [
+        {
+          "title": "'Tell HN: Claude is stopping my everything' (1,634 pts) leads a multi-thread AI-model backlash on HN",
+          "url": "https://news.ycombinator.com/item?id=51019938",
+          "body": "Holiday HN was dominated by developer frustration over frontier model changes: <a href=\"https://news.ycombinator.com/item?id=51019938\">Tell HN: Claude is stopping my everything</a> hit 1,634 points and 737 comments, flanked by <a href=\"https://news.ycombinator.com/item?id=51030873\">Opus 5.6 passes Opus 5.5 as most condescending model</a> (645 pts), <a href=\"https://news.ycombinator.com/item?id=51022703\">Claude 5.6 kills guaranteed JSON outputs</a> (595 pts), <a href=\"https://news.ycombinator.com/item?id=51027707\">Tell HN: OpenAI is nerfing their models too</a> (565 pts), and a <a href=\"https://news.ycombinator.com/item?id=51026332\">Show HN lab-sentiment tracker</a> (487 pts).",
+          "badges": [
+            "Hacker News",
+            "1,634 pts (1:56 AM ET)",
+            "737 comments"
+          ],
+          "stat": "1,634 / 645 / 595 / 565 pts",
+          "byline": "Hacker News · Dec 23–24",
+          "refs": [
+            [
+              "Tell HN: Claude",
+              "https://news.ycombinator.com/item?id=51019938"
+            ],
+            [
+              "Opus 5.6 tone study",
+              "https://micjm.com/blog/opus-5.6-most-condescending/"
+            ],
+            [
+              "HN lab sentiment tracker",
+              "https://www.adriankrebs.ch/hn-lab-sentiment/"
+            ]
+          ],
+          "tags": [
+            "HN",
+            "LLMs",
+            "Developer Tools"
+          ]
+        },
+        {
+          "title": "Dutch court bans Meta smart glasses in the Netherlands (1,200 + 772 HN pts, 1,062+ comments)",
+          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+          "body": "Three simultaneous HN front-page hits — <a href=\"https://news.ycombinator.com/item?id=51036197\">The Firewall's court-victory post</a> (1,200 pts), <a href=\"https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/\">Reuters</a> (<a href=\"https://news.ycombinator.com/item?id=51036098\">772 pts, 1,062 comments</a>), and the <a href=\"https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602\">Amsterdam court ruling</a> (<a href=\"https://news.ycombinator.com/item?id=51036267\">577 pts</a>) — erupted after a Dutch judge ordered Meta to halt smart-glasses sales immediately.",
+          "badges": [
+            "Hacker News",
+            "1,200 + 772 pts (1:56 AM ET)",
+            "1,062 comments"
+          ],
+          "stat": "1,200 + 772 pts · 1,062c",
+          "byline": "Reuters · The Firewall · Dec 24",
+          "refs": [
+            [
+              "Reuters report",
+              "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+            ],
+            [
+              "HN discussion (1,062c)",
+              "https://news.ycombinator.com/item?id=51036098"
+            ],
+            [
+              "Court ruling",
+              "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602"
+            ]
+          ],
+          "tags": [
+            "HN",
+            "Wearables",
+            "Privacy"
+          ]
+        },
+        {
+          "title": "Open-source AI backers organize for Washington (1,381 pts) & Jensen Huang says NVIDIA will be a frontier AI model company (1,166 pts)",
+          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+          "body": "Two massive AI-ecosystem stories topped HN back-to-back: <a href=\"https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight\">Semafor's report</a> on open-source AI advocates mobilizing in Washington (<a href=\"https://news.ycombinator.com/item?id=51027595\">1,381 pts, 483 comments</a>) and <a href=\"https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda\">Jensen Huang stating NVIDIA will now operate as a frontier AI model company</a> (<a href=\"https://news.ycombinator.com/item?id=51036170\">1,166 pts, 714 comments</a>).",
+          "badges": [
+            "Hacker News",
+            "1,381 + 1,166 pts (1:56 AM ET)",
+            "483 + 714 comments"
+          ],
+          "stat": "1,381 + 1,166 HN pts",
+          "byline": "Semafor · VectorWire · Dec 23–24",
+          "refs": [
+            [
+              "Semafor open-source AI",
+              "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+            ],
+            [
+              "HN: Open-source AI",
+              "https://news.ycombinator.com/item?id=51027595"
+            ],
+            [
+              "HN: NVIDIA frontier models",
+              "https://news.ycombinator.com/item?id=51036170"
+            ]
+          ],
+          "tags": [
+            "HN",
+            "Open Source",
+            "NVIDIA"
+          ]
+        },
+        {
+          "title": "Shellvetica (1,371 pts) & Undocumented Hacker News Features (603 pts, 4,177 GitHub stars)",
+          "url": "https://eieio.games/shellvetica/",
+          "body": "For pure holiday internet delight, <a href=\"https://eieio.games/shellvetica/\">Shellvetica</a> by eieio.games soared to <a href=\"https://news.ycombinator.com/item?id=51025885\">1,371 points and 166 comments</a>, while Max Woolf's <a href=\"https://github.com/minimaxir/hacker-news-undocumented\">Undocumented Hacker News Features</a> repo hit <a href=\"https://news.ycombinator.com/item?id=51022690\">603 HN points</a> and 4,177 GitHub stars.",
+          "badges": [
+            "Hacker News",
+            "1,371 + 603 pts (1:56 AM ET)",
+            "4,177 GH stars"
+          ],
+          "stat": "1,371 + 603 HN pts",
+          "byline": "eieio.games · minimaxir · Dec 23",
+          "refs": [
+            [
+              "Shellvetica",
+              "https://eieio.games/shellvetica/"
+            ],
+            [
+              "HN: Shellvetica",
+              "https://news.ycombinator.com/item?id=51025885"
+            ],
+            [
+              "Undocumented HN repo",
+              "https://github.com/minimaxir/hacker-news-undocumented"
+            ]
+          ],
+          "tags": [
+            "HN",
+            "Web Games",
+            "GitHub"
+          ]
+        },
+        {
+          "title": "Local frontier reasoning: Neutrino-2 26B in 4.8 GB (727 pts) & Inferrax Rust/Metal 4.1 95B MoE in 23 GiB (334 pts)",
+          "url": "https://www.fermionresearch.com/research/neutrino-2/",
+          "body": "Two edge-inference breakthroughs caught fire on HN: <a href=\"https://www.fermionresearch.com/research/neutrino-2/\">Neutrino-2</a>, a 26B reasoning model fitting into 4.8 GB (<a href=\"https://news.ycombinator.com/item?id=51033885\">727 pts, 331 comments</a>), and <a href=\"https://github.com/erfanzar/inferrex\">Show HN: Inferrax</a>, an independent Rust + Metal 4.1 engine running 95B MoE models in ~23 GiB on Apple Silicon (<a href=\"https://news.ycombinator.com/item?id=51022963\">334 pts</a>, 727 GitHub stars).",
+          "badges": [
+            "Hacker News",
+            "727 + 334 pts (1:56 AM ET)",
+            "727 GH stars"
+          ],
+          "stat": "727 + 334 HN pts",
+          "byline": "Fermion Research · erfanzar · Dec 23–24",
+          "refs": [
+            [
+              "Neutrino-2",
+              "https://www.fermionresearch.com/research/neutrino-2/"
+            ],
+            [
+              "HN: Neutrino-2",
+              "https://news.ycombinator.com/item?id=51033885"
+            ],
+            [
+              "Inferrax GitHub",
+              "https://github.com/erfanzar/inferrex"
+            ]
+          ],
+          "tags": [
+            "Local AI",
+            "Edge",
+            "HN"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Videos",
+      "intro": "Four must-watch clips from Dec 23–25.",
+      "items": [
+        {
+          "title": "First private Tesla Cybercab self-delivery arrival (0:52)",
+          "url": "https://x.com/MattHolm3/status/2135781925860110636",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135781798172925952/img/tpVTVLHaevOV-toy.jpg",
+          "img_alt": "Tesla Cybercab arriving autonomously at its owner's driveway",
+          "caption": "0:52 · Steering-wheel-free Cybercab pulling up on its own.",
+          "body": "The viral <a href=\"https://x.com/MattHolm3/status/2135781925860110636\">52-second driveway arrival video</a> from <a href=\"https://x.com/MattHolm3\">@MattHolm3</a> that crossed 11.92M views after <a href=\"https://x.com/aelluswamy/status/2135787140839551427\">@aelluswamy</a> amplified it.",
+          "badges": [
+            "X",
+            "0:52",
+            "11.92M views (1:57 AM ET)"
+          ],
+          "stat": "0:52 · 11.92M views",
+          "byline": "@MattHolm3 · Dec 23",
+          "refs": [
+            [
+              "Watch on X",
+              "https://x.com/MattHolm3/status/2135781925860110636"
+            ]
+          ],
+          "tags": [
+            "Video",
+            "Cybercab"
+          ]
+        },
+        {
+          "title": "Tesla Reality View tap-to-park holographic FSD v15 preview (0:32)",
+          "url": "https://x.com/Tesla/status/2136175152350286205",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2136173272815513600/img/tpGwhnjlUhsVlhHd.jpg",
+          "img_alt": "Tesla Reality View holographic tap-to-park UI demo",
+          "caption": "0:32 · Tap anywhere in 3D Reality View to place and flip a holographic parking target.",
+          "body": "<a href=\"https://x.com/Tesla\">@Tesla</a>'s <a href=\"https://x.com/Tesla/status/2136175152350286205\">32-second UI showcase</a> of tap-to-park, curb pull-over, and garage exit in FSD v15 — clean spatial interaction design worth studying for robot teleop UIs too.",
+          "badges": [
+            "X",
+            "0:32",
+            "2.88M views (1:57 AM ET)"
+          ],
+          "stat": "0:32 · 2.88M views",
+          "byline": "@Tesla · Dec 24",
+          "refs": [
+            [
+              "Watch on X",
+              "https://x.com/Tesla/status/2136175152350286205"
+            ]
+          ],
+          "tags": [
+            "Video",
+            "FSD",
+            "UI"
+          ]
+        },
+        {
+          "title": "MinikPide — Feeling an Object That Doesn't Exist ($5 VR Glove) (5:34)",
+          "url": "https://www.youtube.com/watch?v=eax7zgx3JAM",
+          "img": "https://img.youtube.com/vi/eax7zgx3JAM/hqdefault.jpg",
+          "img_alt": "MinikPide $5 VR haptic glove build video thumbnail",
+          "caption": "5:34 · From failed PLA prints to a $5.28 ESP32 force-feedback finger.",
+          "body": "Fast-paced <a href=\"https://www.youtube.com/watch?v=eax7zgx3JAM\">5:34 engineering build log</a> walking through every gear, linkage, and ESP32 motor-driver choice behind a viral 1.2M-view force-feedback glove.",
+          "badges": [
+            "YouTube",
+            "5:34",
+            "1.2M views (read Dec 24)"
+          ],
+          "stat": "5:34 · 1.2M views",
+          "byline": "MinikPide · Dec 22",
+          "refs": [
+            [
+              "Watch on YouTube",
+              "https://www.youtube.com/watch?v=eax7zgx3JAM"
+            ]
+          ],
+          "tags": [
+            "Video",
+            "ESP32",
+            "Haptics"
+          ]
+        },
+        {
+          "title": "Linus Tech Tips — Each Robot Gets Crazier (Unitree HQ Tour) (9:30)",
+          "url": "https://www.youtube.com/watch?v=Teld-6wky0I",
+          "img": "https://img.youtube.com/vi/Teld-6wky0I/hqdefault.jpg",
+          "img_alt": "Linus Tech Tips Unitree headquarters tour video thumbnail",
+          "caption": "9:30 · Hands-on with Unitree's firefighting, rescue, B2, and humanoid lineup.",
+          "body": "<a href=\"https://www.youtube.com/watch?v=Teld-6wky0I\">Linus Tech Tips' 9:30 tour</a> of Unitree's headquarters (Dec 23), testing an escalating lineup of quadrupeds and humanoids.",
+          "badges": [
+            "YouTube",
+            "9:30",
+            "21.7K views (indexed Dec 23)"
+          ],
+          "stat": "9:30 · 21.7K views",
+          "byline": "Linus Tech Tips · Dec 23",
+          "refs": [
+            [
+              "Watch on YouTube",
+              "https://www.youtube.com/watch?v=Teld-6wky0I"
+            ]
+          ],
+          "tags": [
+            "Video",
+            "Unitree"
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": "Compiled Friday, Dec 25, 2026 (1:53–2:01 AM ET) for Latent Worlds DevRel. Sources: X public search, Hacker News Algolia API, YouTube (indexed metadata; direct watch-page fetches returned HTTP 429 from the box), GitHub API, and Hackaday. Reddit returned HTTP 403 and the Arctic Shift archive returned HTTP 500 during this run, and LinkedIn public search returned no verifiable Dec 23–25 engagement counts, so both are omitted rather than estimated."
+}
