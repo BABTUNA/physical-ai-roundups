@@ -1,0 +1,734 @@
+{
+  "kind": "news",
+  "date": "2026-12-25",
+  "date_label": "Friday, December 25, 2026",
+  "title": "Physical AI News Daily — Dec 25, 2026",
+  "description": "Tesla delivers its first privately owned Cybercab; Foundry Robotics adds $40M in debt from Erebor; Pony.ai, Verne and Uber plan Berlin robotaxis; Renesas and Atom team on humanoid chips; Army awards CX2 a $100M counter-drone IDIQ. $40M in closed USD funding.",
+  "og_image": "https://cdn.motor1.com/images/mgl/2N9xO4/s1/tesla-cybercab-first-autonomous-delivery.jpg",
+  "top3_heading": "Top 3 headlines",
+  "top3": [
+    {
+      "title": "Tesla delivers its first privately owned Cybercab, which drove itself to its Austin buyer",
+      "url": "https://www.motor1.com/news/820017/tesla-cybercab-first-driverless-delivery/",
+      "body": "<a href=\"https://www.reuters.com/business/autos-transportation/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-2026-12-23/\">Tesla</a> handed the first privately owned Cybercab to Austin buyer Matt Holm on Dec 23, and the steering-wheel-free car drove itself from Gigafactory Texas to his street (<a href=\"https://www.motor1.com/news/820017/tesla-cybercab-first-driverless-delivery/\">Motor1</a>). Holm used the touchscreen joystick to inch it into his driveway. Reuters reported the car is offered at $29,990 plus $299 a month for autonomous driving, and private owners can use it only in approved robotaxi operating areas (<a href=\"https://www.reddit.com/r/SelfDrivingCars/comments/1ys050x/tesla_delivers_first_cybercab_to_private/\">r/SelfDrivingCars</a>).",
+      "refs": [
+        [
+          "Motor1",
+          "https://www.motor1.com/news/820017/tesla-cybercab-first-driverless-delivery/"
+        ],
+        [
+          "Reuters",
+          "https://www.reuters.com/business/autos-transportation/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-2026-12-23/"
+        ],
+        [
+          "Reddit",
+          "https://www.reddit.com/r/SelfDrivingCars/comments/1ys050x/tesla_delivers_first_cybercab_to_private/"
+        ]
+      ],
+      "badges": [],
+      "meta": "Dec 23 · Web / Reddit"
+    },
+    {
+      "title": "Foundry Robotics adds $40M in debt from Erebor to expand its autonomous factory",
+      "url": "https://www.tectonicdefense.com/exclusive-foundry-robotics-secures-40m-from-palmer-luckeys-erebor/",
+      "body": "Two months after a $100M Series A, <a href=\"https://www.tectonicdefense.com/exclusive-foundry-robotics-secures-40m-from-palmer-luckeys-erebor/\">Foundry Robotics</a> secured $40 million in debt financing from Erebor Bank, the hard-tech bank co-founded by Palmer Luckey (<a href=\"https://theaiinsider.tech/2026/12/24/foundry-robotics-secures-40m-in-debt-financing-to-expand-autonomous-factory/\">The AI Insider</a>). The Emeryville, California company builds and operates robotic factories that assemble drones, robot dogs, satellites and underwater vehicles for customers including HII, and plans more robotic cells and 100 hires in 2027 (<a href=\"https://x.com/adarshkulkarni/status/2135791344161628316\">CEO on X</a>).",
+      "refs": [
+        [
+          "Tectonic",
+          "https://www.tectonicdefense.com/exclusive-foundry-robotics-secures-40m-from-palmer-luckeys-erebor/"
+        ],
+        [
+          "The AI Insider",
+          "https://theaiinsider.tech/2026/12/24/foundry-robotics-secures-40m-in-debt-financing-to-expand-autonomous-factory/"
+        ],
+        [
+          "Foundry CEO on X",
+          "https://x.com/adarshkulkarni/status/2135791344161628316"
+        ]
+      ],
+      "badges": [],
+      "meta": "Dec 23 · Web / X"
+    },
+    {
+      "title": "Pony.ai, Verne and Uber plan autonomous rides in Berlin, with testing from early 2027",
+      "url": "https://www.prnewswire.com/news-releases/verne-and-ponyai-enter-germany-with-plans-to-offer-autonomous-rides-in-berlin-with-uber-302974206.html",
+      "body": "<a href=\"https://www.prnewswire.com/news-releases/verne-and-ponyai-enter-germany-with-plans-to-offer-autonomous-rides-in-berlin-with-uber-302974206.html\">Verne, Pony.ai and Uber</a> said on Dec 23 that they plan to offer autonomous rides in Berlin, the third European city where the three work together after Zagreb and Manchester. Verne holds a nationwide German permit from the KBA to test Level 4 driving with Pony.ai’s system and has started mapping Berlin; non-commercial testing is expected in early 2027, with rides planned in the Verne and Uber apps (<a href=\"https://www.techinasia.com/news/pony-ai-verne-uber-plan-berlin-robotaxi-launch-in-2027\">Tech in Asia</a>).",
+      "refs": [
+        [
+          "PR Newswire",
+          "https://www.prnewswire.com/news-releases/verne-and-ponyai-enter-germany-with-plans-to-offer-autonomous-rides-in-berlin-with-uber-302974206.html"
+        ],
+        [
+          "Tech in Asia",
+          "https://www.techinasia.com/news/pony-ai-verne-uber-plan-berlin-robotaxi-launch-in-2027"
+        ]
+      ],
+      "badges": [],
+      "meta": "Dec 23 · Web / Press"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Funding",
+      "items": [
+        {
+          "title": "Foundry Robotics secures $40M in debt from Erebor Bank to scale its autonomous factory",
+          "url": "https://www.tectonicdefense.com/exclusive-foundry-robotics-secures-40m-from-palmer-luckeys-erebor/",
+          "img": "https://www.tectonicdefense.com/wp-content/uploads/2026/12/foundryroboticserebor.jpg",
+          "img_alt": "Foundry Robotics autonomous factory financing",
+          "caption": "Foundry Robotics debt financing announcement (via Tectonic).",
+          "body": "<a href=\"https://www.tectonicdefense.com/exclusive-foundry-robotics-secures-40m-from-palmer-luckeys-erebor/\">Foundry Robotics</a> announced $40 million in additional debt financing from <a href=\"https://x.com/ereborbank/status/2135787003597730087\">Erebor</a> to expand its 130,000-square-foot Emeryville factory, bring more robotic cells online, and hire 100 people in 2027 (<a href=\"https://www.businesswire.com/news/home/20261223127802/en/\">Business Wire</a>). The debt follows a $100 million Series A in October. Foundry operates factories rather than selling robots, assembling drones, robot dogs, underwater vehicles and satellite hardware.",
+          "badges": [
+            "Web",
+            "X"
+          ],
+          "stat": "$40M debt · after $100M Series A",
+          "byline": "Dec 23 · Tectonic / Business Wire / X",
+          "refs": [
+            [
+              "Tectonic",
+              "https://www.tectonicdefense.com/exclusive-foundry-robotics-secures-40m-from-palmer-luckeys-erebor/"
+            ],
+            [
+              "Business Wire",
+              "https://www.businesswire.com/news/home/20261223127802/en/"
+            ],
+            [
+              "Erebor on X",
+              "https://x.com/ereborbank/status/2135787003597730087"
+            ]
+          ],
+          "tags": [
+            "Web",
+            "X"
+          ]
+        },
+        {
+          "title": "Sudo Technology raises a new round at a valuation above $3.5B as CATL adds to its stake",
+          "url": "https://dealroom.co/news/184705-sudu-technology-hits-3-5b-valuation-as-catl-deepens-embodied-ai-bet/",
+          "img": "https://sg-imgs.dealroom.co/f99ea0da83364ca4ee458945881cfd42.jpeg?cs=origin&w=1200&h=630&fit=crop&crop=faces%2Ccenter&q=85",
+          "img_alt": "Sudo Technology embodied AI funding",
+          "caption": "Sudo Technology funding coverage (via Dealroom).",
+          "body": "Chinese embodied-AI company <a href=\"https://dealroom.co/news/184705-sudu-technology-hits-3-5b-valuation-as-catl-deepens-embodied-ai-bet/\">Sudo Technology</a> (苏度科技) said on Dec 24 that it raised a new round at a valuation exceeding $3.5 billion, with CATL’s Puquan Capital adding to its investment and other institutions following (<a href=\"https://www.thepaper.cn/newsDetail_forward_34776161\">The Paper</a>). The amount raised was not disclosed. Proceeds are earmarked for embodied foundation models, a training pipeline on domestic computing, and deployment in high-end equipment and computing infrastructure.",
+          "badges": [
+            "Web"
+          ],
+          "stat": ">$3.5B valuation · amount undisclosed",
+          "byline": "Dec 24 · Dealroom / The Paper",
+          "refs": [
+            [
+              "Dealroom",
+              "https://dealroom.co/news/184705-sudu-technology-hits-3-5b-valuation-as-catl-deepens-embodied-ai-bet/"
+            ],
+            [
+              "The Paper",
+              "https://www.thepaper.cn/newsDetail_forward_34776161"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "CMES Robotics adds ₩10B from Atinum, bringing December convertible financing to ₩30B",
+          "url": "https://en.wowtale.net/2026/12/24/236658/",
+          "img": "https://cdn.wowtale.net/wp-content/uploads/sites/2/2026/12/CMESROBO.jpg",
+          "img_alt": "CMES Robotics dark factory financing",
+          "caption": "CMES Robotics (via WOWTALE).",
+          "body": "<a href=\"https://en.wowtale.net/2026/12/24/236658/\">CMES Robotics</a> said its board decided on Dec 23 to take an additional ₩10 billion (about $7.6 million) from Atinum Investment, announced Dec 24 (<a href=\"https://biz.chosun.com/en/en-finance/2026/12/24/5EWUZB2Y65G5HAR7725SPZ5IHM/\">Chosun Biz</a>). With ₩20 billion from Korea Investment Partners and K2 Investment Partners earlier in December, the company puts its December total at ₩30 billion (about $22.8 million). The money supports its “dark factory” automation business and industrial humanoids.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "₩10B add-on · ₩30B December total",
+          "byline": "Dec 23–24 · WOWTALE / Chosun Biz",
+          "refs": [
+            [
+              "WOWTALE",
+              "https://en.wowtale.net/2026/12/24/236658/"
+            ],
+            [
+              "Chosun Biz",
+              "https://biz.chosun.com/en/en-finance/2026/12/24/5EWUZB2Y65G5HAR7725SPZ5IHM/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Xingzhitu closes a Pre-A equity-and-debt round of more than RMB 60M for community delivery robots",
+          "url": "https://dealroom.co/news/184715-china-s-xingzhitu-raises-8-97m-for-community-delivery-robots/",
+          "img": "https://sg-imgs.dealroom.co/a258e3e3cf11b807c54c122c0913fcc4.jpeg?cs=origin&w=1200&h=630&fit=crop&crop=faces%2Ccenter&q=85",
+          "img_alt": "Xingzhitu community delivery robots",
+          "caption": "Xingzhitu funding coverage (via Dealroom).",
+          "body": "<a href=\"https://dealroom.co/news/184715-china-s-xingzhitu-raises-8-97m-for-community-delivery-robots/\">Jiangsu Xingzhitu Intelligent Technology</a> said it closed an early-stage Pre-A round led by Zhonghuijin Capital, with combined equity and debt support exceeding RMB 60 million (about $8.97 million) (<a href=\"https://www.newtimespace.com/en/finance/1472481.html\">NewTimeSpace</a>). The delivery-robot maker targets the “last metre” inside residential compounds and says it has deployed in more than 100 community projects.",
+          "badges": [
+            "Web"
+          ],
+          "stat": ">RMB 60M equity + debt",
+          "byline": "Dec 24 · Dealroom / NewTimeSpace",
+          "refs": [
+            [
+              "Dealroom",
+              "https://dealroom.co/news/184715-china-s-xingzhitu-raises-8-97m-for-community-delivery-robots/"
+            ],
+            [
+              "NewTimeSpace",
+              "https://www.newtimespace.com/en/finance/1472481.html"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "DIC invests in Swiss startup Enact Intelligence, which senses force inside robot motors",
+          "url": "https://theaiinsider.tech/2026/12/23/dic-invests-in-swiss-startup-enact-that-develops-robots-with-a-sense-of-force-and-touch/",
+          "img": "https://theaiinsider.tech/wp-content/uploads/2026/12/DIC-ENACT.jpg",
+          "img_alt": "Enact Intelligence force-sensing robotics",
+          "caption": "DIC investment in Enact Intelligence (via The AI Insider).",
+          "body": "Japan’s <a href=\"https://theaiinsider.tech/2026/12/23/dic-invests-in-swiss-startup-enact-that-develops-robots-with-a-sense-of-force-and-touch/\">DIC Corporation</a> made a strategic investment, through DIC D2S Ventures, in Swiss robotics startup Enact Intelligence. Enact measures force directly inside robot motors and combines it with AI models for handling by robotic arms and humanoids. The amount was not disclosed. DIC plans to explore testing the technology in its factories.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "Undisclosed strategic investment",
+          "byline": "Dec 23 · The AI Insider",
+          "refs": [
+            [
+              "The AI Insider",
+              "https://theaiinsider.tech/2026/12/23/dic-invests-in-swiss-startup-enact-that-develops-robots-with-a-sense-of-force-and-touch/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Oxford spin-out Ray Systems raises £2M in convertible funding for fin-propelled underwater vehicles",
+          "url": "https://dealroom.co/news/184687-oxford-subsea-defence-spin-out-ray-systems-raises-2m/",
+          "img": "https://sg-imgs.dealroom.co/fb3f41617194ae0b49f11faba0cb961e.jpeg?cs=origin&w=1200&h=630&fit=crop&crop=faces%2Ccenter&q=85",
+          "img_alt": "Ray Systems uncrewed underwater vehicles",
+          "caption": "Ray Systems funding coverage (via Dealroom).",
+          "body": "<a href=\"https://dealroom.co/news/184687-oxford-subsea-defence-spin-out-ray-systems-raises-2m/\">Ray Systems</a>, a UK subsea defense spin-out from the University of Oxford, raised £2 million through a convertible round led by Twelve Below and blisce. SEED Innovations put in £250,000 via a SAFE (<a href=\"https://thebridge.jp/2026/12/ray-systems-seed-innovations-raydrive\">BRIDGE</a>). Its RayDrive underwater vehicles use oscillating fins instead of propellers and are aimed at infrastructure protection, minehunting and anti-submarine warfare.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "£2M convertible",
+          "byline": "Dec 24 · Dealroom / BRIDGE",
+          "refs": [
+            [
+              "Dealroom",
+              "https://dealroom.co/news/184687-oxford-subsea-defence-spin-out-ray-systems-raises-2m/"
+            ],
+            [
+              "BRIDGE",
+              "https://thebridge.jp/2026/12/ray-systems-seed-innovations-raydrive"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        }
+      ],
+      "ledger": {
+        "heading": "Funding ledger (Dec 23–25)",
+        "rows": [
+          {
+            "company": "Foundry Robotics",
+            "company_url": "https://www.tectonicdefense.com/exclusive-foundry-robotics-secures-40m-from-palmer-luckeys-erebor/",
+            "location": "Emeryville, CA, US",
+            "location_url": "https://www.businesswire.com/news/home/20261223127802/en/",
+            "what": "Autonomous robotic factories for drones, robots & satellites",
+            "amount": "$40M",
+            "stage": "Debt financing",
+            "status": "Closed · Dec 23",
+            "counted": "Yes ($40M)",
+            "investors": "Erebor Bank",
+            "source": "Tectonic / Business Wire",
+            "source_url": "https://www.tectonicdefense.com/exclusive-foundry-robotics-secures-40m-from-palmer-luckeys-erebor/"
+          },
+          {
+            "company": "Sudo Technology (苏度科技)",
+            "company_url": "https://dealroom.co/news/184705-sudu-technology-hits-3-5b-valuation-as-catl-deepens-embodied-ai-bet/",
+            "location": "China",
+            "location_url": "https://www.thepaper.cn/newsDetail_forward_34776161",
+            "what": "Embodied-AI foundation models trained in simulation",
+            "amount": "Undisclosed (>$3.5B val.)",
+            "stage": "New round",
+            "status": "Closed · Dec 24",
+            "counted": "No (undisclosed)",
+            "investors": "CATL Puquan Capital; other institutions",
+            "source": "Dealroom / The Paper",
+            "source_url": "https://dealroom.co/news/184705-sudu-technology-hits-3-5b-valuation-as-catl-deepens-embodied-ai-bet/"
+          },
+          {
+            "company": "CMES Robotics",
+            "company_url": "https://en.wowtale.net/2026/12/24/236658/",
+            "location": "South Korea",
+            "location_url": "https://biz.chosun.com/en/en-finance/2026/12/24/5EWUZB2Y65G5HAR7725SPZ5IHM/",
+            "what": "Dark-factory automation & industrial humanoids",
+            "amount": "₩10B (≈$7.6M)",
+            "stage": "Follow-on convertible (CB + CPS)",
+            "status": "Closed · Dec 23",
+            "counted": "No (non-USD)",
+            "investors": "Atinum Investment (National Growth Fund)",
+            "source": "WOWTALE / Chosun Biz",
+            "source_url": "https://en.wowtale.net/2026/12/24/236658/"
+          },
+          {
+            "company": "Xingzhitu (行之途)",
+            "company_url": "https://dealroom.co/news/184715-china-s-xingzhitu-raises-8-97m-for-community-delivery-robots/",
+            "location": "Jiangsu, China",
+            "location_url": "https://www.newtimespace.com/en/finance/1472481.html",
+            "what": "Indoor/outdoor community delivery robots",
+            "amount": ">RMB 60M (≈$8.97M)",
+            "stage": "Pre-A (equity + debt)",
+            "status": "Closed · Dec 24",
+            "counted": "No (non-USD)",
+            "investors": "Zhonghuijin Capital",
+            "source": "Dealroom / NewTimeSpace",
+            "source_url": "https://dealroom.co/news/184715-china-s-xingzhitu-raises-8-97m-for-community-delivery-robots/"
+          },
+          {
+            "company": "Enact Intelligence",
+            "company_url": "https://theaiinsider.tech/2026/12/23/dic-invests-in-swiss-startup-enact-that-develops-robots-with-a-sense-of-force-and-touch/",
+            "location": "Zurich, Switzerland",
+            "location_url": "https://theaiinsider.tech/2026/12/23/dic-invests-in-swiss-startup-enact-that-develops-robots-with-a-sense-of-force-and-touch/",
+            "what": "Force and touch sensing inside robot motors",
+            "amount": "Undisclosed",
+            "stage": "Strategic investment",
+            "status": "Closed · Dec 23",
+            "counted": "No (undisclosed)",
+            "investors": "DIC D2S Ventures (DIC Corporation)",
+            "source": "The AI Insider",
+            "source_url": "https://theaiinsider.tech/2026/12/23/dic-invests-in-swiss-startup-enact-that-develops-robots-with-a-sense-of-force-and-touch/"
+          },
+          {
+            "company": "Ray Systems",
+            "company_url": "https://dealroom.co/news/184687-oxford-subsea-defence-spin-out-ray-systems-raises-2m/",
+            "location": "Reading, UK",
+            "location_url": "https://dealroom.co/news/184687-oxford-subsea-defence-spin-out-ray-systems-raises-2m/",
+            "what": "Bio-inspired fin-propelled uncrewed underwater vehicles",
+            "amount": "£2M",
+            "stage": "Convertible",
+            "status": "Closed · Dec 24",
+            "counted": "No (non-USD)",
+            "investors": "Twelve Below, blisce (leads); SEED Innovations £250K SAFE",
+            "source": "Dealroom / BRIDGE",
+            "source_url": "https://dealroom.co/news/184687-oxford-subsea-defence-spin-out-ray-systems-raises-2m/"
+          }
+        ],
+        "total": "Period total: $40M in verified, closed rounds disclosed in USD (Foundry Robotics $40M debt financing from Erebor Bank). Non-USD and undisclosed rounds (Sudo Technology at a >$3.5B valuation, CMES Robotics ₩10B, Xingzhitu >RMB 60M, Enact Intelligence, Ray Systems £2M) are listed above and excluded from the USD total. Holiday window: Dec 23–25 spans Christmas Eve and Christmas Day, and the only verified closed round disclosed in USD was this debt financing."
+      }
+    },
+    {
+      "heading": "Autonomous Vehicles",
+      "items": [
+        {
+          "title": "Tesla delivers its first Cybercab to a private customer, and the car drives itself to his door",
+          "url": "https://www.motor1.com/news/820017/tesla-cybercab-first-driverless-delivery/",
+          "img": "https://cdn.motor1.com/images/mgl/2N9xO4/s1/tesla-cybercab-first-autonomous-delivery.jpg",
+          "img_alt": "Tesla Cybercab first private delivery",
+          "caption": "First privately owned Cybercab delivery (via Motor1).",
+          "body": "<a href=\"https://www.motor1.com/news/820017/tesla-cybercab-first-driverless-delivery/\">Tesla</a> delivered its first Cybercab to a private buyer on Dec 23. Austin resident Matt Holm started the trip from his phone, and the car drove itself from Gigafactory Texas to his street before he used the touchscreen joystick to park it (<a href=\"https://www.reuters.com/business/autos-transportation/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-2026-12-23/\">Reuters</a>). Reuters reported the Cybercab is offered at $29,990 plus $299 a month for autonomous driving, and private owners can use it only in approved robotaxi operating areas (<a href=\"https://www.reddit.com/r/SelfDrivingCars/comments/1ys050x/tesla_delivers_first_cybercab_to_private/\">r/SelfDrivingCars</a>).",
+          "badges": [
+            "Web",
+            "Reddit"
+          ],
+          "stat": "$29,990 + $299/mo · first private delivery",
+          "byline": "Dec 23 · Motor1 / Reuters / Reddit",
+          "refs": [
+            [
+              "Motor1",
+              "https://www.motor1.com/news/820017/tesla-cybercab-first-driverless-delivery/"
+            ],
+            [
+              "Reuters",
+              "https://www.reuters.com/business/autos-transportation/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-2026-12-23/"
+            ],
+            [
+              "Reddit",
+              "https://www.reddit.com/r/SelfDrivingCars/comments/1ys050x/tesla_delivers_first_cybercab_to_private/"
+            ]
+          ],
+          "tags": [
+            "Web",
+            "Reddit"
+          ]
+        },
+        {
+          "title": "Pony.ai, Verne and Uber plan Berlin robotaxi rides, with non-commercial testing from early 2027",
+          "url": "https://www.prnewswire.com/news-releases/verne-and-ponyai-enter-germany-with-plans-to-offer-autonomous-rides-in-berlin-with-uber-302974206.html",
+          "body": "<a href=\"https://www.prnewswire.com/news-releases/verne-and-ponyai-enter-germany-with-plans-to-offer-autonomous-rides-in-berlin-with-uber-302974206.html\">Verne, Pony.ai and Uber</a> announced plans to introduce autonomous rides in Berlin, marking Verne and Pony.ai’s entry into Germany. Verne will operate the fleet with Pony.ai’s driving system, and rides are planned through the Verne and Uber apps. Verne has begun mapping Berlin after receiving a nationwide Level 4 testing permit from the KBA; testing starts in central Berlin and is expected to expand to parts of Charlottenburg-Wilmersdorf, Friedrichshain-Kreuzberg and Tempelhof-Schöneberg (<a href=\"https://www.techinasia.com/news/pony-ai-verne-uber-plan-berlin-robotaxi-launch-in-2027\">Tech in Asia</a>).",
+          "badges": [
+            "Web"
+          ],
+          "stat": "Berlin · testing early 2027",
+          "byline": "Dec 23 · PR Newswire / Tech in Asia",
+          "refs": [
+            [
+              "PR Newswire",
+              "https://www.prnewswire.com/news-releases/verne-and-ponyai-enter-germany-with-plans-to-offer-autonomous-rides-in-berlin-with-uber-302974206.html"
+            ],
+            [
+              "Tech in Asia",
+              "https://www.techinasia.com/news/pony-ai-verne-uber-plan-berlin-robotaxi-launch-in-2027"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Lucid ships its first production Gravity robotaxis to California for Uber",
+          "url": "https://eletric-vehicles.com/lucid/lucid-ships-first-production-gravity-robotaxis-to-california-for-uber/",
+          "img": "https://eletric-vehicles.com/wp-content/uploads/2026/12/Lucid_Nuro_Uber_Robotaxi_45.jpg",
+          "img_alt": "Lucid Gravity robotaxi for Uber",
+          "caption": "Lucid Gravity robotaxi (via EV).",
+          "body": "<a href=\"https://eletric-vehicles.com/lucid/lucid-ships-first-production-gravity-robotaxis-to-california-for-uber/\">Lucid</a> shipped the first production versions of its Gravity robotaxi from Arizona to California, where they are due to carry Uber riders. The batch is separate from the more than 100 Gravity robotaxis used for testing. Lucid said it hopes to mass-produce the robotaxis at its Casa Grande plant in 2028; the self-driving hardware is fitted at a second Arizona site (<a href=\"https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/\">TechCrunch</a>).",
+          "badges": [
+            "Web"
+          ],
+          "stat": "First production fleet shipped",
+          "byline": "Dec 23 · EV / TechCrunch",
+          "refs": [
+            [
+              "EV",
+              "https://eletric-vehicles.com/lucid/lucid-ships-first-production-gravity-robotaxis-to-california-for-uber/"
+            ],
+            [
+              "TechCrunch",
+              "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "SOCAR, Hyundai, RideFlux and partners sign a two-year deal to pursue autonomous driving services in Jeju",
+          "url": "https://biz.chosun.com/en/en-it/2026/12/24/QRRK3FY6F5HZLMDWQQRYW5DFLU/",
+          "img": "https://biz.chosun.com/resizer/v2/ATPL2KD3JRHLVFG4D2QE3VKQKE.jpg?auth=b7768952dac7c42f4244c26e156ef7c7608e702bf372a7ea86be11a72b0d01f3&width=1200&height=630&smart=true",
+          "img_alt": "Jeju autonomous driving agreement signing",
+          "caption": "Jeju autonomous-driving agreement signing (Courtesy of SOCAR / Chosun Biz).",
+          "body": "<a href=\"https://biz.chosun.com/en/en-it/2026/12/24/QRRK3FY6F5HZLMDWQQRYW5DFLU/\">SOCAR</a> said on Dec 24 that it signed a two-year agreement with Hyundai Motor, RideFlux, Autonomous a2z and KaFLIX to commercialize autonomous driving in Jeju and build a local mobility ecosystem. The partners will adapt driving systems to Jeju’s roads and weather, expand real-road trials and pilot zones, and develop services for residents and tourists. No start dates, routes or fleet sizes were given.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "2-year Jeju agreement",
+          "byline": "Dec 24 · Chosun Biz",
+          "refs": [
+            [
+              "Chosun Biz",
+              "https://biz.chosun.com/en/en-it/2026/12/24/QRRK3FY6F5HZLMDWQQRYW5DFLU/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Robotics Labs",
+      "items": [
+        {
+          "title": "Renesas and Tokyo startup Atom agree to jointly develop chips for humanoid robots",
+          "url": "https://asia.nikkei.com/business/technology/tokyo-startup-atom-teams-with-chipmaker-renesas-on-robots-made-in-japan-not-china",
+          "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F8%2F1%2F6%2F0%2F13670618-1-eng-GB%2F790f237a9842-20261224N-Atom-Renesas-robot.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms",
+          "img_alt": "Atom and Renesas humanoid robot partnership",
+          "caption": "Atom CEO Shunsuke Aoki and Renesas president Hidetoshi Shibata (Photo: Naoko Inoue / Nikkei Asia).",
+          "body": "<a href=\"https://www.reuters.com/technology/renesas-robotics-startup-atom-agree-develop-humanoid-robot-chips-2026-12-24/\">Renesas Electronics</a> and humanoid startup <a href=\"https://asia.nikkei.com/business/technology/tokyo-startup-atom-teams-with-chipmaker-renesas-on-robots-made-in-japan-not-china\">Atom</a> said on Dec 24 that they will jointly develop chips for humanoid robots, part of an effort to build a Japanese supply chain for mass production that does not rely on China (<a href=\"https://asia.nikkei.com/business/technology/tokyo-startup-atom-teams-with-chipmaker-renesas-on-robots-made-in-japan-not-china\">Nikkei Asia</a>).",
+          "badges": [
+            "Web"
+          ],
+          "stat": "Humanoid chip partnership",
+          "byline": "Dec 24 · Nikkei Asia / Reuters",
+          "refs": [
+            [
+              "Nikkei Asia",
+              "https://asia.nikkei.com/business/technology/tokyo-startup-atom-teams-with-chipmaker-renesas-on-robots-made-in-japan-not-china"
+            ],
+            [
+              "Reuters",
+              "https://www.reuters.com/technology/renesas-robotics-startup-atom-agree-develop-humanoid-robot-chips-2026-12-24/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Unitree puts G1-D dual-arm humanoids on a car-parts line for loading and unloading",
+          "url": "https://thenextweb.com/news/unitree-g1-d-humanoids-car-parts-factory",
+          "img": "https://media.thenextweb.com/2026/12/robotic-arms-car-body-line-museum-nagoya.jpg",
+          "img_alt": "Robotic arms on a car assembly line exhibit",
+          "caption": "Robotic arms on a car body line exhibit in Nagoya (file photo via The Next Web).",
+          "body": "<a href=\"https://thenextweb.com/news/unitree-g1-d-humanoids-car-parts-factory\">Unitree Robotics</a> said its dual-arm G1-D humanoids are working on a production line at an unnamed Chinese supplier of car seats, headrests and armrests, handling loading and unloading of multiple parts (<a href=\"https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications\">South China Morning Post</a>). Unitree called the results preliminary trials and did not give a robot count or efficiency figures.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "Preliminary factory trials",
+          "byline": "Dec 23–24 · The Next Web / SCMP",
+          "refs": [
+            [
+              "The Next Web",
+              "https://thenextweb.com/news/unitree-g1-d-humanoids-car-parts-factory"
+            ],
+            [
+              "South China Morning Post",
+              "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "FF Robotics starts operations at a San Bernardino plant targeting 10,000 robots a year",
+          "url": "https://www.prnewswire.com/news-releases/ff-robotics-ffr-begins-operations-at-new-robotics-manufacturing-facility-advancing-phase-two-of-its-built-in-usa-acceleration-program-302974120.html",
+          "img": "https://mmx.prnewswire.com/media/MS2057982/20261222204907EST_image_1.jpg?id=OA3142740&p=facebook",
+          "img_alt": "FF Robotics manufacturing facility",
+          "caption": "FF Robotics manufacturing announcement (via PR Newswire).",
+          "body": "<a href=\"https://www.prnewswire.com/news-releases/ff-robotics-ffr-begins-operations-at-new-robotics-manufacturing-facility-advancing-phase-two-of-its-built-in-usa-acceleration-program-302974120.html\">FF EAI Robotics Ecosystem</a> (Nasdaq: FFR) said it began operations at a new robotics manufacturing facility in San Bernardino, California, advancing Phase Two of its “Built in USA” program (<a href=\"https://x.com/FFRobotics/status/2135790513328677298\">FF Robotics on X</a>). The site supports engineering, pilot assembly and testing for multiple robot models, including security and inspection robots. FFR plans to expand in phases toward annual capacity of 10,000 robots.",
+          "badges": [
+            "Web",
+            "X"
+          ],
+          "stat": "10,000 robots/year target",
+          "byline": "Dec 23 · PR Newswire / X",
+          "refs": [
+            [
+              "PR Newswire",
+              "https://www.prnewswire.com/news-releases/ff-robotics-ffr-begins-operations-at-new-robotics-manufacturing-facility-advancing-phase-two-of-its-built-in-usa-acceleration-program-302974120.html"
+            ],
+            [
+              "FF Robotics on X",
+              "https://x.com/FFRobotics/status/2135790513328677298"
+            ]
+          ],
+          "tags": [
+            "Web",
+            "X"
+          ]
+        },
+        {
+          "title": "The Vitamin Shoppe selects Robust.AI Carter robots for its Arizona distribution center",
+          "url": "https://roboticsandautomationnews.com/2026/12/23/the-vitamin-shoppe-selects-robust-ai-robots-for-warehouse-automation/109317/",
+          "img": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/robust-Carter-robots-1.jpeg",
+          "img_alt": "Robust.AI Carter collaborative mobile robots",
+          "caption": "Robust.AI Carter robots (via Robotics & Automation News).",
+          "body": "<a href=\"https://www.robust.ai/robustai-announces-the-vitamin-shoppe-has-selected-its-carter-robot\">Robust.AI</a> said <a href=\"https://roboticsandautomationnews.com/2026/12/23/the-vitamin-shoppe-selects-robust-ai-robots-for-warehouse-automation/109317/\">The Vitamin Shoppe</a> will deploy a fleet of Carter collaborative mobile robots at its Arizona distribution center. One fleet will support both online-order picking and store replenishment. Neither company disclosed the number of robots, contract value or rollout timetable.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "Arizona DC · fleet size undisclosed",
+          "byline": "Dec 23 · Robotics & Automation News",
+          "refs": [
+            [
+              "Robotics & Automation News",
+              "https://roboticsandautomationnews.com/2026/12/23/the-vitamin-shoppe-selects-robust-ai-robots-for-warehouse-automation/109317/"
+            ],
+            [
+              "Robust.AI",
+              "https://www.robust.ai/robustai-announces-the-vitamin-shoppe-has-selected-its-carter-robot"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Primax and Foxconn Technology plan a Taiwan-made restaurant robot for Japan in 2027",
+          "url": "https://thenextweb.com/news/primax-foxconn-technology-restaurant-robot-japan-2027",
+          "img": "https://media.thenextweb.com/2026/12/serving-robot-trays-library-meeting-room.jpg",
+          "img_alt": "Serving robot carrying trays",
+          "caption": "Serving robot illustration (via The Next Web).",
+          "body": "<a href=\"https://www.prnewswire.com/news-releases/primax-and-foxconn-technology-establish-strategic-collaboration-to-bring-taiwanese-service-robots-to-the-japanese-market-302974718.html\">Primax Electronics and Foxconn Technology</a> plan to mass-produce a restaurant service robot and launch it in Japan’s hospitality market in 2027 (<a href=\"https://thenextweb.com/news/primax-foxconn-technology-restaurant-robot-japan-2027\">The Next Web</a>). Primax supplies sensing and edge AI, and Foxconn Technology builds the robots. The companies say it is designed for narrow Japanese dining rooms and will run on Taiwan-developed AI chips; they did not name the chip supplier, customer, price or volumes.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "Japan hospitality · 2027",
+          "byline": "Dec 24 · The Next Web / PR Newswire",
+          "refs": [
+            [
+              "The Next Web",
+              "https://thenextweb.com/news/primax-foxconn-technology-restaurant-robot-japan-2027"
+            ],
+            [
+              "PR Newswire",
+              "https://www.prnewswire.com/news-releases/primax-and-foxconn-technology-establish-strategic-collaboration-to-bring-taiwanese-service-robots-to-the-japanese-market-302974718.html"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Policy, Defense & Security",
+      "items": [
+        {
+          "title": "U.S. Army awards CX2 a $100M counter-drone IDIQ after 76 bids",
+          "url": "https://thedefensewatch.com/military-ordnance/army-cx2-100-million-counter-drone-contract/",
+          "img": "https://thedefensewatch.com/wp-content/uploads/2026/12/U.S.-Army-counter-drone-contract-2026.webp",
+          "img_alt": "U.S. Army counter-drone contract",
+          "caption": "Army counter-drone contract coverage (via The Defense Watch).",
+          "body": "The <a href=\"https://thedefensewatch.com/military-ordnance/army-cx2-100-million-counter-drone-contract/\">U.S. Army</a> awarded El Segundo, California-based CX2 Inc. a $100 million firm-fixed-price IDIQ contract for commercial counter-UAS and counter-small UAS capabilities, announced Dec 23 (<a href=\"https://news.clearancejobs.com/2026/12/23/from-navy-vessels-to-domestic-chips-inside-a-5-5-billion-defense-contract-roundup-2-2/\">ClearanceJobs</a>). The Army received 76 bids. The $100 million is the contract ceiling, not money already obligated; equipment, locations and funding will be set by individual orders through Dec 22, 2029.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "$100M IDIQ ceiling · 76 bids",
+          "byline": "Dec 23 · The Defense Watch / ClearanceJobs",
+          "refs": [
+            [
+              "The Defense Watch",
+              "https://thedefensewatch.com/military-ordnance/army-cx2-100-million-counter-drone-contract/"
+            ],
+            [
+              "ClearanceJobs",
+              "https://news.clearancejobs.com/2026/12/23/from-navy-vessels-to-domestic-chips-inside-a-5-5-billion-defense-contract-roundup-2-2/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Ondas’ BIRD Aerosystems wins an approximately $60M NATO-member contract for airborne ISR aircraft",
+          "url": "https://www.ondas.com/post/ondas-secures-approximately-60-million-contract-from-european-nato-member-for-advanced-airborne-int",
+          "img": "https://static.wixstatic.com/media/f1b5a0_6587f90b368546e0a0f67b82219ce46f~mv2.jpg/v1/fill/w_1200,h_764,al_c,q_85/f1b5a0_6587f90b368546e0a0f67b82219ce46f~mv2.jpg",
+          "img_alt": "Ondas BIRD Aerosystems airborne ISR contract",
+          "caption": "Ondas / BIRD Aerosystems contract announcement.",
+          "body": "<a href=\"https://www.ondas.com/post/ondas-secures-approximately-60-million-contract-from-european-nato-member-for-advanced-airborne-int\">Ondas</a> said its BIRD Aerosystems subsidiary secured a contract valued at approximately $60 million (€55 million) from a European NATO member to deliver special-mission aircraft with intelligence, surveillance and reconnaissance systems and airborne missile protection (<a href=\"https://www.jpost.com/israel-news/article-919201\">The Jerusalem Post</a>). The scope includes integration, military certification, flight testing, training and logistics support.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "~$60M (€55M) NATO contract",
+          "byline": "Dec 23 · Ondas / The Jerusalem Post",
+          "refs": [
+            [
+              "Ondas",
+              "https://www.ondas.com/post/ondas-secures-approximately-60-million-contract-from-european-nato-member-for-advanced-airborne-int"
+            ],
+            [
+              "The Jerusalem Post",
+              "https://www.jpost.com/israel-news/article-919201"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "South Korea to buy 1,400 domestic robots for ₩310B next year, as five companies pledge ₩1.2T in Daegu",
+          "url": "https://finance.biggo.com/news/eb152fd4-c28b-4e17-8b64-2fd773b1dc29",
+          "img": "https://img.biggo.com/yzPAcmIpaqIOn3lYrIHFkBt3pCPWapI59Zbgau5u9Ig/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL3N0b2NrX2xpYnJhcnlfY292ZXJzLzIwMjYtMTIvZWIxNTJmZDQtYzI4Yi00ZTE3LThiNjQtMmZkNzczYjFkYzI5XzE3OTgwMDYwODFfZGVmYXVsdC53ZWJw.jpg",
+          "img_alt": "South Korea AI robot strategy",
+          "caption": "South Korea robot industry coverage (via BigGo Finance).",
+          "body": "South Korea’s Ministry of Trade, Industry and Energy unveiled an “AI Robot Rapid Cultivation Strategy” on Dec 23. Public institutions will buy 1,400 Korean-made robots starting next year at a cost of ₩310 billion (about $231.8 million), with Korean-made components required (<a href=\"https://www.yna.co.kr/view/AKR20261223104900003\">Yonhap</a>). The same day, the ministry, Daegu and five robot companies signed an MOU to invest ₩1.2 trillion (about $897.1 million) in Daegu robot production and core components.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "1,400 robots · ₩310B · ₩1.2T Daegu MOU",
+          "byline": "Dec 23 · BigGo Finance / Yonhap",
+          "refs": [
+            [
+              "BigGo Finance",
+              "https://finance.biggo.com/news/eb152fd4-c28b-4e17-8b64-2fd773b1dc29"
+            ],
+            [
+              "Yonhap",
+              "https://www.yna.co.kr/view/AKR20261223104900003"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Germany’s cartel office clears Tesla’s purchase of EMAG machine-tool assets used for robot parts",
+          "url": "https://evxl.co/2026/12/23/tesla-emag-cartel-office-clearance-optimus-machine-tools/",
+          "img": "https://cdn.evxl.co/wp-content/uploads/2026/12/tesla-optimus-humanoid-robot-studio.webp",
+          "img_alt": "Tesla Optimus humanoid robot",
+          "caption": "Tesla Optimus (file photo via EVXL).",
+          "body": "Germany’s <a href=\"https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_23_2026_Tesla_EMAG.html\">Bundeskartellamt</a> cleared Tesla on Dec 23 to acquire certain assets of machine-tool maker EMAG in Salach, including production systems, machine tools, intellectual property and staff (<a href=\"https://evxl.co/2026/12/23/tesla-emag-cartel-office-clearance-optimus-machine-tools/\">EVXL</a>). The regulator said Tesla uses such machines to make components for its products, including humanoid robots. No price was disclosed.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "Cleared Dec 23 · price undisclosed",
+          "byline": "Dec 23 · Bundeskartellamt / EVXL",
+          "refs": [
+            [
+              "EVXL",
+              "https://evxl.co/2026/12/23/tesla-emag-cartel-office-clearance-optimus-machine-tools/"
+            ],
+            [
+              "Bundeskartellamt",
+              "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_23_2026_Tesla_EMAG.html"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "FCC moves to ban U.S. imports and sales of XAG agricultural drones and rebranded DJI products",
+          "url": "https://dronelife.com/2026/12/23/fcc-agricultural-drone-ban-xag/",
+          "img": "https://dronelife.com/wp-content/uploads/2020/05/XAG-rice-e1590702548426.jpg",
+          "img_alt": "XAG agricultural drone",
+          "caption": "XAG agricultural drone (file photo via DroneLife).",
+          "body": "In a <a href=\"https://docs.fcc.gov/public/attachments/DA-26-1374A1.pdf\">public notice</a> released Dec 22, the FCC prohibited the continued importation and marketing of certain previously authorized equipment from Chinese agricultural drone maker XAG and nine companies it identifies as sellers of rebranded DJI equipment, including Anzu Robotics (<a href=\"https://dronelife.com/2026/12/23/fcc-agricultural-drone-ban-xag/\">DroneLife</a>). The restrictions take effect 60 days after Federal Register publication and cover existing dealer inventory. Owners may keep flying drones they already bought.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "Import & marketing ban · 60 days after FR",
+          "byline": "Dec 22–23 · DroneLife / FCC",
+          "refs": [
+            [
+              "DroneLife",
+              "https://dronelife.com/2026/12/23/fcc-agricultural-drone-ban-xag/"
+            ],
+            [
+              "FCC notice",
+              "https://docs.fcc.gov/public/attachments/DA-26-1374A1.pdf"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "SpaceX says it restricted Ukraine’s Starlink access over unauthorized use on attack drones",
+          "url": "https://www.cnn.com/2026/12/23/politics/spacex-says-restricted-ukraine-starlink-drones-russia",
+          "img": "https://media.cnn.com/api/v1/images/stellar/prod/2026-10-16t121023z-2060620919-rc2a4oaztdxa-rtrmadp-3-ukraine-crisis-starlink-frontline.JPG?c=16x9&q=w_800,c_fill",
+          "img_alt": "Starlink terminal near the front line in Ukraine",
+          "caption": "Starlink near the front line in Ukraine, October 2026 (via CNN).",
+          "body": "<a href=\"https://www.cnn.com/2026/12/23/politics/spacex-says-restricted-ukraine-starlink-drones-russia\">SpaceX</a> acknowledged on Dec 23 that it restricted Ukraine’s Starlink service after saying terminals were used to control combat drones (<a href=\"https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/\">Reuters</a>). The company said neither Ukraine nor the U.S. government had purchased aerial use, and that drone warfare did not conform to the contract. Ukraine’s government said its drones had been incorporated into SpaceX contracts.",
+          "badges": [
+            "Web",
+            "HN"
+          ],
+          "stat": "Starlink drone-use dispute",
+          "byline": "Dec 23 · CNN / Reuters / HN",
+          "refs": [
+            [
+              "CNN",
+              "https://www.cnn.com/2026/12/23/politics/spacex-says-restricted-ukraine-starlink-drones-russia"
+            ],
+            [
+              "Reuters",
+              "https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/"
+            ]
+          ],
+          "tags": [
+            "Web",
+            "HN"
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": "Compiled December 25, 2026 (about 2:30 AM ET) for Latent Worlds DevRel, covering Wed Dec 23 to Fri Dec 25. Figures are as reported by the linked sources; company claims are labeled. Checked X, LinkedIn, YouTube, Reddit, Hacker News and the web; items already covered in the Dec 18–23 editions (including Mujin, Quantum Systems, Figure’s The Loop, Uber–WeRide London, Zoox’s SF fare filing, and the DZYNE $500M Army award, which Ondas restated on Dec 24) were omitted. Holiday news flow was light. Research papers live in the Research paper; maker builds, viral posts and videos live in the Viral & Project Ideas paper."
+}
