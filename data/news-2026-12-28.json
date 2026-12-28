@@ -1,0 +1,658 @@
+{
+  "kind": "news",
+  "date": "2026-12-28",
+  "date_label": "Monday, December 28, 2026",
+  "title": "Physical AI News Daily — Dec 28, 2026",
+  "description": "Japan puts ¥1.2T into physical AI; UBTech builds its 5,000th industrial humanoid; Humanoid starts 16-hour shifts at Schaeffler; China’s legged-robot export licenses start Dec 29; Inspire Robots closes a C3 round. $0 in closed USD funding over the holiday weekend.",
+  "og_image": "https://storage.ghost.io/c/cb/12/cb1272f8-b067-4d50-9045-3caac66781aa/content/images/2026/12/2026-12-25_japan-physical-ai-budget-2027_series-16.png",
+  "top3_heading": "Top 3 headlines",
+  "top3": [
+    {
+      "title": "Japan’s cabinet puts ¥1.2 trillion of next year’s growth spending into physical AI",
+      "url": "https://www.theaitimesjapan.com/japan-physical-ai-budget-2027/",
+      "body": "On Dec 25 Japan’s cabinet approved the FY2027 draft budget and a growth-strategy execution plan in which <a href=\"https://www.theaitimesjapan.com/japan-physical-ai-budget-2027/\">physical AI gets ¥1.2T</a> of the ¥2.6T in government spending for 15 “future earner” fields. About ¥857.7B goes to a domestic multimodal foundation model to be built by Noetra (backed by 44 Japanese companies including SoftBank, Sony and Honda) and AIST, ¥180.4B to AI-robot and key-component R&D and mass production, and ¥81.5B to robot adoption subsidies aimed at 350,000 installed units by 2030 (<a href=\"https://www.theaitimesjapan.com/japan-physical-ai-budget-2027/\">The AI Times Japan</a>; <a href=\"https://mainichi.jp/articles/20261225/k00/00m/010/201000c\">Mainichi</a>).",
+      "refs": [
+        [
+          "The AI Times Japan",
+          "https://www.theaitimesjapan.com/japan-physical-ai-budget-2027/"
+        ],
+        [
+          "Mainichi",
+          "https://mainichi.jp/articles/20261225/k00/00m/010/201000c"
+        ],
+        [
+          "MOF budget PDF",
+          "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/08.pdf"
+        ]
+      ],
+      "badges": [],
+      "meta": "Dec 25 · Web"
+    },
+    {
+      "title": "UBTech says it has built 5,000 industrial humanoid robots",
+      "url": "https://english.news.cn/20261227/8bde1f2751a945e5a615a09bef405acc/c.html",
+      "body": "<a href=\"https://english.news.cn/20261227/8bde1f2751a945e5a615a09bef405acc/c.html\">UBTech</a> marked its 5,000th industrial humanoid on Dec 26 at its Liuzhou factory, where robots have helped build robots since September (<a href=\"https://english.news.cn/20261227/8bde1f2751a945e5a615a09bef405acc/c.html\">Xinhua</a>). The count covers the Walker S series and the wheeled Cruzr S2 and Cruzr Y1; the 1,000th Walker S2 left the same line a year earlier (<a href=\"https://robottoday.com/industry-briefing/ubtech-says-industrial-humanoid-robot-production-has-surpassed-5-000-units/23277\">RobotToday</a>).",
+      "refs": [
+        [
+          "Xinhua",
+          "https://english.news.cn/20261227/8bde1f2751a945e5a615a09bef405acc/c.html"
+        ],
+        [
+          "RobotToday",
+          "https://robottoday.com/industry-briefing/ubtech-says-industrial-humanoid-robot-production-has-surpassed-5-000-units/23277"
+        ]
+      ],
+      "badges": [],
+      "meta": "Dec 26–28 · Web"
+    },
+    {
+      "title": "Humanoid’s wheeled robots will start 16-hour days at two Schaeffler plants in Germany",
+      "url": "https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html",
+      "body": "British startup <a href=\"https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html\">Humanoid</a> will put its wheeled industrial robots into two Schaeffler plants starting in January, where they must run reliably 16 hours a day over a three-to-six-month trial (<a href=\"https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html\">TechSpot, citing Reuters</a>). “Most customers have told us they don’t really need legs,” its chief product officer said; <a href=\"https://spectrum.ieee.org/wheeled-humanoid-robot\">IEEE Spectrum</a> covered the same shift away from legs (<a href=\"https://news.ycombinator.com/item?id=51047412\">HN thread</a>).",
+      "refs": [
+        [
+          "TechSpot",
+          "https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html"
+        ],
+        [
+          "IEEE Spectrum",
+          "https://spectrum.ieee.org/wheeled-humanoid-robot"
+        ],
+        [
+          "HN",
+          "https://news.ycombinator.com/item?id=51047412"
+        ],
+        [
+          "r/Futurology",
+          "https://reddit.com/r/Futurology/comments/1ytka6o/humanoids_factory_robots_are_about_to_start/"
+        ]
+      ],
+      "badges": [],
+      "meta": "Dec 25 · Web / HN / Reddit"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Funding",
+      "items": [
+        {
+          "title": "Japan picks Sakana AI to build self-improving physical-AI models, with up to ¥22B in state support",
+          "url": "https://theailandscape.com/news/sakana-ai-japan-22-billion-yen-physical-ai-models/",
+          "img": "https://theailandscape.com/wp-content/uploads/2026/12/sakana-ai-azabudai-hills-tokyo.jpg",
+          "img_alt": "Sakana AI office in Tokyo",
+          "caption": "Sakana AI, Tokyo (via The AI Landscape).",
+          "body": "<a href=\"https://theailandscape.com/news/sakana-ai-japan-22-billion-yen-physical-ai-models/\">Sakana AI</a> was chosen by NEDO from five applicants to pretrain an agent-oriented language model and a physical world model through fiscal 2028, under a program with a budget ceiling of ¥22B (about $136M) (<a href=\"https://aifrontierpost.com/articles/sakana-ai-nedo-22-billion-yen-physical-ai-world-model-dec25/\">AI Frontier Post</a>). METI minister Ryosei Akazawa said results will go to Noetra, Japan’s industry-backed foundation-model company (<a href=\"https://theailandscape.com/news/sakana-ai-japan-22-billion-yen-physical-ai-models/\">The AI Landscape</a>). This is a government R&D ceiling, not an equity round.",
+          "badges": [
+            "Web",
+            "Reddit"
+          ],
+          "stat": "Up to ¥22B (~$136M) · FY2026–28",
+          "byline": "Dec 25 · The AI Landscape / AI Frontier Post / Reddit",
+          "refs": [
+            [
+              "The AI Landscape",
+              "https://theailandscape.com/news/sakana-ai-japan-22-billion-yen-physical-ai-models/"
+            ],
+            [
+              "AI Frontier Post",
+              "https://aifrontierpost.com/articles/sakana-ai-nedo-22-billion-yen-physical-ai-world-model-dec25/"
+            ],
+            [
+              "r/ainews",
+              "https://www.reddit.com/r/ainews/comments/1ytzuk9/japan_selects_sakana_ai_for_physicalaiworldmodel/"
+            ]
+          ],
+          "tags": [
+            "Web",
+            "Reddit"
+          ]
+        },
+        {
+          "title": "Inspire Robots closes a C3 round of several hundred million yuan for dexterous robot hands",
+          "url": "https://zhidx.com/p/624097.html",
+          "img": "https://www.inspire-robots.com/tu/index/banner1.jpg",
+          "img_alt": "Inspire Robots dexterous hand banner",
+          "caption": "Inspire Robots website banner.",
+          "body": "Beijing dexterous-hand maker <a href=\"https://www.inspire-robots.com/\">Inspire Robots (因时科技)</a> said on Dec 25 it closed a C3 round of several hundred million RMB, co-led by the China Internet Investment Fund and a CICC Capital fund, with Shenzhen Capital Group and Qiming adding to earlier stakes (<a href=\"https://zhidx.com/p/624097.html\">Zhidx</a>). The money goes to a new series of hands and a dexterous-manipulation algorithm team; the company says it delivered more than 10,000 hands in 2025 (<a href=\"https://m.finance.itbear.com.cn/html/2026-12/481104.html\">Xiaoxiong Finance</a>).",
+          "badges": [
+            "Web"
+          ],
+          "stat": "C3 · several hundred million RMB (undisclosed)",
+          "byline": "Dec 25 · Zhidx / Xiaoxiong Finance",
+          "refs": [
+            [
+              "Zhidx",
+              "https://zhidx.com/p/624097.html"
+            ],
+            [
+              "Xiaoxiong Finance",
+              "https://m.finance.itbear.com.cn/html/2026-12/481104.html"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Eight-month-old Moke Robotics raises an angel+ round of several hundred million yuan for an embodied foundation model",
+          "url": "https://news.qq.com/rain/a/20261225A0CFLG00",
+          "img": "https://inews.gtimg.com/newsapp_ls/0/11435682550_200200/0",
+          "img_alt": "Moke Robotics funding news",
+          "caption": "Via STAR Market Daily / Tencent News.",
+          "body": "Beijing startup <a href=\"https://news.qq.com/rain/a/20261225A0CFLG00\">Moke Robotics (莫刻机器人)</a>, founded in April 2026 in Haidian, closed an angel+ round of several hundred million RMB to develop an embodied foundation model for real-time physical intelligence (<a href=\"https://news.qq.com/rain/a/20261225A0CFLG00\">STAR Market Daily</a>). Investors include CDB Capital (国开金融), the Zhongguancun Science City fund, Qianhai FoF and Monolith.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "Angel+ · several hundred million RMB (undisclosed)",
+          "byline": "Dec 25 · STAR Market Daily (Tencent News)",
+          "refs": [
+            [
+              "STAR Market Daily",
+              "https://news.qq.com/rain/a/20261225A0CFLG00"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Hangzhou’s state tech-investment group sets up a ~RMB 2B embodied-intelligence fund",
+          "url": "https://phemex.com/news/article/hangzhou-scitech-innovation-group-launches-rmb-2-billion-embodied-intelligence-fund-107811",
+          "body": "A new vehicle, Hangzhou Huazhang Xingzhi Embodied Intelligence Equity Investment Fund, was registered with about RMB 2B in capital and is indirectly wholly owned by Hangzhou Sci-Tech Innovation Group, according to Qichacha records cited by <a href=\"https://phemex.com/news/article/hangzhou-scitech-innovation-group-launches-rmb-2-billion-embodied-intelligence-fund-107811\">Phemex News</a>. It is a fund formation, not a startup round.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "~RMB 2B fund",
+          "byline": "Dec 28 · Phemex News (Qichacha records)",
+          "refs": [
+            [
+              "Phemex News",
+              "https://phemex.com/news/article/hangzhou-scitech-innovation-group-launches-rmb-2-billion-embodied-intelligence-fund-107811"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        }
+      ],
+      "ledger": {
+        "heading": "Funding ledger (Dec 25–28)",
+        "rows": [
+          {
+            "company": "Sakana AI",
+            "company_url": "https://theailandscape.com/news/sakana-ai-japan-22-billion-yen-physical-ai-models/",
+            "location": "Tokyo, Japan",
+            "location_url": "https://theailandscape.com/news/sakana-ai-japan-22-billion-yen-physical-ai-models/",
+            "what": "Physical-AI and agent foundation models",
+            "amount": "Up to ¥22B (~$136M)",
+            "stage": "Government R&D award (NEDO/METI)",
+            "status": "Selected · Dec 25",
+            "counted": "No (government ceiling, non-USD)",
+            "investors": "NEDO / METI",
+            "source": "The AI Landscape",
+            "source_url": "https://theailandscape.com/news/sakana-ai-japan-22-billion-yen-physical-ai-models/"
+          },
+          {
+            "company": "Inspire Robots (因时科技)",
+            "company_url": "https://www.inspire-robots.com/",
+            "location": "Beijing, China",
+            "location_url": "https://zhidx.com/p/624097.html",
+            "what": "Dexterous robot hands & micro servo actuators",
+            "amount": "Several hundred million RMB",
+            "stage": "Series C3",
+            "status": "Closed · Dec 25 (amount undisclosed)",
+            "counted": "No (undisclosed, RMB)",
+            "investors": "China Internet Investment Fund, CICC Capital (co-leads); Changjiang Capital; Shenzhen Capital Group; Qiming",
+            "source": "Zhidx",
+            "source_url": "https://zhidx.com/p/624097.html"
+          },
+          {
+            "company": "Moke Robotics (莫刻机器人)",
+            "company_url": "https://news.qq.com/rain/a/20261225A0CFLG00",
+            "location": "Beijing, China",
+            "location_url": "https://news.qq.com/rain/a/20261225A0CFLG00",
+            "what": "Embodied foundation model",
+            "amount": "Several hundred million RMB",
+            "stage": "Angel+",
+            "status": "Closed · Dec 25 (amount undisclosed)",
+            "counted": "No (undisclosed, RMB)",
+            "investors": "CDB Capital, Zhongguancun Science City fund, Qianhai FoF, Monolith and others",
+            "source": "STAR Market Daily",
+            "source_url": "https://news.qq.com/rain/a/20261225A0CFLG00"
+          },
+          {
+            "company": "实感智能",
+            "company_url": "https://98ch.com/article/beyond-power-completed-financing-several-hundred-yuan-b.html",
+            "location": "China",
+            "location_url": "https://98ch.com/article/beyond-power-completed-financing-several-hundred-yuan-b.html",
+            "what": "Spatial physical-AI perception",
+            "amount": "RMB 30M",
+            "stage": "Angel",
+            "status": "Closed · week of Dec 26",
+            "counted": "No (RMB; newsletter-only)",
+            "investors": "XTX Technology (芯天下, lead)",
+            "source": "98出海 weekly (newsletter)",
+            "source_url": "https://98ch.com/article/beyond-power-completed-financing-several-hundred-yuan-b.html"
+          },
+          {
+            "company": "Hangzhou Huazhang Xingzhi Embodied Intelligence Fund",
+            "company_url": "https://phemex.com/news/article/hangzhou-scitech-innovation-group-launches-rmb-2-billion-embodied-intelligence-fund-107811",
+            "location": "Hangzhou, China",
+            "location_url": "https://phemex.com/news/article/hangzhou-scitech-innovation-group-launches-rmb-2-billion-embodied-intelligence-fund-107811",
+            "what": "State-backed embodied-AI investment fund",
+            "amount": "~RMB 2B",
+            "stage": "Fund formation",
+            "status": "Registered · Dec 28",
+            "counted": "No (fund, not a round)",
+            "investors": "Hangzhou Sci-Tech Innovation Group",
+            "source": "Phemex News",
+            "source_url": "https://phemex.com/news/article/hangzhou-scitech-innovation-group-launches-rmb-2-billion-embodied-intelligence-fund-107811"
+          }
+        ],
+        "total": "Period total: $0 in verified, closed rounds disclosed in USD. No closed robotics round with a disclosed USD amount and its own primary source surfaced over the Christmas weekend. Excluded: Sakana AI’s up-to-¥22B government award, Inspire Robots’ and Moke Robotics’ undisclosed RMB rounds, 实感智能’s RMB 30M angel (reported only in a newsletter weekly), and Hangzhou’s ~RMB 2B fund."
+      }
+    },
+    {
+      "heading": "Autonomous Vehicles",
+      "items": [
+        {
+          "title": "Tesla’s FSD v15.2 lets drivers start Self-Driving and reroute by talking to Grok",
+          "url": "https://www.notateslaapp.com/news/5265/first-look-at-grok-fsd-voice-controls-in-v152-videos",
+          "img": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-v15-2-grok-controls-hero-parking-lot.webp/11b4c233d81f0bdcb57668189875e9b9/fsd-v15-2-grok-controls-hero-parking-lot.jpg",
+          "img_alt": "Tesla FSD v15.2 Grok voice controls",
+          "caption": "FSD v15.2 voice controls (via Not a Tesla App).",
+          "body": "<a href=\"https://www.notateslaapp.com/news/5265/first-look-at-grok-fsd-voice-controls-in-v152-videos\">Tesla</a> began rolling out FSD (Supervised) v15.2 in software update <a href=\"https://www.notateslaapp.com/software-updates/version/2026.44.25.15/release-notes\">2026.44.25.15</a> to early-access owners over Christmas week. A “Hey Grok” wake word can start Self-Driving, change the route mid-drive and switch speed profiles, alongside a new Tap to Go feature and back-in or nose-in parking choices (<a href=\"https://www.notateslaapp.com/news/5265/first-look-at-grok-fsd-voice-controls-in-v152-videos\">Not a Tesla App</a>). Owners posted first drives on <a href=\"https://www.reddit.com/r/TeslaFSD/comments/1ytrvbq/using_grok_to_start_fsd_in_v152/\">r/TeslaFSD</a>.",
+          "badges": [
+            "Web",
+            "Reddit",
+            "X"
+          ],
+          "stat": "Update 2026.44.25.15 · early access",
+          "byline": "Dec 24–26 · Not a Tesla App / Reddit / X",
+          "refs": [
+            [
+              "Not a Tesla App",
+              "https://www.notateslaapp.com/news/5265/first-look-at-grok-fsd-voice-controls-in-v152-videos"
+            ],
+            [
+              "Release notes",
+              "https://www.notateslaapp.com/software-updates/version/2026.44.25.15/release-notes"
+            ],
+            [
+              "r/TeslaFSD (Grok)",
+              "https://www.reddit.com/r/TeslaFSD/comments/1ytrvbq/using_grok_to_start_fsd_in_v152/"
+            ],
+            [
+              "r/TeslaFSD (first drive)",
+              "https://www.reddit.com/r/TeslaFSD/comments/1ytwuqh/fsd_v152_first_drive_so_much_tap_to_park/"
+            ],
+            [
+              "X trending",
+              "https://x.com/i/trending/2136452973190606995"
+            ]
+          ],
+          "tags": [
+            "Web",
+            "Reddit",
+            "X"
+          ]
+        },
+        {
+          "title": "Tesla’s robotaxi safety page passes 19 million estimated autonomous miles",
+          "url": "https://teslanorth.com/2026/12/27/tesla-robotaxi-counter-19-million-estimated-miles/",
+          "img": "https://cdn.teslanorth.com/wp-content/uploads/2026/12/tesla-austin-robotaxi-supercharger-96-stalls-1200x675.jpg",
+          "img_alt": "Tesla Robotaxi charging hub in Austin",
+          "caption": "Tesla Robotaxi charging hub, Austin (Tesla file image via TeslaNorth).",
+          "body": "The counter on <a href=\"https://www.tesla.com/robotaxi/safety\">Tesla’s Robotaxi safety report</a> read 19,006,853 estimated autonomous miles early on Dec 27, after passing 18 million on Christmas Day (<a href=\"https://teslanorth.com/2026/12/27/tesla-robotaxi-counter-19-million-estimated-miles/\">TeslaNorth</a>). The service lists eight cities in Texas and Florida. These are Tesla’s own estimates, not independently audited.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "19,006,853 est. miles (company figure)",
+          "byline": "Dec 27 · TeslaNorth / Tesla",
+          "refs": [
+            [
+              "TeslaNorth",
+              "https://teslanorth.com/2026/12/27/tesla-robotaxi-counter-19-million-estimated-miles/"
+            ],
+            [
+              "Tesla safety report",
+              "https://www.tesla.com/robotaxi/safety"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Pony.ai and Sinotrans move Beijing–Tianjin freight to a fourth-gen truck with a 70% cheaper autonomy kit",
+          "url": "https://robotbelt.com/pony-ai-cuts-autonomous-truck-kit-cost-by-70-per-cent-as-bei/",
+          "img": "https://robotbelt.com/wp-content/uploads/2026/12/5_0-22.jpg",
+          "img_alt": "Pony.ai autonomous truck",
+          "caption": "Pony.ai autonomous truck (via The Belt).",
+          "body": "<a href=\"https://robotbelt.com/pony-ai-cuts-autonomous-truck-kit-cost-by-70-per-cent-as-bei/\">Pony.ai</a> and Sinotrans will switch their Beijing–Tianjin autonomous freight corridor to a fourth-generation truck from 2027, with a 70% lower autonomy-kit bill of materials and an estimated 30% cut in cost per tonne-kilometre. The truck has full redundancy across steering, braking, power and compute, and carries nine lidars, three radars and 13 cameras (<a href=\"https://robotbelt.com/pony-ai-cuts-autonomous-truck-kit-cost-by-70-per-cent-as-bei/\">The Belt</a>).",
+          "badges": [
+            "Web"
+          ],
+          "stat": "−70% kit BOM · −30% cost/tonne-km (est.)",
+          "byline": "Dec 26 · The Belt",
+          "refs": [
+            [
+              "The Belt",
+              "https://robotbelt.com/pony-ai-cuts-autonomous-truck-kit-cost-by-70-per-cent-as-bei/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Robotics Labs",
+      "items": [
+        {
+          "title": "UBTech builds its 5,000th industrial humanoid at its Liuzhou factory",
+          "url": "https://english.news.cn/20261227/8bde1f2751a945e5a615a09bef405acc/c.html",
+          "img": "https://robottoday.com/uploads/2026/12/7572241592274874.jpg",
+          "img_alt": "UBTech Walker S robots at the 5,000-unit ceremony",
+          "caption": "UBTech 5,000-unit milestone (via RobotToday).",
+          "body": "<a href=\"https://english.news.cn/20261227/8bde1f2751a945e5a615a09bef405acc/c.html\">UBTech</a> said cumulative production of its industrial humanoids passed 5,000 on Dec 26, across the Walker S series and the wheeled Cruzr S2 and Cruzr Y1 (<a href=\"https://robottoday.com/industry-briefing/ubtech-says-industrial-humanoid-robot-production-has-surpassed-5-000-units/23277\">RobotToday</a>). At the ceremony, Walker S3 units walked out of their shipping crates on their own; robots have helped assemble robots at the plant since September (<a href=\"https://english.news.cn/20261227/8bde1f2751a945e5a615a09bef405acc/c.html\">Xinhua</a>).",
+          "badges": [
+            "Web"
+          ],
+          "stat": "5,000 units cumulative",
+          "byline": "Dec 26–28 · Xinhua / RobotToday",
+          "refs": [
+            [
+              "Xinhua",
+              "https://english.news.cn/20261227/8bde1f2751a945e5a615a09bef405acc/c.html"
+            ],
+            [
+              "RobotToday",
+              "https://robottoday.com/industry-briefing/ubtech-says-industrial-humanoid-robot-production-has-surpassed-5-000-units/23277"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Humanoid sets a 16-hour-a-day, three-to-six-month trial at Schaeffler’s German plants",
+          "url": "https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html",
+          "img": "https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-24-image-7.jpg",
+          "img_alt": "Humanoid wheeled industrial robot",
+          "caption": "Humanoid’s wheeled robot (via TechSpot).",
+          "body": "<a href=\"https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html\">Humanoid</a>’s wheeled robots will start work at two Schaeffler plants next month, using Nvidia chips, Schaeffler parts and Bosch manufacturing, and must run 16 hours a day over the trial (<a href=\"https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html\">TechSpot</a>). The trial is an early test of whether Europe’s humanoid makers can turn pilots into production work (<a href=\"https://x.com/shiparena/status/2136844756554481844\">X</a>).",
+          "badges": [
+            "Web",
+            "X",
+            "HN"
+          ],
+          "stat": "16 h/day · 3–6 months · 2 plants",
+          "byline": "Dec 25–26 · TechSpot / X / HN",
+          "refs": [
+            [
+              "TechSpot",
+              "https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html"
+            ],
+            [
+              "X",
+              "https://x.com/shiparena/status/2136844756554481844"
+            ],
+            [
+              "IEEE Spectrum",
+              "https://spectrum.ieee.org/wheeled-humanoid-robot"
+            ],
+            [
+              "HN",
+              "https://news.ycombinator.com/item?id=51047412"
+            ]
+          ],
+          "tags": [
+            "Web",
+            "X",
+            "HN"
+          ]
+        },
+        {
+          "title": "Carmakers turn car lines into humanoid lines: Seres can build 6,000 a year in Chongqing",
+          "url": "https://biz.chosun.com/en/en-industry/2026/12/28/KNPE4YEC6JH6RJYMQK6TR23QI4/",
+          "img": "https://biz.chosun.com/resizer/v2/RUVTIUWMAJCYBNOEMGBGB77NYU.jpeg?auth=e00ddc0d5151b2f2da05810688c645b7cf3bb33f466fd9d6e7f6e11e00d77a2a&width=1200&height=630&smart=true",
+          "img_alt": "Xpeng Iron humanoid production line",
+          "caption": "Xpeng’s Iron production line (Courtesy of Xpeng, via Chosunbiz).",
+          "body": "<a href=\"https://biz.chosun.com/en/en-industry/2026/12/28/KNPE4YEC6JH6RJYMQK6TR23QI4/\">Chosunbiz</a> reports that Seres runs a dedicated humanoid line next to its car lines in Chongqing with capacity for 6,000 robots a year, and its humanoid already inspects paint, body gaps and underbody bolts at a car plant. Xpeng says it automates more than 80% of the key processes for its Iron humanoid using auto-manufacturing know-how.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "6,000/yr capacity (Seres)",
+          "byline": "Dec 28 · Chosunbiz",
+          "refs": [
+            [
+              "Chosunbiz",
+              "https://biz.chosun.com/en/en-industry/2026/12/28/KNPE4YEC6JH6RJYMQK6TR23QI4/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Samsung, LG and Hyundai line up humanoid debuts for CES 2027",
+          "url": "https://www.koreaherald.com/article/10980937",
+          "img": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.df48719f68924de8a5dd8ff7b61270cf_P1.png",
+          "img_alt": "Boston Dynamics Atlas retrieving a part",
+          "caption": "Atlas retrieves a part (Hyundai Motor Group, via The Korea Herald).",
+          "body": "Samsung will unveil its first in-house humanoids at CES 2027, LG will show a two-legged CLOiD, and Hyundai Motor Group will use Kia’s presentation to outline Atlas jobs beyond the car plant (<a href=\"https://www.koreaherald.com/article/10980937\">The Korea Herald</a>). Chinese makers already account for more than half of global humanoid shipments, the paper notes; <a href=\"https://www.mt.co.kr/en/industry/2026/12/27/2026122709433139989\">MoneyToday</a> says CES will show how Hyundai plans to commercialize.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "CES 2027 · Jan 4 preview",
+          "byline": "Dec 27 · The Korea Herald / MoneyToday",
+          "refs": [
+            [
+              "The Korea Herald",
+              "https://www.koreaherald.com/article/10980937"
+            ],
+            [
+              "MoneyToday",
+              "https://www.mt.co.kr/en/industry/2026/12/27/2026122709433139989"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "AgiBot starts a daily 101-robot parade at a Zhuhai theme park and teases a Dec 29 launch",
+          "url": "https://agibot.com/news/newsroom/agibot-and-chimelong-launch-daily-parade-with-a-aifkbh",
+          "img": "https://cms-tos.agibot.com/public-sync/agibot-en/5d74448b80783fc2fd54315e/09cdd9f88c741f96/d000d7c155d324f34dde6ae2d90e04b8.png",
+          "img_alt": "AgiBot robots in the Chimelong parade",
+          "caption": "AgiBot × Chimelong parade (AgiBot newsroom).",
+          "body": "<a href=\"https://agibot.com/news/newsroom/agibot-and-chimelong-launch-daily-parade-with-a-aifkbh\">AgiBot</a> and Chimelong launched a daily “Crazy 101 Robot Parade” at Chimelong Spaceship Park on Christmas Day: six formations of humanoids and quadrupeds cover a 216 m route at about 0.8 m/s, coordinated by AgiBot’s fleet system. Separately, AgiBot will launch NORA, billed as an “embodied idol,” on Dec 29 at 14:30 local time; no specs have been disclosed (<a href=\"https://monitortherobots.com/news/launches/agibot-nora-robot-launch-7fb4ef\">Monitor the Robots, citing IT Home</a>).",
+          "badges": [
+            "Web"
+          ],
+          "stat": "101 robots · daily commercial show",
+          "byline": "Dec 25–27 · AgiBot / Monitor the Robots",
+          "refs": [
+            [
+              "AgiBot newsroom",
+              "https://agibot.com/news/newsroom/agibot-and-chimelong-launch-daily-parade-with-a-aifkbh"
+            ],
+            [
+              "Monitor the Robots",
+              "https://monitortherobots.com/news/launches/agibot-nora-robot-launch-7fb4ef"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Policy, Defense & Security",
+      "items": [
+        {
+          "title": "Japan budgets ¥1.2 trillion for physical AI, led by a national robot foundation model",
+          "url": "https://www.theaitimesjapan.com/japan-physical-ai-budget-2027/",
+          "img": "https://storage.ghost.io/c/cb/12/cb1272f8-b067-4d50-9045-3caac66781aa/content/images/2026/12/2026-12-25_japan-physical-ai-budget-2027_series-16.png",
+          "img_alt": "Chart of Japan's 2027 physical AI budget",
+          "caption": "FY2027 spending on 15 growth fields (via The AI Times Japan).",
+          "body": "Japan’s FY2027 draft budget and growth plan, approved Dec 25, allot ¥1.2T to physical AI, about half of government spending on 15 future-growth fields. About ¥857.7B funds a multimodal foundation model for robots built by Noetra and AIST, ¥98.5B builds real-world test sites for AI robots due in 2027, and the plan targets ¥4.6T in public and private physical-AI investment over five years (<a href=\"https://www.theaitimesjapan.com/japan-physical-ai-budget-2027/\">The AI Times Japan</a>). <a href=\"https://mainichi.jp/articles/20261225/k00/00m/010/201000c\">Mainichi</a> counts ¥261.9B in METI programs for AI-robot R&D, mass production and adoption.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "¥1.2T in FY2027 · ¥857.7B to foundation model",
+          "byline": "Dec 25 · The AI Times Japan / Mainichi / MOF",
+          "refs": [
+            [
+              "The AI Times Japan",
+              "https://www.theaitimesjapan.com/japan-physical-ai-budget-2027/"
+            ],
+            [
+              "Mainichi",
+              "https://mainichi.jp/articles/20261225/k00/00m/010/201000c"
+            ],
+            [
+              "MOF PDF",
+              "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/08.pdf"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Japan approves a record ¥13.4 trillion defense budget with ¥400 billion for drones",
+          "url": "https://www.straitstimes.com/asia/east-asia/japan-approves-a-record-107-48-billion-defence-budget-ramping-up-drones-and-stealth-strike",
+          "img": "https://cassette.sphdigital.com.sg/image/straitstimes/e5fc2ed29e8ebdc0e6ed9e61dad50b68a0cef32285d06c1ffd86cd52b483f8d9?t=og",
+          "img_alt": "Japan PM Sanae Takaichi",
+          "caption": "Japan’s record defense budget (EPA via The Straits Times).",
+          "body": "Japan’s cabinet approved a record defense budget of more than ¥13.4T for the fiscal year starting in April, up nearly 50% from ¥9T. It sets aside ¥400B to develop and mass-produce reconnaissance, targeting and attack drones and to form new navy drone units (<a href=\"https://www.straitstimes.com/asia/east-asia/japan-approves-a-record-107-48-billion-defence-budget-ramping-up-drones-and-stealth-strike\">The Straits Times</a>; <a href=\"https://www.nippon.com/en/articles/-/59530\">Nippon.com</a>).",
+          "badges": [
+            "Web"
+          ],
+          "stat": "¥13.4T total · ¥400B drones",
+          "byline": "Dec 25 · The Straits Times / Nippon.com",
+          "refs": [
+            [
+              "The Straits Times",
+              "https://www.straitstimes.com/asia/east-asia/japan-approves-a-record-107-48-billion-defence-budget-ramping-up-drones-and-stealth-strike"
+            ],
+            [
+              "Nippon.com",
+              "https://www.nippon.com/en/articles/-/59530"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "China’s export licenses for heavier, faster legged robots take effect Dec 29",
+          "url": "https://www.techtimes.com/articles/333035/20261227/china-robot-dog-export-rules-start-tuesday-payload-counts-toward-license-weight.htm",
+          "img": "https://d.techtimes.com/en/full/480328/robot-dog.jpg",
+          "img_alt": "Robot dog at the World Robot Conference",
+          "caption": "Robot dog at the 2026 World Robot Conference (Reuters via Tech Times).",
+          "body": "China’s legged-robot export controls, <a href=\"https://www.reuters.com/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/\">announced Nov 30</a>, start Tuesday, Dec 29. Weight is measured under rated load, so a Unitree B2 (about 60 kg with battery, rated for more than 40 kg of payload) crosses the 80 kg line, and its listed speed also tops the 20 km/h test (<a href=\"https://www.techtimes.com/articles/333035/20261227/china-robot-dog-export-rules-start-tuesday-payload-counts-toward-license-weight.htm\">Tech Times</a>).",
+          "badges": [
+            "Web"
+          ],
+          "stat": "80 kg loaded / 20 km/h thresholds",
+          "byline": "Dec 27 · Tech Times / Reuters",
+          "refs": [
+            [
+              "Tech Times",
+              "https://www.techtimes.com/articles/333035/20261227/china-robot-dog-export-rules-start-tuesday-payload-counts-toward-license-weight.htm"
+            ],
+            [
+              "Reuters (Nov 30)",
+              "https://www.reuters.com/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "India’s DRDO completes deep-dive trials of a six-tonne autonomous underwater vehicle",
+          "url": "https://www.thehindu.com/news/national/drdo-successfully-completes-deep-dive-trials-of-indigenous-autonomous-underwater-vehicle-in-arabian-sea/article71856358.ece",
+          "img": "https://th-i.thgim.com/public/incoming/rl1tty/article71856498.ece/alternates/LANDSCAPE_1200/HaXlUHQbgAAm3GG.jpg",
+          "img_alt": "DRDO HEAUV",
+          "caption": "DRDO’s HEAUV (X/DRDO_India via The Hindu).",
+          "body": "<a href=\"https://www.thehindu.com/news/national/drdo-successfully-completes-deep-dive-trials-of-indigenous-autonomous-underwater-vehicle-in-arabian-sea/article71856358.ece\">DRDO</a> finished three days of deep-dive trials of its High Endurance Autonomous Underwater Vehicle in the Arabian Sea, demonstrating autonomous navigation, guidance and control with an indigenous autopilot and sonar (<a href=\"https://www.thehindu.com/news/national/drdo-successfully-completes-deep-dive-trials-of-indigenous-autonomous-underwater-vehicle-in-arabian-sea/article71856358.ece\">The Hindu</a>). The six-tonne AUV will be tested deeper and with more autonomy next (<a href=\"https://www.livemint.com/news/india/india-completes-deep-dive-trials-of-six-tonne-indigenous-underwater-drone-in-arabian-sea-what-are-its-capabilities-11798376383762.html\">Mint</a>).",
+          "badges": [
+            "Web"
+          ],
+          "stat": "6-tonne AUV · 3-day trials",
+          "byline": "Dec 26–27 · The Hindu / Mint",
+          "refs": [
+            [
+              "The Hindu",
+              "https://www.thehindu.com/news/national/drdo-successfully-completes-deep-dive-trials-of-indigenous-autonomous-underwater-vehicle-in-arabian-sea/article71856358.ece"
+            ],
+            [
+              "Mint",
+              "https://www.livemint.com/news/india/india-completes-deep-dive-trials-of-six-tonne-indigenous-underwater-drone-in-arabian-sea-what-are-its-capabilities-11798376383762.html"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "A machine-gun-armed Ukrainian ground robot appears to win a firefight with a Russian soldier",
+          "url": "https://euromaidanpress.com/2026/12/26/ugv-first-kill/",
+          "img": "https://euromaidanpress.com/wp-content/uploads/2024/12/Droid-TW-robotic-machine-gun-systeems.jpg",
+          "img_alt": "Droid TW robotic machine-gun systems",
+          "caption": "Droid TW robotic machine-gun systems (Ukrainska Pravda via Euromaidan Press).",
+          "body": "A UGV of Ukraine’s 152nd Jaeger Brigade, possibly a tracked Droid TW-12.7, shot and apparently killed a Russian soldier near Serhiivka in Donetsk Oblast on or just before Dec 22, according to thermal video analyzed by <a href=\"https://euromaidanpress.com/2026/12/26/ugv-first-kill/\">Euromaidan Press</a>. The outlet calls it possibly the clearest evidence yet of a robot winning a ground fight.",
+          "badges": [
+            "Web"
+          ],
+          "stat": "UGV with 12.7 mm gun",
+          "byline": "Dec 26 · Euromaidan Press",
+          "refs": [
+            [
+              "Euromaidan Press",
+              "https://euromaidanpress.com/2026/12/26/ugv-first-kill/"
+            ]
+          ],
+          "tags": [
+            "Web"
+          ]
+        },
+        {
+          "title": "Iranian state media claim another U.S. MQM-170 drone was downed near Qeshm Island",
+          "url": "https://en.mehrnews.com/news/250417/Yet-another-US-MQM-170-drone-downed-over-Qeshm-Island",
+          "img": "https://media.mehrnews.com/d/2026/12/23/4/6311941.jpg?ts=1798015204456",
+          "img_alt": "MQM-170 drone wreckage shown by Iranian media",
+          "caption": "Image via Mehr News Agency.",
+          "body": "Iran’s army said its air defenses shot down another U.S. MQM-170 drone over Qeshm Island, and that more than a dozen have been downed so far (<a href=\"https://en.mehrnews.com/news/250417/Yet-another-US-MQM-170-drone-downed-over-Qeshm-Island\">Mehr</a>; <a href=\"https://x.com/iribnews_irib/status/2137377419287777534\">IRIB on X</a>). This is an Iranian state-media claim that has not been independently confirmed.",
+          "badges": [
+            "Web",
+            "X"
+          ],
+          "stat": "Claim: 12+ MQM-170s downed (unverified)",
+          "byline": "Dec 27–28 · Mehr / IRIB (X)",
+          "refs": [
+            [
+              "Mehr",
+              "https://en.mehrnews.com/news/250417/Yet-another-US-MQM-170-drone-downed-over-Qeshm-Island"
+            ],
+            [
+              "IRIB on X",
+              "https://x.com/iribnews_irib/status/2137377419287777534"
+            ]
+          ],
+          "tags": [
+            "Web",
+            "X"
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": "Compiled December 28, 2026 (about 2:15 AM ET) for Latent Worlds DevRel, covering Fri Dec 25 to Mon Dec 28. Figures are as reported by the linked sources; company and state-media claims are labeled. Checked X, LinkedIn, YouTube, Reddit, Hacker News and the web. Items already in the Dec 21–25 editions (Foundry Robotics, Tesla’s first private Cybercab, Uber/Pony.ai Berlin, Renesas–Atom, CX2, the Waymo CPUC penalty) were left out. The Christmas weekend was a light news period. 实感智能’s round comes only from a newsletter weekly. Research papers are in the Research paper; maker builds, viral posts and videos are in the Viral & Project Ideas paper."
+}
