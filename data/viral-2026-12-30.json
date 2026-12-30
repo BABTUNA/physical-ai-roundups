@@ -1,0 +1,1400 @@
+{
+ "kind": "viral",
+ "date": "2026-12-30",
+ "date_label": "Wednesday, December 30, 2026",
+ "title": "Physical AI Viral & Project Ideas — Dec 30, 2026",
+ "description": "Unitree open-sources Dex5-S pen spinning (2.15M views), 1X starts NEO deliveries (837K views), AgiBot's NORA 'AI idol' humanoid goes viral, plus a $122 SO-101 build, robot dogs trained in Half-Life 2 with Isaac Sim, and Claymation in Three.js.",
+ "og_image": "https://pbs.twimg.com/amplify_video_thumb/2137499640920739840/img/sHjXEZwhmvnFRmZH.jpg",
+ "top3_heading": "Top 3 viral",
+ "top3": [
+  {
+   "title": "Unitree open-sources Dex5-S pen spinning and teleop skills — 2.15M views on X",
+   "url": "https://x.com/UnitreeRobotics/status/2137506962111955271",
+   "body": "<a href=\"https://x.com/UnitreeRobotics\">@UnitreeRobotics</a> <a href=\"https://x.com/UnitreeRobotics/status/2137506962111955271\">posted a 22-second clip</a> of its 22-DoF Dex5-S hand spinning a pen and released the code as <a href=\"https://github.com/unitreerobotics/unitree_dex5s_pen_spin\">unitree_dex5s_pen_spin</a> on GitHub, plus new teleoperation skills — 17K likes and 3,059 bookmarks. The <a href=\"https://www.youtube.com/watch?v=JhUED_pOjqc\">YouTube cut</a> added 127,808 views.",
+   "refs": [
+    [
+     "X post",
+     "https://x.com/UnitreeRobotics/status/2137506962111955271"
+    ],
+    [
+     "GitHub repo",
+     "https://github.com/unitreerobotics/unitree_dex5s_pen_spin"
+    ],
+    [
+     "YouTube",
+     "https://www.youtube.com/watch?v=JhUED_pOjqc"
+    ]
+   ],
+   "badges": [
+    "X",
+    "2.15M views (1:55 AM ET)",
+    "17K likes",
+    "3,059 bookmarks"
+   ],
+   "meta": "X · Dec 28 · 0:22 video"
+  },
+  {
+   "title": "1X: 'Deliveries Started' — NEO home humanoid ships, 837K views",
+   "url": "https://x.com/1x_tech/status/2137967623778582989",
+   "body": "<a href=\"https://x.com/1x_tech\">@1x_tech</a> <a href=\"https://x.com/1x_tech/status/2137967623778582989\">announced 'Deliveries Started'</a> with a 1:46 video on Dec 29, two days before its end-of-2026 delivery deadline — 837K views and 4,567 likes. A day earlier <a href=\"https://x.com/TheHumanoidHub\">@TheHumanoidHub</a>'s <a href=\"https://x.com/TheHumanoidHub/status/2137608409629499629\">NEO on the Bonneville Salt Flats clip</a> drew 41.4K views, and 1X's <a href=\"https://www.youtube.com/watch?v=Y7LqSzkysgQ\">2026 Update video</a> reports tendons made 10x more reliable over 230M test cycles (<a href=\"https://x.com/TheHumanoidHub/status/2137990134876479813\">summary</a>).",
+   "refs": [
+    [
+     "X post",
+     "https://x.com/1x_tech/status/2137967623778582989"
+    ],
+    [
+     "Salt-flats clip",
+     "https://x.com/TheHumanoidHub/status/2137608409629499629"
+    ],
+    [
+     "1X 2026 Update",
+     "https://www.youtube.com/watch?v=Y7LqSzkysgQ"
+    ]
+   ],
+   "badges": [
+    "X",
+    "837K views (1:55 AM ET)",
+    "4,567 likes"
+   ],
+   "meta": "X · Dec 29 · 1:46 video"
+  },
+  {
+   "title": "AgiBot unveils NORA, an 'embodied AI idol' humanoid — 516.9K views",
+   "url": "https://x.com/XRoboHub/status/2137889015475187828",
+   "body": "<a href=\"https://x.com/XRoboHub\">@XRoboHub</a> <a href=\"https://x.com/XRoboHub/status/2137889015475187828\">shared AgiBot's NORA reveal</a>: a 174 cm, 49 kg humanoid with up to 103 degrees of freedom (29 in the head alone), with speech, gaze and facial expression coordinated by AgiBot's WITA-Omni model — 516.9K views, 1,489 likes. YouTube explainers followed from <a href=\"https://www.youtube.com/watch?v=BbCtfo1xe6g\">Zoom Vantage</a> and <a href=\"https://www.youtube.com/watch?v=Hh59DxIQ9K8\">TazTech</a>.",
+   "refs": [
+    [
+     "X post",
+     "https://x.com/XRoboHub/status/2137889015475187828"
+    ],
+    [
+     "Zoom Vantage video",
+     "https://www.youtube.com/watch?v=BbCtfo1xe6g"
+    ]
+   ],
+   "badges": [
+    "X",
+    "516.9K views (1:55 AM ET)",
+    "1,489 likes"
+   ],
+   "meta": "X · Dec 29 · 1:01 video"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Maker / Arduino / ESP32 projects",
+   "intro": "Microcontroller builds, 3D-printed arms and hardware hacks from Dec 28–30.",
+   "items": [
+    {
+     "title": "A 3D-printed robot arm for about $122 in parts: the SO-101 cost breakdown",
+     "url": "https://x.com/azeships/status/2137579074943963194",
+     "img": "https://pbs.twimg.com/media/HaogH1mboAE-QnN.jpg",
+     "img_alt": "SO-101 3D-printed robot arm",
+     "caption": "Bill of materials for a ~$122 SO-101.",
+     "body": "<a href=\"https://x.com/azeships\">@azeships</a> <a href=\"https://x.com/azeships/status/2137579074943963194\">priced out</a> the open-source <a href=\"https://github.com/TheRobotStudio/SO-ARM100\">SO-101</a> desktop arm from The Robot Studio and Hugging Face as the cheap alternative to PAROL6, then <a href=\"https://x.com/azeships/status/2137715473521455504\">followed up</a> with <a href=\"https://github.com/Vector-Wangel/XLeRobot\">XLeRobot</a> — two arms on a wheeled base that can fetch a drink from the fridge, parts from about $660.",
+     "badges": [
+      [
+       "3,150 views",
+       "https://x.com/azeships/status/2137579074943963194",
+       "x"
+      ],
+      [
+       "73 likes",
+       "https://x.com/azeships/status/2137579074943963194",
+       "x"
+      ],
+      [
+       "read 1:55 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "3,150 views · 73 likes · 63 bookmarks",
+     "byline": "@azeships · Dec 28",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/azeships/status/2137579074943963194"
+      ],
+      [
+       "XLeRobot follow-up",
+       "https://x.com/azeships/status/2137715473521455504"
+      ]
+     ],
+     "tags": [
+      "3D printing",
+      "Robot arm"
+     ]
+    },
+    {
+     "title": "Turn an SO-ARM101 into a robotic screwdriver",
+     "url": "https://x.com/LeRobotHF/status/2137517296738553897",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2137516392383455232/img/ZMiU9xEycMcx16jw.jpg",
+     "img_alt": "SO-ARM101 driving a screw",
+     "caption": "Community mod: gripper motor + printed bit holder.",
+     "body": "<a href=\"https://x.com/LeRobotHF\">@LeRobotHF</a> <a href=\"https://x.com/LeRobotHF/status/2137517296738553897\">shared a community build</a> that reuses the arm's existing gripper motor plus a simple 3D-printed bit holder to drive screws.",
+     "badges": [
+      [
+       "12.6K views",
+       "https://x.com/LeRobotHF/status/2137517296738553897",
+       "x"
+      ],
+      [
+       "142 likes",
+       "https://x.com/LeRobotHF/status/2137517296738553897",
+       "x"
+      ],
+      [
+       "read 1:55 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "12.6K views · 142 likes · 44 bookmarks",
+     "byline": "@LeRobotHF · Dec 28",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/LeRobotHF/status/2137517296738553897"
+      ]
+     ],
+     "tags": [
+      "LeRobot",
+      "3D printing"
+     ]
+    },
+    {
+     "title": "Seeed's SO-ARM101 × LeRobot beginner series, Ep. 1",
+     "url": "https://x.com/seeedstudio/status/2137492505008439532",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2137487092158791681/img/n5UGIgWtElUIVsPk.jpg",
+     "img_alt": "Seeed SO-ARM101 unboxing",
+     "caption": "Episode 1: unboxing and power setup.",
+     "body": "<a href=\"https://x.com/seeedstudio\">@seeedstudio</a> <a href=\"https://x.com/seeedstudio/status/2137492505008439532\">kicked off a video series</a> for first-time arm builders: leader/follower unboxing, 5V/12V driver-board power setup, wrist camera and desk clamping (2:23 video).",
+     "badges": [
+      [
+       "3,326 views",
+       "https://x.com/seeedstudio/status/2137492505008439532",
+       "x"
+      ],
+      [
+       "63 likes",
+       "https://x.com/seeedstudio/status/2137492505008439532",
+       "x"
+      ],
+      [
+       "read 1:55 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "3,326 views · 63 likes · 24 bookmarks",
+     "byline": "@seeedstudio · Dec 28",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/seeedstudio/status/2137492505008439532"
+      ]
+     ],
+     "tags": [
+      "LeRobot",
+      "Tutorial"
+     ]
+    },
+    {
+     "title": "OpenScan CORE: one open controller for DIY 3D scanners on Pi or ESP32",
+     "url": "https://x.com/Alacritic_Super/status/2137893286992114102",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2137893220046839808/img/2rW4WTZOZdout5k-.jpg",
+     "img_alt": "OpenScan CORE scanner",
+     "caption": "Backward-compatible with existing OpenScan rigs.",
+     "body": "<a href=\"https://x.com/Alacritic_Super\">@Alacritic_Super</a> <a href=\"https://x.com/Alacritic_Super/status/2137893286992114102\">previewed OpenScan CORE</a>, an upcoming open-source controller from the OpenScan creator meant to drive almost any DIY photogrammetry scanner from a Raspberry Pi or an ESP32.",
+     "badges": [
+      [
+       "1,092 views",
+       "https://x.com/Alacritic_Super/status/2137893286992114102",
+       "x"
+      ],
+      [
+       "20 likes",
+       "https://x.com/Alacritic_Super/status/2137893286992114102",
+       "x"
+      ],
+      [
+       "read 1:55 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "1,092 views · 20 likes · 11 bookmarks",
+     "byline": "@Alacritic_Super · Dec 29",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/Alacritic_Super/status/2137893286992114102"
+      ]
+     ],
+     "tags": [
+      "ESP32",
+      "Raspberry Pi",
+      "3D scanning"
+     ]
+    },
+    {
+     "title": "A 3-gram ToF laser sensor that ranges to 4 m",
+     "url": "https://x.com/Alacritic_Super/status/2137836881543118954",
+     "img": "https://pbs.twimg.com/tweet_video_thumb/HasfSl-aMAAKQSn.jpg",
+     "img_alt": "Waveshare TOF MINI range sensor",
+     "caption": "3 g, 4 m range, 30 Hz.",
+     "body": "<a href=\"https://x.com/Alacritic_Super\">@Alacritic_Super</a> <a href=\"https://x.com/Alacritic_Super/status/2137836881543118954\">showed off Waveshare's TOF MINI</a>: 940 nm time-of-flight, up to 4 m, UART at 30 Hz — a drop-in distance sensor for tiny robots and drones.",
+     "badges": [
+      [
+       "1,500 views",
+       "https://x.com/Alacritic_Super/status/2137836881543118954",
+       "x"
+      ],
+      [
+       "35 likes",
+       "https://x.com/Alacritic_Super/status/2137836881543118954",
+       "x"
+      ],
+      [
+       "read 1:55 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "1,500 views · 35 likes · 13 bookmarks",
+     "byline": "@Alacritic_Super · Dec 29",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/Alacritic_Super/status/2137836881543118954"
+      ]
+     ],
+     "tags": [
+      "Sensors"
+     ]
+    },
+    {
+     "title": "ESPC386: an ESP32-powered PC emulator",
+     "url": "https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/",
+     "body": "<a href=\"https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/\">Unixism's write-up</a> of a 386-class PC emulator running on an ESP32 drew 90 points on <a href=\"https://news.ycombinator.com/item?id=51087520\">Hacker News</a>.",
+     "badges": [
+      [
+       "90 points",
+       "https://news.ycombinator.com/item?id=51087520",
+       "hn"
+      ],
+      [
+       "read 1:53 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "90 points on HN",
+     "byline": "news.ycombinator.com",
+     "refs": [
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=51087520"
+      ],
+      [
+       "Source",
+       "https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/"
+      ]
+     ],
+     "tags": [
+      "ESP32"
+     ]
+    },
+    {
+     "title": "Turning an old 3D printer into a desktop robot arm (EP2: base and gearbox)",
+     "url": "https://www.youtube.com/watch?v=u-tQNK7dK58",
+     "img": "https://img.youtube.com/vi/u-tQNK7dK58/hqdefault.jpg",
+     "img_alt": "Turning My Old 3D Printer Into A Robot Arm EP2: Base and Gearbox",
+     "caption": "Over Torqued · 13:18",
+     "body": "<a href=\"https://www.youtube.com/watch?v=u-tQNK7dK58\">Over Torqued</a> continues a series that recycles a 3D printer's steppers and parts into a robot arm (13:18).",
+     "badges": [
+      [
+       "3,241 views",
+       "https://www.youtube.com/watch?v=u-tQNK7dK58",
+       "yt"
+      ],
+      [
+       "read 1:54 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "3,241 views · uploaded 10h ago (per YouTube, as of 1:54 AM ET Dec 30)",
+     "byline": "Over Torqued · 13:18",
+     "refs": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=u-tQNK7dK58"
+      ]
+     ],
+     "tags": [
+      "3D printing",
+      "Robot arm"
+     ]
+    },
+    {
+     "title": "3D-printed arm gets a bigger brain: 52M → 450M parameters",
+     "url": "https://x.com/jxnzhang/status/2137970368078082084",
+     "body": "<a href=\"https://x.com/jxnzhang\">@jxnzhang</a> <a href=\"https://x.com/jxnzhang/status/2137970368078082084\">scaled his arm's policy</a> and went 5-for-5 on cube-in-dish — then 1-for-5 once he moved the cube and swapped the dish. An honest look at generalization on a home build.",
+     "badges": [
+      [
+       "139 views",
+       "https://x.com/jxnzhang/status/2137970368078082084",
+       "x"
+      ],
+      [
+       "1 likes",
+       "https://x.com/jxnzhang/status/2137970368078082084",
+       "x"
+      ],
+      [
+       "read 1:55 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "139 views · 1 likes · 0 bookmarks",
+     "byline": "@jxnzhang · Dec 29",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/jxnzhang/status/2137970368078082084"
+      ]
+     ],
+     "tags": [
+      "Robot arm",
+      "Policies"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Viral in Physical AI",
+   "intro": "Grouped by platform (X → YouTube) with live engagement reads (ET). Reddit could not be searched this run: reddit.com returned HTTP 403 and the Arctic Shift archive returned HTTP 500 ('Technical difficulties') and a redirect loop, so Reddit is omitted. LinkedIn web search surfaced no Dec 28–30 posts with verifiable counts, so it is omitted rather than estimated. No robotics story cleared the HN bar this window beyond the maker items above.",
+   "items": [
+    {
+     "title": "[X] Elon Musk quote-posts MotorTrend's 8,000-mile FSD review — 1.82M views",
+     "url": "https://x.com/elonmusk/status/2137704620017512588",
+     "body": "<a href=\"https://x.com/elonmusk\">@elonmusk</a> <a href=\"https://x.com/elonmusk/status/2137704620017512588\">shared</a> <a href=\"https://x.com/MotorTrend/status/2137670197591085438\">MotorTrend's 3:29 video</a> on 8,000 miles of FSD (Supervised) in its long-term Model Y; MotorTrend's own post reached 1.33M views.",
+     "badges": [
+      [
+       "1.82M views",
+       "https://x.com/elonmusk/status/2137704620017512588",
+       "x"
+      ],
+      [
+       "11.9K likes",
+       "https://x.com/elonmusk/status/2137704620017512588",
+       "x"
+      ],
+      [
+       "read 1:55 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "1.82M views · 11.9K likes · 824 bookmarks",
+     "byline": "X · @elonmusk · Dec 28",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/elonmusk/status/2137704620017512588"
+      ],
+      [
+       "MotorTrend video",
+       "https://x.com/MotorTrend/status/2137670197591085438"
+      ]
+     ],
+     "tags": [
+      "X",
+      "Autonomous driving"
+     ],
+     "img": "https://pbs.twimg.com/ext_tw_video_thumb/2137669988702158848/pu/img/Rn3dbUaQBiMAg1Ah.jpg",
+     "img_alt": "MotorTrend FSD review",
+     "caption": "MotorTrend long-term Model Y."
+    },
+    {
+     "title": "[X] Waymo gets the green light for fully autonomous driving in Pennsylvania",
+     "url": "https://x.com/Waymo/status/2137665269296406834",
+     "img": "https://pbs.twimg.com/media/HaqDO8XbIAAOVCF.jpg",
+     "img_alt": "Waymo vehicle in Philadelphia",
+     "caption": "Philly first, then Pittsburgh.",
+     "body": "<a href=\"https://x.com/Waymo\">@Waymo</a> <a href=\"https://x.com/Waymo/status/2137665269296406834\">announced</a> driverless operations starting in Philadelphia in the coming weeks, with Pittsburgh next.",
+     "badges": [
+      [
+       "856.8K views",
+       "https://x.com/Waymo/status/2137665269296406834",
+       "x"
+      ],
+      [
+       "3,185 likes",
+       "https://x.com/Waymo/status/2137665269296406834",
+       "x"
+      ],
+      [
+       "read 1:55 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "856.8K views · 3,185 likes · 353 bookmarks",
+     "byline": "X · @Waymo · Dec 28",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/Waymo/status/2137665269296406834"
+      ]
+     ],
+     "tags": [
+      "X",
+      "Autonomous driving"
+     ]
+    },
+    {
+     "title": "[X] Figure: '400 humanoid robots learning through trial and error'",
+     "url": "https://x.com/adcock_brett/status/2137620693114331233",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2137620648566611969/img/chcmyQxPMDog-VQi.jpg",
+     "img_alt": "Rows of Figure humanoids",
+     "caption": "Fleet-scale real-world learning.",
+     "body": "<a href=\"https://x.com/adcock_brett\">@adcock_brett</a> <a href=\"https://x.com/adcock_brett/status/2137620693114331233\">posted a 19-second clip</a> of a floor of Figure robots training in the real world.",
+     "badges": [
+      [
+       "80.7K views",
+       "https://x.com/adcock_brett/status/2137620693114331233",
+       "x"
+      ],
+      [
+       "1,138 likes",
+       "https://x.com/adcock_brett/status/2137620693114331233",
+       "x"
+      ],
+      [
+       "read 1:55 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "80.7K views · 1,138 likes · 110 bookmarks",
+     "byline": "X · @adcock_brett · Dec 28",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/adcock_brett/status/2137620693114331233"
+      ]
+     ],
+     "tags": [
+      "X",
+      "Humanoids"
+     ]
+    },
+    {
+     "title": "[X] 'Zoox v. Cybercab': three Zoox robotaxis spotted in Brickell",
+     "url": "https://x.com/IronChestCap/status/2137688430322848100",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2137687652279189505/img/MiUTp_9Ml0CYbxT9.jpg",
+     "img_alt": "Zoox robotaxis in Miami",
+     "caption": "Miami's robotaxi matchup.",
+     "body": "<a href=\"https://x.com/IronChestCap\">@IronChestCap</a> <a href=\"https://x.com/IronChestCap/status/2137688430322848100\">filmed Amazon's Zoox</a> in Miami and framed it as Bezos vs. Elon.",
+     "badges": [
+      [
+       "19.4K views",
+       "https://x.com/IronChestCap/status/2137688430322848100",
+       "x"
+      ],
+      [
+       "237 likes",
+       "https://x.com/IronChestCap/status/2137688430322848100",
+       "x"
+      ],
+      [
+       "read 1:55 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "19.4K views · 237 likes · 27 bookmarks",
+     "byline": "X · @IronChestCap · Dec 28",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/IronChestCap/status/2137688430322848100"
+      ]
+     ],
+     "tags": [
+      "X",
+      "Robotaxi"
+     ]
+    },
+    {
+     "title": "[X] MKBHD on his Cybercab's limits: no highways, under 50 mph",
+     "url": "https://x.com/teslaownersSV/status/2138099061811028144",
+     "body": "<a href=\"https://x.com/teslaownersSV\">@teslaownersSV</a> <a href=\"https://x.com/teslaownersSV/status/2138099061811028144\">clipped MKBHD</a> saying his Cybercab avoids highways, stays under 50 mph and won't drive in heavy rain or below 28°F.",
+     "badges": [
+      [
+       "31.3K views",
+       "https://x.com/teslaownersSV/status/2138099061811028144",
+       "x"
+      ],
+      [
+       "76 likes",
+       "https://x.com/teslaownersSV/status/2138099061811028144",
+       "x"
+      ],
+      [
+       "read 1:55 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "31.3K views · 76 likes · 22 bookmarks",
+     "byline": "X · @teslaownersSV · Dec 29",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/teslaownersSV/status/2138099061811028144"
+      ]
+     ],
+     "tags": [
+      "X",
+      "Robotaxi"
+     ]
+    },
+    {
+     "title": "[X] Humanoid demo vs. peak-season parcel floor",
+     "url": "https://x.com/IlirAliu_/status/2137549332056313897",
+     "body": "<a href=\"https://x.com/IlirAliu_\">@IlirAliu_</a> <a href=\"https://x.com/IlirAliu_/status/2137549332056313897\">split-screened</a> two humanoids placing parcels one at a time above three workers clearing a mountain of boxes — expectation vs. reality.",
+     "badges": [
+      [
+       "11.7K views",
+       "https://x.com/IlirAliu_/status/2137549332056313897",
+       "x"
+      ],
+      [
+       "60 likes",
+       "https://x.com/IlirAliu_/status/2137549332056313897",
+       "x"
+      ],
+      [
+       "read 1:55 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "11.7K views · 60 likes · 19 bookmarks",
+     "byline": "X · @IlirAliu_ · Dec 28",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/IlirAliu_/status/2137549332056313897"
+      ]
+     ],
+     "tags": [
+      "X",
+      "Humanoids"
+     ]
+    },
+    {
+     "title": "[X] A humanoid pounds mochi while a robot dog drags the mortar away",
+     "url": "https://x.com/FileMarketAI/status/2138074596230210022",
+     "body": "<a href=\"https://x.com/FileMarketAI\">@FileMarketAI</a> <a href=\"https://x.com/FileMarketAI/status/2138074596230210022\">shared</a> Highlanders' robot N keeping its aim as the target moves.",
+     "badges": [
+      [
+       "340 views",
+       "https://x.com/FileMarketAI/status/2138074596230210022",
+       "x"
+      ],
+      [
+       "2 likes",
+       "https://x.com/FileMarketAI/status/2138074596230210022",
+       "x"
+      ],
+      [
+       "read 1:55 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "340 views · 2 likes · 0 bookmarks",
+     "byline": "X · @FileMarketAI · Dec 29",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/FileMarketAI/status/2138074596230210022"
+      ]
+     ],
+     "tags": [
+      "X",
+      "Humanoids"
+     ]
+    },
+    {
+     "title": "[YouTube] Sky News: the jobs humanoid robots could soon be doing",
+     "url": "https://www.youtube.com/watch?v=et8BModEVFg",
+     "img_alt": "The jobs humanoid robots could soon be doing in factories and warehouses",
+     "caption": "Sky News · 5:11",
+     "body": "<a href=\"https://www.youtube.com/watch?v=et8BModEVFg\">Sky News</a> on factory and warehouse humanoids (5:11).",
+     "badges": [
+      [
+       "85,801 views",
+       "https://www.youtube.com/watch?v=et8BModEVFg",
+       "yt"
+      ],
+      [
+       "read 1:54 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "85,801 views · uploaded 2d ago (per YouTube, as of 1:54 AM ET Dec 30)",
+     "byline": "YouTube · Sky News · 5:11",
+     "refs": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=et8BModEVFg"
+      ]
+     ],
+     "tags": [
+      "YouTube",
+      "Humanoids"
+     ]
+    },
+    {
+     "title": "[YouTube] TazTech: Robot idol NORA, 16-hour robot shifts, 100,000 humanoids",
+     "url": "https://www.youtube.com/watch?v=Hh59DxIQ9K8",
+     "img_alt": "Robot Idol NORA, 16-Hour Robot Shifts, 100,000 Humanoids!",
+     "caption": "TazTech · 7:14",
+     "body": "<a href=\"https://www.youtube.com/watch?v=Hh59DxIQ9K8\">TazTech</a>'s weekly humanoid round-up (7:14).",
+     "badges": [
+      [
+       "21,497 views",
+       "https://www.youtube.com/watch?v=Hh59DxIQ9K8",
+       "yt"
+      ],
+      [
+       "read 1:54 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "21,497 views · uploaded 2d ago (per YouTube, as of 1:54 AM ET Dec 30)",
+     "byline": "YouTube · TazTech · 7:14",
+     "refs": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=Hh59DxIQ9K8"
+      ]
+     ],
+     "tags": [
+      "YouTube",
+      "Humanoids"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Cool Ideas & Concepts",
+   "intro": "Sims, rendering tricks and tools worth turning into Latent Worlds DevRel demos or content.",
+   "items": [
+    {
+     "title": "Training 512 robot dogs in Half-Life 2 on an RTX 4060 (Isaac Sim)",
+     "url": "https://www.youtube.com/watch?v=uBeXqH0a9ts",
+     "img": "https://img.youtube.com/vi/uBeXqH0a9ts/hqdefault.jpg",
+     "img_alt": "Training 512 Robot Dogs in Half-Life 2 on an RTX 4060 (Isaac Sim)",
+     "caption": "Nova3D · 1:34",
+     "body": "<a href=\"https://www.youtube.com/watch?v=uBeXqH0a9ts\">Nova3D</a> trains a quadruped swarm in a Half-Life 2 level with Isaac Sim on a mid-range GPU (1:28). <b>DevRel idea:</b> a \"train 512 quadrupeds in a famous game-like world\" demo on Latent Worlds, with a cost/GPU callout.",
+     "badges": [
+      [
+       "1,338 views",
+       "https://www.youtube.com/watch?v=uBeXqH0a9ts",
+       "yt"
+      ],
+      [
+       "read 1:54 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "1,338 views · uploaded 2d ago (per YouTube, as of 1:54 AM ET Dec 30)",
+     "byline": "Nova3D · 1:34",
+     "refs": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=uBeXqH0a9ts"
+      ]
+     ],
+     "tags": [
+      "Isaac Sim",
+      "Quadrupeds"
+     ]
+    },
+    {
+     "title": "Robot Build Lab: DeepMind's open robotics stack as a $0 browser lab",
+     "url": "https://x.com/dontstopmirage/status/2137865320496836736",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2137865287479300096/img/vnhO4R-7i6sUCyt2.jpg",
+     "img_alt": "Robot Build Lab browser UI",
+     "caption": "Rover, arm, dog and drone in one browser lab.",
+     "body": "<a href=\"https://x.com/dontstopmirage\">@dontstopmirage</a> <a href=\"https://x.com/dontstopmirage/status/2137865320496836736\">showed a browser lab</a> where you spin, explode and inspect a rover, a 6-axis arm, a robot dog and a drone. <b>DevRel idea:</b> an in-browser \"explode the robot\" viewer for Latent Worlds assets.",
+     "badges": [
+      [
+       "632 views",
+       "https://x.com/dontstopmirage/status/2137865320496836736",
+       "x"
+      ],
+      [
+       "10 likes",
+       "https://x.com/dontstopmirage/status/2137865320496836736",
+       "x"
+      ],
+      [
+       "read 1:55 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "632 views · 10 likes · 7 bookmarks",
+     "byline": "@dontstopmirage · Dec 29",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/dontstopmirage/status/2137865320496836736"
+      ]
+     ],
+     "tags": [
+      "MuJoCo",
+      "Browser"
+     ]
+    },
+    {
+     "title": "Claymation with Three.js",
+     "url": "https://github.com/fournarin/claymation",
+     "body": "<a href=\"https://github.com/fournarin/claymation\">fournarin/claymation</a> renders stop-motion clay looks in Three.js — 954 points on <a href=\"https://news.ycombinator.com/item?id=51090336\">HN</a>. <b>DevRel idea:</b> stylized \"claymation\" renders of sim rollouts make shareable clips.",
+     "badges": [
+      [
+       "954 points",
+       "https://news.ycombinator.com/item?id=51090336",
+       "hn"
+      ],
+      [
+       "read 1:53 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "954 points on HN",
+     "byline": "news.ycombinator.com",
+     "refs": [
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=51090336"
+      ],
+      [
+       "Source",
+       "https://github.com/fournarin/claymation"
+      ]
+     ],
+     "tags": [
+      "Rendering",
+      "Three.js"
+     ]
+    },
+    {
+     "title": "Tencent Hypa: coding-agent frameworks driving robot arms",
+     "url": "https://x.com/sonuv_dev/status/2138105983381749823",
+     "body": "<a href=\"https://x.com/sonuv_dev\">@sonuv_dev</a> <a href=\"https://x.com/sonuv_dev/status/2138105983381749823\">summarized Tencent's Hypa</a>, which plugs existing coding agents into robot hardware; reported dual-arm success went 34% → 64.7% and cost per task $1.28 → $0.52. <b>DevRel idea:</b> \"let a coding agent drive a sim arm\" tutorial.",
+     "badges": [
+      [
+       "621 views",
+       "https://x.com/sonuv_dev/status/2138105983381749823",
+       "x"
+      ],
+      [
+       "4 likes",
+       "https://x.com/sonuv_dev/status/2138105983381749823",
+       "x"
+      ],
+      [
+       "read 1:55 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "621 views · 4 likes · 2 bookmarks",
+     "byline": "@sonuv_dev · Dec 29",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/sonuv_dev/status/2138105983381749823"
+      ]
+     ],
+     "tags": [
+      "Agents",
+      "Robot arm"
+     ]
+    },
+    {
+     "title": "A browser-based 3D electronics workbench",
+     "url": "https://x.com/ahm3dhub/status/2137988736012968437",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2137988694053126144/img/-pd8MenismXlXywz.jpg",
+     "img_alt": "Browser 3D electronics workbench",
+     "caption": "Arduino + pot + servo, simulated in the browser.",
+     "body": "<a href=\"https://x.com/ahm3dhub\">@ahm3dhub</a> <a href=\"https://x.com/ahm3dhub/status/2137988736012968437\">is building</a> an in-browser 3D simulator where an Arduino Uno, potentiometer and SG90 servo are wired, coded and tested live. <b>DevRel idea:</b> pair a virtual microcontroller with a simulated robot in a Latent Worlds scene.",
+     "badges": [
+      [
+       "299 views",
+       "https://x.com/ahm3dhub/status/2137988736012968437",
+       "x"
+      ],
+      [
+       "7 likes",
+       "https://x.com/ahm3dhub/status/2137988736012968437",
+       "x"
+      ],
+      [
+       "read 1:55 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "299 views · 7 likes · 1 bookmarks",
+     "byline": "@ahm3dhub · Dec 29",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/ahm3dhub/status/2137988736012968437"
+      ]
+     ],
+     "tags": [
+      "Simulation",
+      "Arduino"
+     ]
+    },
+    {
+     "title": "Chat-controlled real robot arm: '!do stack r2 on b2'",
+     "url": "https://x.com/miamihumanoids/status/2138108032034668919",
+     "body": "<a href=\"https://x.com/miamihumanoids\">@miamihumanoids</a> <a href=\"https://x.com/miamihumanoids/status/2138108032034668919\">runs a live stream</a> where viewers type commands and a real arm stacks blocks. <b>DevRel idea:</b> a Twitch-plays-sim stream where chat commands a Latent Worlds robot.",
+     "badges": [
+      [
+       "130 views",
+       "https://x.com/miamihumanoids/status/2138108032034668919",
+       "x"
+      ],
+      [
+       "1 likes",
+       "https://x.com/miamihumanoids/status/2138108032034668919",
+       "x"
+      ],
+      [
+       "read 1:55 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "130 views · 1 likes · 0 bookmarks",
+     "byline": "@miamihumanoids · Dec 29",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/miamihumanoids/status/2138108032034668919"
+      ]
+     ],
+     "tags": [
+      "Livestream",
+      "Robot arm"
+     ]
+    },
+    {
+     "title": "WRONG DECADE: real-time 3D Gaussian splatting on a SNES",
+     "url": "https://x.com/dcower/status/2137680031027810437",
+     "body": "<a href=\"https://x.com/dcower\">@dcower</a> <a href=\"https://x.com/dcower/status/2137680031027810437\">ran real-time 3DGS</a> plus on-the-fly chiptune from a minGRU RNN on SNES SuperFX GSU-2 hardware. <b>DevRel idea:</b> \"splats on constrained hardware\" as a hook for lightweight world rendering.",
+     "badges": [
+      [
+       "314 views",
+       "https://x.com/dcower/status/2137680031027810437",
+       "x"
+      ],
+      [
+       "5 likes",
+       "https://x.com/dcower/status/2137680031027810437",
+       "x"
+      ],
+      [
+       "read 1:55 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "314 views · 5 likes · 0 bookmarks",
+     "byline": "@dcower · Dec 28",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/dcower/status/2137680031027810437"
+      ]
+     ],
+     "tags": [
+      "Gaussian splatting"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Viral in Tech",
+   "intro": "The biggest stories on Hacker News Dec 28–30, plus one AI post from X.",
+   "items": [
+    {
+     "title": "Time to DeClaude — 2,032 points",
+     "url": "https://de-claude.net/",
+     "body": "<a href=\"https://de-claude.net/\">Time to DeClaude</a>: A guide to moving off Claude tops HN as the Claude Desktop device-check story (in Monday's edition) keeps escalating. 519 comments on <a href=\"https://news.ycombinator.com/item?id=51093837\">HN</a>.",
+     "badges": [
+      [
+       "2,032 points",
+       "https://news.ycombinator.com/item?id=51093837",
+       "hn"
+      ],
+      [
+       "read 1:53 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "2,032 points on HN",
+     "byline": "news.ycombinator.com",
+     "refs": [
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=51093837"
+      ],
+      [
+       "Source",
+       "https://de-claude.net/"
+      ]
+     ],
+     "tags": [
+      "Tech"
+     ]
+    },
+    {
+     "title": "Anthropic is stealing researchers' work and banning their accounts? — 2,049 points",
+     "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+     "body": "<a href=\"https://twitter.com/centendwiz/status/2137249654743941211\">Anthropic is stealing researchers' work and banning their accounts?</a>: A researcher's thread accusing Anthropic. 593 comments on <a href=\"https://news.ycombinator.com/item?id=51086611\">HN</a>.",
+     "badges": [
+      [
+       "2,049 points",
+       "https://news.ycombinator.com/item?id=51086611",
+       "hn"
+      ],
+      [
+       "read 1:53 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "2,049 points on HN",
+     "byline": "news.ycombinator.com",
+     "refs": [
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=51086611"
+      ],
+      [
+       "Source",
+       "https://twitter.com/centendwiz/status/2137249654743941211"
+      ]
+     ],
+     "tags": [
+      "Tech"
+     ]
+    },
+    {
+     "title": "Google: Unauthorized exfiltration from a testing environment — 1,628 points",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "body": "<a href=\"https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\">Google: Unauthorized exfiltration from a testing environment</a>: Google's own safety disclosure. 820 comments on <a href=\"https://news.ycombinator.com/item?id=51104011\">HN</a>.",
+     "badges": [
+      [
+       "1,628 points",
+       "https://news.ycombinator.com/item?id=51104011",
+       "hn"
+      ],
+      [
+       "read 1:53 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "1,628 points on HN",
+     "byline": "news.ycombinator.com",
+     "refs": [
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=51104011"
+      ],
+      [
+       "Source",
+       "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      ]
+     ],
+     "tags": [
+      "Tech"
+     ]
+    },
+    {
+     "title": "Check if Claude Desktop's hidden device check ran on your computer — 1,132 points",
+     "url": "https://github.com/LayoutXML/Umber-Finch-check",
+     "body": "<a href=\"https://github.com/LayoutXML/Umber-Finch-check\">Check if Claude Desktop's hidden device check ran on your computer</a>: A checker tool; Anthropic later posted <a href=\"https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\">'Removing a fraud prevention test from Claude'</a> (HN 1,093). 386 comments on <a href=\"https://news.ycombinator.com/item?id=51093851\">HN</a>.",
+     "badges": [
+      [
+       "1,132 points",
+       "https://news.ycombinator.com/item?id=51093851",
+       "hn"
+      ],
+      [
+       "read 1:53 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "1,132 points on HN",
+     "byline": "news.ycombinator.com",
+     "refs": [
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=51093851"
+      ],
+      [
+       "Source",
+       "https://github.com/LayoutXML/Umber-Finch-check"
+      ]
+     ],
+     "tags": [
+      "Tech"
+     ]
+    },
+    {
+     "title": "Linux man-pages are no longer maintained due to lack of funding — 992 points",
+     "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+     "body": "<a href=\"https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/\">Linux man-pages are no longer maintained due to lack of funding</a>: The maintainer's announcement on LWN. 451 comments on <a href=\"https://news.ycombinator.com/item?id=51093501\">HN</a>.",
+     "badges": [
+      [
+       "992 points",
+       "https://news.ycombinator.com/item?id=51093501",
+       "hn"
+      ],
+      [
+       "read 1:53 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "992 points on HN",
+     "byline": "news.ycombinator.com",
+     "refs": [
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=51093501"
+      ],
+      [
+       "Source",
+       "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+      ]
+     ],
+     "tags": [
+      "Tech"
+     ]
+    },
+    {
+     "title": "A 26-year-old glibc bug that gives you root without a password — 984 points",
+     "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+     "body": "<a href=\"https://wakefield.co/research/glibc-local-privilege-escalation\">A 26-year-old glibc bug that gives you root without a password</a>: A local privilege escalation write-up. 404 comments on <a href=\"https://news.ycombinator.com/item?id=51109070\">HN</a>.",
+     "badges": [
+      [
+       "984 points",
+       "https://news.ycombinator.com/item?id=51109070",
+       "hn"
+      ],
+      [
+       "read 1:53 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "984 points on HN",
+     "byline": "news.ycombinator.com",
+     "refs": [
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=51109070"
+      ],
+      [
+       "Source",
+       "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ]
+     ],
+     "tags": [
+      "Tech"
+     ]
+    },
+    {
+     "title": "Europe's Electricity, Live — 665 points",
+     "url": "https://380kv.eu/",
+     "body": "<a href=\"https://380kv.eu/\">Europe's Electricity, Live</a>: A live map of Europe's grid. 276 comments on <a href=\"https://news.ycombinator.com/item?id=51106419\">HN</a>.",
+     "badges": [
+      [
+       "665 points",
+       "https://news.ycombinator.com/item?id=51106419",
+       "hn"
+      ],
+      [
+       "read 1:53 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "665 points on HN",
+     "byline": "news.ycombinator.com",
+     "refs": [
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=51106419"
+      ],
+      [
+       "Source",
+       "https://380kv.eu/"
+      ]
+     ],
+     "tags": [
+      "Tech"
+     ]
+    },
+    {
+     "title": "[X] Four frontier models psychoanalyze two dachshunds meeting",
+     "url": "https://x.com/pparik__/status/2137631004366127267",
+     "body": "<a href=\"https://x.com/pparik__\">@pparik__</a> <a href=\"https://x.com/pparik__/status/2137631004366127267\">gave GPT-6.3 Astra, Claude Opus 5.6, Gemini Neon and Grok Bot</a> the same 30-second clip to predict a friendship.",
+     "badges": [
+      [
+       "31.1K views",
+       "https://x.com/pparik__/status/2137631004366127267",
+       "x"
+      ],
+      [
+       "25 likes",
+       "https://x.com/pparik__/status/2137631004366127267",
+       "x"
+      ],
+      [
+       "read 1:55 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "31.1K views · 25 likes · 8 bookmarks",
+     "byline": "@pparik__ · Dec 28",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/pparik__/status/2137631004366127267"
+      ]
+     ],
+     "tags": [
+      "AI"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Videos",
+   "intro": "Six clips uploaded Dec 28–30 (view counts and upload ages from YouTube search, read 1:54 AM ET).",
+   "items": [
+    {
+     "title": "1X | 2026 Update",
+     "url": "https://www.youtube.com/watch?v=Y7LqSzkysgQ",
+     "img": "https://img.youtube.com/vi/Y7LqSzkysgQ/hqdefault.jpg",
+     "img_alt": "2026 Update",
+     "caption": "1X · 1:22",
+     "body": "<a href=\"https://www.youtube.com/watch?v=Y7LqSzkysgQ\">1X's year-end update</a> on NEO deliveries and tendon reliability (1:22).",
+     "badges": [
+      [
+       "26,936 views",
+       "https://www.youtube.com/watch?v=Y7LqSzkysgQ",
+       "yt"
+      ],
+      [
+       "read 1:54 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "26,936 views · uploaded 13h ago (per YouTube, as of 1:54 AM ET Dec 30)",
+     "byline": "1X · 1:22",
+     "refs": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=Y7LqSzkysgQ"
+      ]
+     ],
+     "tags": [
+      "Humanoids"
+     ]
+    },
+    {
+     "title": "I Built a Grinch Robot to Heckle Carolers",
+     "url": "https://www.youtube.com/watch?v=eJpE9mly0jw",
+     "img": "https://img.youtube.com/vi/eJpE9mly0jw/hqdefault.jpg",
+     "img_alt": "I Built a Grinch Robot to Heckle Carolers",
+     "caption": "Build It Dad · 13:35",
+     "body": "<a href=\"https://www.youtube.com/watch?v=eJpE9mly0jw\">Build It Dad</a>'s holiday animatronic (13:35).",
+     "badges": [
+      [
+       "5,590 views",
+       "https://www.youtube.com/watch?v=eJpE9mly0jw",
+       "yt"
+      ],
+      [
+       "read 1:54 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "5,590 views · uploaded 7h ago (per YouTube, as of 1:54 AM ET Dec 30)",
+     "byline": "Build It Dad · 13:35",
+     "refs": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=eJpE9mly0jw"
+      ]
+     ],
+     "tags": [
+      "Maker"
+     ]
+    },
+    {
+     "title": "I 3D printed robots using Claude 3D builds with zero experience",
+     "url": "https://www.youtube.com/watch?v=uG6Be-C18C8",
+     "img": "https://img.youtube.com/vi/uG6Be-C18C8/hqdefault.jpg",
+     "img_alt": "CRAZY! I 3D Printed Robots Using Claude 3D Builds With Zero Experience | Meshy AI",
+     "caption": "JC BuenaVentura · 15:04",
+     "body": "<a href=\"https://www.youtube.com/watch?v=uG6Be-C18C8\">JC BuenaVentura</a> tries AI-to-3D-print robot builds with Meshy (15:04).",
+     "badges": [
+      [
+       "9,309 views",
+       "https://www.youtube.com/watch?v=uG6Be-C18C8",
+       "yt"
+      ],
+      [
+       "read 1:54 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "9,309 views · uploaded 13h ago (per YouTube, as of 1:54 AM ET Dec 30)",
+     "byline": "JC BuenaVentura · 15:04",
+     "refs": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=uG6Be-C18C8"
+      ]
+     ],
+     "tags": [
+      "3D printing",
+      "AI"
+     ]
+    },
+    {
+     "title": "I'm building a robot dog that updates its own weights while it dreams",
+     "url": "https://www.youtube.com/watch?v=IcqFhtX5SsI",
+     "img_alt": "I’m Building a Robot Dog That Updates Its Own Weights While It Dreams",
+     "caption": "Rienks Labs · 2:30",
+     "body": "<a href=\"https://www.youtube.com/watch?v=IcqFhtX5SsI\">Rienks Labs</a> on a quadruped that learns offline (2:30).",
+     "badges": [
+      [
+       "2,394 views",
+       "https://www.youtube.com/watch?v=IcqFhtX5SsI",
+       "yt"
+      ],
+      [
+       "read 1:54 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "2,394 views · uploaded 1d ago (per YouTube, as of 1:54 AM ET Dec 30)",
+     "byline": "Rienks Labs · 2:30",
+     "refs": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=IcqFhtX5SsI"
+      ]
+     ],
+     "tags": [
+      "Quadrupeds"
+     ]
+    },
+    {
+     "title": "5 ESP32 projects I'd build in 2027 if I started from zero",
+     "url": "https://www.youtube.com/watch?v=ytSiuoLD7RM",
+     "img_alt": "5 ESP32 Projects I'd Build in 2027 If I Started From Zero",
+     "caption": "Embedded System  · 13:19",
+     "body": "<a href=\"https://www.youtube.com/watch?v=ytSiuoLD7RM\">Embedded System</a>'s project list (13:19).",
+     "badges": [
+      [
+       "24,380 views",
+       "https://www.youtube.com/watch?v=ytSiuoLD7RM",
+       "yt"
+      ],
+      [
+       "read 1:54 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "24,380 views · uploaded 1d ago (per YouTube, as of 1:54 AM ET Dec 30)",
+     "byline": "Embedded System  · 13:19",
+     "refs": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=ytSiuoLD7RM"
+      ]
+     ],
+     "tags": [
+      "ESP32"
+     ]
+    },
+    {
+     "title": "ESP32-C3 keychain buddy with motion sensing and buzzer",
+     "url": "https://www.youtube.com/watch?v=SoV2WAnZ1Oo",
+     "img_alt": "I Built an ESP32-C3 Keychain Buddy with Motion Sensing and Buzzer || ESP32 Projects",
+     "caption": "Simple Circuits · 6:01",
+     "body": "<a href=\"https://www.youtube.com/watch?v=SoV2WAnZ1Oo\">Simple Circuits</a> (6:01).",
+     "badges": [
+      [
+       "3,573 views",
+       "https://www.youtube.com/watch?v=SoV2WAnZ1Oo",
+       "yt"
+      ],
+      [
+       "read 1:54 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "3,573 views · uploaded 1d ago (per YouTube, as of 1:54 AM ET Dec 30)",
+     "byline": "Simple Circuits · 6:01",
+     "refs": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=SoV2WAnZ1Oo"
+      ]
+     ],
+     "tags": [
+      "ESP32"
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Wednesday, Dec 30, 2026 (1:53–2:05 AM ET) for Latent Worlds DevRel, covering Dec 28–30. Sources: X public search and account timelines, Hacker News Algolia API, YouTube search, GitHub. Reddit (HTTP 403; Arctic Shift HTTP 500) and LinkedIn (no verifiable counts) could not be searched and are omitted rather than estimated."
+}
