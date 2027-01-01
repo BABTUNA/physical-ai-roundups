@@ -89,7 +89,7 @@ def ledger(L):
     o = []
     if L.get("heading"): o.append(f'<h3 class="subhead" id="ledger">{e(L["heading"])}</h3>')
     if rows and isinstance(rows[0], dict):
-        cols = LEDGER_COLS
+        cols = [LEDGER_COLS[0], ("date", "Date")] + LEDGER_COLS[1:] if L.get("show_date") else LEDGER_COLS
         o.append('<div class="table-wrap"><table class="ledger"><thead><tr>' + "".join(f"<th>{c}</th>" for _, c in cols) + "</tr></thead><tbody>")
         for r in rows:
             cells = []

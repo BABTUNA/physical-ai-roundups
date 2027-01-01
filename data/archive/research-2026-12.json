@@ -1,0 +1,1981 @@
+{
+  "kind": "research",
+  "period": "2026-12",
+  "period_label": "December 1 – 31, 2026",
+  "title": "Physical AI Research · December 2026",
+  "description": "December 2026 in Physical AI research: Unitree Dex5-S, Figure's The Loop, OpenAI GPT-Ada, World Labs Atlas, Mundus, Newton 1.9, Isaac Lab 3.1, Microduck and Apple FLiTo.",
+  "og_image": "https://pbs.twimg.com/amplify_video_thumb/2137499640920739840/img/sHjXEZwhmvnFRmZH.jpg",
+  "lede": "December brought robot skills learned at scale: <a href=\"https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale\">Figure</a> put 400 humanoids into continuous real-world reinforcement learning, <a href=\"https://x.com/OpenAI/status/2135014457265009092\">OpenAI</a> showed a general model controlling real robots, and <a href=\"https://github.com/newton-physics/newton/releases/tag/v1.9.0\">NVIDIA Newton and Isaac Lab</a> shipped new simulation releases. Compiled from every December 2026 daily and weekly edition.<p>December daily editions: <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-02/research.html\">Dec 2</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-04/research.html\">Dec 4</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-07/research.html\">Dec 7</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-09/research.html\">Dec 9</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-11/research.html\">Dec 11</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-14/research.html\">Dec 14</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-16/research.html\">Dec 16</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/research.html\">Dec 18</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-21/research.html\">Dec 21</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-23/research.html\">Dec 23</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-25/research.html\">Dec 25</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-28/research.html\">Dec 28</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-30/research.html\">Dec 30</a>. December weekly recaps: <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-04/research-recap.html\">Dec 4</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-11/research-recap.html\">Dec 11</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/research-recap.html\">Dec 18</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-25/research-recap.html\">Dec 25</a>. The <a href=\"https://babtuna.github.io/physical-ai-roundups/2027-01-01/research.html\">Jan 1, 2027 edition</a> supplied stories from Dec 30–31.</p>",
+  "top10_heading": "Top 10 of the month",
+  "top10": [
+    {
+      "title": "Unitree open-sources Dex5-S pen spinning and single-camera hand teleoperation",
+      "url": "https://github.com/unitreerobotics/unitree_dex5s_pen_spin",
+      "body": "Unitree released <a href=\"https://github.com/unitreerobotics/unitree_dex5s_pen_spin\">Dex5s Pen Spin</a>, a policy for its 22-DoF Dex5-S hand trained with SuperMimic world-model reinforcement learning on <a href=\"https://github.com/isaac-sim/IsaacLab\">Isaac Lab</a> and <a href=\"https://github.com/newton-physics/newton\">Newton</a>.",
+      "refs": [
+        [
+          "GitHub",
+          "https://github.com/unitreerobotics/unitree_dex5s_pen_spin"
+        ],
+        [
+          "Vision teleoperation",
+          "https://github.com/unitreerobotics/unitree_dex5s_vision_teleop"
+        ],
+        [
+          "X · @UnitreeRobotics",
+          "https://x.com/UnitreeRobotics/status/2137506962111955271"
+        ]
+      ],
+      "badges": [
+        [
+          "★ 119 GitHub stars",
+          "https://github.com/unitreerobotics/unitree_dex5s_pen_spin",
+          "gh"
+        ],
+        [
+          "♥ 30,094 likes · 4,418,672 views on X · @UnitreeRobotics",
+          "https://x.com/UnitreeRobotics/status/2137506962111955271",
+          "x"
+        ],
+        [
+          "Code + checkpoint (BSD-3-Clause)",
+          "https://github.com/unitreerobotics/unitree_dex5s_pen_spin",
+          "code"
+        ],
+        [
+          "Counts read Jan 1, 2027",
+          "",
+          "read"
+        ]
+      ],
+      "meta": "Dec 28"
+    },
+    {
+      "title": "Figure \"The Loop\": 400 autonomous F.03 humanoids running continuous fleet-scale real-world RL",
+      "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+      "body": "Figure's <a href=\"https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale\">The Loop</a> (<a href=\"https://x.com/Figure_robot/status/2135405145169047564\">X video</a>) operates 400 F.03 humanoids around the clock at home-style sink and dishwasher stations to study fleet-scale real-world reinforcement learning: every 5 minutes the entire fleet uploads successes and failures, fine-tunes Figure's largest models, and pushes updated policies back OTA.",
+      "refs": [
+        [
+          "Write-up",
+          "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+        ],
+        [
+          "X video",
+          "https://x.com/Figure_robot/status/2135405145169047564"
+        ]
+      ],
+      "badges": [
+        [
+          "♥ 29,877 likes · 6,000,804 views on X · @Figure_robot",
+          "https://x.com/Figure_robot/status/2135405145169047564",
+          "x"
+        ],
+        [
+          "♥ 462 likes · 50,902 views on X · @TheHumanoidHub",
+          "https://x.com/TheHumanoidHub/status/2135413969334776216",
+          "x"
+        ],
+        [
+          "Counts read Jan 1, 2027",
+          "",
+          "read"
+        ]
+      ],
+      "meta": "Dec 22"
+    },
+    {
+      "title": "OpenAI GPT-Ada (Voyager): general multimodal model controls real robots without action heads",
+      "url": "https://x.com/OpenAI/status/2135014457265009092",
+      "body": "OpenAI's <a href=\"https://x.com/OpenAI/status/2135014457265009092\">GPT-Ada (Voyager)</a> demonstrated direct real-robot control from a general multimodal model with no dedicated action head or teleoperation dataset.",
+      "refs": [
+        [
+          "X launch",
+          "https://x.com/OpenAI/status/2135014457265009092"
+        ]
+      ],
+      "badges": [
+        [
+          "♥ 5,694 likes · 1,622,246 views on X · @OpenAI",
+          "https://x.com/OpenAI/status/2135014457265009092",
+          "x"
+        ],
+        [
+          "♥ 203 likes · 13,030 views on X · @TheHumanoidHub",
+          "https://x.com/TheHumanoidHub/status/2135145554661593091",
+          "x"
+        ],
+        [
+          "Counts read Jan 1, 2027",
+          "",
+          "read"
+        ]
+      ],
+      "meta": "Dec 21"
+    },
+    {
+      "title": "Atlas technical report: World Labs' 14B world model that unifies 3D reconstruction and generation",
+      "url": "https://worldlabs.ai/blog/atlas-paper",
+      "body": "World Labs published the <a href=\"https://arxiv.org/abs/2612.12474\">technical report</a> for Atlas, a 14B framewise autoregressive diffusion model that treats 3D reconstruction and generation as one view-synthesis problem (128-view context at 1280×720; Atlas-3D adds depth and Gaussian splats, per the <a href=\"https://worldlabs.ai/blog/atlas-paper\">blog</a>).",
+      "refs": [
+        [
+          "Paper",
+          "https://arxiv.org/abs/2612.12474"
+        ],
+        [
+          "HF",
+          "https://huggingface.co/papers/2612.12474"
+        ],
+        [
+          "Blog",
+          "https://worldlabs.ai/blog/atlas-paper"
+        ]
+      ],
+      "badges": [
+        [
+          "♥ 5,087 likes · 795,615 views on X · @theworldlabs",
+          "https://x.com/theworldlabs/status/2130362451237748764",
+          "x"
+        ],
+        [
+          "♥ 3,406 likes · 203,813 views on X · @drfeifei",
+          "https://x.com/drfeifei/status/2130364010222797031",
+          "x"
+        ],
+        [
+          "Counts read Jan 1, 2027",
+          "",
+          "read"
+        ]
+      ],
+      "meta": "Dec 8"
+    },
+    {
+      "title": "Mundus: open 3D world model generates explorable scenes on a single consumer GPU",
+      "url": "https://github.com/speridlabs/mundus-dev",
+      "body": "Sperid Labs announced <a href=\"https://x.com/speridlabs/status/2137957621554364627\">Mundus</a>, a 3D world model, and released the open version as <a href=\"https://github.com/speridlabs/mundus-dev\">Mundus Dev</a> under its own open-weights license.",
+      "refs": [
+        [
+          "GitHub",
+          "https://github.com/speridlabs/mundus-dev"
+        ],
+        [
+          "Hugging Face model",
+          "https://huggingface.co/speridlabs/mundus-dev"
+        ],
+        [
+          "Project page",
+          "https://speridlabs.com/research/mundus"
+        ]
+      ],
+      "badges": [
+        [
+          "★ 203 GitHub stars",
+          "https://github.com/speridlabs/mundus-dev",
+          "gh"
+        ],
+        [
+          "♥ 3,497 likes · 3,303,627 views on X · @speridlabs",
+          "https://x.com/speridlabs/status/2137957621554364627",
+          "x"
+        ],
+        [
+          "▲ 3 HN points",
+          "https://news.ycombinator.com/item?id=51111478",
+          "hn"
+        ],
+        [
+          "Code + weights",
+          "https://github.com/speridlabs/mundus-dev",
+          "code"
+        ],
+        [
+          "Counts read Jan 1, 2027",
+          "",
+          "read"
+        ]
+      ],
+      "meta": "Dec 29"
+    },
+    {
+      "title": "NVIDIA Newton 1.9, Isaac Lab 3.1 & MuJoCo 4.2.0: a banner week for open physics sims",
+      "url": "https://github.com/newton-physics/newton/releases/tag/v1.9.0",
+      "body": "In one week, <a href=\"https://github.com/newton-physics/newton/releases/tag/v1.9.0\">NVIDIA Newton 1.9</a>, <a href=\"https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0\">Isaac Lab 3.1</a> (13× faster compiled MDPs, 14× OptiX rendering, hydroelastic tactile) and <a href=\"https://github.com/google-deepmind/mujoco/releases/tag/4.2.0\">MuJoCo 4.2.0</a> (capstan friction on spatial tendons across CPU, MJX and MuJoCo Warp) all shipped.",
+      "refs": [
+        [
+          "Newton 1.9",
+          "https://github.com/newton-physics/newton/releases/tag/v1.9.0"
+        ],
+        [
+          "Isaac Lab 3.1",
+          "https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0"
+        ],
+        [
+          "MuJoCo 4.2.0",
+          "https://github.com/google-deepmind/mujoco/releases/tag/4.2.0"
+        ]
+      ],
+      "badges": [
+        [
+          "★ 6,321 GitHub stars",
+          "https://github.com/newton-physics/newton",
+          "gh"
+        ],
+        [
+          "✓ Open source (Apache-2.0)",
+          "https://github.com/newton-physics/newton",
+          "code"
+        ],
+        [
+          "♥ 873 likes · 45,271 views on X · @NVIDIARobotics",
+          "https://x.com/NVIDIARobotics/status/2135187364024664284",
+          "x"
+        ],
+        [
+          "★ 9,019 GitHub stars",
+          "https://github.com/isaac-sim/IsaacLab",
+          "gh"
+        ],
+        [
+          "Counts read Jan 1, 2027",
+          "",
+          "read"
+        ]
+      ],
+      "meta": "Dec 21–23"
+    },
+    {
+      "title": "Apple FLiTo: single-image to 3D Gaussian splats or mesh in one step (~0.2 s on B200, ~3 s on M5 Max)",
+      "url": "https://github.com/apple-aiml-research/ml-flito",
+      "body": "Apple ML Research released <a href=\"https://github.com/apple-aiml-research/ml-flito\">FLiTo</a> (<em>Fast High-Fidelity 3D Generation via Image Supervision</em>) with <a href=\"https://huggingface.co/apple/FLiTo\">weights on Hugging Face</a>.",
+      "refs": [
+        [
+          "GitHub",
+          "https://github.com/apple-aiml-research/ml-flito"
+        ],
+        [
+          "HF Weights",
+          "https://huggingface.co/apple/FLiTo"
+        ],
+        [
+          "X demo",
+          "https://x.com/calebfahlgren/status/2133614002139988278"
+        ]
+      ],
+      "badges": [
+        [
+          "★ 687 GitHub stars",
+          "https://github.com/apple-aiml-research/ml-flito",
+          "gh"
+        ],
+        [
+          "♥ 4,006 likes · 331,198 views on X · @calebfahlgren",
+          "https://x.com/calebfahlgren/status/2133614002139988278",
+          "x"
+        ],
+        [
+          "Open weights (HF)",
+          "https://huggingface.co/apple/FLiTo",
+          "code"
+        ],
+        [
+          "♥ 340 likes · 18,044 views on X · @Machinedelusion",
+          "https://x.com/Machinedelusion/status/2133286791117730010",
+          "x"
+        ],
+        [
+          "Counts read Jan 1, 2027",
+          "",
+          "read"
+        ]
+      ],
+      "meta": "Dec 16"
+    },
+    {
+      "title": "GWM-Elysium-v1: an agent-driven world model for real-time interactive video and audio",
+      "url": "https://arxiv.org/abs/2612.45408",
+      "body": "<a href=\"https://github.com/OpenGWM/GWM-Elysium\">GWM-Elysium-v1</a> (<a href=\"https://arxiv.org/abs/2612.45408\">arXiv:2612.45408</a>, <a href=\"https://opengwm.github.io/GWM-Elysium-v1\">project page</a>) connects an agent planner to a few-step causal renderer that generates streaming audio and video across seven tasks, while keeping a persistent world state.",
+      "refs": [
+        [
+          "arXiv",
+          "https://arxiv.org/abs/2612.45408"
+        ],
+        [
+          "GitHub",
+          "https://github.com/OpenGWM/GWM-Elysium"
+        ],
+        [
+          "Project page",
+          "https://opengwm.github.io/GWM-Elysium-v1"
+        ]
+      ],
+      "badges": [
+        [
+          "▲ 341 HF upvotes",
+          "https://huggingface.co/papers/2612.45408",
+          "hf"
+        ],
+        [
+          "★ 94 GitHub stars",
+          "https://github.com/OpenGWM/GWM-Elysium",
+          "gh"
+        ],
+        [
+          "Inference code + weights",
+          "https://huggingface.co/OpenGWM/GWM-Elysium-v1",
+          "code"
+        ],
+        [
+          "Counts read Jan 1, 2027",
+          "",
+          "read"
+        ]
+      ],
+      "meta": "Dec 27–28"
+    },
+    {
+      "title": "Jumper: open-source 22-DoF crab robot with a MuJoCo training toolkit",
+      "url": "https://github.com/KingKongRobotics/jumper",
+      "body": "KingKong Technology opened the <a href=\"https://github.com/KingKongRobotics/jumper\">AI toolkit</a> for its 1.8 kg crab robot: <a href=\"https://github.com/google-deepmind/mujoco\">MuJoCo</a> Warp/PPO motion training (tripod walk, jump, dance), ONNX export and bundles that run on the robot, in a browser or in local replay.",
+      "refs": [
+        [
+          "GitHub",
+          "https://github.com/KingKongRobotics/jumper"
+        ],
+        [
+          "Specs",
+          "https://kingkong.tech/en/jumper"
+        ],
+        [
+          "X post",
+          "https://x.com/i/status/2128109472753086587"
+        ]
+      ],
+      "badges": [
+        [
+          "★ 3,403 GitHub stars",
+          "https://github.com/KingKongRobotics/jumper",
+          "gh"
+        ],
+        [
+          "♥ 63 likes · 5,355 views on X",
+          "https://x.com/i/status/2128109472753086587",
+          "x"
+        ],
+        [
+          "✓ Code released",
+          "https://github.com/KingKongRobotics/jumper",
+          "code"
+        ],
+        [
+          "Counts read Jan 1, 2027",
+          "",
+          "read"
+        ]
+      ],
+      "meta": "Dec 2"
+    },
+    {
+      "title": "Hugging Face Microduck starts shipping: 25 cm open-source biped, 15 motors, $399",
+      "url": "https://x.com/ClementDelangue/status/2131765690029723777",
+      "body": "<a href=\"https://huggingface.co/\">Hugging Face</a> CEO Clement Delangue <a href=\"https://x.com/ClementDelangue/status/2131765690029723777\">posted on Dec 12</a> that the first Microducks shipped that weekend, with production at 1,000 robots a week after a switch to metal gearboxes, targeting 5,000 shipped in December and 50,000 by June.",
+      "refs": [
+        [
+          "X",
+          "https://x.com/ClementDelangue/status/2131765690029723777"
+        ],
+        [
+          "Fathom",
+          "https://www.fathom.news/hugging-face-microduck/"
+        ],
+        [
+          "Pollen shipping policy",
+          "https://store.pollen-robotics.com/policies/shipping-policy"
+        ]
+      ],
+      "badges": [
+        [
+          "♥ 1,020 likes · 94,391 views on X · @ClementDelangue",
+          "https://x.com/ClementDelangue/status/2131765690029723777",
+          "x"
+        ],
+        [
+          "Counts read Jan 1, 2027",
+          "",
+          "read"
+        ]
+      ],
+      "meta": "Dec 12"
+    }
+  ],
+  "timeline": [
+    {
+      "month": "December",
+      "events": [
+        "<b>Dec 1</b> <a href=\"https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries\">NVIDIA GR00T 2</a>",
+        "<b>Dec 1</b> <a href=\"https://cleo.blog/\">Cléo</a>",
+        "<b>Dec 2</b> <a href=\"https://github.com/KingKongRobotics/jumper\">Jumper</a>",
+        "<b>Dec 8</b> <a href=\"https://worldlabs.ai/blog/atlas-paper\">Atlas technical report</a>",
+        "<b>Dec 12</b> <a href=\"https://x.com/ClementDelangue/status/2131765690029723777\">Microduck ships</a>",
+        "<b>Dec 15</b> <a href=\"https://ora-omni.github.io\">Amazon Ora</a>",
+        "<b>Dec 16</b> <a href=\"https://github.com/apple-aiml-research/ml-flito\">Apple FLiTo</a>",
+        "<b>Dec 21</b> <a href=\"https://x.com/OpenAI/status/2135014457265009092\">OpenAI GPT-Ada</a>",
+        "<b>Dec 21–23</b> <a href=\"https://github.com/newton-physics/newton/releases/tag/v1.9.0\">Newton 1.9 &amp; Isaac Lab 3.1</a>",
+        "<b>Dec 22</b> <a href=\"https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale\">Figure The Loop</a>",
+        "<b>Dec 28</b> <a href=\"https://github.com/unitreerobotics/unitree_dex5s_pen_spin\">Unitree Dex5-S</a>",
+        "<b>Dec 29</b> <a href=\"https://github.com/speridlabs/mundus-dev\">Mundus</a>",
+        "<b>Dec 30</b> <a href=\"https://robotics.xiaomi.com/xiaomi-robotics-2.html\">Xiaomi-Robotics-2</a>"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "World Models / 3D / SLAM",
+      "items": [
+        {
+          "title": "ABot-World-0.5: scaling interactive world models for physical reliability",
+          "url": "https://amap-cvlab.github.io/ABot-World/",
+          "body": "Alibaba AMAP's CV Lab pairs Iris-5B (action-conditioned video) with Halo-30B (native audio-visual generation) and studies how \"physical reliability\" scales. Going from 150K to 1.2M interaction samples more than doubles reliability and makes failing dynamics like gravity consistent; Halo streams at 720p/24 FPS with synced audio (the <a href=\"https://huggingface.co/papers/2612.05986\">abstract</a>). (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-07/research.html\">Dec 7 edition</a>)",
+          "badges": [
+            [
+              "★ 2,680 GitHub stars",
+              "https://github.com/amap-cvlab/ABot-World",
+              "gh"
+            ],
+            [
+              "✓ Code released",
+              "https://github.com/amap-cvlab/ABot-World",
+              "code"
+            ],
+            [
+              "▲ 27 HF upvotes",
+              "https://huggingface.co/papers/2612.05986",
+              "hf"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 3",
+          "refs": [
+            [
+              "Paper",
+              "https://arxiv.org/abs/2612.05986"
+            ],
+            [
+              "HF",
+              "https://huggingface.co/papers/2612.05986"
+            ],
+            [
+              "Project",
+              "https://amap-cvlab.github.io/ABot-World/"
+            ],
+            [
+              "Stat source: GitHub",
+              "https://github.com/amap-cvlab/ABot-World"
+            ],
+            [
+              "HF weights",
+              "https://huggingface.co/acvlab/ABot-World-0-5-5B-Iris"
+            ]
+          ],
+          "tags": [
+            "HF",
+            "World model"
+          ],
+          "stat": "150K → 1.2M samples more than doubles physical reliability",
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05986.png",
+          "img_alt": "ABot-World-0.5",
+          "caption": "ABot-World-0.5 (Hugging Face paper thumbnail)"
+        },
+        {
+          "title": "Atlas technical report: World Labs' 14B world model that unifies 3D reconstruction and generation",
+          "url": "https://worldlabs.ai/blog/atlas-paper",
+          "body": "World Labs published the <a href=\"https://arxiv.org/abs/2612.12474\">technical report</a> for Atlas, a 14B framewise autoregressive diffusion model that treats 3D reconstruction and generation as one view-synthesis problem (128-view context at 1280×720; Atlas-3D adds depth and Gaussian splats, per the <a href=\"https://worldlabs.ai/blog/atlas-paper\">blog</a>). Weights are promised as open source in early 2027. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-09/research.html\">Dec 9 edition</a>)",
+          "badges": [
+            [
+              "♥ 5,087 likes · 795,615 views on X · @theworldlabs",
+              "https://x.com/theworldlabs/status/2130362451237748764",
+              "x"
+            ],
+            [
+              "♥ 3,406 likes · 203,813 views on X · @drfeifei",
+              "https://x.com/drfeifei/status/2130364010222797031",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 8",
+          "refs": [
+            [
+              "Paper",
+              "https://arxiv.org/abs/2612.12474"
+            ],
+            [
+              "HF",
+              "https://huggingface.co/papers/2612.12474"
+            ],
+            [
+              "Blog",
+              "https://worldlabs.ai/blog/atlas-paper"
+            ],
+            [
+              "X: World Labs",
+              "https://x.com/theworldlabs/status/2130362451237748764"
+            ],
+            [
+              "X: Fei-Fei Li",
+              "https://x.com/drfeifei/status/2130364010222797031"
+            ]
+          ],
+          "tags": [
+            "X",
+            "World model"
+          ],
+          "stat": "14B params · 128-view context at 1280×720 · weights promised early 2027 (World Labs' own benchmarks)",
+          "img": "https://worldlabs.ai/images/atlas-paper/social-card.jpg",
+          "img_alt": "Atlas world model",
+          "caption": "Atlas paper social card (World Labs)"
+        },
+        {
+          "title": "Seoul Drive Model: a programmable driving world model grounded in real Seoul streets and traffic",
+          "url": "https://seoul-drive-model.github.io/",
+          "body": "NAVER AI Lab couples a city-scale traffic sim of real Seoul streets with a video generator: an LLM agent turns a natural-language what-if into an executable scenario program, and a Consensus Cache keeps every vehicle's rendered view consistent (<a href=\"https://huggingface.co/papers/2612.11222\">paper</a>, <a href=\"https://github.com/naver-ai/seoul-drive-model\">GitHub</a>). <a href=\"https://carla.org/\">CARLA</a>/MetaDrive-style scripting, rendered as video. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-09/research.html\">Dec 9 edition</a>)",
+          "badges": [
+            [
+              "▲ 128 HF upvotes",
+              "https://huggingface.co/papers/2612.11222",
+              "hf"
+            ],
+            [
+              "★ 66 GitHub stars",
+              "https://github.com/naver-ai/seoul-drive-model",
+              "gh"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 7",
+          "refs": [
+            [
+              "Paper",
+              "https://arxiv.org/abs/2612.11222"
+            ],
+            [
+              "HF",
+              "https://huggingface.co/papers/2612.11222"
+            ],
+            [
+              "Project",
+              "https://seoul-drive-model.github.io/"
+            ],
+            [
+              "GitHub",
+              "https://github.com/naver-ai/seoul-drive-model"
+            ]
+          ],
+          "tags": [
+            "HF",
+            "Driving",
+            "World model"
+          ],
+          "stat": "Sim + video generation · any-vehicle viewpoint · natural-language what-if scenarios",
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11222.png",
+          "img_alt": "Seoul Drive Model",
+          "caption": "Seoul Drive Model (Hugging Face paper thumbnail)"
+        },
+        {
+          "title": "Mochi 2: Genmo's 45B world model simulates robots and controls them from one backbone",
+          "url": "https://www.genmo.ai/blog/mochi2",
+          "body": "Genmo scaled pure causal next-frame prediction into a 45B sparse mixture-of-experts video model trained on 70+ human and robot embodiments, then hangs a small action head (control) and a value head (judging) off the frozen backbone (<a href=\"https://www.genmo.ai/blog/mochi2\">blog and paper</a>, <a href=\"https://x.com/genmoai/status/2132540176895533116\">launch post</a>). Genmo reports 59.6% on MolmoSpaces in its own evaluation and 56 bimanual YAM plus 21 Unitree G1 tasks completed zero-shot, each within two attempts; an action-conditioned rollout keeps the hand within a median 1.2 cm after two minutes. Real-time control needs at least one NVIDIA B200. <a href=\"https://i10x.ai/news/genmo-mochi-2-world-model-robots-zero-shot-benchmarks-amazon-far\">i10X</a> and <a href=\"https://kiadev.net/news/2026-12-15-genmo-mochi-2-robot-control\">MarkTechPost/KiaDev</a> note that the 59.6% relies on Gemini-rewritten instructions (45.84% with the original prompts) and that WorldJudge is Genmo's own benchmark. Weights are not released; members of the team have joined Amazon FAR. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-16/research.html\">Dec 16 edition</a>)",
+          "badges": [
+            [
+              "♥ 757 likes · 87,558 views on X · @genmoai",
+              "https://x.com/genmoai/status/2132540176895533116",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 14",
+          "refs": [
+            [
+              "Blog",
+              "https://www.genmo.ai/blog/mochi2"
+            ],
+            [
+              "X",
+              "https://x.com/genmoai/status/2132540176895533116"
+            ],
+            [
+              "i10X analysis",
+              "https://i10x.ai/news/genmo-mochi-2-world-model-robots-zero-shot-benchmarks-amazon-far"
+            ]
+          ],
+          "tags": [
+            "World model",
+            "Robot control"
+          ],
+          "stat": "MolmoSpaces 59.6% (self-run; 45.84% with original instructions)",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2132540138752524288/img/n6M6nDwec9yLJ6LE.jpg",
+          "img_alt": "Mochi 2 robot demo frame",
+          "caption": "Mochi 2 launch video (X thumbnail, @genmoai)"
+        },
+        {
+          "title": "Apple FLiTo: single-image to 3D Gaussian splats or mesh in one step (~0.2 s on B200, ~3 s on M5 Max)",
+          "url": "https://github.com/apple-aiml-research/ml-flito",
+          "body": "Apple ML Research released <a href=\"https://github.com/apple-aiml-research/ml-flito\">FLiTo</a> (<em>Fast High-Fidelity 3D Generation via Image Supervision</em>) with <a href=\"https://huggingface.co/apple/FLiTo\">weights on Hugging Face</a>. From one input image, FLiTo outputs 3D Gaussian splats or a mesh in a single step—about 0.2 s on an NVIDIA B200, ~3 s on an M5 Max MacBook Pro (<a href=\"https://x.com/Machinedelusion/status/2133286791117730010\">@Machinedelusion</a>), and 10.17 s for 882,112 splats on an M3 Max (<a href=\"https://x.com/calebfahlgren/status/2133614002139988278\">@calebfahlgren</a>). (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/research.html\">Dec 18 edition</a>)",
+          "badges": [
+            [
+              "★ 687 GitHub stars",
+              "https://github.com/apple-aiml-research/ml-flito",
+              "gh"
+            ],
+            [
+              "♥ 4,006 likes · 331,198 views on X · @calebfahlgren",
+              "https://x.com/calebfahlgren/status/2133614002139988278",
+              "x"
+            ],
+            [
+              "Open weights (HF)",
+              "https://huggingface.co/apple/FLiTo",
+              "code"
+            ],
+            [
+              "♥ 340 likes · 18,044 views on X · @Machinedelusion",
+              "https://x.com/Machinedelusion/status/2133286791117730010",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 16",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/apple-aiml-research/ml-flito"
+            ],
+            [
+              "HF Weights",
+              "https://huggingface.co/apple/FLiTo"
+            ],
+            [
+              "X demo",
+              "https://x.com/calebfahlgren/status/2133614002139988278"
+            ]
+          ],
+          "tags": [],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2133613487158931456/img/AtKRTvX2ExSkSO4y.jpg",
+          "img_alt": "Apple FLiTo single-image 3D Gaussian splatting demo",
+          "caption": "FLiTo generating 882,112 3D splats in 10.17 s on an M3 Max (X thumbnail, @calebfahlgren)"
+        },
+        {
+          "title": "visloc-rs: pure-Rust visual-inertial SLAM, SfM, 3D Gaussian Splatting and map localization",
+          "url": "https://github.com/rsasaki0109/visloc-rs",
+          "body": "<a href=\"https://github.com/rsasaki0109/visloc-rs\">visloc-rs</a> bundles Structure from Motion, stereo visual-inertial SLAM, Multi-View Stereo, 3D Gaussian Splatting and map-based localization in pure Rust—no C++, OpenCV or CUDA toolchain. In a <a href=\"https://x.com/rsasaki0109/status/2134460808231002569\">three-drone Shibuya PLATEAU demo</a>, matching camera frames kept by peer drones dropped trajectory drift from 0.53 m to 0.12 m. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-21/research.html\">Dec 21 edition</a>)",
+          "badges": [
+            [
+              "★ 524 GitHub stars",
+              "https://github.com/rsasaki0109/visloc-rs",
+              "gh"
+            ],
+            [
+              "♥ 199 likes · 11,673 views on X · @rsasaki0109",
+              "https://x.com/rsasaki0109/status/2134460808231002569",
+              "x"
+            ],
+            [
+              "♥ 64 likes · 3,128 views on X · @Alacritic_Super",
+              "https://x.com/Alacritic_Super/status/2134580009947824215",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 20",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/rsasaki0109/visloc-rs"
+            ],
+            [
+              "X demo",
+              "https://x.com/rsasaki0109/status/2134460808231002569"
+            ],
+            [
+              "X overview",
+              "https://x.com/Alacritic_Super/status/2134580009947824215"
+            ]
+          ],
+          "tags": []
+        },
+        {
+          "title": "GWM-Elysium-v1: an agent-driven world model for real-time interactive video and audio",
+          "url": "https://arxiv.org/abs/2612.45408",
+          "body": "<a href=\"https://github.com/OpenGWM/GWM-Elysium\">GWM-Elysium-v1</a> (<a href=\"https://arxiv.org/abs/2612.45408\">arXiv:2612.45408</a>, <a href=\"https://opengwm.github.io/GWM-Elysium-v1\">project page</a>) connects an agent planner to a few-step causal renderer that generates streaming audio and video across seven tasks, while keeping a persistent world state. The team reports that its transitions between instructions cut the visible seam-break rate from 17.5% to 0.6% across 238 multi-turn sessions. <a href=\"https://huggingface.co/OpenGWM/GWM-Elysium-v1\">Model checkpoints</a> are available on <a href=\"https://huggingface.co/\">Hugging Face</a>. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-30/research.html\">Dec 30 edition</a>)",
+          "badges": [
+            [
+              "▲ 341 HF upvotes",
+              "https://huggingface.co/papers/2612.45408",
+              "hf"
+            ],
+            [
+              "★ 94 GitHub stars",
+              "https://github.com/OpenGWM/GWM-Elysium",
+              "gh"
+            ],
+            [
+              "Inference code + weights",
+              "https://huggingface.co/OpenGWM/GWM-Elysium-v1",
+              "code"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 27–28",
+          "refs": [
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.45408"
+            ],
+            [
+              "GitHub",
+              "https://github.com/OpenGWM/GWM-Elysium"
+            ],
+            [
+              "Project page",
+              "https://opengwm.github.io/GWM-Elysium-v1"
+            ],
+            [
+              "Hugging Face",
+              "https://huggingface.co/papers/2612.45408"
+            ]
+          ],
+          "tags": [],
+          "img": "https://cdn-uploads.huggingface.co/production/uploads/66084749d81d611249a18239/0tZHTzN4TXAhMXNVU8aMF.png",
+          "img_alt": "Overview of the GWM-Elysium-v1 streaming world model (Hugging Face paper image)",
+          "caption": "Overview of the GWM-Elysium-v1 streaming world model (Hugging Face paper image)"
+        },
+        {
+          "title": "Mundus: open 3D world model generates explorable scenes on a single consumer GPU",
+          "url": "https://github.com/speridlabs/mundus-dev",
+          "body": "Sperid Labs announced <a href=\"https://x.com/speridlabs/status/2137957621554364627\">Mundus</a>, a 3D world model, and released the open version as <a href=\"https://github.com/speridlabs/mundus-dev\">Mundus Dev</a> under its own open-weights license. It creates scenes from text, photos or both on a Linux machine with a 24 GB NVIDIA GPU, using <a href=\"https://huggingface.co/speridlabs/mundus-dev\">downloadable weights</a>. The fast variant generates a scene in about a minute on an RTX 4090; the dev variant also fills in hidden areas so users can walk through the scene, taking 11 to 15 minutes. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2027-01-01/research.html\">Jan 1 edition</a>)",
+          "badges": [
+            [
+              "★ 203 GitHub stars",
+              "https://github.com/speridlabs/mundus-dev",
+              "gh"
+            ],
+            [
+              "♥ 3,497 likes · 3,303,627 views on X · @speridlabs",
+              "https://x.com/speridlabs/status/2137957621554364627",
+              "x"
+            ],
+            [
+              "▲ 3 HN points",
+              "https://news.ycombinator.com/item?id=51111478",
+              "hn"
+            ],
+            [
+              "Code + weights",
+              "https://github.com/speridlabs/mundus-dev",
+              "code"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 29",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/speridlabs/mundus-dev"
+            ],
+            [
+              "Hugging Face model",
+              "https://huggingface.co/speridlabs/mundus-dev"
+            ],
+            [
+              "Project page",
+              "https://speridlabs.com/research/mundus"
+            ],
+            [
+              "X · @speridlabs",
+              "https://x.com/speridlabs/status/2137957621554364627"
+            ]
+          ],
+          "tags": [],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2137946580049129472/img/aScnyPuNJjtoFNyA.jpg",
+          "img_alt": "Mundus launch video thumbnail (X, @speridlabs)",
+          "caption": "Mundus launch video thumbnail (X, @speridlabs)"
+        },
+        {
+          "title": "WorldAAKit: a unified open-source evaluation toolkit for world models",
+          "url": "https://github.com/MassLab-SII/WorldAAKit",
+          "body": "<a href=\"https://github.com/MassLab-SII/WorldAAKit\">WorldAAKit</a> from <a href=\"https://worldaa.sii.sh.cn/\">WorldAA</a> evaluates world models across visual understanding, video generation, interactive world response and robotic control under the Apache-2.0 license. Added in the month-end search.",
+          "badges": [
+            [
+              "★ 1,117 GitHub stars",
+              "https://github.com/MassLab-SII/WorldAAKit",
+              "gh"
+            ],
+            [
+              "Code (Apache-2.0)",
+              "https://github.com/MassLab-SII/WorldAAKit",
+              "code"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 8",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/MassLab-SII/WorldAAKit"
+            ],
+            [
+              "Project page",
+              "https://worldaa.sii.sh.cn/"
+            ]
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "heading": "VLAs & Robot Policies",
+      "items": [
+        {
+          "title": "NVIDIA GR00T 2 listed as an open world-action model",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+          "body": "Built on Cosmos, GR00T 2 learns from human video and handheld-device demos and transfers skills to robots that never practiced the task; a reasoning agent can drive it through an API and call recovery skills. Early access is \"coming soon\", with code due in December per <a href=\"https://therobotdaily.com/nvidia-gtc-dc-groot-2-alpamayo-igx-thor\">The Robot Daily</a>. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-02/research.html\">Dec 2 edition</a>)",
+          "badges": [
+            [
+              "♥ 281 likes · 14,218 views on X · @NVIDIARobotics",
+              "https://x.com/NVIDIARobotics/status/2127877176745709824",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 1",
+          "refs": [
+            [
+              "Stat source: NVIDIA Newsroom",
+              "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+            ],
+            [
+              "X · @NVIDIARobotics, 263 likes",
+              "https://x.com/NVIDIARobotics/status/2127877176745709824"
+            ],
+            [
+              "The Robot Daily",
+              "https://therobotdaily.com/nvidia-gtc-dc-groot-2-alpamayo-igx-thor"
+            ]
+          ],
+          "tags": [
+            "Press",
+            "X"
+          ],
+          "stat": "≥97% success assembling each of 3 toys with the reasoning agent, up from 71–84% without (NVIDIA's own eval)",
+          "img": "https://therobotdaily.com/og-nvidia-gtc-dc-groot-2-alpamayo-igx-thor.jpg",
+          "img_alt": "NVIDIA GTC DC robotics",
+          "caption": "GTC Washington D.C. (image: <a href=\"https://therobotdaily.com/nvidia-gtc-dc-groot-2-alpamayo-igx-thor\">The Robot Daily</a>)"
+        },
+        {
+          "title": "Praxis-1: From Video Pretraining to Robot Control (Runway)",
+          "url": "https://arxiv.org/abs/2612.04352",
+          "body": "The technical report behind Runway's open world-action model: a small action expert reads a 27B MoE video backbone and both denoise future video and actions together. Error analysis on DROID shows the imagined future is ~5× more error-prone than the true one, so better video prediction is the next lever. Two joint denoising steps give real-time control on one GPU; weights were already on <a href=\"https://www.therobotreport.com/runways-praxis-1-world-action-model-for-robotics-is-now-available/\">GitHub and Hugging Face with LeRobot support</a>. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-02/research.html\">Dec 2 edition</a>)",
+          "badges": [
+            [
+              "♥ 75 likes · 5,208 views on X · @asierarranz",
+              "https://x.com/asierarranz/status/2127637464257065330",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 2",
+          "refs": [
+            [
+              "Stat source: arXiv",
+              "https://arxiv.org/abs/2612.04352"
+            ],
+            [
+              "The Robot Report",
+              "https://www.therobotreport.com/runways-praxis-1-world-action-model-for-robotics-is-now-available/"
+            ],
+            [
+              "YouTube",
+              "https://www.youtube.com/watch?v=sXiLq_3TaAI"
+            ],
+            [
+              "X · @asierarranz sim demo, 74 likes",
+              "https://x.com/asierarranz/status/2127637464257065330"
+            ]
+          ],
+          "tags": [
+            "arXiv",
+            "YouTube",
+            "X"
+          ],
+          "stat": "RoboLab-120: 555 / 1,200 episodes — top open model at release; real Franka 88/100 vs 80/100 for FLUX 3 Action",
+          "img": "https://img.youtube.com/vi/sXiLq_3TaAI/hqdefault.jpg",
+          "img_alt": "Introducing Praxis-1 video",
+          "caption": "<a href=\"https://www.youtube.com/watch?v=sXiLq_3TaAI\">Introducing Praxis-1</a> (YouTube)"
+        },
+        {
+          "title": "Ora: Amazon FAR's open-weight 9B robot model reasons and acts in one token stream, 30 Hz bimanual control",
+          "url": "https://ora-omni.github.io",
+          "body": "Amazon FAR with Berkeley and CMU researchers introduce ROMA, a \"Real-time Omni Action Model\" family, and release <a href=\"https://github.com/amazon-far/Ora\">Ora</a>: a 9B model built on a VLM that interleaves grounded reasoning and native action tokens in a single 1M-token context (5–10 minutes of interaction), with no tool calls, code writing, flow matching or separate action expert (<a href=\"https://ora-omni.github.io\">project page</a>, <a href=\"https://x.com/HaoruXue/status/2132959089391247430\">announcement</a>). Each action turn decodes five 30 Hz bimanual steps inside a 167 ms budget, and a <a href=\"https://huggingface.co/collections/Amazon-FAR/ora-6b20afcb4bc1fc17457e350c\">DFlash2 drafter</a> speculatively decodes so reasoning hides behind execution. Six Apache-2.0 checkpoints (NVFP4/FP8/BF16) are on <a href=\"https://huggingface.co/\">Hugging Face</a>, with SGLang and TensorRT-LLM backends and a <a href=\"https://huggingface.co/spaces/Amazon-FAR/Ora\">playable HF Space</a>; the authors call it the best open model on the <a href=\"https://robocolosseum.ai/leaderboard?robot=yam&track=open\">RoboColosseum open track</a>. Technical report is \"coming soon\". (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-16/research.html\">Dec 16 edition</a>)",
+          "badges": [
+            [
+              "♥ 1,627 likes · 401,646 views on X · @HaoruXue",
+              "https://x.com/HaoruXue/status/2132959089391247430",
+              "x"
+            ],
+            [
+              "★ 1,044 GitHub stars",
+              "https://github.com/amazon-far/Ora",
+              "gh"
+            ],
+            [
+              "Open weights (Apache 2.0)",
+              "https://huggingface.co/collections/Amazon-FAR/ora-6b20afcb4bc1fc17457e350c",
+              "code"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 15",
+          "refs": [
+            [
+              "Project",
+              "https://ora-omni.github.io"
+            ],
+            [
+              "GitHub",
+              "https://github.com/amazon-far/Ora"
+            ],
+            [
+              "Weights",
+              "https://huggingface.co/collections/Amazon-FAR/ora-6b20afcb4bc1fc17457e350c"
+            ],
+            [
+              "HF Space",
+              "https://huggingface.co/spaces/Amazon-FAR/Ora"
+            ],
+            [
+              "X",
+              "https://x.com/HaoruXue/status/2132959089391247430"
+            ]
+          ],
+          "tags": [
+            "VLA",
+            "Open weights"
+          ],
+          "stat": "30 Hz bimanual actions · 9B params · 1M-token context",
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2132959044734418944/img/ZlRiNP_ytyLDfQtv.jpg",
+          "img_alt": "Ora bimanual robot demo frame",
+          "caption": "Ora demo (X video thumbnail, @HaoruXue)"
+        },
+        {
+          "title": "Optimist: CMU & TRI's open-source 14B robot policy controls unseen robots zero-shot, trained on 30,000 hours",
+          "url": "https://maxsobolmark.com/optimist/",
+          "body": "Carnegie Mellon University and Toyota Research Institute open-sourced <a href=\"https://maxsobolmark.com/optimist/\">Optimist</a> (<a href=\"https://github.com/MaxSobolMark/Optimist\">GitHub</a>, <a href=\"https://x.com/maxsobolmark/status/2133250352103481575\">@maxsobolmark</a>, <a href=\"https://x.com/vsreyas20/status/2133269708099178505\">@vsreyas20</a>): a 14B World-Action-Value model built on LTX-2.5 and trained on 30.3K hours of open robot, human egocentric and UMI data. It imagines future motion as video and translates it into bimanual control and a task-completion value score across 5 unseen robots without calibration or finetuning; full JAX TPU/GPU training code, weights, alignment tools and eval harness are released. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/research.html\">Dec 18 edition</a>)",
+          "badges": [
+            [
+              "♥ 299 likes · 29,185 views on X · @maxsobolmark",
+              "https://x.com/maxsobolmark/status/2133250352103481575",
+              "x"
+            ],
+            [
+              "★ 34 GitHub stars",
+              "https://github.com/MaxSobolMark/Optimist",
+              "gh"
+            ],
+            [
+              "Code + weights",
+              "https://github.com/MaxSobolMark/Optimist",
+              "code"
+            ],
+            [
+              "♥ 103 likes · 7,138 views on X · @vsreyas20",
+              "https://x.com/vsreyas20/status/2133269708099178505",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 16",
+          "refs": [
+            [
+              "Project",
+              "https://maxsobolmark.com/optimist/"
+            ],
+            [
+              "GitHub",
+              "https://github.com/MaxSobolMark/Optimist"
+            ],
+            [
+              "X thread",
+              "https://x.com/maxsobolmark/status/2133250352103481575"
+            ]
+          ],
+          "tags": [],
+          "img": "https://maxsobolmark.com/optimist/social-card.jpg",
+          "img_alt": "Optimist open-source zero-shot robot policy",
+          "caption": "Optimist World-Action-Value model for unseen robots (CMU / TRI)"
+        },
+        {
+          "title": "OpenAI GPT-Ada (Voyager): general multimodal model controls real robots without action heads",
+          "url": "https://x.com/OpenAI/status/2135014457265009092",
+          "body": "OpenAI's <a href=\"https://x.com/OpenAI/status/2135014457265009092\">GPT-Ada (Voyager)</a> demonstrated direct real-robot control from a general multimodal model with no dedicated action head or teleoperation dataset. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-25/research-recap.html\">Dec 25 edition</a>)",
+          "badges": [
+            [
+              "♥ 5,694 likes · 1,622,246 views on X · @OpenAI",
+              "https://x.com/OpenAI/status/2135014457265009092",
+              "x"
+            ],
+            [
+              "♥ 203 likes · 13,030 views on X · @TheHumanoidHub",
+              "https://x.com/TheHumanoidHub/status/2135145554661593091",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 21",
+          "refs": [
+            [
+              "X launch",
+              "https://x.com/OpenAI/status/2135014457265009092"
+            ]
+          ],
+          "tags": [],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135011539891683328/img/06OEGCaJq395tpe4.jpg",
+          "img_alt": "OpenAI GPT-Ada Voyager robot control",
+          "caption": "OpenAI GPT-Ada controlling real hardware without action heads (X thumbnail, @OpenAI)"
+        },
+        {
+          "title": "DM1-Flash: Dexmal releases a 5B model that combines reasoning and robot control",
+          "url": "https://arxiv.org/abs/2612.44337",
+          "body": "Dexmal released <a href=\"https://huggingface.co/Dexmal/DM1-Flash\">DM1-Flash</a> (<a href=\"https://arxiv.org/abs/2612.44337\">arXiv:2612.44337</a>) under Apache-2.0, with inference code in <a href=\"https://github.com/dexmal/opendm\">OpenDM</a>. The 5B-parameter model was pretrained on more than one million hours of embodied data plus multimodal corpora. Across <a href=\"https://arxiv.org/abs/2612.44337\">178 real-world tasks</a>, Dexmal reports 62.92% zero-shot success and 64 seconds per task on average, compared with 74.16% success and 1,028 seconds for GPT-6.3 Astra. <a href=\"https://x.com/vllm_project/status/2137474432440713387\">vLLM</a> announced day-zero serving support. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-30/research.html\">Dec 30 edition</a>)",
+          "badges": [
+            [
+              "♥ 806 likes · 29,818 views on X · @Dexmal_AI",
+              "https://x.com/Dexmal_AI/status/2137499273877127423",
+              "x"
+            ],
+            [
+              "Inference code + weights (Apache-2.0)",
+              "https://huggingface.co/Dexmal/DM1-Flash",
+              "code"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 28",
+          "refs": [
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.44337"
+            ],
+            [
+              "GitHub",
+              "https://github.com/dexmal/opendm"
+            ],
+            [
+              "Weights",
+              "https://huggingface.co/Dexmal/DM1-Flash"
+            ],
+            [
+              "vLLM on X",
+              "https://x.com/vllm_project/status/2137474432440713387"
+            ],
+            [
+              "X · @Dexmal_AI",
+              "https://x.com/Dexmal_AI/status/2137499273877127423"
+            ]
+          ],
+          "tags": []
+        },
+        {
+          "title": "Unitree open-sources Dex5-S pen spinning and single-camera hand teleoperation",
+          "url": "https://github.com/unitreerobotics/unitree_dex5s_pen_spin",
+          "body": "Unitree released <a href=\"https://github.com/unitreerobotics/unitree_dex5s_pen_spin\">Dex5s Pen Spin</a>, a policy for its 22-DoF Dex5-S hand trained with SuperMimic world-model reinforcement learning on <a href=\"https://github.com/isaac-sim/IsaacLab\">Isaac Lab</a> and <a href=\"https://github.com/newton-physics/newton\">Newton</a>. Across ten motions, Unitree reports <a href=\"https://github.com/unitreerobotics/unitree_dex5s_pen_spin\">93.4% simulation success</a> nominally and 86.3% with disturbances; training code and a checkpoint are included. A companion <a href=\"https://github.com/unitreerobotics/unitree_dex5s_vision_teleop\">vision teleoperation repository</a> controls the hand from a standard USB camera, without a depth camera or gloves. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-30/research.html\">Dec 30 edition</a>)",
+          "badges": [
+            [
+              "★ 119 GitHub stars",
+              "https://github.com/unitreerobotics/unitree_dex5s_pen_spin",
+              "gh"
+            ],
+            [
+              "♥ 30,094 likes · 4,418,672 views on X · @UnitreeRobotics",
+              "https://x.com/UnitreeRobotics/status/2137506962111955271",
+              "x"
+            ],
+            [
+              "Code + checkpoint (BSD-3-Clause)",
+              "https://github.com/unitreerobotics/unitree_dex5s_pen_spin",
+              "code"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 28",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/unitreerobotics/unitree_dex5s_pen_spin"
+            ],
+            [
+              "Vision teleoperation",
+              "https://github.com/unitreerobotics/unitree_dex5s_vision_teleop"
+            ],
+            [
+              "X · @UnitreeRobotics",
+              "https://x.com/UnitreeRobotics/status/2137506962111955271"
+            ]
+          ],
+          "tags": [],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2137499640920739840/img/sHjXEZwhmvnFRmZH.jpg",
+          "img_alt": "Unitree Dex5-S hand spinning a pen in simulation and teleoperation scenes (Unitree on X)",
+          "caption": "Unitree Dex5-S hand spinning a pen in simulation and teleoperation scenes (Unitree on X)"
+        },
+        {
+          "title": "WoRV-0: a 9B robot-control model trained only on simulated demonstrations",
+          "url": "https://arxiv.org/abs/2612.47164",
+          "body": "<a href=\"https://arxiv.org/abs/2612.47164\">WoRV-0</a> (<a href=\"https://huggingface.co/papers/2612.47164\">Hugging Face</a> · <a href=\"https://github.com/worv-ai/WoRV-0\">GitHub</a> · <a href=\"https://worv-ai.github.io/worv-0/\">project page</a>) is a 9B vision-language model that remembers objects no longer in view, infers rules from its actions and controls robots through a text-based action representation. Trained on 26K simulated demonstrations for 401 H200 GPU-hours, a single checkpoint reaches 93.1% success on RoboMME and 71.5% on LIBERO-PRO, as reported in the <a href=\"https://arxiv.org/abs/2612.47164\">WoRV-0 paper</a>. The authors released <a href=\"https://huggingface.co/worv-ai/WoRV-0-9B\">model weights</a>, inference code and <a href=\"https://huggingface.co/datasets/worv-ai/WoRV-0-RoboMME\">demonstration data</a> under Apache-2.0. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2027-01-01/research.html\">Jan 1 edition</a>)",
+          "badges": [
+            [
+              "▲ 109 HF upvotes",
+              "https://huggingface.co/papers/2612.47164",
+              "hf"
+            ],
+            [
+              "★ 10 GitHub stars",
+              "https://github.com/worv-ai/WoRV-0",
+              "gh"
+            ],
+            [
+              "Code + weights + data (Apache-2.0)",
+              "https://github.com/worv-ai/WoRV-0",
+              "code"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 29",
+          "refs": [
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.47164"
+            ],
+            [
+              "Hugging Face",
+              "https://huggingface.co/papers/2612.47164"
+            ],
+            [
+              "GitHub",
+              "https://github.com/worv-ai/WoRV-0"
+            ],
+            [
+              "Project page",
+              "https://worv-ai.github.io/worv-0/"
+            ]
+          ],
+          "tags": []
+        },
+        {
+          "title": "Xiaomi-Robotics-2: one set of weights for more than 200 robot tasks",
+          "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+          "body": "<a href=\"https://robotics.xiaomi.com/xiaomi-robotics-2.html\">Xiaomi-Robotics-2</a> is Xiaomi's generalist robot foundation model. Xiaomi says a single set of weights completes more than 200 tasks in novel environments without fine-tuning. In the <a href=\"https://github.com/XiaomiRobotics/Xiaomi-Robotics-2\">project repository</a>, Xiaomi reports that two robots folded 3,294 boxes over 20 hours at its EV factory; a <a href=\"https://x.com/XiaomiTech_/status/2138251255244116344\">follow-up demo</a> shows that run. Xiaomi says it plans to open-source the model and offer API services later. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2027-01-01/research.html\">Jan 1 edition</a>)",
+          "badges": [
+            [
+              "♥ 724 likes · 125,629 views on X · @XiaomiTech_",
+              "https://x.com/XiaomiTech_/status/2138251255244116344",
+              "x"
+            ],
+            [
+              "♥ 549 likes · 53,869 views on X · @XiaomiTech_",
+              "https://x.com/XiaomiTech_/status/2138243708571295982",
+              "x"
+            ],
+            [
+              "★ 68 GitHub stars",
+              "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
+              "gh"
+            ],
+            [
+              "▲ 2 HN points",
+              "https://news.ycombinator.com/item?id=51120105",
+              "hn"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 30",
+          "refs": [
+            [
+              "Technical blog",
+              "https://robotics.xiaomi.com/xiaomi-robotics-2.html"
+            ],
+            [
+              "GitHub",
+              "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2"
+            ],
+            [
+              "X · @XiaomiTech_",
+              "https://x.com/XiaomiTech_/status/2138243708571295982"
+            ],
+            [
+              "X factory demo",
+              "https://x.com/XiaomiTech_/status/2138251255244116344"
+            ]
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "heading": "Sim & Robot Learning / Data",
+      "items": [
+        {
+          "title": "Cléo: a robot-dev agent that builds the sim, makes the data and trains the policy",
+          "url": "https://cleo.blog/",
+          "body": "Rather than have a frontier model puppet the robot, <a href=\"https://cleo.blog/\">Cléo</a> rebuilds the scene in sim, generates demos with no task-specific human data and distills a real-time π0.5 student. The agent then steps out of the control loop. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-02/research.html\">Dec 2 edition</a>)",
+          "badges": [
+            [
+              "♥ 800 likes · 110,846 views on X · @junyi42",
+              "https://x.com/junyi42/status/2127845681163599947",
+              "x"
+            ],
+            [
+              "♥ 619 likes · 126,969 views on X · @_wenlixiao",
+              "https://x.com/_wenlixiao/status/2127845916606660813",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 1",
+          "refs": [
+            [
+              "Stat source: 18.3% → 88.3%",
+              "https://cleo.blog/"
+            ],
+            [
+              "X · @junyi42, 577 likes",
+              "https://x.com/junyi42/status/2127845681163599947"
+            ],
+            [
+              "X · @_wenlixiao, 435 likes",
+              "https://x.com/_wenlixiao/status/2127845916606660813"
+            ],
+            [
+              "X · @IlirAliu_",
+              "https://x.com/IlirAliu_/status/2128066798297718920"
+            ]
+          ],
+          "tags": [
+            "Project",
+            "X"
+          ],
+          "stat": "18.3% → 88.3% — real-robot pickup success from policy V1 to V6 (60 trials each)",
+          "img": "https://www.junyi42.com/rats-enpire/blog-assets/v2/air-hockey-hero-start.jpg",
+          "img_alt": "Cléo air hockey against a person",
+          "caption": "Cléo's distilled policy playing air hockey against a person (cleo.blog)"
+        },
+        {
+          "title": "MuJoCo 4.1.0 and MuJoCo Warp 4.1.0: ~1.4× faster CPU stepping",
+          "url": "https://github.com/google-deepmind/mujoco/releases/tag/4.1.0",
+          "body": "A new portable 4-wide SIMD layer (AVX/FMA, ARM NEON, WebAssembly SIMD128) plus fused contact-Jacobian assembly make CPU stepping ~1.4× faster on average, about 2.1× on ALOHA and 2.2× on Shadow Hand (<a href=\"https://github.com/google-deepmind/mujoco/releases/tag/4.1.0\">release notes</a>; track it at <a href=\"https://mjbench.pages.dev/\">mjbench</a>). <a href=\"https://github.com/google-deepmind/mujoco_warp/releases/tag/v4.1.0\">MuJoCo Warp 4.1.0</a> shipped the same day, and <a href=\"https://github.com/isaac-sim/IsaacLab\">Isaac Lab</a>'s Newton backend is already moving to it (<a href=\"https://github.com/isaac-sim/IsaacLab/blob/main/source/isaaclab_newton/docs/CHANGELOG.rst\">changelog</a>). Missed by earlier editions. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-07/research.html\">Dec 7 edition</a>)",
+          "badges": [
+            [
+              "★ 19,494 GitHub stars",
+              "https://github.com/google-deepmind/mujoco",
+              "gh"
+            ],
+            [
+              "✓ Open source (Apache-2.0)",
+              "https://github.com/google-deepmind/mujoco/releases/tag/4.1.0",
+              "code"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 1",
+          "refs": [
+            [
+              "Release",
+              "https://github.com/google-deepmind/mujoco/releases/tag/4.1.0"
+            ],
+            [
+              "MJWarp",
+              "https://github.com/google-deepmind/mujoco_warp/releases/tag/v4.1.0"
+            ],
+            [
+              "Isaac Lab Newton changelog",
+              "https://github.com/isaac-sim/IsaacLab/blob/main/source/isaaclab_newton/docs/CHANGELOG.rst"
+            ]
+          ],
+          "tags": [
+            "GitHub",
+            "MuJoCo"
+          ],
+          "stat": "~2.2× faster on Shadow Hand, ~2.1× on ALOHA",
+          "img": "https://raw.githubusercontent.com/google-deepmind/mujoco/main/banner.png",
+          "img_alt": "MuJoCo 4.1.0 and MuJoCo Warp 4.1.0",
+          "caption": "MuJoCo (GitHub)"
+        },
+        {
+          "title": "NeDO: a 110K-parameter learned cloth solver from NVIDIA and Dalian, iterable to convergence and penetration-free",
+          "url": "https://zhoujingyu.com/nedo/",
+          "body": "Dalian University of Technology and NVIDIA (with Miles Macklin of Warp/Newton) replace the inner loop of an implicit cloth solver with a ~110K-parameter graph network trained unsupervised in 98 minutes on one RTX 4090; the <a href=\"https://zhoujingyu.com/nedo/\">project page</a> claims residuals two orders of magnitude below VBD at equal wall-clock time, with community ports to <a href=\"https://github.com/Ni-zav/nedo-blender\">Blender</a> and <a href=\"https://github.com/serdarozturk/three-drape\">WebGPU</a>. <a href=\"https://news.ycombinator.com/item?id=50803387\">HN thread</a>. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-09/research.html\">Dec 9 edition</a>)",
+          "badges": [
+            [
+              "★ 2,856 GitHub stars",
+              "https://github.com/zhojyu/nedo",
+              "gh"
+            ],
+            [
+              "▲ 179 HN points",
+              "https://news.ycombinator.com/item?id=50803387",
+              "hn"
+            ],
+            [
+              "✓ Code & weights released",
+              "https://github.com/zhojyu/nedo",
+              "code"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 6",
+          "refs": [
+            [
+              "Project",
+              "https://zhoujingyu.com/nedo/"
+            ],
+            [
+              "Paper (PDF)",
+              "https://zhoujingyu.com/nedo.pdf"
+            ],
+            [
+              "GitHub",
+              "https://github.com/zhojyu/nedo"
+            ],
+            [
+              "HN",
+              "https://news.ycombinator.com/item?id=50803387"
+            ]
+          ],
+          "tags": [
+            "HN",
+            "GitHub",
+            "Simulation"
+          ],
+          "stat": "~110K params · 98-min unsupervised training · 0 intersections (authors' evals)",
+          "img": "https://zhoujingyu.com/_astro/teaser.Crl0aK6m_Z2npFLh.jpeg",
+          "img_alt": "NeDO cloth simulation",
+          "caption": "NeDO teaser (project page)"
+        },
+        {
+          "title": "NVIDIA Newton 1.9, Isaac Lab 3.1 & MuJoCo 4.2.0: a banner week for open physics sims",
+          "url": "https://github.com/newton-physics/newton/releases/tag/v1.9.0",
+          "body": "In one week, <a href=\"https://github.com/newton-physics/newton/releases/tag/v1.9.0\">NVIDIA Newton 1.9</a>, <a href=\"https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0\">Isaac Lab 3.1</a> (13× faster compiled MDPs, 14× OptiX rendering, hydroelastic tactile) and <a href=\"https://github.com/google-deepmind/mujoco/releases/tag/4.2.0\">MuJoCo 4.2.0</a> (capstan friction on spatial tendons across CPU, MJX and MuJoCo Warp) all shipped. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-11/research.html\">Dec 11 edition</a>)",
+          "badges": [
+            [
+              "★ 6,321 GitHub stars",
+              "https://github.com/newton-physics/newton",
+              "gh"
+            ],
+            [
+              "✓ Open source (Apache-2.0)",
+              "https://github.com/newton-physics/newton",
+              "code"
+            ],
+            [
+              "♥ 873 likes · 45,271 views on X · @NVIDIARobotics",
+              "https://x.com/NVIDIARobotics/status/2135187364024664284",
+              "x"
+            ],
+            [
+              "★ 9,019 GitHub stars",
+              "https://github.com/isaac-sim/IsaacLab",
+              "gh"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 21–23",
+          "refs": [
+            [
+              "Newton 1.9",
+              "https://github.com/newton-physics/newton/releases/tag/v1.9.0"
+            ],
+            [
+              "Isaac Lab 3.1",
+              "https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0"
+            ],
+            [
+              "MuJoCo 4.2.0",
+              "https://github.com/google-deepmind/mujoco/releases/tag/4.2.0"
+            ],
+            [
+              "Changelog",
+              "https://github.com/newton-physics/newton/blob/main/CHANGELOG.md"
+            ],
+            [
+              "Isaac Lab changelog",
+              "https://github.com/isaac-sim/IsaacLab/blob/main/source/isaaclab_newton/docs/CHANGELOG.rst"
+            ]
+          ],
+          "tags": [],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135187351919796224/img/CZDb-IMxQZdSwYtU.jpg",
+          "img_alt": "NVIDIA Newton 1.9 simulation release",
+          "caption": "NVIDIA Newton 1.9 with tactile sim, electrical actuators & ViewerGL (X thumbnail, @NVIDIARobotics)"
+        },
+        {
+          "title": "Genesis 1.5.1: rasterizer overhaul, fisheye cameras, terrain contact fix, ~1.8x faster differentiable rigid sim",
+          "url": "https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.5.1",
+          "body": "The <a href=\"https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.5.1\">v1.5.1 release</a> renders metals, glass, water and transparent shadows, adds spot lights, normal/occlusion maps and fisheye (wrist) cameras to the rasterizer, and reworks terrain collision to stop geoms drifting, chattering or sinking. Differentiable rigid simulation is about 1.8x faster, resets and contact queries no longer force GPU syncs, the move to Quadrants 1.5.0 cuts compile time by up to 30%, and scene export and trajectory recording now cover every entity type. Repo: <a href=\"https://github.com/Genesis-Embodied-AI/genesis-world\">Genesis-Embodied-AI/genesis-world</a> (long-running repo; stars shown, not used to rank). (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-14/research.html\">Dec 14 edition</a>)",
+          "badges": [
+            [
+              "★ 30,606 GitHub stars",
+              "https://github.com/Genesis-Embodied-AI/genesis-world",
+              "gh"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 11",
+          "refs": [
+            [
+              "Release notes",
+              "https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.5.1"
+            ],
+            [
+              "Docs",
+              "https://genesis-world.readthedocs.io"
+            ]
+          ],
+          "tags": [
+            "Simulator",
+            "Release"
+          ]
+        },
+        {
+          "title": "STRING World + STRING Agent: self-evolving multi-physics simulator & 56-DoF direct-action agent",
+          "url": "https://github.com/ExcitedButter/String",
+          "body": "<a href=\"https://github.com/ExcitedButter/String\">STRING World + STRING Agent</a> (<a href=\"https://x.com/ZhiCao01756604/status/2134114890662936598\">@ZhiCao01756604</a>) open-sourced a self-evolving multi-physics simulation environment paired with a 56-DoF direct-action embodied agent. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-25/research-recap.html\">Dec 25 edition</a>)",
+          "badges": [
+            [
+              "★ 111 GitHub stars",
+              "https://github.com/ExcitedButter/String",
+              "gh"
+            ],
+            [
+              "♥ 683 likes · 42,675 views on X · @ZhiCao01756604",
+              "https://x.com/ZhiCao01756604/status/2134114890662936598",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 19",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/ExcitedButter/String"
+            ],
+            [
+              "X launch",
+              "https://x.com/ZhiCao01756604/status/2134114890662936598"
+            ]
+          ],
+          "tags": []
+        },
+        {
+          "title": "RoboDeploy-0: 20 VLAs, WAMs and LLM agents on five real factory and data-center tasks, sim and hardware paired",
+          "url": "https://www.midcentury.xyz/blog/robodeploy-0",
+          "body": "Midcentury rebuilt five jobs from workers' egocentric footage (conveyor pick, bolt sorting by length, rotating-table cups, Ethernet plug-in, board unpacking) in sim and on two real arms, planning 3,000 trials (<a href=\"https://www.midcentury.xyz/blog/robodeploy-0\">report and leaderboard</a>, <a href=\"https://x.com/MidcenturyAI/status/2132506011764138116\">announcement</a>). On hardware, GPT-6.2 Astra led with 48%, then Gemini 4 Neon at 36% and Dream-1 at 28%, the only world-action model to finish a task. No VLA completed a task, and DreamZero and LongWAM scored 0%. Average sim and real success for LLM agents differed by 3.25 points. Co-founder <a href=\"https://x.com/ckxyz_/status/2132527112649064611\">Chetan Kulhari says the sim RL environments will be open-sourced</a>. <a href=\"https://i10x.ai/news/robodeploy-0-robotics-benchmark-llm-agents-vla-real-robot-tasks\">i10X</a> flags the small 10-trial cells. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-16/research.html\">Dec 16 edition</a>)",
+          "badges": [
+            [
+              "♥ 462 likes · 188,248 views on X · @MidcenturyAI",
+              "https://x.com/MidcenturyAI/status/2132506011764138116",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 14",
+          "refs": [
+            [
+              "Report",
+              "https://www.midcentury.xyz/blog/robodeploy-0"
+            ],
+            [
+              "X",
+              "https://x.com/MidcenturyAI/status/2132506011764138116"
+            ],
+            [
+              "i10X",
+              "https://i10x.ai/news/robodeploy-0-robotics-benchmark-llm-agents-vla-real-robot-tasks"
+            ]
+          ],
+          "tags": [
+            "Benchmark",
+            "Sim-to-real"
+          ],
+          "stat": "best on hardware 48% (Astra 6.2) · sim–real gap 3.25 pts"
+        },
+        {
+          "title": "Figure \"The Loop\": 400 autonomous F.03 humanoids running continuous fleet-scale real-world RL",
+          "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+          "body": "Figure's <a href=\"https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale\">The Loop</a> (<a href=\"https://x.com/Figure_robot/status/2135405145169047564\">X video</a>) operates 400 F.03 humanoids around the clock at home-style sink and dishwasher stations to study fleet-scale real-world reinforcement learning: every 5 minutes the entire fleet uploads successes and failures, fine-tunes Figure's largest models, and pushes updated policies back OTA. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-23/research.html\">Dec 23 edition</a>)",
+          "badges": [
+            [
+              "♥ 29,877 likes · 6,000,804 views on X · @Figure_robot",
+              "https://x.com/Figure_robot/status/2135405145169047564",
+              "x"
+            ],
+            [
+              "♥ 462 likes · 50,902 views on X · @TheHumanoidHub",
+              "https://x.com/TheHumanoidHub/status/2135413969334776216",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 22",
+          "refs": [
+            [
+              "Write-up",
+              "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+            ],
+            [
+              "X video",
+              "https://x.com/Figure_robot/status/2135405145169047564"
+            ]
+          ],
+          "tags": [],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135403280939294721/img/xCf_G6YdCkxYRreM.jpg",
+          "img_alt": "Figure The Loop 400 humanoid fleet-scale RL facility",
+          "caption": "400 F.03 humanoids at home-style sink and dishwasher stations inside Figure's The Loop (X thumbnail, @Figure_robot)"
+        },
+        {
+          "title": "MimicNow: one G1 motion tracker for all 129,514 BONES-SEED clips, trained in 15 minutes on one RTX 5090",
+          "url": "https://github.com/wangyenjen/MimicNow",
+          "body": "UC Berkeley's Yen-Jen Wang and colleagues open-sourced <a href=\"https://github.com/wangyenjen/MimicNow\">MimicNow</a> (<a href=\"https://arxiv.org/abs/2612.39768\">arXiv:2612.39768</a>, <a href=\"https://mimicnow.github.io/\">project page</a>), which trains one motion-tracking policy for a 29-DoF Unitree G1 on all 129,514 BONES-SEED clips in 15 minutes on a single RTX 5090, with zero failed clips in simulation and self-collisions enabled. A world-model-guided curriculum screens the full library more than 10× faster than physics rollouts, and a collision-geometry barrier keeps imagined updates away from self-contact. Training runs on <a href=\"https://github.com/isaac-sim/IsaacLab\">Isaac Lab</a> with the Newton backend. For comparison, the paper puts SuperMimic at 19.6 GPU-hours for zero failures. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-28/research.html\">Dec 28 edition</a>)",
+          "badges": [
+            [
+              "★ 391 GitHub stars",
+              "https://github.com/wangyenjen/MimicNow",
+              "gh"
+            ],
+            [
+              "♥ 1,443 likes · 332,784 views on X · @wangyenjen",
+              "https://x.com/wangyenjen/status/2135813449661956421",
+              "x"
+            ],
+            [
+              "Open-source code (Apache-2.0)",
+              "https://github.com/wangyenjen/MimicNow",
+              "code"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 23",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/wangyenjen/MimicNow"
+            ],
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.39768"
+            ],
+            [
+              "Project page",
+              "https://mimicnow.github.io/"
+            ],
+            [
+              "X launch",
+              "https://x.com/wangyenjen/status/2135813449661956421"
+            ]
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "heading": "Hardware & Sensors",
+      "items": [
+        {
+          "title": "Jumper: open-source 22-DoF crab robot with a MuJoCo training toolkit",
+          "url": "https://github.com/KingKongRobotics/jumper",
+          "body": "KingKong Technology opened the <a href=\"https://github.com/KingKongRobotics/jumper\">AI toolkit</a> for its 1.8 kg crab robot: <a href=\"https://github.com/google-deepmind/mujoco\">MuJoCo</a> Warp/PPO motion training (tripod walk, jump, dance), ONNX export and bundles that run on the robot, in a browser or in local replay. <a href=\"https://kingkong.tech/en/jumper\">Specs</a>: 22 servos, 400×400×200 mm, ≥0.5 m/s, ≥400 mm jump, 1 kg grasp load, ~2 h battery. Note the repo says RKNN inference is not yet verified on the board. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-04/research.html\">Dec 4 edition</a>)",
+          "badges": [
+            [
+              "★ 3,403 GitHub stars",
+              "https://github.com/KingKongRobotics/jumper",
+              "gh"
+            ],
+            [
+              "♥ 63 likes · 5,355 views on X",
+              "https://x.com/i/status/2128109472753086587",
+              "x"
+            ],
+            [
+              "✓ Code released",
+              "https://github.com/KingKongRobotics/jumper",
+              "code"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 2",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/KingKongRobotics/jumper"
+            ],
+            [
+              "Specs",
+              "https://kingkong.tech/en/jumper"
+            ],
+            [
+              "X post",
+              "https://x.com/i/status/2128109472753086587"
+            ]
+          ],
+          "tags": [
+            "GitHub",
+            "Hardware",
+            "X"
+          ],
+          "stat": "22 servos · 1.8 kg · ≥400 mm jump (vendor specs)",
+          "img": "https://kingkong.tech/assets/products/robot/jumper-og-20261009.png",
+          "img_alt": "Jumper crab robot",
+          "caption": "Jumper (KingKong)"
+        },
+        {
+          "title": "CRAFT hand: $600 open-source tendon-driven hand with soft joints",
+          "url": "https://craft-hand.github.io/",
+          "body": "UC Irvine and UIUC print rigid PLA links with soft TPU joints, driven by 15 off-finger motors: 800 g, about $600, 33/33 Feix grasps. A flexed finger held 15.29 N before deflecting 15°, versus 8.67 N for a LEAP hand; CRAFT secured an egg 90% of the time versus a 60% failure rate for LEAP in teleop trials (<a href=\"https://3dprinting.com/news/uc-irvines-open-source-3d-printed-robot-hand-learns-new-tasks-through-vr-and-ai/\">3DPrinting.com</a>, <a href=\"https://news.uci.edu/2026/12/02/a-more-human-touch/\">UCI News</a>). MIT-licensed <a href=\"https://github.com/craft-hand/CRAFT-hand-3d-print-files\">print files</a>, <a href=\"https://github.com/craft-hand/CRAFT-Hand_API\">Python API</a> and <a href=\"https://github.com/google-deepmind/mujoco\">MuJoCo</a> model. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-04/research.html\">Dec 4 edition</a>)",
+          "badges": [
+            [
+              "★ 20 GitHub stars",
+              "https://github.com/craft-hand/CRAFT-Hand_API",
+              "gh"
+            ],
+            [
+              "✓ Print files + API released",
+              "https://github.com/craft-hand/CRAFT-hand-3d-print-files",
+              "code"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 2–3",
+          "refs": [
+            [
+              "Project",
+              "https://craft-hand.github.io/"
+            ],
+            [
+              "Print files",
+              "https://github.com/craft-hand/CRAFT-hand-3d-print-files"
+            ],
+            [
+              "API",
+              "https://github.com/craft-hand/CRAFT-Hand_API"
+            ]
+          ],
+          "tags": [
+            "Hardware",
+            "GitHub"
+          ],
+          "stat": "800 g · ~$600 · 33/33 Feix grasps",
+          "img": "https://news.uci.edu/files/2026/11/260930_robotic_hand_06364_sz.jpg",
+          "img_alt": "CRAFT robotic hand",
+          "caption": "CRAFT hand (UC Irvine News)"
+        },
+        {
+          "title": "Hyperhands F1: a 37-DoF tendon-driven hand with pin-free joints, shown at GITEX",
+          "url": "https://tbreak.com/hyperhands-f1-robotic-hand-gitex-dubai/",
+          "body": "Hyperhands showed its 37-DoF tendon-driven F1 hand with pin-free joints and ~3-minute tendon swaps at GITEX Dubai; the lighter L1 is listed at ~610 g and 25 kg payload (<a href=\"https://tbreak.com/hyperhands-f1-robotic-hand-gitex-dubai/\">tbreak</a>; company specs, no price yet). (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-11/research.html\">Dec 11 edition</a>)",
+          "badges": [],
+          "byline": "Dec 9–10",
+          "refs": [
+            [
+              "tbreak",
+              "https://tbreak.com/hyperhands-f1-robotic-hand-gitex-dubai/"
+            ],
+            [
+              "X: @droidhunt",
+              "https://x.com/droidhunt/status/2131001787825938660"
+            ]
+          ],
+          "tags": [
+            "Dexterous hand"
+          ],
+          "stat": "F1: 37 DoF · L1: ~610 g, 25 kg payload, 0.2 s cycle (company specs)",
+          "img": "https://i0.wp.com/tbreak.com/wp-content/uploads/2026/12/hyperhands-f1-robotic-hand-gitex-dubai.jpg?fit=1200%2C675&ssl=1",
+          "img_alt": "Hyperhands F1 hand",
+          "caption": "Hyperhands F1 at GITEX Global 2026 (tbreak)"
+        },
+        {
+          "title": "AMD Kria AI Robotics Developer Platform opens for orders: 16-core CPU, 50 TOPS NPU, FPGA, 128 GB",
+          "url": "https://www.amd.com/en/blogs/2026/order-the-amd-kria-ai-robotics-developer-platform-now.html",
+          "body": "AMD <a href=\"https://www.amd.com/en/blogs/2026/order-the-amd-kria-ai-robotics-developer-platform-now.html\">opened orders</a> for its robot-brain kit on Dec 10: Ryzen AI Embedded X199 (16-core CPU, 50 TOPS NPU), 128 GB unified memory and a Spartan UltraScale+ FPGA carrier with EtherCAT/TSN, CAN-FD and GMSL, on a ROCm + ROS 2 stack; <a href=\"https://www.amd.com/en/products/system-on-modules/kria/ai/robotics-developer-platform.html\">$5,499, 28-week lead time</a>. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-11/research.html\">Dec 11 edition</a>)",
+          "badges": [
+            [
+              "♥ 218 likes · 9,129 views on X · @AMDembedded",
+              "https://x.com/AMDembedded/status/2131072763716600245",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 10",
+          "refs": [
+            [
+              "AMD blog",
+              "https://www.amd.com/en/blogs/2026/order-the-amd-kria-ai-robotics-developer-platform-now.html"
+            ],
+            [
+              "Product page",
+              "https://www.amd.com/en/products/system-on-modules/kria/ai/robotics-developer-platform.html"
+            ],
+            [
+              "X",
+              "https://x.com/AMDembedded/status/2131072763716600245"
+            ]
+          ],
+          "tags": [
+            "Compute",
+            "Robot brain"
+          ],
+          "stat": "$5,499 · 50 TOPS NPU · 128 GB unified memory · 28-week lead time"
+        },
+        {
+          "title": "Hugging Face Microduck starts shipping: 25 cm open-source biped, 15 motors, $399",
+          "url": "https://x.com/ClementDelangue/status/2131765690029723777",
+          "body": "<a href=\"https://huggingface.co/\">Hugging Face</a> CEO Clement Delangue <a href=\"https://x.com/ClementDelangue/status/2131765690029723777\">posted on Dec 12</a> that the first Microducks shipped that weekend, with production at 1,000 robots a week after a switch to metal gearboxes, targeting 5,000 shipped in December and 50,000 by June. Per <a href=\"https://www.fathom.news/hugging-face-microduck/\">Fathom's write-up</a> of Pollen Robotics' listing, the biped is about 25 cm tall, under 800 g, with 15 motors, a camera, a small depth sensor and two IMUs, priced at $399; owners train moves in simulation and push them to the robot. Delangue warns v1 will have bugs and few apps. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-14/research.html\">Dec 14 edition</a>)",
+          "badges": [
+            [
+              "♥ 1,020 likes · 94,391 views on X · @ClementDelangue",
+              "https://x.com/ClementDelangue/status/2131765690029723777",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 12",
+          "refs": [
+            [
+              "X",
+              "https://x.com/ClementDelangue/status/2131765690029723777"
+            ],
+            [
+              "Fathom",
+              "https://www.fathom.news/hugging-face-microduck/"
+            ],
+            [
+              "Pollen shipping policy",
+              "https://store.pollen-robotics.com/policies/shipping-policy"
+            ]
+          ],
+          "tags": [
+            "Biped",
+            "Open-source hardware"
+          ],
+          "stat": "Most-engaged hardware post of the window on X",
+          "img": "https://pbs.twimg.com/media/HZWNmAtWAAA9ogh.jpg",
+          "img_alt": "Clement Delangue holding the Microduck retail box",
+          "caption": "Microduck retail box (Clement Delangue on X)"
+        },
+        {
+          "title": "ROMOMO (RMM): RoboParty open-sources its 30–160 N·m planetary actuator modules plus an EDU lab lineup",
+          "url": "https://github.com/Roboparty/ROMOMO",
+          "body": "RoboParty open-sourced <a href=\"https://github.com/Roboparty/ROMOMO\">ROMOMO (RMM)</a>, the compact planetary joint actuator modules (30 to 160 N·m peak torque) used on its RP1 humanoid, alongside a lower-cost EDU lineup aimed at lab prototyping (<a href=\"https://x.com/RoboParty_DEV/status/2133592808007082203\">launch post</a>). (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/research.html\">Dec 18 edition</a>)",
+          "badges": [
+            [
+              "★ 80 GitHub stars",
+              "https://github.com/Roboparty/ROMOMO",
+              "gh"
+            ],
+            [
+              "♥ 44 likes · 6,868 views on X · @RoboParty_DEV",
+              "https://x.com/RoboParty_DEV/status/2133592808007082203",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 17",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/Roboparty/ROMOMO"
+            ],
+            [
+              "X post",
+              "https://x.com/RoboParty_DEV/status/2133592808007082203"
+            ]
+          ],
+          "tags": []
+        },
+        {
+          "title": "ViTai VT-TacGlove: full-hand tactile glove for collecting robot training data",
+          "url": "https://x.com/ViTaiRobotics/status/2138334309182505398",
+          "body": "<a href=\"https://x.com/ViTaiRobotics/status/2138334309182505398\">VT-TacGlove</a>, launched by ViTai Robotics on December 30, combines vision-based tactile sensors on the fingertips with piezoresistive pressure sensing on the palm. ViTai says the fingertip sensors average 2.8 mm in thickness and measure normal force, shear force, torque and slip. The company lists a 120 Hz sampling rate, 0.01 N minimum detectable force and 1 mm finger-tracking accuracy, and is taking reservations. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2027-01-01/research.html\">Jan 1 edition</a>)",
+          "badges": [
+            [
+              "♥ 37 likes · 12,362 views on X · @ViTaiRobotics",
+              "https://x.com/ViTaiRobotics/status/2138334309182505398",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 30",
+          "refs": [
+            [
+              "X · @ViTaiRobotics",
+              "https://x.com/ViTaiRobotics/status/2138334309182505398"
+            ]
+          ],
+          "tags": []
+        },
+        {
+          "title": "Mighty Pro: a tiny color, LiDAR and visual-inertial camera for drones and robots",
+          "url": "https://mightycamera.com/pro",
+          "body": "<a href=\"https://mightycamera.com/pro\">Mighty Pro</a> puts a global-shutter color camera, dToF LiDAR and 60 Hz visual-inertial odometry on a 33 × 36 mm board aimed at indoor drones and robot wrists; pre-orders are $199. The maker presented it on <a href=\"https://news.ycombinator.com/item?id=50939404\">Hacker News</a>. Added in the month-end search.",
+          "badges": [
+            [
+              "▲ 234 HN points",
+              "https://news.ycombinator.com/item?id=50939404",
+              "hn"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 17",
+          "refs": [
+            [
+              "Hacker News",
+              "https://news.ycombinator.com/item?id=50939404"
+            ]
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "footer": "Compiled Jan 1, 2027 for Latent Worlds DevRel from this site's December 2026 daily and weekly editions, the Dec 30–31 stories in the Jan 1, 2027 edition, and a further search across X, arXiv, Hugging Face, GitHub, Hacker News, YouTube, Reddit, LinkedIn and news sites. X, GitHub, Hugging Face and Hacker News counts are lifetime counts read Jan 1, 2027; YouTube and Reddit counts that could not be refreshed are labeled with their earlier date. Company and author performance claims are as reported."
+}

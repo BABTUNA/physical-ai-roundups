@@ -1,0 +1,1812 @@
+{
+  "kind": "viral",
+  "period": "2026-12",
+  "period_label": "December 1 – 31, 2026",
+  "title": "Physical AI Viral & Project Ideas · December 2026",
+  "description": "December 2026 viral Physical AI and project ideas: Optimus Gen 3, Cybercab self-delivery, Neuralink robot-arm control, ESP32 and Arduino robots, and simulation demo ideas for Latent Worlds.",
+  "og_image": "https://pbs.twimg.com/amplify_video_thumb/2135781798172925952/img/tpVTVLHaevOV-toy.jpg",
+  "lede": "<a href=\"https://x.com/Tesla/status/2138675713834365309\">Tesla Optimus Gen 3</a> and <a href=\"https://x.com/MattHolm3/status/2135781925860110636\">the first private Cybercab delivery</a> drew some of December's biggest audiences, alongside desk-sized maker robots and hands-on simulation demos. Compiled from every December 2026 daily and weekly edition.<p>December daily editions: <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-02/viral.html\">Dec 2</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-04/viral.html\">Dec 4</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-07/viral.html\">Dec 7</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-09/viral.html\">Dec 9</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-11/viral.html\">Dec 11</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-14/viral.html\">Dec 14</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-16/viral.html\">Dec 16</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Dec 18</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-21/viral.html\">Dec 21</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-23/viral.html\">Dec 23</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-25/viral.html\">Dec 25</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-28/viral.html\">Dec 28</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-30/viral.html\">Dec 30</a>. December weekly recaps: <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-04/viral-recap.html\">Dec 4</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-11/viral-recap.html\">Dec 11</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral-recap.html\">Dec 18</a> · <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-25/viral-recap.html\">Dec 25</a>. The <a href=\"https://babtuna.github.io/physical-ai-roundups/2027-01-01/viral.html\">Jan 1, 2027 edition</a> supplied stories from Dec 30–31.</p>",
+  "top10_heading": "Top 10 of the month",
+  "top10": [
+    {
+      "title": "Tesla unveils Optimus Gen 3 with an autonomous soccer demo",
+      "url": "https://x.com/Tesla/status/2138675713834365309",
+      "body": "<a href=\"https://x.com/Tesla\">@Tesla</a> posted <a href=\"https://x.com/Tesla/status/2138675713834365309\">a 2:39 Optimus Gen 3 reveal</a> on Dec 31, saying everything shown is autonomous with no teleoperation and runs on the robot's own cameras and AI compute.",
+      "refs": [
+        [
+          "X post",
+          "https://x.com/Tesla/status/2138675713834365309"
+        ],
+        [
+          "YouTube",
+          "https://www.youtube.com/watch?v=QdqXwaX1sqg"
+        ],
+        [
+          "Soccer match (YouTube)",
+          "https://www.youtube.com/watch?v=KdCq9suNQmk"
+        ]
+      ],
+      "badges": [
+        [
+          "♥ 98,289 likes · 21,105,166 views on X · @Tesla",
+          "https://x.com/Tesla/status/2138675713834365309",
+          "x"
+        ],
+        [
+          "Counts read Jan 1, 2027",
+          "",
+          "read"
+        ]
+      ],
+      "meta": "Dec 31"
+    },
+    {
+      "title": "The first privately owned Tesla Cybercab drives itself to its owner",
+      "url": "https://x.com/MattHolm3/status/2135781925860110636",
+      "body": "<a href=\"https://x.com/MattHolm3\">@MattHolm3</a> posted <a href=\"https://x.com/MattHolm3/status/2135781925860110636\">a 52-second video</a> of his privately owned Tesla Cybercab arriving in his driveway on its own; <a href=\"https://x.com/aelluswamy\">@aelluswamy</a> helped spread the clip.",
+      "refs": [
+        [
+          "Watch on X",
+          "https://x.com/MattHolm3/status/2135781925860110636"
+        ],
+        [
+          "@aelluswamy quote-post",
+          "https://x.com/aelluswamy/status/2135787140839551427"
+        ],
+        [
+          "Second private Cybercab",
+          "https://x.com/aelluswamy/status/2135888810974298267"
+        ]
+      ],
+      "badges": [
+        [
+          "♥ 23,179 likes · 12,520,997 views on X · @MattHolm3",
+          "https://x.com/MattHolm3/status/2135781925860110636",
+          "x"
+        ],
+        [
+          "Counts read Jan 1, 2027",
+          "",
+          "read"
+        ]
+      ],
+      "meta": "Dec 23"
+    },
+    {
+      "title": "Neuralink telepathic robot-arm control",
+      "url": "https://x.com/neuralink/status/2130056273714696468",
+      "body": "First-person footage of a participant controlling a robot arm by thought (<a href=\"https://x.com/neuralink\">@neuralink</a>).",
+      "refs": [
+        [
+          "Post",
+          "https://x.com/neuralink/status/2130056273714696468"
+        ]
+      ],
+      "badges": [
+        [
+          "♥ 28,662 likes · 8,479,766 views on X · @neuralink",
+          "https://x.com/neuralink/status/2130056273714696468",
+          "x"
+        ],
+        [
+          "Counts read Jan 1, 2027",
+          "",
+          "read"
+        ]
+      ],
+      "meta": "Dec 7"
+    },
+    {
+      "title": "The EU approves Tesla's supervised FSD, and Musk's thank-you post passes 3.4M views",
+      "url": "https://x.com/elonmusk/status/2132871227039416589",
+      "body": "<a href=\"https://x.com/elonmusk\">@elonmusk</a> <a href=\"https://x.com/elonmusk/status/2132871227039416589\">thanked EU member countries</a> for approving supervised FSD, branded \"Assisted Driving\" in Europe. <a href=\"https://x.com/SawyerMerritt\">@SawyerMerritt</a> <a href=\"https://x.com/SawyerMerritt/status/2132804482845044994\">broke the news first</a> (the vote needed 15 states with 65% of the EU's population) and later <a href=\"https://x.com/SawyerMerritt/status/2132889066291294546\">tallied it</a>: 22 yes, 1 abstention, none against among countries present.",
+      "refs": [
+        [
+          "Musk post",
+          "https://x.com/elonmusk/status/2132871227039416589"
+        ],
+        [
+          "Breaking post",
+          "https://x.com/SawyerMerritt/status/2132804482845044994"
+        ],
+        [
+          "Vote tally",
+          "https://x.com/SawyerMerritt/status/2132889066291294546"
+        ]
+      ],
+      "badges": [
+        [
+          "♥ 98,748 likes · 5,507,420 views on X · @elonmusk",
+          "https://x.com/elonmusk/status/2132871227039416589",
+          "x"
+        ],
+        [
+          "♥ 8,531 likes · 627,871 views on X · @SawyerMerritt",
+          "https://x.com/SawyerMerritt/status/2132804482845044994",
+          "x"
+        ],
+        [
+          "Counts read Jan 1, 2027",
+          "",
+          "read"
+        ]
+      ],
+      "meta": "Dec 15"
+    },
+    {
+      "title": "Feeling an Object That Doesn't Exist: $5.28 ESP32 force-feedback VR glove",
+      "url": "https://www.youtube.com/watch?v=eax7zgx3JAM",
+      "body": "Maker <a href=\"https://www.youtube.com/watch?v=eax7zgx3JAM\">MinikPide</a> spent four months building a single-finger force-feedback VR glove that actually pushes back against virtual objects using an ESP32, 5 g of 3D-printed PLA (4-bar linkage + bevel gears), an N20 micro gearmotor, a DRV8833 driver, and dual linear potentiometers — missing a $5 budget by 28 cents.",
+      "refs": [
+        [
+          "YouTube video",
+          "https://www.youtube.com/watch?v=eax7zgx3JAM"
+        ]
+      ],
+      "badges": [
+        [
+          "1.2M views (read Dec 24)",
+          "https://www.youtube.com/watch?v=eax7zgx3JAM",
+          "yt"
+        ]
+      ],
+      "meta": "Dec 22"
+    },
+    {
+      "title": "Physical Intelligence shows π₁ cooking, unloading groceries and assembling wire harnesses",
+      "url": "https://x.com/physical_int/status/2133217799464165405",
+      "body": "3 minutes 22 seconds of multi-minute autonomous manipulation from <a href=\"https://x.com/physical_int\">@physical_int</a>, the most-viewed Physical AI video of the window.",
+      "refs": [
+        [
+          "Watch on X",
+          "https://x.com/physical_int/status/2133217799464165405"
+        ],
+        [
+          "Chelsea Finn thread",
+          "https://x.com/chelseabfinn/status/2133229943731724587"
+        ],
+        [
+          "Blog post",
+          "https://www.pi.website/blog/pi1"
+        ]
+      ],
+      "badges": [
+        [
+          "♥ 16,822 likes · 2,978,711 views on X · @physical_int",
+          "https://x.com/physical_int/status/2133217799464165405",
+          "x"
+        ],
+        [
+          "♥ 1,157 likes · 72,823 views on X · @chelseabfinn",
+          "https://x.com/chelseabfinn/status/2133229943731724587",
+          "x"
+        ],
+        [
+          "Counts read Jan 1, 2027",
+          "",
+          "read"
+        ]
+      ],
+      "meta": "Dec 16"
+    },
+    {
+      "title": "Persim Labs exits stealth with Human2Sim",
+      "url": "https://x.com/leo_chenghui/status/2133232181715796210",
+      "body": "Ex-Meta researchers at <a href=\"https://x.com/PersimLabs\">@PersimLabs</a> came out of stealth with <a href=\"https://x.com/leo_chenghui/status/2133232181715796210\">a 76-second Human2Sim reel</a> posted by <a href=\"https://x.com/leo_chenghui\">@leo_chenghui</a> showing human videos turned into simulation environments for piano playing, pipetting, and screwing in a lightbulb.",
+      "refs": [
+        [
+          "Persim Labs clip",
+          "https://x.com/leo_chenghui/status/2133232181715796210"
+        ],
+        [
+          "TheHumanoidHub",
+          "https://x.com/TheHumanoidHub/status/2133268951576809955"
+        ]
+      ],
+      "badges": [
+        [
+          "♥ 11,041 likes · 1,955,323 views on X · @leo_chenghui",
+          "https://x.com/leo_chenghui/status/2133232181715796210",
+          "x"
+        ],
+        [
+          "♥ 93 likes · 7,637 views on X · @TheHumanoidHub",
+          "https://x.com/TheHumanoidHub/status/2133268951576809955",
+          "x"
+        ],
+        [
+          "Counts read Jan 1, 2027",
+          "",
+          "read"
+        ]
+      ],
+      "meta": "Dec 16"
+    },
+    {
+      "title": "NSA advises an immediate move to post-quantum cryptography",
+      "url": "https://news.ycombinator.com/item?id=50730738",
+      "body": "The <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">NSA advisory</a> led <a href=\"https://news.ycombinator.com/item?id=50730738\">Hacker News</a>; the <a href=\"https://x.com/AnthropicAI/status/2128328091781226844\">joint statement from eight companies</a> followed that evening, and Cloudflare, OpenSSH and WireGuard threads trailed it (<a href=\"https://news.ycombinator.com/item?id=50736464\">WireGuard</a>, <a href=\"https://www.openssh.org/pq.html\">OpenSSH</a>).",
+      "refs": [
+        [
+          "HN thread",
+          "https://news.ycombinator.com/item?id=50730738"
+        ],
+        [
+          "NSA",
+          "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        ],
+        [
+          "Joint statement",
+          "https://x.com/AnthropicAI/status/2128328091781226844"
+        ]
+      ],
+      "badges": [
+        [
+          "▲ 2,785 HN points",
+          "https://news.ycombinator.com/item?id=50730738",
+          "hn"
+        ],
+        [
+          "♥ 88,299 likes · 51,446,353 views on X · @AnthropicAI",
+          "https://x.com/AnthropicAI/status/2128328091781226844",
+          "x"
+        ],
+        [
+          "▲ 477 HN points",
+          "https://news.ycombinator.com/item?id=50740554",
+          "hn"
+        ],
+        [
+          "Counts read Jan 1, 2027",
+          "",
+          "read"
+        ]
+      ],
+      "meta": "Dec 2"
+    },
+    {
+      "title": "A viral thread maps Google DeepMind's public robotics stack",
+      "url": "https://x.com/gippp69/status/2136794493215002818",
+      "body": "<a href=\"https://x.com/gippp69\">@gippp69</a> <a href=\"https://x.com/gippp69/status/2136794493215002818\">mapped</a> DeepMind's public robotics repos — physics engines, humanoid models, training datasets and the Gemini Robotics SDK — in a 19-second video thread.",
+      "refs": [
+        [
+          "@gippp69 thread",
+          "https://x.com/gippp69/status/2136794493215002818"
+        ],
+        [
+          "@ArvenMind NVIDIA stack",
+          "https://x.com/ArvenMind/status/2136813296095281360"
+        ]
+      ],
+      "badges": [
+        [
+          "♥ 1,986 likes · 165,846 views on X · @gippp69",
+          "https://x.com/gippp69/status/2136794493215002818",
+          "x"
+        ],
+        [
+          "Counts read Jan 1, 2027",
+          "",
+          "read"
+        ]
+      ],
+      "meta": "Dec 26"
+    },
+    {
+      "title": "1X announces that NEO home humanoid deliveries have started",
+      "url": "https://x.com/1x_tech/status/2137967623778582989",
+      "body": "<a href=\"https://x.com/1x_tech\">@1x_tech</a> announced <a href=\"https://x.com/1x_tech/status/2137967623778582989\">&#x27;Deliveries Started&#x27;</a> with a 1:46 video on Dec 29, two days before its end-of-2026 delivery deadline. <a href=\"https://www.youtube.com/watch?v=Y7LqSzkysgQ\">1X&#x27;s 2026 Update</a> reports tendons made 10 times more reliable over 230M test cycles.",
+      "refs": [
+        [
+          "X post",
+          "https://x.com/1x_tech/status/2137967623778582989"
+        ],
+        [
+          "Salt-flats clip",
+          "https://x.com/TheHumanoidHub/status/2137608409629499629"
+        ],
+        [
+          "1X 2026 Update",
+          "https://www.youtube.com/watch?v=Y7LqSzkysgQ"
+        ]
+      ],
+      "badges": [
+        [
+          "♥ 5,522 likes · 1,215,135 views on X · @1x_tech",
+          "https://x.com/1x_tech/status/2137967623778582989",
+          "x"
+        ],
+        [
+          "Counts read Jan 1, 2027",
+          "",
+          "read"
+        ]
+      ],
+      "meta": "Dec 29"
+    }
+  ],
+  "timeline": [
+    {
+      "month": "December",
+      "events": [
+        "<b>Dec 2</b> <a href=\"https://news.ycombinator.com/item?id=50730738\">Post-quantum cryptography warning</a>",
+        "<b>Dec 3</b> <a href=\"https://x.com/fusehacks/status/2128536899983712330\">Synced ESP32 robot eyes</a>",
+        "<b>Dec 5</b> <a href=\"https://x.com/adcock_brett/status/2129294449184563449\">Figure opens a heavy door</a>",
+        "<b>Dec 7</b> <a href=\"https://x.com/neuralink/status/2130056273714696468\">Neuralink robot-arm control</a>",
+        "<b>Dec 15</b> <a href=\"https://x.com/elonmusk/status/2132871227039416589\">EU approves supervised FSD</a>",
+        "<b>Dec 16</b> <a href=\"https://x.com/physical_int/status/2133217799464165405\">Physical Intelligence π₁</a>",
+        "<b>Dec 22</b> <a href=\"https://x.com/elonmusk/status/2135465970013499459\">SpaceX full orbital recovery</a>",
+        "<b>Dec 22</b> <a href=\"https://www.youtube.com/watch?v=eax7zgx3JAM\">$5.28 ESP32 haptic glove</a>",
+        "<b>Dec 23</b> <a href=\"https://x.com/MattHolm3/status/2135781925860110636\">Private Cybercab self-delivery</a>",
+        "<b>Dec 25</b> <a href=\"https://www.youtube.com/watch?v=DxTJcRtASQY\">Robotic tentacle</a>",
+        "<b>Dec 31</b> <a href=\"https://x.com/Tesla/status/2138675713834365309\">Optimus Gen 3</a>"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Maker / Arduino / ESP32",
+      "items": [
+        {
+          "title": "Two $4 ESP32 boards sync robot eyes on round screens with no wire between them",
+          "url": "https://x.com/fusehacks/status/2128536899983712330",
+          "body": "<a href=\"https://x.com/fusehacks\">@fusehacks</a> showed <a href=\"https://x.com/fusehacks/status/2128536899983712330\">two ESP32 robot eyes</a> that blink in sync wirelessly; unplugging one board lets it re-find the other within a second. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-04/viral.html\">Dec 4 edition</a>)",
+          "badges": [
+            [
+              "♥ 709 likes · 141,142 views on X · @fusehacks",
+              "https://x.com/fusehacks/status/2128536899983712330",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 3 · X",
+          "refs": [
+            [
+              "Post",
+              "https://x.com/fusehacks/status/2128536899983712330"
+            ]
+          ],
+          "tags": [
+            "X"
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2128536865573572608/img/sD1ibXWoMQKSET6R.jpg",
+          "img_alt": "ESP32 eyes",
+          "caption": "Via @fusehacks"
+        },
+        {
+          "title": "A 3D-printed, Raspberry Pi quadruped with 12 motors and open CAD files",
+          "url": "https://x.com/ahm3dhub/status/2129346326596915526",
+          "body": "<a href=\"https://x.com/ahm3dhub\">@ahm3dhub</a> shared <a href=\"https://x.com/ahm3dhub/status/2129346326596915526\">a printable, open-source quadruped</a> with 12 motors and open CAD files, captioned \"robotics is becoming the new PC building\". (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-07/viral.html\">Dec 7 edition</a>)",
+          "badges": [
+            [
+              "♥ 1,472 likes · 72,194 views on X · @ahm3dhub",
+              "https://x.com/ahm3dhub/status/2129346326596915526",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 5 · X",
+          "refs": [
+            [
+              "Post",
+              "https://x.com/ahm3dhub/status/2129346326596915526"
+            ]
+          ],
+          "tags": [
+            "X"
+          ]
+        },
+        {
+          "title": "TNY-360 V2: an open-source ESP32-S3 robot dog with a 200 Hz control loop",
+          "url": "https://www.cnx-software.com/2026/12/02/tny-360-an-esp32-s3-quadruped-robot-with-200hz-closed-loop-control-and-modified-mg996r-servos/",
+          "body": "TNY Robotics adds an op-amp feedback buffer to each of 12 MG996R hobby servos so the firmware can read real joint angles. One core runs Wi-Fi and the UI, and the other runs inverse kinematics at 200 Hz (<a href=\"https://www.cnx-software.com/2026/12/02/tny-360-an-esp32-s3-quadruped-robot-with-200hz-closed-loop-control-and-modified-mg996r-servos/\">CNX Software</a>, <a href=\"https://x.com/cnxsoft/status/2128135744942485511\">on X</a>). (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-02/viral.html\">Dec 2 edition</a>)",
+          "badges": [],
+          "byline": "Dec 2",
+          "refs": [
+            [
+              "Read: CNX Software",
+              "https://www.cnx-software.com/2026/12/02/tny-360-an-esp32-s3-quadruped-robot-with-200hz-closed-loop-control-and-modified-mg996r-servos/"
+            ]
+          ],
+          "tags": [
+            "News",
+            "X"
+          ],
+          "stat": "12 modified servos · 200 Hz loop"
+        },
+        {
+          "title": "The SO-101 robot arm, priced out at $121.94 in parts",
+          "url": "https://x.com/RetroChainer/status/2129882479670538553",
+          "body": "<a href=\"https://x.com/RetroChainer\">@RetroChainer</a> walks through the SO-ARM100 repo's parts table: $121.94 for one arm, $229.88 for the leader/follower pair used to teach it by hand. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-09/viral.html\">Dec 9 edition</a>)",
+          "badges": [
+            [
+              "♥ 64 likes · 3,157 views on X · @RetroChainer",
+              "https://x.com/RetroChainer/status/2129882479670538553",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 7 · X",
+          "refs": [
+            [
+              "Post",
+              "https://x.com/RetroChainer/status/2129882479670538553"
+            ]
+          ],
+          "tags": [
+            "X"
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2129875849960738816/img/GqXXOYryhAS09Th9.jpg",
+          "img_alt": "The SO-101 robot arm, priced out at $121.94 in parts"
+        },
+        {
+          "title": "Pupster: a budget flying quadruped from Stanford CS123, fully open-sourced",
+          "url": "https://x.com/adoshi25/status/2131089883079077976",
+          "body": "<a href=\"https://x.com/adoshi25\">@adoshi25</a>'s team put a drone on a robot dog and released all the hardware and code. More from the class: <a href=\"https://x.com/ankushd5812/status/2130725332366111146\">dogs on skateboards and playing soccer</a>. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-11/viral.html\">Dec 11 edition</a>)",
+          "badges": [
+            [
+              "♥ 153 likes · 13,871 views on X · @adoshi25",
+              "https://x.com/adoshi25/status/2131089883079077976",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 10 · X",
+          "refs": [
+            [
+              "Post",
+              "https://x.com/adoshi25/status/2131089883079077976"
+            ]
+          ],
+          "tags": [
+            "X"
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2131089858324217856/img/RHAxR7UK8-sa0j3X.jpg",
+          "img_alt": "Pupster: a budget flying quadruped from Stanford CS123, fully open-sourced"
+        },
+        {
+          "title": "An RL-trained 8-DOF wheeled biped that runs on an ESP32",
+          "url": "https://www.reddit.com/r/robotics/comments/1yijuwm/",
+          "body": "A balancing wheel-leg platform whose learned policy runs on a microcontroller, not a PC. <a href=\"https://www.reddit.com/r/robotics/comments/1yijuwm/\">Read the original</a>. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-14/viral.html\">Dec 14 edition</a>)",
+          "badges": [
+            [
+              "▲ 617 upvotes · 52 comments (Arctic Shift) (as published Dec 14)",
+              "https://www.reddit.com/r/robotics/comments/1yijuwm/",
+              "rd"
+            ]
+          ],
+          "byline": "Dec 11 · Reddit",
+          "refs": [
+            [
+              "Thread",
+              "https://www.reddit.com/r/robotics/comments/1yijuwm/"
+            ]
+          ],
+          "tags": [
+            "Reddit"
+          ],
+          "img": "https://external-preview.redd.it/NThibDJsdWk5ejZpMS10XFJl-44ucupYtgSpru6conxgmW3wjb3KUI1evFPP.png?auto=webp&s=8d00bb4c8708386d864e3a7bd024375372885bea",
+          "img_alt": "An RL-trained 8-DOF wheeled biped that runs on an ESP32"
+        },
+        {
+          "title": "A 1/10 RC car that maps its town with lidar as it drives",
+          "url": "https://www.reddit.com/r/robotics/comments/1yko7bl/",
+          "body": "<a href=\"https://www.reddit.com/r/robotics/comments/1yko7bl/\">A Reddit post</a> shows a 1/10-scale RC car mapping its town with lidar as it drives, with a live point-cloud view. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-16/viral.html\">Dec 16 edition</a>)",
+          "badges": [
+            [
+              "▲ 279 upvotes · 18 comments (Arctic Shift) (as published Dec 16)",
+              "https://www.reddit.com/r/robotics/comments/1yko7bl/",
+              "rd"
+            ]
+          ],
+          "byline": "Dec 14 · Reddit",
+          "refs": [
+            [
+              "Thread",
+              "https://www.reddit.com/r/robotics/comments/1yko7bl/"
+            ]
+          ],
+          "tags": [
+            "Reddit"
+          ]
+        },
+        {
+          "title": "I Built My Own Desk Buddy Robot Using ESP32-S3 (21-minute full build)",
+          "url": "https://www.youtube.com/watch?v=aFSYaGpEKqU",
+          "body": "<a href=\"https://www.youtube.com/watch?v=aFSYaGpEKqU\">Electro Code</a> published a full 21:49 step-by-step wiring, enclosure, and firmware walkthrough for an interactive ESP32-S3 desk companion. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-21/viral.html\">Dec 21 edition</a>)",
+          "badges": [
+            [
+              "▶ 358 views (as published Dec 21)",
+              "https://www.youtube.com/watch?v=aFSYaGpEKqU",
+              "yt"
+            ]
+          ],
+          "byline": "Dec 19 · YouTube",
+          "refs": [
+            [
+              "Build video",
+              "https://www.youtube.com/watch?v=aFSYaGpEKqU"
+            ]
+          ],
+          "tags": [
+            "YouTube"
+          ]
+        },
+        {
+          "title": "Monocular VIO running natively on an ESP32-P4 + ESP32-C5 Wi-Fi 6 module (~25 g)",
+          "url": "https://x.com/LooperRobotics/status/2134997331535974534",
+          "body": "<a href=\"https://x.com/LooperRobotics\">@LooperRobotics</a> demoed a <a href=\"https://x.com/LooperRobotics/status/2134997331535974534\">25-gram monocular visual-inertial odometry unit</a>: a single camera and IMU feed the entire VIO pipeline directly on an ESP32-P4, while an ESP32-C5 streams 6DoF pose over Wi-Fi 6 for real-time trajectory visualization. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-23/viral.html\">Dec 23 edition</a>)",
+          "badges": [
+            [
+              "♥ 54 likes · 2,469 views on X · @LooperRobotics",
+              "https://x.com/LooperRobotics/status/2134997331535974534",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 21 · X",
+          "refs": [
+            [
+              "X demo",
+              "https://x.com/LooperRobotics/status/2134997331535974534"
+            ],
+            [
+              "SO-ARM1016",
+              "https://x.com/ahm3dhub/status/2134911748851245482"
+            ]
+          ],
+          "tags": [
+            "VIO",
+            "Hardware"
+          ]
+        },
+        {
+          "title": "Feeling an Object That Doesn't Exist: $5.28 ESP32 force-feedback VR glove",
+          "url": "https://www.youtube.com/watch?v=eax7zgx3JAM",
+          "body": "Maker <a href=\"https://www.youtube.com/watch?v=eax7zgx3JAM\">MinikPide</a> spent four months building a single-finger force-feedback VR glove that actually pushes back against virtual objects using an ESP32, 5 g of 3D-printed PLA (4-bar linkage + bevel gears), an N20 micro gearmotor, a DRV8833 driver, and dual linear potentiometers — missing a $5 budget by 28 cents. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-25/viral.html\">Dec 25 edition</a>)",
+          "badges": [
+            [
+              "1.2M views (read Dec 24)",
+              "https://www.youtube.com/watch?v=eax7zgx3JAM",
+              "yt"
+            ]
+          ],
+          "byline": "Dec 22 · YouTube",
+          "refs": [
+            [
+              "YouTube video",
+              "https://www.youtube.com/watch?v=eax7zgx3JAM"
+            ]
+          ],
+          "tags": [
+            "Haptics"
+          ],
+          "img": "https://img.youtube.com/vi/eax7zgx3JAM/hqdefault.jpg",
+          "img_alt": "MinikPide $5.28 ESP32 3D-printed force-feedback VR glove thumbnail",
+          "caption": "5 grams of PLA (6 cents/finger) + ESP32 + N20 gearmotor fighting back in VR."
+        }
+      ],
+      "intro": "Builds worth copying, with the original post linked."
+    },
+    {
+      "heading": "Viral in Physical AI",
+      "intro": "Grouped by platform. Engagement counts were read Jan 1, 2027 unless a badge gives an earlier date.",
+      "groups": [
+        {
+          "subhead": "X",
+          "items": [
+            {
+              "title": "Tesla unveils Optimus Gen 3 with an autonomous soccer demo",
+              "url": "https://x.com/Tesla/status/2138675713834365309",
+              "body": "<a href=\"https://x.com/Tesla\">@Tesla</a> posted <a href=\"https://x.com/Tesla/status/2138675713834365309\">a 2:39 Optimus Gen 3 reveal</a> on Dec 31, saying everything shown is autonomous with no teleoperation and runs on the robot's own cameras and AI compute. <a href=\"https://www.youtube.com/watch?v=KdCq9suNQmk\">The uncut soccer match</a> showed Optimus A beating Optimus B, 4–1. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2027-01-01/viral.html\">Jan 1 edition</a>)",
+              "badges": [
+                [
+                  "♥ 98,289 likes · 21,105,166 views on X · @Tesla",
+                  "https://x.com/Tesla/status/2138675713834365309",
+                  "x"
+                ],
+                [
+                  "Counts read Jan 1, 2027",
+                  "",
+                  "read"
+                ]
+              ],
+              "byline": "Dec 31 · X",
+              "refs": [
+                [
+                  "X post",
+                  "https://x.com/Tesla/status/2138675713834365309"
+                ],
+                [
+                  "YouTube",
+                  "https://www.youtube.com/watch?v=QdqXwaX1sqg"
+                ],
+                [
+                  "Soccer match (YouTube)",
+                  "https://www.youtube.com/watch?v=KdCq9suNQmk"
+                ]
+              ],
+              "tags": []
+            },
+            {
+              "title": "The first privately owned Tesla Cybercab drives itself to its owner",
+              "url": "https://x.com/MattHolm3/status/2135781925860110636",
+              "body": "<a href=\"https://x.com/MattHolm3\">@MattHolm3</a> posted <a href=\"https://x.com/MattHolm3/status/2135781925860110636\">a 52-second video</a> of his privately owned Tesla Cybercab arriving in his driveway on its own; <a href=\"https://x.com/aelluswamy\">@aelluswamy</a> helped spread the clip. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-25/viral.html\">Dec 25 edition</a>)",
+              "badges": [
+                [
+                  "♥ 23,179 likes · 12,520,997 views on X · @MattHolm3",
+                  "https://x.com/MattHolm3/status/2135781925860110636",
+                  "x"
+                ],
+                [
+                  "Counts read Jan 1, 2027",
+                  "",
+                  "read"
+                ]
+              ],
+              "byline": "Dec 23 · X",
+              "refs": [
+                [
+                  "Watch on X",
+                  "https://x.com/MattHolm3/status/2135781925860110636"
+                ],
+                [
+                  "@aelluswamy quote-post",
+                  "https://x.com/aelluswamy/status/2135787140839551427"
+                ],
+                [
+                  "Second private Cybercab",
+                  "https://x.com/aelluswamy/status/2135888810974298267"
+                ]
+              ],
+              "tags": [
+                "Video",
+                "Cybercab"
+              ],
+              "img": "https://pbs.twimg.com/amplify_video_thumb/2135781798172925952/img/tpVTVLHaevOV-toy.jpg",
+              "img_alt": "Tesla Cybercab arriving autonomously at its owner's driveway",
+              "caption": "0:52 · Steering-wheel-free Cybercab pulling up on its own."
+            },
+            {
+              "title": "Neuralink telepathic robot-arm control",
+              "url": "https://x.com/neuralink/status/2130056273714696468",
+              "body": "First-person footage of a participant controlling a robot arm by thought (<a href=\"https://x.com/neuralink\">@neuralink</a>). (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-09/viral.html\">Dec 9 edition</a>)",
+              "badges": [
+                [
+                  "♥ 28,662 likes · 8,479,766 views on X · @neuralink",
+                  "https://x.com/neuralink/status/2130056273714696468",
+                  "x"
+                ],
+                [
+                  "Counts read Jan 1, 2027",
+                  "",
+                  "read"
+                ]
+              ],
+              "byline": "Dec 7 · X",
+              "refs": [
+                [
+                  "Post",
+                  "https://x.com/neuralink/status/2130056273714696468"
+                ]
+              ],
+              "tags": [
+                "X"
+              ],
+              "img": "https://pbs.twimg.com/amplify_video_thumb/2130056025705213955/img/V08-4rYaGXiv37IL.jpg",
+              "img_alt": "Neuralink telepathic robot-arm control"
+            },
+            {
+              "title": "The EU approves Tesla's supervised FSD, and Musk's thank-you post passes 3.4M views",
+              "url": "https://x.com/elonmusk/status/2132871227039416589",
+              "body": "<a href=\"https://x.com/elonmusk\">@elonmusk</a> <a href=\"https://x.com/elonmusk/status/2132871227039416589\">thanked EU member countries</a> for approving supervised FSD, branded \"Assisted Driving\" in Europe. <a href=\"https://x.com/SawyerMerritt\">@SawyerMerritt</a> <a href=\"https://x.com/SawyerMerritt/status/2132804482845044994\">broke the news first</a> (the vote needed 15 states with 65% of the EU's population) and later <a href=\"https://x.com/SawyerMerritt/status/2132889066291294546\">tallied it</a>: 22 yes, 1 abstention, none against among countries present. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-16/viral.html\">Dec 16 edition</a>)",
+              "badges": [
+                [
+                  "♥ 98,748 likes · 5,507,420 views on X · @elonmusk",
+                  "https://x.com/elonmusk/status/2132871227039416589",
+                  "x"
+                ],
+                [
+                  "♥ 8,531 likes · 627,871 views on X · @SawyerMerritt",
+                  "https://x.com/SawyerMerritt/status/2132804482845044994",
+                  "x"
+                ],
+                [
+                  "Counts read Jan 1, 2027",
+                  "",
+                  "read"
+                ]
+              ],
+              "byline": "Dec 15 · X",
+              "refs": [
+                [
+                  "Musk post",
+                  "https://x.com/elonmusk/status/2132871227039416589"
+                ],
+                [
+                  "Breaking post",
+                  "https://x.com/SawyerMerritt/status/2132804482845044994"
+                ],
+                [
+                  "Vote tally",
+                  "https://x.com/SawyerMerritt/status/2132889066291294546"
+                ]
+              ],
+              "tags": []
+            },
+            {
+              "title": "Physical Intelligence shows π₁ cooking, unloading groceries and assembling wire harnesses",
+              "url": "https://x.com/physical_int/status/2133217799464165405",
+              "body": "3 minutes 22 seconds of multi-minute autonomous manipulation from <a href=\"https://x.com/physical_int\">@physical_int</a>, the most-viewed Physical AI video of the window. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Dec 18 edition</a>)",
+              "badges": [
+                [
+                  "♥ 16,822 likes · 2,978,711 views on X · @physical_int",
+                  "https://x.com/physical_int/status/2133217799464165405",
+                  "x"
+                ],
+                [
+                  "♥ 1,157 likes · 72,823 views on X · @chelseabfinn",
+                  "https://x.com/chelseabfinn/status/2133229943731724587",
+                  "x"
+                ],
+                [
+                  "Counts read Jan 1, 2027",
+                  "",
+                  "read"
+                ]
+              ],
+              "byline": "Dec 16 · X",
+              "refs": [
+                [
+                  "Watch on X",
+                  "https://x.com/physical_int/status/2133217799464165405"
+                ],
+                [
+                  "Chelsea Finn thread",
+                  "https://x.com/chelseabfinn/status/2133229943731724587"
+                ],
+                [
+                  "Blog post",
+                  "https://www.pi.website/blog/pi1"
+                ],
+                [
+                  "r/robotics",
+                  "https://www.reddit.com/r/robotics/comments/1ymr2mr/"
+                ]
+              ],
+              "tags": [
+                "X"
+              ],
+              "img": "https://pbs.twimg.com/media/HZq3flpbUAA7dY5.jpg",
+              "img_alt": "Physical Intelligence pi1 demo"
+            },
+            {
+              "title": "Persim Labs exits stealth with Human2Sim",
+              "url": "https://x.com/leo_chenghui/status/2133232181715796210",
+              "body": "Ex-Meta researchers at <a href=\"https://x.com/PersimLabs\">@PersimLabs</a> came out of stealth with <a href=\"https://x.com/leo_chenghui/status/2133232181715796210\">a 76-second Human2Sim reel</a> posted by <a href=\"https://x.com/leo_chenghui\">@leo_chenghui</a> showing human videos turned into simulation environments for piano playing, pipetting, and screwing in a lightbulb. <a href=\"https://x.com/TheHumanoidHub\">@TheHumanoidHub</a> <a href=\"https://x.com/TheHumanoidHub/status/2133268951576809955\">amplified the pipeline</a>. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Dec 18 edition</a>)",
+              "badges": [
+                [
+                  "♥ 11,041 likes · 1,955,323 views on X · @leo_chenghui",
+                  "https://x.com/leo_chenghui/status/2133232181715796210",
+                  "x"
+                ],
+                [
+                  "♥ 93 likes · 7,637 views on X · @TheHumanoidHub",
+                  "https://x.com/TheHumanoidHub/status/2133268951576809955",
+                  "x"
+                ],
+                [
+                  "Counts read Jan 1, 2027",
+                  "",
+                  "read"
+                ]
+              ],
+              "byline": "Dec 16 · X",
+              "refs": [
+                [
+                  "Persim Labs clip",
+                  "https://x.com/leo_chenghui/status/2133232181715796210"
+                ],
+                [
+                  "TheHumanoidHub",
+                  "https://x.com/TheHumanoidHub/status/2133268951576809955"
+                ]
+              ],
+              "tags": [
+                "Sim",
+                "DevRel"
+              ],
+              "img": "https://pbs.twimg.com/amplify_video_thumb/2133216004209864704/img/PTnCjEg-I8Aak41b.jpg",
+              "img_alt": "Persim Labs Human2Sim demo"
+            },
+            {
+              "title": "A viral thread maps Google DeepMind's public robotics stack",
+              "url": "https://x.com/gippp69/status/2136794493215002818",
+              "body": "<a href=\"https://x.com/gippp69\">@gippp69</a> <a href=\"https://x.com/gippp69/status/2136794493215002818\">mapped</a> DeepMind's public robotics repos — physics engines, humanoid models, training datasets and the Gemini Robotics SDK — in a 19-second video thread. <a href=\"https://x.com/ArvenMind\">@ArvenMind</a> <a href=\"https://x.com/ArvenMind/status/2136813296095281360\">answered with NVIDIA's version</a>: PhysX, Warp, Newton, <a href=\"https://github.com/isaac-sim/IsaacSim\">Isaac Sim</a> and <a href=\"https://github.com/isaac-sim/IsaacLab\">Isaac Lab</a> in 10 layers. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-28/viral.html\">Dec 28 edition</a>)",
+              "badges": [
+                [
+                  "♥ 1,986 likes · 165,846 views on X · @gippp69",
+                  "https://x.com/gippp69/status/2136794493215002818",
+                  "x"
+                ],
+                [
+                  "Counts read Jan 1, 2027",
+                  "",
+                  "read"
+                ]
+              ],
+              "byline": "Dec 26 · X",
+              "refs": [
+                [
+                  "@gippp69 thread",
+                  "https://x.com/gippp69/status/2136794493215002818"
+                ],
+                [
+                  "@ArvenMind NVIDIA stack",
+                  "https://x.com/ArvenMind/status/2136813296095281360"
+                ]
+              ],
+              "tags": []
+            },
+            {
+              "title": "1X announces that NEO home humanoid deliveries have started",
+              "url": "https://x.com/1x_tech/status/2137967623778582989",
+              "body": "<a href=\"https://x.com/1x_tech\">@1x_tech</a> announced <a href=\"https://x.com/1x_tech/status/2137967623778582989\">&#x27;Deliveries Started&#x27;</a> with a 1:46 video on Dec 29, two days before its end-of-2026 delivery deadline. <a href=\"https://www.youtube.com/watch?v=Y7LqSzkysgQ\">1X&#x27;s 2026 Update</a> reports tendons made 10 times more reliable over 230M test cycles. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-30/viral.html\">Dec 30 edition</a>)",
+              "badges": [
+                [
+                  "♥ 5,522 likes · 1,215,135 views on X · @1x_tech",
+                  "https://x.com/1x_tech/status/2137967623778582989",
+                  "x"
+                ],
+                [
+                  "Counts read Jan 1, 2027",
+                  "",
+                  "read"
+                ]
+              ],
+              "byline": "Dec 29 · X",
+              "refs": [
+                [
+                  "X post",
+                  "https://x.com/1x_tech/status/2137967623778582989"
+                ],
+                [
+                  "Salt-flats clip",
+                  "https://x.com/TheHumanoidHub/status/2137608409629499629"
+                ],
+                [
+                  "1X 2026 Update",
+                  "https://www.youtube.com/watch?v=Y7LqSzkysgQ"
+                ]
+              ],
+              "tags": []
+            }
+          ]
+        },
+        {
+          "subhead": "YouTube",
+          "items": [
+            {
+              "title": "Linus Tech Tips tours Unitree HQ ('Each Robot Gets Crazier') & JSK's RL Giant Swing dual-arm robot",
+              "url": "https://www.youtube.com/watch?v=Teld-6wky0I",
+              "body": "<a href=\"https://www.youtube.com/watch?v=Teld-6wky0I\">Linus Tech Tips</a> published a 9:30 tour of Unitree's headquarters (Dec 23) covering emergency-rescue quadrupeds, B2, and humanoids. On the lab side, JSK / EVARL / Kento Kawaharazuka uploaded a <a href=\"https://www.youtube.com/watch?v=XTHxq5QIg0E\">1:44 RL giant-swing demo</a> on a life-sized dual-arm robot (Dec 23). (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-25/viral.html\">Dec 25 edition</a>)",
+              "badges": [
+                [
+                  "1.11M + 21.7K views (as published Dec 25)",
+                  "https://www.youtube.com/watch?v=Teld-6wky0I",
+                  "yt"
+                ]
+              ],
+              "byline": "Dec 23 · YouTube",
+              "refs": [
+                [
+                  "LTT Unitree HQ tour",
+                  "https://www.youtube.com/watch?v=Teld-6wky0I"
+                ],
+                [
+                  "JSK RL Giant Swing demo",
+                  "https://www.youtube.com/watch?v=XTHxq5QIg0E"
+                ],
+                [
+                  "Taara robot soldier",
+                  "https://www.youtube.com/watch?v=NgNceFjlxYc"
+                ]
+              ],
+              "tags": [
+                "YouTube",
+                "Unitree",
+                "RL"
+              ],
+              "img": "https://img.youtube.com/vi/Teld-6wky0I/hqdefault.jpg",
+              "img_alt": "Linus Tech Tips Unitree headquarters tour thumbnail",
+              "caption": "LTT goes hands-on at Unitree HQ with firefighting quadrupeds, B2, and humanoids (9:30)."
+            },
+            {
+              "title": "Rimoldigno buys a €50,000 humanoid robot",
+              "url": "https://www.youtube.com/watch?v=qJg1Jkn48E4",
+              "body": "Rimoldigno published <a href=\"https://www.youtube.com/watch?v=qJg1Jkn48E4\">an 18:57 vlog</a> on Dec 27 about a €50,000 humanoid robot. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-28/viral.html\">Dec 28 edition</a>)",
+              "badges": [
+                [
+                  "258,304 views (as published Dec 28)",
+                  "https://www.youtube.com/watch?v=qJg1Jkn48E4",
+                  "yt"
+                ]
+              ],
+              "byline": "Dec 27 · YouTube",
+              "refs": [
+                [
+                  "YouTube",
+                  "https://www.youtube.com/watch?v=qJg1Jkn48E4"
+                ]
+              ],
+              "tags": [
+                "YouTube",
+                "Humanoids"
+              ]
+            },
+            {
+              "title": "Boston Dynamics 2026 holiday video — Spot walks on two legs to hand Atlas a gift",
+              "url": "https://www.youtube.com/shorts/jEkPH-bhyNg",
+              "body": "<a href=\"https://www.youtube.com/shorts/jEkPH-bhyNg\">Boston Dynamics' 2026 holiday Short</a> (published Dec 21, 0:29) shows quadruped Spot balancing and walking on two legs to deliver a wrapped gift to humanoid Atlas, sparking widespread reposts on X. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-23/viral.html\">Dec 23 edition</a>)",
+              "badges": [
+                [
+                  "Published Dec 21",
+                  "https://www.youtube.com/shorts/jEkPH-bhyNg",
+                  "yt"
+                ]
+              ],
+              "byline": "Dec 21 · YouTube",
+              "refs": [
+                [
+                  "YouTube Short",
+                  "https://www.youtube.com/shorts/jEkPH-bhyNg"
+                ],
+                [
+                  "@DigitalTrends X clip",
+                  "https://x.com/DigitalTrends/status/2135181668541694454"
+                ]
+              ],
+              "tags": [
+                "YouTube",
+                "Boston Dynamics",
+                "Spot"
+              ],
+              "stat": "0:29 · Dec 21 upload",
+              "img": "https://i.ytimg.com/vi/jEkPH-bhyNg/hqdefault.jpg",
+              "img_alt": "Boston Dynamics 2026 holiday video featuring Spot walking on two legs",
+              "caption": "Spot rears up on two legs to deliver a wrapped gift to Atlas (0:29)."
+            }
+          ]
+        },
+        {
+          "subhead": "Hacker News",
+          "items": [
+            {
+              "title": "Cambridge study: the brain adapts almost instantly to a robotic 'Third Thumb'",
+              "url": "https://news.ycombinator.com/item?id=50989948",
+              "body": "Top Physical AI & 3D threads on Hacker News: Cambridge's <a href=\"https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds\">robotic 'Third Thumb' motor-adaptation study</a> (<a href=\"https://news.ycombinator.com/item?id=50989948\">367 pts, 136 comments</a>), <a href=\"https://google.github.io/GNM/\">Google's open-source GNM 3D digital human head engine</a> (<a href=\"https://news.ycombinator.com/item?id=50997015\">170 pts, 22 comments</a>), and <a href=\"https://actionmeshv2.rsabathier.com/\">ActionMeshV2 for long 4D generation</a> (<a href=\"https://news.ycombinator.com/item?id=50989370\">146 pts, 28 comments</a>). (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-23/viral.html\">Dec 23 edition</a>)",
+              "badges": [
+                [
+                  "▲ 370 HN points",
+                  "https://news.ycombinator.com/item?id=50989948",
+                  "hn"
+                ],
+                [
+                  "Counts read Jan 1, 2027",
+                  "",
+                  "read"
+                ]
+              ],
+              "byline": "Dec 21 · Hacker News",
+              "refs": [
+                [
+                  "Third Thumb HN",
+                  "https://news.ycombinator.com/item?id=50989948"
+                ],
+                [
+                  "Google GNM HN",
+                  "https://news.ycombinator.com/item?id=50997015"
+                ],
+                [
+                  "ActionMeshV2 HN",
+                  "https://news.ycombinator.com/item?id=50989370"
+                ]
+              ],
+              "tags": [
+                "HN",
+                "Robotics"
+              ],
+              "stat": "367 / 170 / 146 pts"
+            },
+            {
+              "title": "Rerun DB: a database purpose-built for robotics",
+              "url": "https://rerun.com/blog/inside-rerun-db",
+              "body": "<a href=\"https://rerun.com/blog/inside-rerun-db\">Inside Rerun DB</a> walks through a multimodal time-series database built specifically for robot logs, sensor streams, and replay (<a href=\"https://news.ycombinator.com/item?id=50921246\">HN</a>). (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Dec 18 edition</a>)",
+              "badges": [
+                [
+                  "▲ 11 HN points",
+                  "https://news.ycombinator.com/item?id=50921246",
+                  "hn"
+                ],
+                [
+                  "Counts read Jan 1, 2027",
+                  "",
+                  "read"
+                ]
+              ],
+              "byline": "Dec 16",
+              "refs": [
+                [
+                  "Rerun blog",
+                  "https://rerun.com/blog/inside-rerun-db"
+                ],
+                [
+                  "HN thread",
+                  "https://news.ycombinator.com/item?id=50921246"
+                ]
+              ],
+              "tags": [
+                "HN"
+              ]
+            },
+            {
+              "title": "OpenSurgery: practice surgery in your browser",
+              "url": "https://www.opensurgery.com",
+              "body": "<a href=\"https://www.opensurgery.com\">OpenSurgery</a> is a browser-based surgical practice sim — the only robotics/sim-adjacent HN story to surface Dec 25–28 (<a href=\"https://news.ycombinator.com/item?id=51072218\">19 points</a>); a quiet holiday weekend for robotics on HN. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-28/viral.html\">Dec 28 edition</a>)",
+              "badges": [
+                [
+                  "▲ 21 HN points",
+                  "https://news.ycombinator.com/item?id=51072218",
+                  "hn"
+                ],
+                [
+                  "Counts read Jan 1, 2027",
+                  "",
+                  "read"
+                ]
+              ],
+              "byline": "Dec 27",
+              "refs": [
+                [
+                  "OpenSurgery",
+                  "https://www.opensurgery.com"
+                ],
+                [
+                  "HN thread",
+                  "https://news.ycombinator.com/item?id=51072218"
+                ]
+              ],
+              "tags": [
+                "Hacker News",
+                "Simulation"
+              ]
+            }
+          ]
+        },
+        {
+          "subhead": "Reddit",
+          "items": [
+            {
+              "title": "Sharpa Wave W01 dexterous hand next to a real hand",
+              "url": "https://www.reddit.com/r/robotics/comments/1ygs9u9/",
+              "body": "An <a href=\"https://www.reddit.com/r/robotics/\">r/robotics</a> <a href=\"https://www.reddit.com/r/robotics/comments/1ygs9u9/\">gallery</a> places the Sharpa Wave W01 dexterous hand next to a real human hand for scale. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-11/viral.html\">Dec 11 edition</a>)",
+              "badges": [
+                [
+                  "▲ 42 upvotes · 13 comments (Arctic Shift) (as published Dec 11)",
+                  "https://www.reddit.com/r/robotics/comments/1ygs9u9/",
+                  "rd"
+                ]
+              ],
+              "byline": "Dec 9 · Reddit",
+              "refs": [
+                [
+                  "Thread",
+                  "https://www.reddit.com/r/robotics/comments/1ygs9u9/"
+                ]
+              ],
+              "tags": [
+                "Reddit"
+              ]
+            },
+            {
+              "title": "Reddit debates armed robot dogs listed for sale",
+              "url": "https://www.reddit.com/r/robotics/comments/1yivoyr/",
+              "body": "<a href=\"https://www.reddit.com/r/robotics/comments/1yivoyr/\">An r/robotics thread</a> debated a listing for robot dogs armed with automatic shotguns. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-14/viral.html\">Dec 14 edition</a>)",
+              "badges": [
+                [
+                  "▲ 94 upvotes · 32 comments (Arctic Shift) (as published Dec 14)",
+                  "https://www.reddit.com/r/robotics/comments/1yivoyr/",
+                  "rd"
+                ]
+              ],
+              "byline": "Dec 11 · Reddit",
+              "refs": [
+                [
+                  "Thread",
+                  "https://www.reddit.com/r/robotics/comments/1yivoyr/"
+                ]
+              ],
+              "tags": [
+                "Reddit"
+              ]
+            },
+            {
+              "title": "Reddit: Genesis Forge — an open-source robot RL framework that runs on a laptop",
+              "url": "https://genesisforge.io/",
+              "body": "<a href=\"https://www.reddit.com/r/robotics/comments/1ymczrd/\">u/jngillick</a> spent a year building <a href=\"https://genesisforge.io/\">Genesis Forge</a>, an open-source robot RL framework that doesn't require a workstation NVIDIA GPU, topping r/robotics. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Dec 18 edition</a>)",
+              "badges": [],
+              "byline": "Dec 16",
+              "refs": [
+                [
+                  "Genesis Forge",
+                  "https://genesisforge.io/"
+                ],
+                [
+                  "r/robotics",
+                  "https://www.reddit.com/r/robotics/comments/1ymczrd/"
+                ]
+              ],
+              "tags": [
+                "Reddit"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cool Ideas & Concepts for Latent Worlds",
+      "items": [
+        {
+          "title": "Programmable driving world model vs. CARLA: same scenario, two engines",
+          "url": "https://x.com/HyunwookEE/status/2130297327709790651",
+          "body": "<a href=\"https://x.com/HyunwookEE\">@HyunwookEE</a> introduced Seoul Drive Model, a world model grounded in Seoul's real streets and traffic. Recreating one of its scenarios in <a href=\"https://carla.org/\">CARLA</a> or MetaDrive would show the strengths of each approach. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-09/viral.html\">Dec 9 edition</a>)",
+          "badges": [
+            [
+              "♥ 130 likes · 54,957 views on X · @HyunwookEE",
+              "https://x.com/HyunwookEE/status/2130297327709790651",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 8 · X",
+          "refs": [
+            [
+              "Post",
+              "https://x.com/HyunwookEE/status/2130297327709790651"
+            ]
+          ],
+          "tags": [
+            "X"
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2130295736546082816/img/IK4VluHiFzVPj4H7.jpg",
+          "img_alt": "Programmable driving world model vs. CARLA: same scenario, two engines"
+        },
+        {
+          "title": "MuJoCo vs Isaac Sim, side by side on the same task",
+          "url": "https://x.com/AlloyRobotics/status/2131449263930409284",
+          "body": "<a href=\"https://x.com/AlloyRobotics\">@AlloyRobotics</a> framed it as \"physics vs pixels\" (18 MB laptop install vs 50 GB RTX stack). A head-to-head video running one policy in both, inside the same Latent Worlds scene, would answer the question with footage. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-14/viral.html\">Dec 14 edition</a>)",
+          "badges": [
+            [
+              "♥ 517 likes · 28,655 views on X · @AlloyRobotics",
+              "https://x.com/AlloyRobotics/status/2131449263930409284",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 11 · X",
+          "refs": [
+            [
+              "Post",
+              "https://x.com/AlloyRobotics/status/2131449263930409284"
+            ]
+          ],
+          "tags": [
+            "X"
+          ],
+          "img": "https://pbs.twimg.com/ext_tw_video_thumb/2131449246788222976/pu/img/OdKBbKXHsycMyZxT.jpg",
+          "img_alt": "MuJoCo vs Isaac Sim, side by side on the same task"
+        },
+        {
+          "title": "Open-source Isaac Lab dexterous manipulation walkthrough with NVIDIA DexScale",
+          "url": "https://nvlabs.github.io/Dex",
+          "body": "NVIDIA's Dex team (<a href=\"https://x.com/Asif1253Asif\">@Asif1253Asif</a>) <a href=\"https://x.com/Asif1253Asif/status/2133348949675384941\">open-sourced DexScale</a> (<a href=\"https://nvlabs.github.io/Dex\">nvlabs.github.io/Dex</a>), their full infrastructure for training and deploying dexterous skills on <a href=\"https://github.com/isaac-sim/IsaacLab\">Isaac Lab</a>. DevRel angle: a clean zero-to-demo video porting a DexScale task into Latent Worlds. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Dec 18 edition</a>)",
+          "badges": [
+            [
+              "♥ 223 likes · 18,122 views on X · @Asif1253Asif",
+              "https://x.com/Asif1253Asif/status/2133348949675384941",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 16",
+          "refs": [
+            [
+              "NVIDIA Dex",
+              "https://nvlabs.github.io/Dex"
+            ],
+            [
+              "X thread",
+              "https://x.com/Asif1253Asif/status/2133348949675384941"
+            ]
+          ],
+          "tags": [
+            "Isaac Lab",
+            "DevRel"
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2133348921577701376/img/CGXlnQw39PW-o-Qm.jpg",
+          "img_alt": "NVIDIA DexScale on Isaac Lab"
+        },
+        {
+          "title": "Prompt-to-sim-to-3D-print: riding the Claude 3D Builds wave for Latent Worlds",
+          "url": "https://x.com/claudeai/status/2135497794446372898",
+          "body": "<a href=\"https://x.com/claudeai/status/2135497794446372898\">Claude 3D Builds</a> proved mainstream devs love 'describe it → test physics in simulation → build it.' <strong>Latent Worlds DevRel idea:</strong> take a Claude-generated 3D mechanism or gripper, import it into a Latent Worlds <a href=\"https://github.com/google-deepmind/mujoco\">MuJoCo</a>/Newton environment, and stress-test it with an actual manipulation policy — showing where toy browser physics ends and real robotics simulation begins. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-23/viral.html\">Dec 23 edition</a>)",
+          "badges": [
+            [
+              "♥ 23,140 likes · 3,153,093 views on X · @claudeai",
+              "https://x.com/claudeai/status/2135497794446372898",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 22 · X",
+          "refs": [
+            [
+              "@claudeai launch",
+              "https://x.com/claudeai/status/2135497794446372898"
+            ],
+            [
+              "Bart Slodyczka YouTube review",
+              "https://www.youtube.com/watch?v=IVl_aaBqCnU"
+            ]
+          ],
+          "tags": [
+            "DevRel Idea",
+            "Simulation"
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135496167093850113/img/x4hpRrGxVgDLpvDR.jpg",
+          "img_alt": "Claude 3D Builds geared unicorn simulation demo",
+          "caption": "Claude 3D Builds lets users test mechanisms in simulation before printing."
+        },
+        {
+          "title": "Wuji hand assembles a NIST task board after 2 hours of Newton sim training on one RTX 5090",
+          "url": "https://x.com/dontstopmirage/status/2137138561157656883",
+          "body": "<a href=\"https://x.com/dontstopmirage\">@dontstopmirage</a> <a href=\"https://x.com/dontstopmirage/status/2137138561157656883\">describes</a> a 5-finger Wuji hand on an i2rt YAM arm, trained entirely in Newton (the NVIDIA/DeepMind/Disney physics engine) on a single RTX 5090. <b>DevRel idea:</b> rebuild the NIST board as a Latent Worlds scene and stream a 'train a dexterous policy in an afternoon' tutorial. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-28/viral.html\">Dec 28 edition</a>)",
+          "badges": [
+            [
+              "♥ 17 likes · 2,030 views on X · @dontstopmirage",
+              "https://x.com/dontstopmirage/status/2137138561157656883",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 27 · X",
+          "refs": [
+            [
+              "X video",
+              "https://x.com/dontstopmirage/status/2137138561157656883"
+            ]
+          ],
+          "tags": [
+            "Newton",
+            "Dexterous hands"
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2137138512851800064/img/K4U4NDVaoGP1c4tx.jpg",
+          "img_alt": "Five-finger robot hand on a NIST task board",
+          "caption": "No human demos, no teleop — pure sim."
+        },
+        {
+          "title": "MuJoCo vs Isaac Sim vs Gazebo in one clip",
+          "url": "https://x.com/AlloyRobotics/status/2138515850592145547",
+          "body": "<a href=\"https://x.com/AlloyRobotics\">@AlloyRobotics</a> <a href=\"https://x.com/AlloyRobotics/status/2138515850592145547\">contrasted the three sims</a>: <a href=\"https://github.com/google-deepmind/mujoco\">MuJoCo</a> for fast contact physics on a laptop, <a href=\"https://github.com/isaac-sim/IsaacSim\">Isaac Sim</a> + <a href=\"https://github.com/isaac-sim/IsaacLab\">Isaac Lab</a> for ray-traced sensors and massively parallel GPU training, <a href=\"https://gazebosim.org/\">Gazebo</a> for ROS 2. <strong>DevRel idea:</strong> run the same task in each and show where a Latent Worlds environment slots in. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2027-01-01/viral.html\">Jan 1 edition</a>)",
+          "badges": [
+            [
+              "♥ 153 likes · 7,042 views on X · @AlloyRobotics",
+              "https://x.com/AlloyRobotics/status/2138515850592145547",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 31 · X",
+          "refs": [
+            [
+              "X post",
+              "https://x.com/AlloyRobotics/status/2138515850592145547"
+            ]
+          ],
+          "tags": [
+            "Simulation",
+            "Explainer"
+          ],
+          "img": "https://pbs.twimg.com/ext_tw_video_thumb/2138515762423705600/pu/img/1aVzU1gq4HtUe_kS.jpg",
+          "img_alt": "Side-by-side simulators",
+          "caption": "Idea: a Latent Worlds 'which sim when' explainer."
+        }
+      ],
+      "intro": "Content ideas drawn from what worked this month."
+    },
+    {
+      "heading": "Viral in Tech",
+      "items": [
+        {
+          "title": "NSA advises an immediate move to post-quantum cryptography",
+          "url": "https://news.ycombinator.com/item?id=50730738",
+          "body": "The <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">NSA advisory</a> led <a href=\"https://news.ycombinator.com/item?id=50730738\">Hacker News</a>; the <a href=\"https://x.com/AnthropicAI/status/2128328091781226844\">joint statement from eight companies</a> followed that evening, and Cloudflare, OpenSSH and WireGuard threads trailed it (<a href=\"https://news.ycombinator.com/item?id=50736464\">WireGuard</a>, <a href=\"https://www.openssh.org/pq.html\">OpenSSH</a>). (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-02/viral.html\">Dec 2 edition</a>)",
+          "badges": [
+            [
+              "▲ 2,785 HN points",
+              "https://news.ycombinator.com/item?id=50730738",
+              "hn"
+            ],
+            [
+              "♥ 88,299 likes · 51,446,353 views on X · @AnthropicAI",
+              "https://x.com/AnthropicAI/status/2128328091781226844",
+              "x"
+            ],
+            [
+              "▲ 477 HN points",
+              "https://news.ycombinator.com/item?id=50740554",
+              "hn"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 2 · Hacker News",
+          "refs": [
+            [
+              "HN thread",
+              "https://news.ycombinator.com/item?id=50730738"
+            ],
+            [
+              "NSA",
+              "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+            ],
+            [
+              "Joint statement",
+              "https://x.com/AnthropicAI/status/2128328091781226844"
+            ]
+          ],
+          "tags": [
+            "HN",
+            "X"
+          ]
+        },
+        {
+          "title": "Outside robotics: Qwen4-35B-A3B open weights land on Hugging Face",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "body": "The release came a day after Qwen4 showed up in Transformers and vLLM PRs (<a href=\"https://x.com/bebuu_ai/status/2128482563203412113\">the leak post</a>). It's a small MoE that runs locally, which makes it a candidate brain for on-device robot agents. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-04/viral.html\">Dec 4 edition</a>)",
+          "badges": [
+            [
+              "▲ 1,040 HN points",
+              "https://news.ycombinator.com/item?id=50755448",
+              "hn"
+            ],
+            [
+              "♥ 247 likes · 15,980 views on X · @bebuu_ai",
+              "https://x.com/bebuu_ai/status/2128482563203412113",
+              "x"
+            ],
+            [
+              "▲ 1,573 upvotes · 397 comments (as published Dec 4)",
+              "https://www.reddit.com/r/LocalLLaMA/comments/1ycc36w/qwenqwen435ba3b_hugging_face/",
+              "rd"
+            ],
+            [
+              "▲ 571 HN points",
+              "https://news.ycombinator.com/item?id=50747624",
+              "hn"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 3–4",
+          "refs": [
+            [
+              "Model card",
+              "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+            ],
+            [
+              "MiniMax-M4",
+              "https://github.com/MiniMax-AI/MiniMax-M4"
+            ],
+            [
+              "r/LocalLLaMA",
+              "https://www.reddit.com/r/LocalLLaMA/comments/1ycc36w/qwenqwen435ba3b_hugging_face/"
+            ]
+          ],
+          "tags": []
+        },
+        {
+          "title": "OpenAI releases GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "body": "OpenAI's launch post; <a href=\"https://news.ycombinator.com/item?id=50859326\">Artificial Analysis puts it 1 point behind Claude Fable 5.2 at ~4x lower cost per task</a> (523 points). (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-14/viral.html\">Dec 14 edition</a>)",
+          "badges": [
+            [
+              "▲ 1,782 HN points",
+              "https://news.ycombinator.com/item?id=50857431",
+              "hn"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 11",
+          "refs": [
+            [
+              "HN thread",
+              "https://news.ycombinator.com/item?id=50857431"
+            ],
+            [
+              "Source",
+              "https://openai.com/index/introducing-gpt-6-3-astra/"
+            ],
+            [
+              "Skydive",
+              "https://openai.com/index/meet-skydive/"
+            ]
+          ],
+          "tags": [
+            "Hacker News"
+          ]
+        },
+        {
+          "title": "SpaceX recovers both the Starship ship and Super Heavy booster from orbit",
+          "url": "https://x.com/elonmusk/status/2135465970013499459",
+          "body": "<a href=\"https://x.com/elonmusk\">@elonmusk</a> announced <a href=\"https://x.com/elonmusk/status/2135465970013499459\">the first complete orbital rocket recovery in history</a> — both Starship and Super Heavy booster recovered in good shape to be reflown — followed by his <a href=\"https://x.com/elonmusk/status/2135474433292898325\">'Catch as catch can' video</a>. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-23/viral.html\">Dec 23 edition</a>)",
+          "badges": [
+            [
+              "♥ 322,633 likes · 9,503,118 views on X · @elonmusk",
+              "https://x.com/elonmusk/status/2135465970013499459",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 22 · X",
+          "refs": [
+            [
+              "Announcement post",
+              "https://x.com/elonmusk/status/2135465970013499459"
+            ],
+            [
+              "Catch video",
+              "https://x.com/elonmusk/status/2135474433292898325"
+            ]
+          ],
+          "tags": [
+            "SpaceX",
+            "X",
+            "Viral"
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2135461960460242945/img/nUUAyMR4035AW6qJ.jpg",
+          "img_alt": "SpaceX Starship catch video frame posted by Elon Musk",
+          "caption": "'Catch as catch can' — 3.15M views on the catch clip alone."
+        },
+        {
+          "title": "Dutch court orders Meta to halt smart-glasses sales in the Netherlands",
+          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+          "body": "Three simultaneous HN front-page hits — <a href=\"https://news.ycombinator.com/item?id=51036197\">The Firewall's court-victory post</a>, <a href=\"https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/\">Reuters</a> (<a href=\"https://news.ycombinator.com/item?id=51036098\">772 pts, 1,062 comments</a>), and the <a href=\"https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602\">Amsterdam court ruling</a> (<a href=\"https://news.ycombinator.com/item?id=51036267\">577 pts</a>) — erupted after a Dutch judge ordered Meta to halt smart-glasses sales immediately. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-25/viral.html\">Dec 25 edition</a>)",
+          "badges": [],
+          "byline": "Dec 24",
+          "refs": [
+            [
+              "Reuters report",
+              "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+            ],
+            [
+              "HN discussion (1,062c)",
+              "https://news.ycombinator.com/item?id=51036098"
+            ],
+            [
+              "Court ruling",
+              "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602"
+            ],
+            [
+              "Open-source AI fight",
+              "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+            ]
+          ],
+          "tags": [
+            "HN",
+            "Wearables",
+            "Privacy"
+          ],
+          "stat": "1,200 + 772 pts · 1,062c"
+        },
+        {
+          "title": "Nano Banana 3",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "body": "Google announced its new image model <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\">Nano Banana 3</a> on the Google blog; developers discussed it on <a href=\"https://news.ycombinator.com/item?id=50810966\">Hacker News</a>. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-09/viral.html\">Dec 9 edition</a>)",
+          "badges": [
+            [
+              "▲ 1,318 HN points",
+              "https://news.ycombinator.com/item?id=50810966",
+              "hn"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 8",
+          "refs": [
+            [
+              "Source",
+              "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+            ],
+            [
+              "HN thread",
+              "https://news.ycombinator.com/item?id=50810966"
+            ]
+          ],
+          "tags": [
+            "Hacker News"
+          ]
+        }
+      ],
+      "intro": "Non-robotics tech that drew attention this month."
+    },
+    {
+      "heading": "Videos",
+      "items": [
+        {
+          "title": "Figure's humanoid opens \"the heaviest door on campus\", autonomously",
+          "url": "https://x.com/adcock_brett/status/2129294449184563449",
+          "body": "Figure founder <a href=\"https://x.com/adcock_brett\">@adcock_brett</a> posted <a href=\"https://x.com/adcock_brett/status/2129294449184563449\">an 8-second clip</a> of a humanoid pushing through a heavy door with no teleoperation. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-07/viral.html\">Dec 7 edition</a>)",
+          "badges": [
+            [
+              "♥ 3,959 likes · 326,526 views on X · @adcock_brett",
+              "https://x.com/adcock_brett/status/2129294449184563449",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 5 · X",
+          "refs": [
+            [
+              "Post",
+              "https://x.com/adcock_brett/status/2129294449184563449"
+            ]
+          ],
+          "tags": [
+            "X"
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2129294412295634944/img/BCAf80z1W46tS1NV.jpg",
+          "img_alt": "Figure opens the heaviest door on campus",
+          "caption": "Via @adcock_brett"
+        },
+        {
+          "title": "\"Look, something's down there\": a real-time Gaussian splat scene in three.js",
+          "url": "https://x.com/shanef3d/status/2128947322759561479",
+          "body": "<a href=\"https://x.com/shanef3d\">@shanef3d</a> shared <a href=\"https://x.com/shanef3d/status/2128947322759561479\">a 15-second video</a> of a real-time Gaussian splat scene in <a href=\"https://threejs.org/\">three.js</a>. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-07/viral.html\">Dec 7 edition</a>)",
+          "badges": [
+            [
+              "♥ 418 likes · 87,322 views on X · @shanef3d",
+              "https://x.com/shanef3d/status/2128947322759561479",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 4 · X",
+          "refs": [
+            [
+              "Post",
+              "https://x.com/shanef3d/status/2128947322759561479"
+            ]
+          ],
+          "tags": [
+            "X"
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2128947100381503489/img/0PDrnzOOUD1K7TcG.jpg",
+          "img_alt": "\"Look, something's down there\": a real-time Gaussian splat scene in three.js",
+          "caption": "Via @shanef3d"
+        },
+        {
+          "title": "NVIDIA DexScale: open-source dexterous manipulation on Isaac Lab",
+          "url": "https://x.com/Asif1253Asif/status/2133348949675384941",
+          "body": "1:21 walkthrough from <a href=\"https://x.com/Asif1253Asif\">@Asif1253Asif</a> showing <a href=\"https://nvlabs.github.io/Dex\">NVIDIA Dex's</a> open-source scaling framework in action. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-18/viral.html\">Dec 18 edition</a>)",
+          "badges": [
+            [
+              "♥ 223 likes · 18,122 views on X · @Asif1253Asif",
+              "https://x.com/Asif1253Asif/status/2133348949675384941",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 16 · X",
+          "refs": [
+            [
+              "Watch on X",
+              "https://x.com/Asif1253Asif/status/2133348949675384941"
+            ]
+          ],
+          "tags": [
+            "X"
+          ]
+        },
+        {
+          "title": "NVIDIA SuperSONIC — 3:05 launch reel & 9:27 uncut multi-floor stair-climbing run",
+          "url": "https://x.com/zhengyiluo/status/2133984763841241525",
+          "body": "Watch <a href=\"https://x.com/zhengyiluo/status/2133984763841241525\">@zhengyiluo's 3:05 launch overview</a> for the architecture, then jump to <a href=\"https://x.com/TheHumanoidHub/status/2134020367346008374\">@TheHumanoidHub's uncut 9:27 video</a> to see the $13.5K Unitree G1 make four bin trips and climb two flights of stairs autonomously. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-21/viral.html\">Dec 21 edition</a>)",
+          "badges": [
+            [
+              "♥ 1,481 likes · 260,176 views on X · @zhengyiluo",
+              "https://x.com/zhengyiluo/status/2133984763841241525",
+              "x"
+            ],
+            [
+              "♥ 968 likes · 73,794 views on X · @DrJimFan",
+              "https://x.com/DrJimFan/status/2134010475092566277",
+              "x"
+            ],
+            [
+              "Counts read Jan 1, 2027",
+              "",
+              "read"
+            ]
+          ],
+          "byline": "Dec 18 · X",
+          "refs": [
+            [
+              "Launch reel (3:05)",
+              "https://x.com/zhengyiluo/status/2133984763841241525"
+            ],
+            [
+              "Uncut run (9:27)",
+              "https://x.com/TheHumanoidHub/status/2134020367346008374"
+            ],
+            [
+              "Jim Fan quote",
+              "https://x.com/DrJimFan/status/2134010475092566277"
+            ]
+          ],
+          "tags": [
+            "Video",
+            "Humanoids",
+            "NVIDIA"
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2133983432481112064/img/k6a3N6qOPuTBv34I.jpg",
+          "img_alt": "NVIDIA SuperSONIC humanoid launch video"
+        },
+        {
+          "title": "Robotifying a Tentacle the Way Otto Octavius Would",
+          "url": "https://www.youtube.com/watch?v=DxTJcRtASQY",
+          "body": "<a href=\"https://www.youtube.com/watch?v=DxTJcRtASQY\">the. Amazing, PhD</a> builds a robotic tentacle (28:03). (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-28/viral.html\">Dec 28 edition</a>)",
+          "badges": [
+            [
+              "17,590 views (as published Jan 1)",
+              "https://www.youtube.com/watch?v=DxTJcRtASQY",
+              "yt"
+            ]
+          ],
+          "byline": "Dec 25 · YouTube",
+          "refs": [
+            [
+              "YouTube",
+              "https://www.youtube.com/watch?v=DxTJcRtASQY"
+            ]
+          ],
+          "tags": [
+            "Maker"
+          ],
+          "img": "https://img.youtube.com/vi/DxTJcRtASQY/hqdefault.jpg",
+          "img_alt": "Robotic tentacle build",
+          "caption": "A Doc Ock-style tentacle build."
+        },
+        {
+          "title": "1X | 2026 Update",
+          "url": "https://www.youtube.com/watch?v=Y7LqSzkysgQ",
+          "body": "<a href=\"https://www.1x.tech/\">1X</a> published <a href=\"https://www.youtube.com/watch?v=Y7LqSzkysgQ\">its year-end update</a> (1:22), covering NEO deliveries and tendon reliability. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-30/viral.html\">Dec 30 edition</a>)",
+          "badges": [
+            [
+              "26,936 views (as published Jan 1)",
+              "https://www.youtube.com/watch?v=Y7LqSzkysgQ",
+              "yt"
+            ]
+          ],
+          "byline": "Dec 30 · YouTube",
+          "refs": [
+            [
+              "YouTube",
+              "https://www.youtube.com/watch?v=Y7LqSzkysgQ"
+            ]
+          ],
+          "tags": [
+            "Humanoids"
+          ]
+        },
+        {
+          "title": "Optimus Soccer Match",
+          "url": "https://www.youtube.com/watch?v=KdCq9suNQmk",
+          "body": "<a href=\"https://www.tesla.com/AI\">Tesla</a> posted <a href=\"https://www.youtube.com/watch?v=KdCq9suNQmk\">the full 3:05 soccer match</a> between two Optimus Gen 3 robots. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2027-01-01/viral.html\">Jan 1 edition</a>)",
+          "badges": [
+            [
+              "442,482 views (as published Jan 1)",
+              "https://www.youtube.com/watch?v=KdCq9suNQmk",
+              "yt"
+            ]
+          ],
+          "byline": "Dec 31 · YouTube",
+          "refs": [
+            [
+              "YouTube",
+              "https://www.youtube.com/watch?v=KdCq9suNQmk"
+            ]
+          ],
+          "tags": [
+            "Humanoids"
+          ]
+        }
+      ]
+    }
+  ],
+  "footer": "Compiled Jan 1, 2027 for Latent Worlds DevRel from this site's December 2026 daily and weekly editions, the Dec 30–31 stories in the Jan 1, 2027 edition, and a further search across X, arXiv, Hugging Face, GitHub, Hacker News, YouTube, Reddit, LinkedIn and news sites. X, GitHub, Hugging Face and Hacker News counts are lifetime counts read Jan 1, 2027; YouTube and Reddit counts that could not be refreshed are labeled with their earlier date. Company and author performance claims are as reported."
+}
