@@ -1,0 +1,556 @@
+{
+ "kind": "news",
+ "date": "2027-01-01",
+ "date_label": "Friday, January 1, 2027",
+ "title": "Physical AI News Daily — Jan 1, 2027",
+ "description": "Tesla shows Optimus Gen 3 playing soccer autonomously; Pudu raises ~US$150M at a $2B+ valuation; Manifold AI becomes a unicorn; Waymo pauses LA and SF for the storm; JD.com plans 100,000 remote robot operators. $0 in verified closed USD funding (Pudu’s round is stated as approximate).",
+ "og_image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-optimus-gen-3-soccer-1000x600.jpg",
+ "top3_heading": "Top 3 headlines",
+ "top3": [
+  {
+   "title": "Tesla shows Optimus Gen 3: autonomous soccer, couch-carrying and shelf-stocking, no teleop",
+   "url": "https://x.com/Tesla/status/2138675713834365309",
+   "body": "<a href=\"https://x.com/Tesla/status/2138675713834365309\">Tesla</a> posted Optimus Gen 3 on Dec 31 in a 159-second video it says is fully autonomous with no teleoperation, running only on the robot’s cameras and onboard AI compute; it followed with an <a href=\"https://x.com/Tesla/status/2138683271575994818\">uncut three-minute one-on-one soccer match</a> between two units (<a href=\"https://www.youtube.com/watch?v=KdCq9suNQmk\">YouTube</a>). Other clips show robots carrying a couch, stocking shelves and working on Cybercabs (<a href=\"https://www.notateslaapp.com/news/5282/tesla-unveils-optimus-3-playing-soccer-on-its-own-video\">Not a Tesla App</a>; <a href=\"https://www.teslarati.com/tesla-optimus-gen-3-autonomous/\">Teslarati</a>; <a href=\"https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/\">Forbes</a>). Tesla’s <a href=\"https://x.com/Tesla/status/2138741568387600579\">2026 recap post</a> lists the Optimus line at Fremont as fully commissioned.",
+   "refs": [
+    [
+     "Tesla on X",
+     "https://x.com/Tesla/status/2138675713834365309"
+    ],
+    [
+     "Soccer match",
+     "https://x.com/Tesla/status/2138683271575994818"
+    ],
+    [
+     "YouTube",
+     "https://www.youtube.com/watch?v=KdCq9suNQmk"
+    ],
+    [
+     "Teslarati",
+     "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/"
+    ]
+   ],
+   "badges": [
+    [
+     "94K likes",
+     "https://x.com/Tesla/status/2138675713834365309",
+     "x"
+    ]
+   ],
+   "meta": "Dec 31 · X / YouTube / Web"
+  },
+  {
+   "title": "Pudu Robotics raises about US$150M at a valuation above US$2B",
+   "url": "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html",
+   "body": "Shenzhen-based <a href=\"https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html\">Pudu Robotics</a> said on Dec 30 it secured approximately US$150 million in a new round, lifting its post-money valuation above US$2 billion. The money goes to new products, manufacturing expansion, R&D, supply chain and global operations. Pudu says it has shipped more than 150,000 robots across six product lines, from service delivery and commercial cleaning to general embodied AI and home lawn care, in over 100 countries and regions (<a href=\"https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html\">PR Newswire</a>). Investors were not named in the release.",
+   "refs": [
+    [
+     "PR Newswire",
+     "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html"
+    ]
+   ],
+   "badges": [],
+   "meta": "Dec 30 · Web"
+  },
+  {
+   "title": "Waymo pulls its robotaxis from Los Angeles and San Francisco as an atmospheric river hits",
+   "url": "https://www.latimes.com/business/story/2026-12-30/waymo-suspends-los-angeles-service-ahead-of-severe-weather",
+   "body": "<a href=\"https://www.latimes.com/business/story/2026-12-30/waymo-suspends-los-angeles-service-ahead-of-severe-weather\">Waymo</a> suspended Los Angeles service early Dec 30 ahead of an atmospheric-river storm, after pausing San Francisco earlier in the week — the second weather pause in San Francisco since November. It will evaluate restarting both markets on Friday (Jan 1) based on road conditions, forecasts and landslide risk, leaving no Waymo rides in its two largest California markets on New Year’s Eve (<a href=\"https://www.latimes.com/business/story/2026-12-30/waymo-suspends-los-angeles-service-ahead-of-severe-weather\">LA Times</a>; <a href=\"https://www.sfchronicle.com/sf/article/waymo-no-service-new-years-eve-22604724.php\">SF Chronicle</a>).",
+   "refs": [
+    [
+     "LA Times",
+     "https://www.latimes.com/business/story/2026-12-30/waymo-suspends-los-angeles-service-ahead-of-severe-weather"
+    ],
+    [
+     "SF Chronicle",
+     "https://www.sfchronicle.com/sf/article/waymo-no-service-new-years-eve-22604724.php"
+    ]
+   ],
+   "badges": [],
+   "meta": "Dec 30–31 · Web"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Funding",
+   "items": [
+    {
+     "title": "Pudu Robotics secures about US$150M; post-money valuation tops US$2B",
+     "url": "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html",
+     "img": "https://mmx.prnewswire.com/media/MS2059380/20261230074217EST_image_1.jpg?id=OA3146362&p=facebook",
+     "img_alt": "Pudu Robotics robots",
+     "caption": "Pudu Robotics (via PR Newswire).",
+     "body": "Shenzhen-based <a href=\"https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html\">Pudu Robotics</a> said on Dec 30 it secured approximately US$150 million in a new round, lifting its post-money valuation above US$2 billion. The money goes to new products, manufacturing expansion, R&D, supply chain and global operations. Pudu says it has shipped more than 150,000 robots across six product lines, from service delivery and commercial cleaning to general embodied AI and home lawn care, in over 100 countries and regions (<a href=\"https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html\">PR Newswire</a>). Investors were not named in the release.",
+     "badges": [
+      "Web"
+     ],
+     "stat": "~US$150M · >US$2B valuation · 150K+ robots shipped",
+     "byline": "Dec 30 · PR Newswire",
+     "refs": [
+      [
+       "PR Newswire",
+       "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html"
+      ]
+     ],
+     "tags": [
+      "Pudu",
+      "Service robots"
+     ]
+    },
+    {
+     "title": "Manifold AI (流形空间) closes an A1 round of more than 300 million yuan at a valuation above $1B",
+     "url": "https://therobotdaily.com/manifold-ai-300-million-yuan-a1-1-billion-valuation-world-models",
+     "img": "https://therobotdaily.com/og-manifold-ai-300-million-yuan-a1-1-billion-valuation-world-models.jpg",
+     "img_alt": "Manifold AI",
+     "caption": "Via The Robot Daily.",
+     "body": "Beijing world-model startup <a href=\"https://therobotdaily.com/manifold-ai-300-million-yuan-a1-1-billion-valuation-world-models\">Manifold AI</a>, founded in 2025, announced an A1 round of more than RMB 300 million (about $45M), taking cumulative funding past RMB 1 billion and its valuation above $1 billion. New backers include the Zhongguancun Science City Fund, the Beijing Information Industry Fund, the Beijing AI Fund and an unnamed listed company; existing investors Innoangel, Jinqiu, Cowin Capital and Delta Capital added more. The money scales its physical-intelligence models (WorldScape, PhyCoder) (<a href=\"https://news.qq.com/rain/a/20261231A0AY2A00\">CR Capital/华兴资本 announcement</a>; <a href=\"https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzuqw8862607.shtml\">Sina Finance</a>; <a href=\"https://therobotdaily.com/manifold-ai-300-million-yuan-a1-1-billion-valuation-world-models\">The Robot Daily</a>).",
+     "badges": [
+      "Web"
+     ],
+     "stat": ">RMB 300M A1 · >$1B valuation",
+     "byline": "Dec 31 · 华兴资本 / Sina / The Robot Daily",
+     "refs": [
+      [
+       "华兴资本 (QQ News)",
+       "https://news.qq.com/rain/a/20261231A0AY2A00"
+      ],
+      [
+       "Sina Finance",
+       "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzuqw8862607.shtml"
+      ],
+      [
+       "The Robot Daily",
+       "https://therobotdaily.com/manifold-ai-300-million-yuan-a1-1-billion-valuation-world-models"
+      ]
+     ],
+     "tags": [
+      "Manifold AI",
+      "World models"
+     ]
+    },
+    {
+     "title": "Joint-module maker Tiger Robot (钛虎机器人) raises nearly 1 billion yuan across several rounds",
+     "url": "https://news.qq.com/rain/a/20261231A04M4000",
+     "img": "https://ventureburn.com/wp-content/uploads/2026/12/internal_upload_yFsQQy8jSAu_FgbRxBdqUQ.jpg",
+     "img_alt": "Tiger Robot joint modules",
+     "caption": "Via Ventureburn.",
+     "body": "<a href=\"https://news.qq.com/rain/a/20261231A04M4000\">Tiger Robot</a>, which makes integrated joint modules for humanoids and also builds arms and full humanoids, has completed several consecutive rounds totaling nearly RMB 1 billion, 36Kr’s hardware desk reported on Dec 31. Backers include Lingang Sci-Tech VC, Guotai Junan VC, Kyland Technology, Hangzhou Capital and Yuhang State-owned Investment, with Matrix Partners China and SenseTime Guoxiang following on. Funds go to R&D, production and delivery capacity (<a href=\"https://news.qq.com/rain/a/20261231A04M4000\">36Kr via QQ News</a>; <a href=\"https://ventureburn.com/tiger-robot-raises-150-million-scale-humanoid-joint-module-output/\">Ventureburn</a>).",
+     "badges": [
+      "Web"
+     ],
+     "stat": "~RMB 1B across multiple rounds",
+     "byline": "Dec 31 · 36Kr",
+     "refs": [
+      [
+       "36Kr",
+       "https://news.qq.com/rain/a/20261231A04M4000"
+      ],
+      [
+       "Ventureburn",
+       "https://ventureburn.com/tiger-robot-raises-150-million-scale-humanoid-joint-module-output/"
+      ]
+     ],
+     "tags": [
+      "Components",
+      "Humanoids"
+     ]
+    },
+    {
+     "title": "Taiwan drone maker AerosoarX (凌霄航太) gets NT$500M from its largest shareholder",
+     "url": "https://www.taiwannews.com.tw/news/6495144",
+     "img": "https://sg-imgs.dealroom.co/7b5c040b0ec543ed6bb1f3d5cd9ab4f3.jpeg?cs=origin&w=1200&h=630&fit=crop&crop=faces%2Ccenter&q=85",
+     "img_alt": "AerosoarX drones",
+     "caption": "Via Dealroom.",
+     "body": "<a href=\"https://www.cna.com.tw/news/newsworld/20261230n025.aspx\">AerosoarX</a>, founded in April, said on Dec 30 that largest shareholder UC Capital is injecting NT$500 million (about US$15.1M), raising paid-in capital from NT$300M to NT$800M. It already exports FPV drones to the US, is in Phase 2 of the Pentagon’s Drone Dominance Program with partner Rajant, and plans overseas FPV production in Q1 2027 (<a href=\"https://www.cna.com.tw/news/newsworld/20261230n025.aspx\">CNA</a>; <a href=\"https://www.taiwannews.com.tw/news/6495144\">Taiwan News</a>).",
+     "badges": [
+      "Web"
+     ],
+     "stat": "NT$500M (~US$15.1M)",
+     "byline": "Dec 30 · CNA / Taiwan News",
+     "refs": [
+      [
+       "CNA",
+       "https://www.cna.com.tw/news/newsworld/20261230n025.aspx"
+      ],
+      [
+       "Taiwan News",
+       "https://www.taiwannews.com.tw/news/6495144"
+      ]
+     ],
+     "tags": [
+      "Drones",
+      "Defense"
+     ]
+    },
+    {
+     "title": "Robotics data startup Rerun reportedly raises SEK 380M, per Swedish filings",
+     "url": "https://dealroom.co/news/185724-rerun-raises-36m-series-a-for-robotics-data-valued-at-185m/",
+     "img": "https://sg-imgs.dealroom.co/a85655e55afd5dd07ee275b024a1e215.jpeg?cs=origin&w=1200&h=630&fit=crop&crop=faces%2Ccenter&q=85",
+     "img_alt": "Rerun",
+     "caption": "Via Dealroom.",
+     "body": "Stockholm’s <a href=\"https://dealroom.co/news/185724-rerun-raises-36m-series-a-for-robotics-data-valued-at-185m/\">Rerun</a>, whose open-core tools log and replay camera and sensor data from robots, AVs and drones, appears to have raised SEK 380 million (about $36M) in a Series A at a SEK 1.7 billion valuation, according to filings with Sweden’s Bolagsverket; Spark Capital is reported as the likely lead. Rerun has not confirmed the round (<a href=\"https://dealroom.co/news/185724-rerun-raises-36m-series-a-for-robotics-data-valued-at-185m/\">Dealroom</a>; <a href=\"https://euis.eu/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/\">EU-Startups via EUIS</a>).",
+     "badges": [
+      "Web"
+     ],
+     "stat": "SEK 380M · SEK 1.7B valuation (reported)",
+     "byline": "Dec 30 · Dealroom / EU-Startups",
+     "refs": [
+      [
+       "Dealroom",
+       "https://dealroom.co/news/185724-rerun-raises-36m-series-a-for-robotics-data-valued-at-185m/"
+      ],
+      [
+       "EUIS",
+       "https://euis.eu/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/"
+      ]
+     ],
+     "tags": [
+      "Data",
+      "Tooling"
+     ]
+    }
+   ],
+   "ledger": {
+    "heading": "Funding ledger · Dec 30, 2026 – Jan 1, 2027",
+    "rows": [
+     {
+      "company": "Pudu Robotics",
+      "company_url": "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html",
+      "location": "Shenzhen, China",
+      "location_url": "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html",
+      "what": "Commercial service, cleaning and embodied robots",
+      "amount": "~US$150M",
+      "stage": "New round (unspecified)",
+      "status": "Closed · Dec 30",
+      "counted": "No (stated as approximate)",
+      "investors": "Not disclosed",
+      "source": "PR Newswire",
+      "source_url": "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html"
+     },
+     {
+      "company": "Manifold AI (流形空间)",
+      "company_url": "https://therobotdaily.com/manifold-ai-300-million-yuan-a1-1-billion-valuation-world-models",
+      "location": "Beijing, China",
+      "location_url": "https://therobotdaily.com/manifold-ai-300-million-yuan-a1-1-billion-valuation-world-models",
+      "what": "World models for robot brains",
+      "amount": ">RMB 300M (~$45M)",
+      "stage": "A1",
+      "status": "Closed · Dec 31",
+      "counted": "No (RMB-denominated, “more than”)",
+      "investors": "Zhongguancun Science City Fund, Beijing Information Industry Fund, Beijing AI Fund, a listed company; Innoangel, Jinqiu, Cowin, Delta Capital",
+      "source": "华兴资本 / Sina",
+      "source_url": "https://news.qq.com/rain/a/20261231A0AY2A00"
+     },
+     {
+      "company": "Tiger Robot (钛虎机器人)",
+      "company_url": "https://news.qq.com/rain/a/20261231A04M4000",
+      "location": "China",
+      "location_url": "https://news.qq.com/rain/a/20261231A04M4000",
+      "what": "Integrated joint modules for humanoids",
+      "amount": "Nearly RMB 1B (cumulative)",
+      "stage": "Multiple rounds",
+      "status": "Closed · reported Dec 31",
+      "counted": "No (RMB-denominated, multi-round)",
+      "investors": "Lingang Sci-Tech VC, Guotai Junan VC, Kyland, Hangzhou Capital, Yuhang State-owned Investment, Matrix Partners China, SenseTime Guoxiang and others",
+      "source": "36Kr",
+      "source_url": "https://news.qq.com/rain/a/20261231A04M4000"
+     },
+     {
+      "company": "AerosoarX (凌霄航太)",
+      "company_url": "https://www.cna.com.tw/news/newsworld/20261230n025.aspx",
+      "location": "Taiwan",
+      "location_url": "https://www.taiwannews.com.tw/news/6495144",
+      "what": "FPV and AI drones",
+      "amount": "NT$500M (~US$15.1M)",
+      "stage": "Capital increase",
+      "status": "Announced · Dec 30",
+      "counted": "No (TWD-denominated)",
+      "investors": "UC Capital (largest shareholder)",
+      "source": "CNA / Taiwan News",
+      "source_url": "https://www.cna.com.tw/news/newsworld/20261230n025.aspx"
+     },
+     {
+      "company": "Rerun",
+      "company_url": "https://dealroom.co/news/185724-rerun-raises-36m-series-a-for-robotics-data-valued-at-185m/",
+      "location": "Stockholm, Sweden",
+      "location_url": "https://dealroom.co/news/185724-rerun-raises-36m-series-a-for-robotics-data-valued-at-185m/",
+      "what": "Data logging and replay for robotics",
+      "amount": "SEK 380M (~$36M)",
+      "stage": "Series A",
+      "status": "Reported via filings · Dec 30",
+      "counted": "No (reported only, SEK)",
+      "investors": "Spark Capital (reported likely lead)",
+      "source": "Dealroom",
+      "source_url": "https://dealroom.co/news/185724-rerun-raises-36m-series-a-for-robotics-data-valued-at-185m/"
+     },
+     {
+      "company": "ShadowAI (影身智能)",
+      "company_url": "https://www.163.com/dy/article/LFFKB6KQ0511D2LM.html",
+      "location": "China",
+      "location_url": "https://www.163.com/dy/article/LFFKB6KQ0511D2LM.html",
+      "what": "4D world models and embodied robots for factories",
+      "amount": "Several hundred million yuan (3 rounds)",
+      "stage": "Through A+",
+      "status": "Closed · reported Dec 31",
+      "counted": "No (undisclosed RMB)",
+      "investors": "Leads: Xiaochi Capital, Wenzhi Capital, Shuimu Ventures",
+      "source": "DoNews via NetEase / Cyzone",
+      "source_url": "https://www.163.com/dy/article/LFFKB6KQ0511D2LM.html"
+     }
+    ],
+    "total": "Period total: $0 in verified, closed rounds disclosed in USD. Excluded: Pudu Robotics’ ~US$150M (the company states it only as approximate), Manifold AI’s >RMB 300M A1, Tiger Robot’s ~RMB 1B across several rounds, AerosoarX’s NT$500M, Rerun’s SEK 380M (reported from filings, unconfirmed) and ShadowAI’s undisclosed RMB rounds."
+   }
+  },
+  {
+   "heading": "Autonomous Vehicles",
+   "items": [
+    {
+     "title": "Waymo pauses Los Angeles and San Francisco service through the New Year’s storm",
+     "url": "https://www.latimes.com/business/story/2026-12-30/waymo-suspends-los-angeles-service-ahead-of-severe-weather",
+     "img": "https://ca-times.brightspotcdn.com/dims4/default/7359218/2147483647/strip/true/crop/5793x3041+0+410/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F00%2F80%2F4a98ba08451c8d2031d6e42b2636%2F1521856-me-waymo-taxis01-gxc.jpg",
+     "img_alt": "Waymo robotaxi in Los Angeles",
+     "caption": "Waymo in downtown LA (LA Times).",
+     "body": "<a href=\"https://www.latimes.com/business/story/2026-12-30/waymo-suspends-los-angeles-service-ahead-of-severe-weather\">Waymo</a> suspended Los Angeles service early Dec 30 ahead of an atmospheric-river storm, after pausing San Francisco earlier in the week — the second weather pause in San Francisco since November. It will evaluate restarting both markets on Friday (Jan 1) based on road conditions, forecasts and landslide risk, leaving no Waymo rides in its two largest California markets on New Year’s Eve (<a href=\"https://www.latimes.com/business/story/2026-12-30/waymo-suspends-los-angeles-service-ahead-of-severe-weather\">LA Times</a>; <a href=\"https://www.sfchronicle.com/sf/article/waymo-no-service-new-years-eve-22604724.php\">SF Chronicle</a>).",
+     "badges": [
+      "Web"
+     ],
+     "stat": "2 largest CA markets paused",
+     "byline": "Dec 30–31 · LA Times / SF Chronicle",
+     "refs": [
+      [
+       "LA Times",
+       "https://www.latimes.com/business/story/2026-12-30/waymo-suspends-los-angeles-service-ahead-of-severe-weather"
+      ],
+      [
+       "SF Chronicle",
+       "https://www.sfchronicle.com/sf/article/waymo-no-service-new-years-eve-22604724.php"
+      ]
+     ],
+     "tags": [
+      "Waymo",
+      "Robotaxi"
+     ]
+    },
+    {
+     "title": "Tesla’s robotaxi fleet passes 20.8 million autonomous miles as it closes out 2026",
+     "url": "https://www.tesla.com/robotaxi/safety",
+     "body": "Tesla’s <a href=\"https://www.tesla.com/robotaxi/safety\">Robotaxi Safety Report</a> showed 20,803,563 miles driven autonomously on Dec 31, up from the 19 million mark noted in our Dec 28 edition. Its <a href=\"https://x.com/Tesla/status/2138741568387600579\">“This was our 2026” post</a> (10K+ likes) recaps unsupervised rides starting in Austin in January, the first production Cybercab in February and FSD v15.2’s Tap to Park and Grok voice control.",
+     "badges": [
+      "X",
+      "Web"
+     ],
+     "stat": "20.8M autonomous miles",
+     "byline": "Dec 31 · Tesla",
+     "refs": [
+      [
+       "Tesla safety report",
+       "https://www.tesla.com/robotaxi/safety"
+      ],
+      [
+       "Tesla on X",
+       "https://x.com/Tesla/status/2138741568387600579"
+      ]
+     ],
+     "tags": [
+      "Tesla",
+      "Robotaxi"
+     ]
+    },
+    {
+     "title": "Uber and Lyft head for their worst years since 2022 as robotaxi fears weigh",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/uber-lyft-suffer-worst-years-161938822.html",
+     "img": "https://s.yimg.com/lo/mysterio/api/cef4b3c9e43c8e97e17d244368c65536f00946cd0fd68c5f1f9d72fd2021e8c9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2F5cfcf715a8c820be819bdff5a4574838.jpg",
+     "img_alt": "Uber",
+     "caption": "Via Bloomberg / Yahoo Finance.",
+     "body": "Shares of Uber and Lyft are down 29% and 21% year-to-date, on track for their steepest annual declines since 2022, as investors weigh the threat from autonomous ride-hailing, Bloomberg reported on Dec 30 (<a href=\"https://finance.yahoo.com/markets/stocks/articles/uber-lyft-suffer-worst-years-161938822.html\">Bloomberg via Yahoo Finance</a>).",
+     "badges": [
+      "Web"
+     ],
+     "stat": "Uber −29% · Lyft −21% YTD",
+     "byline": "Dec 30 · Bloomberg",
+     "refs": [
+      [
+       "Bloomberg / Yahoo Finance",
+       "https://finance.yahoo.com/markets/stocks/articles/uber-lyft-suffer-worst-years-161938822.html"
+      ]
+     ],
+     "tags": [
+      "Ride-hailing",
+      "Markets"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Robotics Labs",
+   "items": [
+    {
+     "title": "Tesla debuts Optimus Gen 3 with autonomous soccer and factory clips",
+     "url": "https://x.com/Tesla/status/2138675713834365309",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2138675508095152128/img/iGItSQDo5zX4ulAl.jpg",
+     "img_alt": "Tesla Optimus Gen 3",
+     "caption": "Optimus Gen 3 video (Tesla on X).",
+     "body": "<a href=\"https://x.com/Tesla/status/2138675713834365309\">Tesla</a> posted Optimus Gen 3 on Dec 31 in a 159-second video it says is fully autonomous with no teleoperation, running only on the robot’s cameras and onboard AI compute; it followed with an <a href=\"https://x.com/Tesla/status/2138683271575994818\">uncut three-minute one-on-one soccer match</a> between two units (<a href=\"https://www.youtube.com/watch?v=KdCq9suNQmk\">YouTube</a>). Other clips show robots carrying a couch, stocking shelves and working on Cybercabs (<a href=\"https://www.notateslaapp.com/news/5282/tesla-unveils-optimus-3-playing-soccer-on-its-own-video\">Not a Tesla App</a>; <a href=\"https://www.teslarati.com/tesla-optimus-gen-3-autonomous/\">Teslarati</a>; <a href=\"https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/\">Forbes</a>). Tesla’s <a href=\"https://x.com/Tesla/status/2138741568387600579\">2026 recap post</a> lists the Optimus line at Fremont as fully commissioned.",
+     "badges": [
+      [
+       "94K likes",
+       "https://x.com/Tesla/status/2138675713834365309",
+       "x"
+      ],
+      [
+       "18.7M views",
+       "https://x.com/Tesla/status/2138675713834365309",
+       "x"
+      ]
+     ],
+     "stat": "159-second video · 3-minute uncut match",
+     "byline": "Dec 31 · Tesla / Teslarati",
+     "refs": [
+      [
+       "Tesla on X",
+       "https://x.com/Tesla/status/2138675713834365309"
+      ],
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=KdCq9suNQmk"
+      ],
+      [
+       "Not a Tesla App",
+       "https://www.notateslaapp.com/news/5282/tesla-unveils-optimus-3-playing-soccer-on-its-own-video"
+      ],
+      [
+       "Forbes",
+       "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/"
+      ]
+     ],
+     "tags": [
+      "Tesla",
+      "Humanoids"
+     ]
+    },
+    {
+     "title": "Clone Robotics says Torso 4, its muscle-actuated bimanual platform, is hardware-ready",
+     "url": "https://x.com/clonerobotics/status/2138663907380367735",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2138663807945674752/img/P4VXl5l5B1dz7KSp.jpg",
+     "img_alt": "Clone Robotics Torso 4",
+     "caption": "Torso 4 (Clone Robotics on X).",
+     "body": "<a href=\"https://x.com/clonerobotics/status/2138663907380367735\">Clone Robotics</a> said on Dec 31 that Torso 4, its first bimanual manipulation platform with full observability, is hardware-ready — its first controllable, simulatable and repeatable muscle-actuated android. Clone says it covers every degree of freedom from the hand and wrist through the shoulder, scapula and spine, with muscles at human-level strength and valves rated for human-level speed (<a href=\"https://x.com/clonerobotics/status/2138677170566582558\">Clone on X</a>).",
+     "badges": [
+      [
+       "830 likes",
+       "https://x.com/clonerobotics/status/2138663907380367735",
+       "x"
+      ]
+     ],
+     "stat": "Full-body DoF from fingers to spine",
+     "byline": "Dec 31 · X",
+     "refs": [
+      [
+       "Clone on X",
+       "https://x.com/clonerobotics/status/2138663907380367735"
+      ],
+      [
+       "Specs thread",
+       "https://x.com/clonerobotics/status/2138677170566582558"
+      ]
+     ],
+     "tags": [
+      "Clone",
+      "Manipulation"
+     ]
+    },
+    {
+     "title": "JD.com plans to train 100,000 engineers to run robots remotely from a global control center",
+     "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+     "img": "https://storage.ghost.io/c/ee/75/ee752601-b00a-4462-8adc-9ba02679db9f/content/images/2026/12/2026-12-29-jd-suqian-operations-centres-press-1.png",
+     "img_alt": "JD Suqian operations centre",
+     "caption": "JD operations centre in Suqian (via HeavyTech Asia).",
+     "body": "<a href=\"https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/\">JD.com</a> CEO Sandy Xu said on Dec 29 the company will train 100,000 engineers within five years to monitor, dispatch and diagnose robots remotely from a new global control center in Suqian, Jiangsu, covering 100 countries. JD plans to buy 3 million robots, 1 million driverless vehicles and 100,000 drones over five years (<a href=\"https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/\">HeavyTech Asia</a>; <a href=\"https://news.ycombinator.com/item?id=51119503\">Hacker News, 102 points</a>).",
+     "badges": [
+      [
+       "102 points",
+       "https://news.ycombinator.com/item?id=51119503",
+       "hn"
+      ]
+     ],
+     "stat": "100K remote operators · 3M robots planned",
+     "byline": "Dec 29–30 · HeavyTech Asia / HN",
+     "refs": [
+      [
+       "HeavyTech Asia",
+       "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/"
+      ],
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=51119503"
+      ]
+     ],
+     "tags": [
+      "JD.com",
+      "Logistics"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Policy, Defense & Security",
+   "items": [
+    {
+     "title": "U.S. nuclear-weapons sites test lasers and microwaves against drones",
+     "url": "https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b",
+     "img": "https://www.gadgetreview.com/wp-content/uploads/U.S.-Nuclear-Sites-Are-Testing-Lasers-Against-Drones.-Theres-a-Catch.jpg",
+     "img_alt": "Counter-drone laser",
+     "caption": "Via Gadget Review.",
+     "body": "The National Nuclear Security Administration is arming weapons-testing sites and nuclear truck convoys with lasers and high-powered microwaves to counter drones, <a href=\"https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b\">The Wall Street Journal</a> reported on Dec 31. The Pentagon’s AARO counted 50 drone reports near U.S. nuclear infrastructure in fiscal 2025, up from 18 a year earlier (<a href=\"https://x.com/DroneXL1/status/2138666798773895310\">DroneXL summary</a>); sources say fog and rain blunt laser performance (<a href=\"https://www.gadgetreview.com/the-nnsa-is-testing-lasers-and-high-powered-microwaves-to-defend-u-s-nuclear-sites-from-drones-but-sources-say-fog-and-rain-blunt-laser-performance\">Gadget Review</a>).",
+     "badges": [
+      "Web",
+      "X"
+     ],
+     "stat": "50 drone reports in FY2025 (vs 18)",
+     "byline": "Dec 31 · WSJ",
+     "refs": [
+      [
+       "WSJ",
+       "https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b"
+      ],
+      [
+       "Gadget Review",
+       "https://www.gadgetreview.com/the-nnsa-is-testing-lasers-and-high-powered-microwaves-to-defend-u-s-nuclear-sites-from-drones-but-sources-say-fog-and-rain-blunt-laser-performance"
+      ]
+     ],
+     "tags": [
+      "Counter-drone",
+      "U.S."
+     ]
+    },
+    {
+     "title": "Israel’s MOD and Rafael complete an upgraded Iron Dome test built on wartime lessons",
+     "url": "https://x.com/Israel_MOD/status/2138567669951385925",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2138567621859475456/img/00SmnN-xPyI9LLA1.jpg",
+     "img_alt": "Iron Dome test",
+     "caption": "Israel MOD test video (X).",
+     "body": "<a href=\"https://x.com/Israel_MOD/status/2138567669951385925\">Israel’s Ministry of Defense</a> said on Dec 31 that its Missile Defense Organization and Rafael completed a test of an enhanced Iron Dome incorporating lessons from the war, simulating current and future threats including drones, missiles and rockets.",
+     "badges": [
+      [
+       "111K views",
+       "https://x.com/Israel_MOD/status/2138567669951385925",
+       "x"
+      ]
+     ],
+     "stat": "Drones, missiles and rockets simulated",
+     "byline": "Dec 31 · X",
+     "refs": [
+      [
+       "Israel MOD on X",
+       "https://x.com/Israel_MOD/status/2138567669951385925"
+      ]
+     ],
+     "tags": [
+      "Air defense",
+      "Israel"
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Jan 1, 2027, ~2:10 AM ET, covering Dec 30, 2026 – Jan 1, 2027. Checked X, YouTube, Hacker News and the web (press wires, trade and national press, Chinese and Taiwanese outlets); the Reddit archive returned an error and LinkedIn was not searched separately for this holiday-window edition. Items already in the Dec 28 and Dec 30 editions (Robbyant, 1X NEO, AgiBot NORA, Waymo Pennsylvania, UNMANND) were left out, and Xiaomi-Robotics-2 is covered in the Research paper. Rerun’s round is based on press reports of Swedish filings and is unconfirmed; no figures here come only from newsletters."
+}

@@ -1,0 +1,963 @@
+{
+ "kind": "chronicle",
+ "date": "2027-01-01",
+ "date_label": "Friday, January 1, 2027",
+ "title": "The Physical AI Chronicle — Week of December 28, 2026",
+ "description": "The week of Dec 28: Ant’s Robbyant closes a 6B-yuan Series A, Tesla shows Optimus Gen 3, 1X ships the first NEO humanoids, Pudu raises ~US$150M, Waymo wins Pennsylvania, and Japan puts ¥1.2T into physical AI. $20M in verified closed USD funding.",
+ "og_image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-optimus-gen-3-soccer-1000x600.jpg",
+ "lede": "<strong>The week in funding and industry news (Fri Dec 25 – Fri Jan 1):</strong> a year-end week led by Robbyant’s RMB 6 billion Series A, Pudu Robotics’ ~US$150M round and Manifold AI’s unicorn A1; Tesla’s Optimus Gen 3 reveal and 1X’s first NEO deliveries; Waymo’s Pennsylvania approval and storm pauses in California; and Japan’s ¥1.2 trillion physical-AI budget. Daily editions this week: <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-28/news.html\">Mon Dec 28</a>, <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-30/news.html\">Wed Dec 30</a> and <a href=\"https://babtuna.github.io/physical-ai-roundups/2027-01-01/news.html\">Fri Jan 1</a>.",
+ "top3_heading": "The week's biggest stories",
+ "top3": [
+  {
+   "title": "Ant Group’s Robbyant closes a 6 billion yuan Series A, one of China’s largest physical-AI rounds",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round",
+   "body": "<a href=\"https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round\">Robbyant</a> (蚂蚁灵波), the embodied-AI company spun out of Ant Group, said on Dec 29 it closed a 6 billion yuan Series A, its first outside round, from more than 20 strategic and financial investors (<a href=\"https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/\">Reuters</a>). The money goes to its embodied-native foundation models and commercial deployment. People familiar with the deal named China Telecom’s AI fund, Apple supplier Lens Technology and the Beijing Robotics Fund among backers, with Ant continuing to invest (<a href=\"https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round\">SCMP</a>; <a href=\"https://companies.caixin.com/2026-12-29/102520279.html\">Caixin</a>). USD conversions differ: <a href=\"https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/\">$840M</a> (Reuters) vs <a href=\"https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round\">$896.2M</a> (SCMP).",
+   "refs": [
+    [
+     "Reuters",
+     "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/"
+    ],
+    [
+     "SCMP",
+     "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round"
+    ],
+    [
+     "Caixin",
+     "https://companies.caixin.com/2026-12-29/102520279.html"
+    ]
+   ],
+   "badges": [],
+   "meta": "Dec 29 · Web"
+  },
+  {
+   "title": "Tesla shows Optimus Gen 3: autonomous soccer, couch-carrying and shelf-stocking, no teleop",
+   "url": "https://x.com/Tesla/status/2138675713834365309",
+   "body": "<a href=\"https://x.com/Tesla/status/2138675713834365309\">Tesla</a> posted Optimus Gen 3 on Dec 31 in a 159-second video it says is fully autonomous with no teleoperation, running only on the robot’s cameras and onboard AI compute; it followed with an <a href=\"https://x.com/Tesla/status/2138683271575994818\">uncut three-minute one-on-one soccer match</a> between two units (<a href=\"https://www.youtube.com/watch?v=KdCq9suNQmk\">YouTube</a>). Other clips show robots carrying a couch, stocking shelves and working on Cybercabs (<a href=\"https://www.notateslaapp.com/news/5282/tesla-unveils-optimus-3-playing-soccer-on-its-own-video\">Not a Tesla App</a>; <a href=\"https://www.teslarati.com/tesla-optimus-gen-3-autonomous/\">Teslarati</a>; <a href=\"https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/\">Forbes</a>). Tesla’s <a href=\"https://x.com/Tesla/status/2138741568387600579\">2026 recap post</a> lists the Optimus line at Fremont as fully commissioned.",
+   "refs": [
+    [
+     "Tesla on X",
+     "https://x.com/Tesla/status/2138675713834365309"
+    ],
+    [
+     "Soccer match",
+     "https://x.com/Tesla/status/2138683271575994818"
+    ],
+    [
+     "YouTube",
+     "https://www.youtube.com/watch?v=KdCq9suNQmk"
+    ],
+    [
+     "Teslarati",
+     "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/"
+    ]
+   ],
+   "badges": [
+    [
+     "94K likes",
+     "https://x.com/Tesla/status/2138675713834365309",
+     "x"
+    ]
+   ],
+   "meta": "Dec 31 · X / YouTube / Web"
+  },
+  {
+   "title": "1X ships the first NEO humanoids to pre-order holders, two days before its deadline",
+   "url": "https://www.1x.tech/discover/1x-delivery-update",
+   "body": "<a href=\"https://www.1x.tech/discover/1x-delivery-update\">1X</a> says NEO deliveries began in 2026 with friends and family of the team who hold pre-orders in the San Francisco Bay Area; developers follow from 2027, then everyone else, with a Los Angeles service center planned (<a href=\"https://www.1x.tech/discover/1x-delivery-update\">1X delivery update</a>; <a href=\"https://x.com/1x_tech/status/2137967623778582989\">1X on X</a>). CEO Bernt Børnich made the year-end deadline with two days to spare; 1X says NEO now ships without teleoperation in the core product, running an AI world model on an Nvidia Thor computer, though task success still varies (<a href=\"https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/\">Forbes</a>).",
+   "refs": [
+    [
+     "1X",
+     "https://www.1x.tech/discover/1x-delivery-update"
+    ],
+    [
+     "1X on X",
+     "https://x.com/1x_tech/status/2137967623778582989"
+    ],
+    [
+     "Forbes",
+     "https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/"
+    ]
+   ],
+   "badges": [],
+   "meta": "Dec 29 · Web / X"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Funding",
+   "items": [
+    {
+     "title": "Robbyant closes a 6 billion yuan Series A for embodied foundation models",
+     "url": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round",
+     "img": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/29/01230fb7-6b10-4c0b-b919-2d2ea2e9bb14_70f262a3.jpg?itok=EqBZCW5Y&v=1798520170",
+     "img_alt": "Robbyant humanoid robot",
+     "caption": "Robbyant robot (via SCMP).",
+     "body": "<a href=\"https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round\">Robbyant</a> (蚂蚁灵波), the embodied-AI company spun out of Ant Group, said on Dec 29 it closed a 6 billion yuan Series A, its first outside round, from more than 20 strategic and financial investors (<a href=\"https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/\">Reuters</a>). The money goes to its embodied-native foundation models and commercial deployment. People familiar with the deal named China Telecom’s AI fund, Apple supplier Lens Technology and the Beijing Robotics Fund among backers, with Ant continuing to invest (<a href=\"https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round\">SCMP</a>; <a href=\"https://companies.caixin.com/2026-12-29/102520279.html\">Caixin</a>). USD conversions differ: <a href=\"https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/\">$840M</a> (Reuters) vs <a href=\"https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round\">$896.2M</a> (SCMP).",
+     "badges": [
+      "Web"
+     ],
+     "stat": "RMB 6B · Series A · 20+ investors",
+     "byline": "Dec 29 · Reuters / SCMP / Caixin",
+     "refs": [
+      [
+       "Reuters",
+       "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/"
+      ],
+      [
+       "SCMP",
+       "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round"
+      ],
+      [
+       "Caixin",
+       "https://companies.caixin.com/2026-12-29/102520279.html"
+      ]
+     ],
+     "tags": [
+      "Funding",
+      "China",
+      "Humanoids"
+     ]
+    },
+    {
+     "title": "Pudu Robotics secures about US$150M; post-money valuation tops US$2B",
+     "url": "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html",
+     "img": "https://mmx.prnewswire.com/media/MS2059380/20261230074217EST_image_1.jpg?id=OA3146362&p=facebook",
+     "img_alt": "Pudu Robotics robots",
+     "caption": "Pudu Robotics (via PR Newswire).",
+     "body": "Shenzhen-based <a href=\"https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html\">Pudu Robotics</a> said on Dec 30 it secured approximately US$150 million in a new round, lifting its post-money valuation above US$2 billion. The money goes to new products, manufacturing expansion, R&D, supply chain and global operations. Pudu says it has shipped more than 150,000 robots across six product lines, from service delivery and commercial cleaning to general embodied AI and home lawn care, in over 100 countries and regions (<a href=\"https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html\">PR Newswire</a>). Investors were not named in the release.",
+     "badges": [
+      "Web"
+     ],
+     "stat": "~US$150M · >US$2B valuation · 150K+ robots shipped",
+     "byline": "Dec 30 · PR Newswire",
+     "refs": [
+      [
+       "PR Newswire",
+       "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html"
+      ]
+     ],
+     "tags": [
+      "Pudu",
+      "Service robots"
+     ]
+    },
+    {
+     "title": "Manifold AI (流形空间) closes an A1 round of more than 300 million yuan at a valuation above $1B",
+     "url": "https://therobotdaily.com/manifold-ai-300-million-yuan-a1-1-billion-valuation-world-models",
+     "img": "https://therobotdaily.com/og-manifold-ai-300-million-yuan-a1-1-billion-valuation-world-models.jpg",
+     "img_alt": "Manifold AI",
+     "caption": "Via The Robot Daily.",
+     "body": "Beijing world-model startup <a href=\"https://therobotdaily.com/manifold-ai-300-million-yuan-a1-1-billion-valuation-world-models\">Manifold AI</a>, founded in 2025, announced an A1 round of more than RMB 300 million (about $45M), taking cumulative funding past RMB 1 billion and its valuation above $1 billion. New backers include the Zhongguancun Science City Fund, the Beijing Information Industry Fund, the Beijing AI Fund and an unnamed listed company; existing investors Innoangel, Jinqiu, Cowin Capital and Delta Capital added more. The money scales its physical-intelligence models (WorldScape, PhyCoder) (<a href=\"https://news.qq.com/rain/a/20261231A0AY2A00\">CR Capital/华兴资本 announcement</a>; <a href=\"https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzuqw8862607.shtml\">Sina Finance</a>; <a href=\"https://therobotdaily.com/manifold-ai-300-million-yuan-a1-1-billion-valuation-world-models\">The Robot Daily</a>).",
+     "badges": [
+      "Web"
+     ],
+     "stat": ">RMB 300M A1 · >$1B valuation",
+     "byline": "Dec 31 · 华兴资本 / Sina / The Robot Daily",
+     "refs": [
+      [
+       "华兴资本 (QQ News)",
+       "https://news.qq.com/rain/a/20261231A0AY2A00"
+      ],
+      [
+       "Sina Finance",
+       "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzuqw8862607.shtml"
+      ],
+      [
+       "The Robot Daily",
+       "https://therobotdaily.com/manifold-ai-300-million-yuan-a1-1-billion-valuation-world-models"
+      ]
+     ],
+     "tags": [
+      "Manifold AI",
+      "World models"
+     ]
+    },
+    {
+     "title": "Aniai raises a $15M Series A from DI Dongil and enters mass production of its robot grill",
+     "url": "https://www.prnewswire.com/news-releases/aniai-raises-15m-in-series-a-round-to-scale-robot-grills-and-automation-to-us-foodservice-kitchens-in-a-flat-top-footprint-302974906.html",
+     "img": "https://i.ytimg.com/vi/zY6x6jCatmY/hqdefault.jpg",
+     "img_alt": "Aniai Alpha Grill",
+     "caption": "Aniai Alpha Grill (YouTube thumbnail via PR Newswire).",
+     "body": "New York-based <a href=\"https://www.prnewswire.com/news-releases/aniai-raises-15m-in-series-a-round-to-scale-robot-grills-and-automation-to-us-foodservice-kitchens-in-a-flat-top-footprint-302974906.html\">Aniai</a> said on Dec 28 it raised $15M in a Series A from South Korean manufacturer DI Dongil, bringing total funding to about $34M. A joint venture, DI Robotics, makes DI Dongil its manufacturing partner on a supply chain built to scale to 10,000 units a year; the stackable Alpha Grill sits on an existing chef base like a flat-top (<a href=\"https://www.prnewswire.com/news-releases/aniai-raises-15m-in-series-a-round-to-scale-robot-grills-and-automation-to-us-foodservice-kitchens-in-a-flat-top-footprint-302974906.html\">PR Newswire</a>; <a href=\"https://technode.global/2026/12/21/di-dong-il-15m-aniai-cooking-robots/\">TechNode Global</a>; <a href=\"https://www.youtube.com/watch?v=zY6x6jCatmY\">video</a>).",
+     "badges": [
+      "Web",
+      "YouTube"
+     ],
+     "stat": "$15M Series A · ~$34M total",
+     "byline": "Dec 28 · PR Newswire",
+     "refs": [
+      [
+       "PR Newswire",
+       "https://www.prnewswire.com/news-releases/aniai-raises-15m-in-series-a-round-to-scale-robot-grills-and-automation-to-us-foodservice-kitchens-in-a-flat-top-footprint-302974906.html"
+      ],
+      [
+       "TechNode Global",
+       "https://technode.global/2026/12/21/di-dong-il-15m-aniai-cooking-robots/"
+      ]
+     ],
+     "tags": [
+      "Funding",
+      "Food robotics"
+     ]
+    },
+    {
+     "title": "UNMANND raises a $5M seed led by Accel for its FURY counter-drone interceptor",
+     "url": "https://www.thehindubusinessline.com/markets/defencetech-startup-unmannd-raises-5-million-in-seed-funding-led-by-accel-and-speciale-invest/article71864515.ece",
+     "img": "https://growthlist.co/wp-content/uploads/2026/12/soldier-carrying-counter-drone-interceptor-1024x683.jpg",
+     "img_alt": "Counter-drone interceptor",
+     "caption": "Illustrative image (via Growth List).",
+     "body": "Bengaluru defence-tech startup <a href=\"https://www.thehindubusinessline.com/markets/defencetech-startup-unmannd-raises-5-million-in-seed-funding-led-by-accel-and-speciale-invest/article71864515.ece\">UNMANND</a> raised $5M in seed funding led by Accel with Speciale Invest, both existing backers, to take its FURY drone-hunting interceptor from proof of concept to customers in India and abroad (<a href=\"https://www.thehindubusinessline.com/markets/defencetech-startup-unmannd-raises-5-million-in-seed-funding-led-by-accel-and-speciale-invest/article71864515.ece\">BusinessLine</a>; <a href=\"https://economictimes.indiatimes.com/tech/startups/defence-tech-startup-unmannd-raises-5-million-in-seed-round-led-by-accel/articleshow/137104869.cms\">Economic Times</a>). Regulatory filings reported on Dec 15 put the round at ₹47.65 crore (<a href=\"https://growthlist.co/unmannd-5m-seed-accel-fury-counter-drone-interceptor/\">Growth List</a>).",
+     "badges": [
+      "Web"
+     ],
+     "stat": "$5M seed · ~$7M total",
+     "byline": "Dec 28 · BusinessLine / ET",
+     "refs": [
+      [
+       "BusinessLine",
+       "https://www.thehindubusinessline.com/markets/defencetech-startup-unmannd-raises-5-million-in-seed-funding-led-by-accel-and-speciale-invest/article71864515.ece"
+      ],
+      [
+       "Economic Times",
+       "https://economictimes.indiatimes.com/tech/startups/defence-tech-startup-unmannd-raises-5-million-in-seed-round-led-by-accel/articleshow/137104869.cms"
+      ],
+      [
+       "Growth List",
+       "https://growthlist.co/unmannd-5m-seed-accel-fury-counter-drone-interceptor/"
+      ]
+     ],
+     "tags": [
+      "Funding",
+      "Defense",
+      "Drones"
+     ]
+    },
+    {
+     "title": "Joint-module maker Tiger Robot (钛虎机器人) raises nearly 1 billion yuan across several rounds",
+     "url": "https://news.qq.com/rain/a/20261231A04M4000",
+     "img": "https://ventureburn.com/wp-content/uploads/2026/12/internal_upload_yFsQQy8jSAu_FgbRxBdqUQ.jpg",
+     "img_alt": "Tiger Robot joint modules",
+     "caption": "Via Ventureburn.",
+     "body": "<a href=\"https://news.qq.com/rain/a/20261231A04M4000\">Tiger Robot</a>, which makes integrated joint modules for humanoids and also builds arms and full humanoids, has completed several consecutive rounds totaling nearly RMB 1 billion, 36Kr’s hardware desk reported on Dec 31. Backers include Lingang Sci-Tech VC, Guotai Junan VC, Kyland Technology, Hangzhou Capital and Yuhang State-owned Investment, with Matrix Partners China and SenseTime Guoxiang following on. Funds go to R&D, production and delivery capacity (<a href=\"https://news.qq.com/rain/a/20261231A04M4000\">36Kr via QQ News</a>; <a href=\"https://ventureburn.com/tiger-robot-raises-150-million-scale-humanoid-joint-module-output/\">Ventureburn</a>).",
+     "badges": [
+      "Web"
+     ],
+     "stat": "~RMB 1B across multiple rounds",
+     "byline": "Dec 31 · 36Kr",
+     "refs": [
+      [
+       "36Kr",
+       "https://news.qq.com/rain/a/20261231A04M4000"
+      ],
+      [
+       "Ventureburn",
+       "https://ventureburn.com/tiger-robot-raises-150-million-scale-humanoid-joint-module-output/"
+      ]
+     ],
+     "tags": [
+      "Components",
+      "Humanoids"
+     ]
+    }
+   ],
+   "ledger": {
+    "heading": "Weekly funding ledger, Dec 25 – Jan 1",
+    "rows": [
+     {
+      "company": "Sakana AI",
+      "company_url": "https://theailandscape.com/news/sakana-ai-japan-22-billion-yen-physical-ai-models/",
+      "location": "Tokyo, Japan",
+      "location_url": "https://theailandscape.com/news/sakana-ai-japan-22-billion-yen-physical-ai-models/",
+      "what": "Physical-AI and agent foundation models",
+      "amount": "Up to ¥22B (~$136M)",
+      "stage": "Government R&D award (NEDO/METI)",
+      "status": "Selected · Dec 25",
+      "counted": "No (government ceiling, non-USD)",
+      "investors": "NEDO / METI",
+      "source": "The AI Landscape",
+      "source_url": "https://theailandscape.com/news/sakana-ai-japan-22-billion-yen-physical-ai-models/"
+     },
+     {
+      "company": "Inspire Robots (因时科技)",
+      "company_url": "https://www.inspire-robots.com/",
+      "location": "Beijing, China",
+      "location_url": "https://zhidx.com/p/624097.html",
+      "what": "Dexterous robot hands & micro servo actuators",
+      "amount": "Several hundred million RMB",
+      "stage": "Series C3",
+      "status": "Closed · Dec 25 (amount undisclosed)",
+      "counted": "No (undisclosed, RMB)",
+      "investors": "China Internet Investment Fund, CICC Capital (co-leads); Changjiang Capital; Shenzhen Capital Group; Qiming",
+      "source": "Zhidx",
+      "source_url": "https://zhidx.com/p/624097.html"
+     },
+     {
+      "company": "Moke Robotics (莫刻机器人)",
+      "company_url": "https://news.qq.com/rain/a/20261225A0CFLG00",
+      "location": "Beijing, China",
+      "location_url": "https://news.qq.com/rain/a/20261225A0CFLG00",
+      "what": "Embodied foundation model",
+      "amount": "Several hundred million RMB",
+      "stage": "Angel+",
+      "status": "Closed · Dec 25 (amount undisclosed)",
+      "counted": "No (undisclosed, RMB)",
+      "investors": "CDB Capital, Zhongguancun Science City fund, Qianhai FoF, Monolith and others",
+      "source": "STAR Market Daily",
+      "source_url": "https://news.qq.com/rain/a/20261225A0CFLG00"
+     },
+     {
+      "company": "实感智能",
+      "company_url": "https://98ch.com/article/beyond-power-completed-financing-several-hundred-yuan-b.html",
+      "location": "China",
+      "location_url": "https://98ch.com/article/beyond-power-completed-financing-several-hundred-yuan-b.html",
+      "what": "Spatial physical-AI perception",
+      "amount": "RMB 30M",
+      "stage": "Angel",
+      "status": "Closed · week of Dec 26",
+      "counted": "No (RMB; newsletter-only)",
+      "investors": "XTX Technology (芯天下, lead)",
+      "source": "98出海 weekly (newsletter)",
+      "source_url": "https://98ch.com/article/beyond-power-completed-financing-several-hundred-yuan-b.html"
+     },
+     {
+      "company": "Hangzhou Huazhang Xingzhi Embodied Intelligence Fund",
+      "company_url": "https://phemex.com/news/article/hangzhou-scitech-innovation-group-launches-rmb-2-billion-embodied-intelligence-fund-107811",
+      "location": "Hangzhou, China",
+      "location_url": "https://phemex.com/news/article/hangzhou-scitech-innovation-group-launches-rmb-2-billion-embodied-intelligence-fund-107811",
+      "what": "State-backed embodied-AI investment fund",
+      "amount": "~RMB 2B",
+      "stage": "Fund formation",
+      "status": "Registered · Dec 28",
+      "counted": "No (fund, not a round)",
+      "investors": "Hangzhou Sci-Tech Innovation Group",
+      "source": "Phemex News",
+      "source_url": "https://phemex.com/news/article/hangzhou-scitech-innovation-group-launches-rmb-2-billion-embodied-intelligence-fund-107811"
+     },
+     {
+      "company": "Robbyant (蚂蚁灵波)",
+      "company_url": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round",
+      "location": "Shanghai, China",
+      "location_url": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round",
+      "what": "Embodied-native foundation models, humanoids",
+      "amount": "RMB 6B (~$840M–$896M)",
+      "stage": "Series A",
+      "status": "Closed · Dec 29",
+      "counted": "No (RMB-denominated)",
+      "investors": "20+ strategic and financial, reportedly incl. China Telecom AI fund, Lens Technology, Beijing Robotics Fund, Ant Group",
+      "source": "Reuters / SCMP",
+      "source_url": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/"
+     },
+     {
+      "company": "Aniai",
+      "company_url": "https://www.prnewswire.com/news-releases/aniai-raises-15m-in-series-a-round-to-scale-robot-grills-and-automation-to-us-foodservice-kitchens-in-a-flat-top-footprint-302974906.html",
+      "location": "New York, US",
+      "location_url": "https://www.prnewswire.com/news-releases/aniai-raises-15m-in-series-a-round-to-scale-robot-grills-and-automation-to-us-foodservice-kitchens-in-a-flat-top-footprint-302974906.html",
+      "what": "Robot grills for foodservice kitchens",
+      "amount": "$15M",
+      "stage": "Series A",
+      "status": "Closed · Dec 28",
+      "counted": "Yes",
+      "investors": "DI Dongil",
+      "source": "PR Newswire",
+      "source_url": "https://www.prnewswire.com/news-releases/aniai-raises-15m-in-series-a-round-to-scale-robot-grills-and-automation-to-us-foodservice-kitchens-in-a-flat-top-footprint-302974906.html"
+     },
+     {
+      "company": "UNMANND",
+      "company_url": "https://www.thehindubusinessline.com/markets/defencetech-startup-unmannd-raises-5-million-in-seed-funding-led-by-accel-and-speciale-invest/article71864515.ece",
+      "location": "Bengaluru, India",
+      "location_url": "https://www.thehindubusinessline.com/markets/defencetech-startup-unmannd-raises-5-million-in-seed-funding-led-by-accel-and-speciale-invest/article71864515.ece",
+      "what": "Counter-drone interceptor drones",
+      "amount": "$5M (₹47.65 cr)",
+      "stage": "Seed",
+      "status": "Closed · Dec 28",
+      "counted": "Yes",
+      "investors": "Accel (lead), Speciale Invest",
+      "source": "BusinessLine",
+      "source_url": "https://www.thehindubusinessline.com/markets/defencetech-startup-unmannd-raises-5-million-in-seed-funding-led-by-accel-and-speciale-invest/article71864515.ece"
+     },
+     {
+      "company": "Qianjue Tech (千诀科技)",
+      "company_url": "https://www.163.com/dy/article/LFCR87CD05198NMR.html",
+      "location": "China",
+      "location_url": "https://www.163.com/dy/article/LFCR87CD05198NMR.html",
+      "what": "General robot brain / predictive world model",
+      "amount": "Several hundred million RMB",
+      "stage": "B1",
+      "status": "Closed · Dec 30",
+      "counted": "No (undisclosed, RMB)",
+      "investors": "宁创投, 钟山科创基金, 英诺基金",
+      "source": "Wallstreetcn",
+      "source_url": "https://www.163.com/dy/article/LFCR87CD05198NMR.html"
+     },
+     {
+      "company": "Boundary.AI (边界智控)",
+      "company_url": "https://news.qq.com/rain/a/20261229A0IUQL00",
+      "location": "China",
+      "location_url": "https://news.qq.com/rain/a/20261229A0IUQL00",
+      "what": "eVTOL flight-control systems",
+      "amount": ">RMB 100M (~$14.9M per Dealroom)",
+      "stage": "B+",
+      "status": "Closed · Dec 29",
+      "counted": "No (RMB, approximate)",
+      "investors": "杭实集团 / Hangzhou low-altitude co. (lead), Shenzhen EHang-Oriental fund, 前海弘晖",
+      "source": "NBD / Tencent News",
+      "source_url": "https://news.qq.com/rain/a/20261229A0IUQL00"
+     },
+     {
+      "company": "Pudu Robotics",
+      "company_url": "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html",
+      "location": "Shenzhen, China",
+      "location_url": "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html",
+      "what": "Commercial service, cleaning and embodied robots",
+      "amount": "~US$150M",
+      "stage": "New round (unspecified)",
+      "status": "Closed · Dec 30",
+      "counted": "No (stated as approximate)",
+      "investors": "Not disclosed",
+      "source": "PR Newswire",
+      "source_url": "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html"
+     },
+     {
+      "company": "Manifold AI (流形空间)",
+      "company_url": "https://therobotdaily.com/manifold-ai-300-million-yuan-a1-1-billion-valuation-world-models",
+      "location": "Beijing, China",
+      "location_url": "https://therobotdaily.com/manifold-ai-300-million-yuan-a1-1-billion-valuation-world-models",
+      "what": "World models for robot brains",
+      "amount": ">RMB 300M (~$45M)",
+      "stage": "A1",
+      "status": "Closed · Dec 31",
+      "counted": "No (RMB-denominated, “more than”)",
+      "investors": "Zhongguancun Science City Fund, Beijing Information Industry Fund, Beijing AI Fund, a listed company; Innoangel, Jinqiu, Cowin, Delta Capital",
+      "source": "华兴资本 / Sina",
+      "source_url": "https://news.qq.com/rain/a/20261231A0AY2A00"
+     },
+     {
+      "company": "Tiger Robot (钛虎机器人)",
+      "company_url": "https://news.qq.com/rain/a/20261231A04M4000",
+      "location": "China",
+      "location_url": "https://news.qq.com/rain/a/20261231A04M4000",
+      "what": "Integrated joint modules for humanoids",
+      "amount": "Nearly RMB 1B (cumulative)",
+      "stage": "Multiple rounds",
+      "status": "Closed · reported Dec 31",
+      "counted": "No (RMB-denominated, multi-round)",
+      "investors": "Lingang Sci-Tech VC, Guotai Junan VC, Kyland, Hangzhou Capital, Yuhang State-owned Investment, Matrix Partners China, SenseTime Guoxiang and others",
+      "source": "36Kr",
+      "source_url": "https://news.qq.com/rain/a/20261231A04M4000"
+     },
+     {
+      "company": "AerosoarX (凌霄航太)",
+      "company_url": "https://www.cna.com.tw/news/newsworld/20261230n025.aspx",
+      "location": "Taiwan",
+      "location_url": "https://www.taiwannews.com.tw/news/6495144",
+      "what": "FPV and AI drones",
+      "amount": "NT$500M (~US$15.1M)",
+      "stage": "Capital increase",
+      "status": "Announced · Dec 30",
+      "counted": "No (TWD-denominated)",
+      "investors": "UC Capital (largest shareholder)",
+      "source": "CNA / Taiwan News",
+      "source_url": "https://www.cna.com.tw/news/newsworld/20261230n025.aspx"
+     },
+     {
+      "company": "Rerun",
+      "company_url": "https://dealroom.co/news/185724-rerun-raises-36m-series-a-for-robotics-data-valued-at-185m/",
+      "location": "Stockholm, Sweden",
+      "location_url": "https://dealroom.co/news/185724-rerun-raises-36m-series-a-for-robotics-data-valued-at-185m/",
+      "what": "Data logging and replay for robotics",
+      "amount": "SEK 380M (~$36M)",
+      "stage": "Series A",
+      "status": "Reported via filings · Dec 30",
+      "counted": "No (reported only, SEK)",
+      "investors": "Spark Capital (reported likely lead)",
+      "source": "Dealroom",
+      "source_url": "https://dealroom.co/news/185724-rerun-raises-36m-series-a-for-robotics-data-valued-at-185m/"
+     },
+     {
+      "company": "ShadowAI (影身智能)",
+      "company_url": "https://www.163.com/dy/article/LFFKB6KQ0511D2LM.html",
+      "location": "China",
+      "location_url": "https://www.163.com/dy/article/LFFKB6KQ0511D2LM.html",
+      "what": "4D world models and embodied robots for factories",
+      "amount": "Several hundred million yuan (3 rounds)",
+      "stage": "Through A+",
+      "status": "Closed · reported Dec 31",
+      "counted": "No (undisclosed RMB)",
+      "investors": "Leads: Xiaochi Capital, Wenzhi Capital, Shuimu Ventures",
+      "source": "DoNews via NetEase / Cyzone",
+      "source_url": "https://www.163.com/dy/article/LFFKB6KQ0511D2LM.html"
+     }
+    ],
+    "total": "Weekly total: $20M in verified, closed rounds disclosed in USD across 2 rounds (Aniai $15M, UNMANND $5M), drawn from the Mon Dec 28 ($0), Wed Dec 30 ($20M) and Fri Jan 1 ($0) News Daily editions. Not counted: Pudu Robotics’ ~US$150M (stated as approximate), non-USD rounds (Robbyant RMB 6B, Manifold AI >RMB 300M, Tiger Robot ~RMB 1B, AerosoarX NT$500M, Rerun SEK 380M reported from filings), undisclosed RMB rounds (Inspire Robots, Moke Robotics, Qianjue Tech, Boundary.AI, ShadowAI, 实感智能), Sakana AI’s up-to-¥22B government award and Hangzhou’s ~RMB 2B fund."
+   }
+  },
+  {
+   "heading": "Autonomous Vehicles",
+   "items": [
+    {
+     "title": "Waymo is cleared for fully driverless operation in Pennsylvania",
+     "url": "https://x.com/Waymo/status/2137665269296406834",
+     "img": "https://cdn.motor1.com/images/mgl/W87jrN/s1/zeekr-waymo-cab.jpg",
+     "img_alt": "Waymo Zeekr robotaxi",
+     "caption": "Waymo’s Zeekr-built cab (InsideEVs).",
+     "body": "<a href=\"https://x.com/Waymo/status/2137665269296406834\">Waymo</a> posted on Dec 28 that Pennsylvania has given it the green light for fully autonomous driving. Driverless cars appear in Philadelphia “in the coming weeks,” Pittsburgh follows with fully autonomous operations in 2027, and public riders are expected in the new year. It will be Waymo’s ninth state and its first real snow-belt test (<a href=\"https://insideevs.com/news/820257/waymo-pennsilvania-philadelphia-pittsburgh-next/\">InsideEVs</a>).",
+     "badges": [
+      "X",
+      "Web"
+     ],
+     "stat": "9th state · Philly first, Pittsburgh 2027",
+     "byline": "Dec 28–29 · Waymo on X / InsideEVs",
+     "refs": [
+      [
+       "Waymo on X",
+       "https://x.com/Waymo/status/2137665269296406834"
+      ],
+      [
+       "InsideEVs",
+       "https://insideevs.com/news/820257/waymo-pennsilvania-philadelphia-pittsburgh-next/"
+      ]
+     ],
+     "tags": [
+      "Waymo",
+      "Robotaxi"
+     ]
+    },
+    {
+     "title": "Zoox retires its prototypes and plans thousands of purpose-built robotaxis in 2027",
+     "url": "https://www.thedeepview.com/articles/zoox-has-to-catch-up-to-its-own-demand",
+     "img": "https://cdn.sanity.io/images/0no9te5e/production/9ca6de4079d03f316ecb3640d06cf17886819c6b-1672x941.png?rect=0,34,1672,874&w=1200&h=627&fm=jpg&q=85&fit=crop",
+     "img_alt": "Zoox robotaxi",
+     "caption": "Via The Deep View.",
+     "body": "In a Dec 29 interview, <a href=\"https://www.thedeepview.com/articles/zoox-has-to-catch-up-to-its-own-demand\">Zoox</a> co-founder and CTO Jesse Levinson said the company has retired its prototype robotaxis from public roads, now runs hundreds of production vehicles and plans to have thousands in 2027, and that its main problem is catching up with rider demand (<a href=\"https://www.thedeepview.com/articles/zoox-has-to-catch-up-to-its-own-demand\">The Deep View</a>).",
+     "badges": [
+      "Web"
+     ],
+     "stat": "Hundreds now → thousands in 2027",
+     "byline": "Dec 29 · The Deep View",
+     "refs": [
+      [
+       "The Deep View",
+       "https://www.thedeepview.com/articles/zoox-has-to-catch-up-to-its-own-demand"
+      ]
+     ],
+     "tags": [
+      "Zoox",
+      "Robotaxi"
+     ]
+    },
+    {
+     "title": "Waymo pauses Los Angeles and San Francisco service through the New Year’s storm",
+     "url": "https://www.latimes.com/business/story/2026-12-30/waymo-suspends-los-angeles-service-ahead-of-severe-weather",
+     "img": "https://ca-times.brightspotcdn.com/dims4/default/7359218/2147483647/strip/true/crop/5793x3041+0+410/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F00%2F80%2F4a98ba08451c8d2031d6e42b2636%2F1521856-me-waymo-taxis01-gxc.jpg",
+     "img_alt": "Waymo robotaxi in Los Angeles",
+     "caption": "Waymo in downtown LA (LA Times).",
+     "body": "<a href=\"https://www.latimes.com/business/story/2026-12-30/waymo-suspends-los-angeles-service-ahead-of-severe-weather\">Waymo</a> suspended Los Angeles service early Dec 30 ahead of an atmospheric-river storm, after pausing San Francisco earlier in the week — the second weather pause in San Francisco since November. It will evaluate restarting both markets on Friday (Jan 1) based on road conditions, forecasts and landslide risk, leaving no Waymo rides in its two largest California markets on New Year’s Eve (<a href=\"https://www.latimes.com/business/story/2026-12-30/waymo-suspends-los-angeles-service-ahead-of-severe-weather\">LA Times</a>; <a href=\"https://www.sfchronicle.com/sf/article/waymo-no-service-new-years-eve-22604724.php\">SF Chronicle</a>).",
+     "badges": [
+      "Web"
+     ],
+     "stat": "2 largest CA markets paused",
+     "byline": "Dec 30–31 · LA Times / SF Chronicle",
+     "refs": [
+      [
+       "LA Times",
+       "https://www.latimes.com/business/story/2026-12-30/waymo-suspends-los-angeles-service-ahead-of-severe-weather"
+      ],
+      [
+       "SF Chronicle",
+       "https://www.sfchronicle.com/sf/article/waymo-no-service-new-years-eve-22604724.php"
+      ]
+     ],
+     "tags": [
+      "Waymo",
+      "Robotaxi"
+     ]
+    },
+    {
+     "title": "Tesla’s robotaxi fleet passes 20.8 million autonomous miles as it closes out 2026",
+     "url": "https://www.tesla.com/robotaxi/safety",
+     "body": "Tesla’s <a href=\"https://www.tesla.com/robotaxi/safety\">Robotaxi Safety Report</a> showed 20,803,563 miles driven autonomously on Dec 31, up from the 19 million mark noted in our Dec 28 edition. Its <a href=\"https://x.com/Tesla/status/2138741568387600579\">“This was our 2026” post</a> (10K+ likes) recaps unsupervised rides starting in Austin in January, the first production Cybercab in February and FSD v15.2’s Tap to Park and Grok voice control.",
+     "badges": [
+      "X",
+      "Web"
+     ],
+     "stat": "20.8M autonomous miles",
+     "byline": "Dec 31 · Tesla",
+     "refs": [
+      [
+       "Tesla safety report",
+       "https://www.tesla.com/robotaxi/safety"
+      ],
+      [
+       "Tesla on X",
+       "https://x.com/Tesla/status/2138741568387600579"
+      ]
+     ],
+     "tags": [
+      "Tesla",
+      "Robotaxi"
+     ]
+    },
+    {
+     "title": "Pony.ai and Sinotrans move Beijing–Tianjin freight to a fourth-gen truck with a 70% cheaper autonomy kit",
+     "url": "https://robotbelt.com/pony-ai-cuts-autonomous-truck-kit-cost-by-70-per-cent-as-bei/",
+     "img": "https://robotbelt.com/wp-content/uploads/2026/12/5_0-22.jpg",
+     "img_alt": "Pony.ai autonomous truck",
+     "caption": "Pony.ai autonomous truck (via The Belt).",
+     "body": "<a href=\"https://robotbelt.com/pony-ai-cuts-autonomous-truck-kit-cost-by-70-per-cent-as-bei/\">Pony.ai</a> and Sinotrans will switch their Beijing–Tianjin autonomous freight corridor to a fourth-generation truck from 2027, with a 70% lower autonomy-kit bill of materials and an estimated 30% cut in cost per tonne-kilometre. The truck has full redundancy across steering, braking, power and compute, and carries nine lidars, three radars and 13 cameras (<a href=\"https://robotbelt.com/pony-ai-cuts-autonomous-truck-kit-cost-by-70-per-cent-as-bei/\">The Belt</a>).",
+     "badges": [
+      "Web"
+     ],
+     "stat": "−70% kit BOM · −30% cost/tonne-km (est.)",
+     "byline": "Dec 26 · The Belt",
+     "refs": [
+      [
+       "The Belt",
+       "https://robotbelt.com/pony-ai-cuts-autonomous-truck-kit-cost-by-70-per-cent-as-bei/"
+      ]
+     ],
+     "tags": [
+      "Web"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Robotics Labs",
+   "items": [
+    {
+     "title": "Tesla debuts Optimus Gen 3 with autonomous soccer and factory clips",
+     "url": "https://x.com/Tesla/status/2138675713834365309",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2138675508095152128/img/iGItSQDo5zX4ulAl.jpg",
+     "img_alt": "Tesla Optimus Gen 3",
+     "caption": "Optimus Gen 3 video (Tesla on X).",
+     "body": "<a href=\"https://x.com/Tesla/status/2138675713834365309\">Tesla</a> posted Optimus Gen 3 on Dec 31 in a 159-second video it says is fully autonomous with no teleoperation, running only on the robot’s cameras and onboard AI compute; it followed with an <a href=\"https://x.com/Tesla/status/2138683271575994818\">uncut three-minute one-on-one soccer match</a> between two units (<a href=\"https://www.youtube.com/watch?v=KdCq9suNQmk\">YouTube</a>). Other clips show robots carrying a couch, stocking shelves and working on Cybercabs (<a href=\"https://www.notateslaapp.com/news/5282/tesla-unveils-optimus-3-playing-soccer-on-its-own-video\">Not a Tesla App</a>; <a href=\"https://www.teslarati.com/tesla-optimus-gen-3-autonomous/\">Teslarati</a>; <a href=\"https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/\">Forbes</a>). Tesla’s <a href=\"https://x.com/Tesla/status/2138741568387600579\">2026 recap post</a> lists the Optimus line at Fremont as fully commissioned.",
+     "badges": [
+      [
+       "94K likes",
+       "https://x.com/Tesla/status/2138675713834365309",
+       "x"
+      ],
+      [
+       "18.7M views",
+       "https://x.com/Tesla/status/2138675713834365309",
+       "x"
+      ]
+     ],
+     "stat": "159-second video · 3-minute uncut match",
+     "byline": "Dec 31 · Tesla / Teslarati",
+     "refs": [
+      [
+       "Tesla on X",
+       "https://x.com/Tesla/status/2138675713834365309"
+      ],
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=KdCq9suNQmk"
+      ],
+      [
+       "Not a Tesla App",
+       "https://www.notateslaapp.com/news/5282/tesla-unveils-optimus-3-playing-soccer-on-its-own-video"
+      ],
+      [
+       "Forbes",
+       "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/"
+      ]
+     ],
+     "tags": [
+      "Tesla",
+      "Humanoids"
+     ]
+    },
+    {
+     "title": "1X starts NEO deliveries with friends and family in the Bay Area",
+     "url": "https://www.1x.tech/discover/1x-delivery-update",
+     "img": "https://cdn.sanity.io/images/qka6yvsc/production/a7c28a060d3e174b698435163b5e115263d352d3-1920x1080.png?fit=max&auto=format",
+     "img_alt": "1X NEO delivery update",
+     "caption": "1X delivery update (1X).",
+     "body": "<a href=\"https://www.1x.tech/discover/1x-delivery-update\">1X</a> says NEO deliveries began in 2026 with friends and family of the team who hold pre-orders in the San Francisco Bay Area; developers follow from 2027, then everyone else, with a Los Angeles service center planned (<a href=\"https://www.1x.tech/discover/1x-delivery-update\">1X delivery update</a>; <a href=\"https://x.com/1x_tech/status/2137967623778582989\">1X on X</a>). CEO Bernt Børnich made the year-end deadline with two days to spare; 1X says NEO now ships without teleoperation in the core product, running an AI world model on an Nvidia Thor computer, though task success still varies (<a href=\"https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/\">Forbes</a>).",
+     "badges": [
+      "Web",
+      "X"
+     ],
+     "stat": "Developers next, from 2027",
+     "byline": "Dec 29 · 1X / Forbes",
+     "refs": [
+      [
+       "1X",
+       "https://www.1x.tech/discover/1x-delivery-update"
+      ],
+      [
+       "1X on X",
+       "https://x.com/1x_tech/status/2137967623778582989"
+      ],
+      [
+       "Forbes",
+       "https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/"
+      ]
+     ],
+     "tags": [
+      "1X",
+      "Humanoids"
+     ]
+    },
+    {
+     "title": "AgiBot unveils NORA, a 103-DoF “embodied idol” humanoid for entertainment and retail",
+     "url": "https://technode.com/2026/12/29/agibot-debuts-nora-humanoid-robot-with-human-like-looks-dance-skills-and-outfit-changing-capabilities/",
+     "img": "https://vcdn1-english.vnecdn.net/2026/12/30/41411e3d714d4b97ad90323a9faf85-2357-1874-1798597196.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=GItdTvsqZ809oL228vOQkg",
+     "img_alt": "AgiBot NORA humanoid",
+     "caption": "NORA at Chimelong Spaceship Park (via VnExpress).",
+     "body": "<a href=\"https://technode.com/2026/12/29/agibot-debuts-nora-humanoid-robot-with-human-like-looks-dance-skills-and-outfit-changing-capabilities/\">AgiBot</a> showed NORA in concept form on Dec 29 at Chimelong Spaceship Park in Zhuhai: 174 cm, 49 kg, with up to 103 degrees of freedom (29 in the head), able to dance, do backbends and runway walks, change into ordinary clothes and remember conversations. A commercial version is expected in 2027 (<a href=\"https://technode.com/2026/12/29/agibot-debuts-nora-humanoid-robot-with-human-like-looks-dance-skills-and-outfit-changing-capabilities/\">TechNode</a>; <a href=\"https://e.vnexpress.net/news/tech/tech-news/world-s-largest-humanoid-robot-maker-unveils-ai-idol-that-can-sing-dance-and-interact-with-fans-5161681.html\">VnExpress</a>; <a href=\"https://www.humanoidsdaily.com/news/weekly-newsletter-agibot-nora-ubtech-5000-december-29\">Humanoids Daily</a>).",
+     "badges": [
+      "Web"
+     ],
+     "stat": "103 DoF · commercial 2027",
+     "byline": "Dec 29 · TechNode / VnExpress",
+     "refs": [
+      [
+       "TechNode",
+       "https://technode.com/2026/12/29/agibot-debuts-nora-humanoid-robot-with-human-like-looks-dance-skills-and-outfit-changing-capabilities/"
+      ],
+      [
+       "VnExpress",
+       "https://e.vnexpress.net/news/tech/tech-news/world-s-largest-humanoid-robot-maker-unveils-ai-idol-that-can-sing-dance-and-interact-with-fans-5161681.html"
+      ],
+      [
+       "Humanoids Daily",
+       "https://www.humanoidsdaily.com/news/weekly-newsletter-agibot-nora-ubtech-5000-december-29"
+      ]
+     ],
+     "tags": [
+      "AgiBot",
+      "Humanoids"
+     ]
+    },
+    {
+     "title": "UBTech builds its 5,000th industrial humanoid at its Liuzhou factory",
+     "url": "https://english.news.cn/20261227/8bde1f2751a945e5a615a09bef405acc/c.html",
+     "img": "https://robottoday.com/uploads/2026/12/7572241592274874.jpg",
+     "img_alt": "UBTech Walker S robots at the 5,000-unit ceremony",
+     "caption": "UBTech 5,000-unit milestone (via RobotToday).",
+     "body": "<a href=\"https://english.news.cn/20261227/8bde1f2751a945e5a615a09bef405acc/c.html\">UBTech</a> said cumulative production of its industrial humanoids passed 5,000 on Dec 26, across the Walker S series and the wheeled Cruzr S2 and Cruzr Y1 (<a href=\"https://robottoday.com/industry-briefing/ubtech-says-industrial-humanoid-robot-production-has-surpassed-5-000-units/23277\">RobotToday</a>). At the ceremony, Walker S3 units walked out of their shipping crates on their own; robots have helped assemble robots at the plant since September (<a href=\"https://english.news.cn/20261227/8bde1f2751a945e5a615a09bef405acc/c.html\">Xinhua</a>).",
+     "badges": [
+      "Web"
+     ],
+     "stat": "5,000 units cumulative",
+     "byline": "Dec 26–28 · Xinhua / RobotToday",
+     "refs": [
+      [
+       "Xinhua",
+       "https://english.news.cn/20261227/8bde1f2751a945e5a615a09bef405acc/c.html"
+      ],
+      [
+       "RobotToday",
+       "https://robottoday.com/industry-briefing/ubtech-says-industrial-humanoid-robot-production-has-surpassed-5-000-units/23277"
+      ]
+     ],
+     "tags": [
+      "Web"
+     ]
+    },
+    {
+     "title": "Humanoid sets a 16-hour-a-day, three-to-six-month trial at Schaeffler’s German plants",
+     "url": "https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html",
+     "img": "https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-24-image-7.jpg",
+     "img_alt": "Humanoid wheeled industrial robot",
+     "caption": "Humanoid’s wheeled robot (via TechSpot).",
+     "body": "<a href=\"https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html\">Humanoid</a>’s wheeled robots will start work at two Schaeffler plants next month, using Nvidia chips, Schaeffler parts and Bosch manufacturing, and must run 16 hours a day over the trial (<a href=\"https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html\">TechSpot</a>). The trial is an early test of whether Europe’s humanoid makers can turn pilots into production work (<a href=\"https://x.com/shiparena/status/2136844756554481844\">X</a>).",
+     "badges": [
+      "Web",
+      "X",
+      "HN"
+     ],
+     "stat": "16 h/day · 3–6 months · 2 plants",
+     "byline": "Dec 25–26 · TechSpot / X / HN",
+     "refs": [
+      [
+       "TechSpot",
+       "https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html"
+      ],
+      [
+       "X",
+       "https://x.com/shiparena/status/2136844756554481844"
+      ],
+      [
+       "IEEE Spectrum",
+       "https://spectrum.ieee.org/wheeled-humanoid-robot"
+      ],
+      [
+       "HN",
+       "https://news.ycombinator.com/item?id=51047412"
+      ]
+     ],
+     "tags": [
+      "Web",
+      "X",
+      "HN"
+     ]
+    },
+    {
+     "title": "JD.com plans to train 100,000 engineers to run robots remotely from a global control center",
+     "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+     "img": "https://storage.ghost.io/c/ee/75/ee752601-b00a-4462-8adc-9ba02679db9f/content/images/2026/12/2026-12-29-jd-suqian-operations-centres-press-1.png",
+     "img_alt": "JD Suqian operations centre",
+     "caption": "JD operations centre in Suqian (via HeavyTech Asia).",
+     "body": "<a href=\"https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/\">JD.com</a> CEO Sandy Xu said on Dec 29 the company will train 100,000 engineers within five years to monitor, dispatch and diagnose robots remotely from a new global control center in Suqian, Jiangsu, covering 100 countries. JD plans to buy 3 million robots, 1 million driverless vehicles and 100,000 drones over five years (<a href=\"https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/\">HeavyTech Asia</a>; <a href=\"https://news.ycombinator.com/item?id=51119503\">Hacker News, 102 points</a>).",
+     "badges": [
+      [
+       "102 points",
+       "https://news.ycombinator.com/item?id=51119503",
+       "hn"
+      ]
+     ],
+     "stat": "100K remote operators · 3M robots planned",
+     "byline": "Dec 29–30 · HeavyTech Asia / HN",
+     "refs": [
+      [
+       "HeavyTech Asia",
+       "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/"
+      ],
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=51119503"
+      ]
+     ],
+     "tags": [
+      "JD.com",
+      "Logistics"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Policy, Defense & Security",
+   "items": [
+    {
+     "title": "Japan budgets ¥1.2 trillion for physical AI, led by a national robot foundation model",
+     "url": "https://www.theaitimesjapan.com/japan-physical-ai-budget-2027/",
+     "img": "https://storage.ghost.io/c/cb/12/cb1272f8-b067-4d50-9045-3caac66781aa/content/images/2026/12/2026-12-25_japan-physical-ai-budget-2027_series-16.png",
+     "img_alt": "Chart of Japan's 2027 physical AI budget",
+     "caption": "FY2027 spending on 15 growth fields (via The AI Times Japan).",
+     "body": "Japan’s FY2027 draft budget and growth plan, approved Dec 25, allot ¥1.2T to physical AI, about half of government spending on 15 future-growth fields. About ¥857.7B funds a multimodal foundation model for robots built by Noetra and AIST, ¥98.5B builds real-world test sites for AI robots due in 2027, and the plan targets ¥4.6T in public and private physical-AI investment over five years (<a href=\"https://www.theaitimesjapan.com/japan-physical-ai-budget-2027/\">The AI Times Japan</a>). <a href=\"https://mainichi.jp/articles/20261225/k00/00m/010/201000c\">Mainichi</a> counts ¥261.9B in METI programs for AI-robot R&D, mass production and adoption.",
+     "badges": [
+      "Web"
+     ],
+     "stat": "¥1.2T in FY2027 · ¥857.7B to foundation model",
+     "byline": "Dec 25 · The AI Times Japan / Mainichi / MOF",
+     "refs": [
+      [
+       "The AI Times Japan",
+       "https://www.theaitimesjapan.com/japan-physical-ai-budget-2027/"
+      ],
+      [
+       "Mainichi",
+       "https://mainichi.jp/articles/20261225/k00/00m/010/201000c"
+      ],
+      [
+       "MOF PDF",
+       "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/08.pdf"
+      ]
+     ],
+     "tags": [
+      "Web"
+     ]
+    },
+    {
+     "title": "Korea issues a workplace safety guide for humanoids: legged robots must sit or lie down when stopped",
+     "url": "https://www.koreatimes.co.kr/southkorea/society/20261229/legged-humanoid-robots-must-sit-or-lie-down-when-stopped-new-safety-guide-says",
+     "img": "https://newsimg.koreatimes.co.kr/2026/12/29/6bab8a6e-0bae-49b5-a7c7-5d6cb741a1e3.jpg",
+     "img_alt": "Humanoid robot in Korea",
+     "caption": "Via The Korea Times.",
+     "body": "Korea’s labor and industry ministries issued a humanoid safety guide on Dec 29 covering legged and wheeled robots in manufacturing, logistics and data factories. It requires collision avoidance, emergency and remote stops, certified battery cells, and stable sitting or lying poses for legged robots when stopped, and allows fence-free work where risks are assessed. Ministries brief companies next month (<a href=\"https://www.koreatimes.co.kr/southkorea/society/20261229/legged-humanoid-robots-must-sit-or-lie-down-when-stopped-new-safety-guide-says\">The Korea Times</a>).",
+     "badges": [
+      "Web"
+     ],
+     "stat": "Fence-free use allowed with risk assessment",
+     "byline": "Dec 29 · The Korea Times",
+     "refs": [
+      [
+       "The Korea Times",
+       "https://www.koreatimes.co.kr/southkorea/society/20261229/legged-humanoid-robots-must-sit-or-lie-down-when-stopped-new-safety-guide-says"
+      ]
+     ],
+     "tags": [
+      "Policy",
+      "Korea",
+      "Safety"
+     ]
+    },
+    {
+     "title": "China’s export licenses for heavier, faster legged robots take effect Dec 29",
+     "url": "https://www.techtimes.com/articles/333035/20261227/china-robot-dog-export-rules-start-tuesday-payload-counts-toward-license-weight.htm",
+     "img": "https://d.techtimes.com/en/full/480328/robot-dog.jpg",
+     "img_alt": "Robot dog at the World Robot Conference",
+     "caption": "Robot dog at the 2026 World Robot Conference (Reuters via Tech Times).",
+     "body": "China’s legged-robot export controls, <a href=\"https://www.reuters.com/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/\">announced Nov 30</a>, start Tuesday, Dec 29. Weight is measured under rated load, so a Unitree B2 (about 60 kg with battery, rated for more than 40 kg of payload) crosses the 80 kg line, and its listed speed also tops the 20 km/h test (<a href=\"https://www.techtimes.com/articles/333035/20261227/china-robot-dog-export-rules-start-tuesday-payload-counts-toward-license-weight.htm\">Tech Times</a>).",
+     "badges": [
+      "Web"
+     ],
+     "stat": "80 kg loaded / 20 km/h thresholds",
+     "byline": "Dec 27 · Tech Times / Reuters",
+     "refs": [
+      [
+       "Tech Times",
+       "https://www.techtimes.com/articles/333035/20261227/china-robot-dog-export-rules-start-tuesday-payload-counts-toward-license-weight.htm"
+      ],
+      [
+       "Reuters (Nov 30)",
+       "https://www.reuters.com/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/"
+      ]
+     ],
+     "tags": [
+      "Web"
+     ]
+    },
+    {
+     "title": "U.S. nuclear-weapons sites test lasers and microwaves against drones",
+     "url": "https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b",
+     "body": "The National Nuclear Security Administration is arming weapons-testing sites and nuclear truck convoys with lasers and high-powered microwaves to counter drones, <a href=\"https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b\">The Wall Street Journal</a> reported on Dec 31. The Pentagon’s AARO counted 50 drone reports near U.S. nuclear infrastructure in fiscal 2025, up from 18 a year earlier (<a href=\"https://x.com/DroneXL1/status/2138666798773895310\">DroneXL summary</a>); sources say fog and rain blunt laser performance (<a href=\"https://www.gadgetreview.com/the-nnsa-is-testing-lasers-and-high-powered-microwaves-to-defend-u-s-nuclear-sites-from-drones-but-sources-say-fog-and-rain-blunt-laser-performance\">Gadget Review</a>).",
+     "badges": [
+      "Web",
+      "X"
+     ],
+     "stat": "50 drone reports in FY2025 (vs 18)",
+     "byline": "Dec 31 · WSJ",
+     "refs": [
+      [
+       "WSJ",
+       "https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b"
+      ],
+      [
+       "Gadget Review",
+       "https://www.gadgetreview.com/the-nnsa-is-testing-lasers-and-high-powered-microwaves-to-defend-u-s-nuclear-sites-from-drones-but-sources-say-fog-and-rain-blunt-laser-performance"
+      ]
+     ],
+     "tags": [
+      "Counter-drone",
+      "U.S."
+     ]
+    },
+    {
+     "title": "The U.S. Air Force stands up a cell to unify its drone and robotics programs",
+     "url": "https://www.sofx.com/air-force-stands-up-cell-to-unify-drone-and-robotics-efforts/",
+     "body": "The Air Force’s new <a href=\"https://www.sofx.com/air-force-stands-up-cell-to-unify-drone-and-robotics-efforts/\">Autonomous Warfare Integration Cell</a>, set up in early December under Maj. Gen. Alan Matney, will set priorities, requirements and funding for offensive and defensive autonomous systems, ahead of the Pentagon’s planned four-star Autonomous Warfare Command in October 2027 (<a href=\"https://www.sofx.com/air-force-stands-up-cell-to-unify-drone-and-robotics-efforts/\">SOFX</a>, citing DefenseScoop).",
+     "badges": [
+      "Web"
+     ],
+     "stat": "Command planned Oct 2027",
+     "byline": "Dec 28 · SOFX",
+     "refs": [
+      [
+       "SOFX",
+       "https://www.sofx.com/air-force-stands-up-cell-to-unify-drone-and-robotics-efforts/"
+      ]
+     ],
+     "tags": [
+      "Defense",
+      "US"
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled January 1, 2027 (about 2:15 AM ET) for Latent Worlds DevRel, covering Fri Dec 25, 2026 to Fri Jan 1, 2027 and drawing on the Mon Dec 28, Wed Dec 30 and Fri Jan 1 News Daily editions. Figures are as reported by the linked sources; company and state-media claims are labeled. The weekly USD total adds the Dec 28 ($0), Dec 30 ($20M) and Jan 1 ($0) period totals. Rerun’s round and 实感智能’s angel are reported only (the latter from a newsletter weekly). Research papers live in the Research paper; maker builds, viral posts and videos live in the Viral & Project Ideas paper."
+}
