@@ -1,0 +1,1411 @@
+{
+ "kind": "viral",
+ "date": "2027-01-01",
+ "date_label": "Friday, January 1, 2027",
+ "title": "Physical AI Viral & Project Ideas — Jan 1, 2027",
+ "description": "Tesla unveils Optimus Gen 3 with a fully autonomous soccer demo (18.86M views), Elon's Cybercab pet-policy post (4.57M), and a real-time WebGPU world model in the browser — plus an ESP32-S3 robot-eyes PCB, a 3D-printed robot crab, and a MuJoCo vs Isaac Sim vs Gazebo explainer.",
+ "og_image": "https://pbs.twimg.com/amplify_video_thumb/2138675508095152128/img/iGItSQDo5zX4ulAl.jpg",
+ "top3_heading": "Top 3 viral",
+ "top3": [
+  {
+   "title": "Tesla unveils Optimus Gen 3 — 18.86M views on X",
+   "url": "https://x.com/Tesla/status/2138675713834365309",
+   "body": "<a href=\"https://x.com/Tesla\">@Tesla</a> <a href=\"https://x.com/Tesla/status/2138675713834365309\">posted a 2:39 Optimus Gen 3 reveal</a> on Dec 31, saying everything shown is autonomous with no teleop, running on the bot's own cameras and AI compute — 18.86M views, 94.6K likes and 21.2K bookmarks. <a href=\"https://x.com/Tesla_Optimus\">@Tesla_Optimus</a>'s <a href=\"https://x.com/Tesla_Optimus/status/2138679979798061219\">repost</a> added 608K views, the <a href=\"https://www.youtube.com/watch?v=QdqXwaX1sqg\">YouTube cut</a> hit 2,459,655 views in 12 hours, and <a href=\"https://x.com/TheHumanoidHub\">@TheHumanoidHub</a> called the <a href=\"https://x.com/TheHumanoidHub/status/2138704190499324111\">3-minute uncut soccer match</a> (Optimus A beats Optimus B, 4–1) the \"best humanoid demo of the year\".",
+   "refs": [
+    [
+     "X post",
+     "https://x.com/Tesla/status/2138675713834365309"
+    ],
+    [
+     "YouTube",
+     "https://www.youtube.com/watch?v=QdqXwaX1sqg"
+    ],
+    [
+     "Soccer match (YouTube)",
+     "https://www.youtube.com/watch?v=KdCq9suNQmk"
+    ]
+   ],
+   "badges": [
+    "X",
+    "18.86M views (1:58 AM ET)",
+    "94.6K likes",
+    "21.2K bookmarks"
+   ],
+   "meta": "X · Dec 31 · 2:39 video"
+  },
+  {
+   "title": "Elon Musk: Cybercab riders can bring pets — 4.57M views",
+   "url": "https://x.com/elonmusk/status/2138276671379890615",
+   "body": "<a href=\"https://x.com/elonmusk\">@elonmusk</a> <a href=\"https://x.com/elonmusk/status/2138276671379890615\">said Tesla will change its terms of service</a> so riders can travel with pets, service animals or not, while still owning the job of leaving the Cybercab clean — 4.57M views, 48K likes. Hours later his <a href=\"https://x.com/elonmusk/status/2138481029321310304\">'Cybercab is a gamechanger'</a> post drew 1.64M views, and <a href=\"https://x.com/Tesla\">@Tesla</a>'s <a href=\"https://x.com/Tesla/status/2138741568387600579\">2026 month-by-month recap</a> (unsupervised Robotaxi in Austin, first production Cybercab, FSD approval in the Netherlands) added 629K.",
+   "refs": [
+    [
+     "X post",
+     "https://x.com/elonmusk/status/2138276671379890615"
+    ],
+    [
+     "Cybercab post",
+     "https://x.com/elonmusk/status/2138481029321310304"
+    ],
+    [
+     "Tesla 2026 recap",
+     "https://x.com/Tesla/status/2138741568387600579"
+    ]
+   ],
+   "badges": [
+    "X",
+    "4.57M views (1:58 AM ET)",
+    "48K likes"
+   ],
+   "meta": "X · Dec 30"
+  },
+  {
+   "title": "A real-time world model running entirely in the browser — 264K views",
+   "url": "https://x.com/ty_kra_lab/status/2138334353080094785",
+   "body": "<a href=\"https://x.com/ty_kra_lab\">@ty_kra_lab</a> <a href=\"https://x.com/ty_kra_lab/status/2138334353080094785\">shared early tests</a> of a real-time world model built on WebGPU, Three.js and signed distance fields — \"not AI gen videos\", no Unreal, no downloads, everything live — 264.5K views, 575 likes and 330 bookmarks. It's the clearest browser-native world demo of the week, and a direct reference point for Latent Worlds' in-browser experiences.",
+   "refs": [
+    [
+     "X post",
+     "https://x.com/ty_kra_lab/status/2138334353080094785"
+    ]
+   ],
+   "badges": [
+    "X",
+    "264.5K views (1:58 AM ET)",
+    "575 likes",
+    "330 bookmarks"
+   ],
+   "meta": "X · Dec 30 · 0:58 video"
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Maker / Arduino / ESP32 projects",
+   "intro": "Microcontroller builds, 3D-printed robots and Pi hacks from Dec 30 – Jan 1.",
+   "items": [
+    {
+     "title": "A Raspberry Pi smart-home panel in a 3D-printed case",
+     "url": "https://x.com/fusehacks/status/2138663052891308396",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2138663026140049408/img/RlrestML8J1RY8no.jpg",
+     "img_alt": "Square touchscreen smart home panel",
+     "caption": "One screen for lights and heat; idles as a particle animation.",
+     "body": "<a href=\"https://x.com/fusehacks\">@fusehacks</a> <a href=\"https://x.com/fusehacks/status/2138663052891308396\">showed an AI-built smart-home panel</a>: a Raspberry Pi in a small 3D-printed case behind a square touchscreen that runs every room's lights and heat, and falls back to a calm particle animation when idle.",
+     "badges": [
+      [
+       "14.5K views",
+       "https://x.com/fusehacks/status/2138663052891308396",
+       "x"
+      ],
+      [
+       "134 likes",
+       "https://x.com/fusehacks/status/2138663052891308396",
+       "x"
+      ],
+      [
+       "read 1:58 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "14.5K views · 134 likes · 119 bookmarks",
+     "byline": "@fusehacks · Dec 31",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/fusehacks/status/2138663052891308396"
+      ]
+     ],
+     "tags": [
+      "Raspberry Pi",
+      "3D printing"
+     ]
+    },
+    {
+     "title": "Robot eyes go from Pi 5 GPU shaders to 30 FPS on an ESP32-S3 custom PCB",
+     "url": "https://x.com/jloganolson/status/2138497718830178585",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2138495985093664768/img/K5e2aKbHJOnrWxfa.jpg",
+     "img_alt": "Animated robot eyes on a small display",
+     "caption": "Custom ESP32-S3 PCB driving the eyes.",
+     "body": "<a href=\"https://x.com/jloganolson\">@jloganolson</a> <a href=\"https://x.com/jloganolson/status/2138497718830178585\">ported his robot's animated eyes</a> from GPU shaders that barely ran real time on a Raspberry Pi 5 to 30 FPS on a tiny ESP32-S3 custom board.",
+     "badges": [
+      [
+       "594 views",
+       "https://x.com/jloganolson/status/2138497718830178585",
+       "x"
+      ],
+      [
+       "14 likes",
+       "https://x.com/jloganolson/status/2138497718830178585",
+       "x"
+      ],
+      [
+       "read 1:58 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "594 views · 14 likes",
+     "byline": "@jloganolson · Dec 31",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/jloganolson/status/2138497718830178585"
+      ]
+     ],
+     "tags": [
+      "ESP32",
+      "Robot face"
+     ]
+    },
+    {
+     "title": "Snappy: an open-source 3D-printed robot crab",
+     "url": "https://x.com/ahm3dhub/status/2138200504958091614",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2138200468329218048/img/fkmm_eaZLTZx59_Q.jpg",
+     "img_alt": "3D-printed robot crab",
+     "caption": "Waves, blinks and balances on its claws.",
+     "body": "<a href=\"https://x.com/ahm3dhub\">@ahm3dhub</a> <a href=\"https://x.com/ahm3dhub/status/2138200504958091614\">highlighted Snappy</a>, an open-source robot crab you can print at home that waves its claws, blinks and balances on its two front claws.",
+     "badges": [
+      [
+       "1,058 views",
+       "https://x.com/ahm3dhub/status/2138200504958091614",
+       "x"
+      ],
+      [
+       "20 likes",
+       "https://x.com/ahm3dhub/status/2138200504958091614",
+       "x"
+      ],
+      [
+       "read 1:58 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "1,058 views · 20 likes · 19 bookmarks",
+     "byline": "@ahm3dhub · Dec 30",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/ahm3dhub/status/2138200504958091614"
+      ]
+     ],
+     "tags": [
+      "3D printing",
+      "Open source"
+     ]
+    },
+    {
+     "title": "Final build of the year: an ESP32 + Pi two-wheeled vision robot",
+     "url": "https://x.com/urdaadx/status/2138694919896076432",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2138691881718464512/img/X5Rg1Nhf1d5Nbkqx.jpg",
+     "img_alt": "Two-wheeled robot with camera",
+     "caption": "ESP32 motor control, Pi camera and web UI.",
+     "body": "<a href=\"https://x.com/urdaadx\">@urdaadx</a> <a href=\"https://x.com/urdaadx/status/2138694919896076432\">built a two-wheeled robot</a> with vision and obstacle avoidance driven over Wi-Fi from a custom controller UI: an ESP32 runs the motors and servo through L298N drivers, and a Raspberry Pi serves the camera and web server. Small reach, but a clean end-to-end recipe.",
+     "badges": [
+      [
+       "95 views",
+       "https://x.com/urdaadx/status/2138694919896076432",
+       "x"
+      ],
+      [
+       "1 likes",
+       "https://x.com/urdaadx/status/2138694919896076432",
+       "x"
+      ],
+      [
+       "read 1:58 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "95 views · 1 likes",
+     "byline": "@urdaadx · Dec 31",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/urdaadx/status/2138694919896076432"
+      ]
+     ],
+     "tags": [
+      "ESP32",
+      "Raspberry Pi"
+     ]
+    },
+    {
+     "title": "Pumila: macOS booting on a 1GB Raspberry Pi 3",
+     "url": "https://x.com/rammcodes/status/2138309847682871680",
+     "body": "<a href=\"https://x.com/rammcodes\">@rammcodes</a> <a href=\"https://x.com/rammcodes/status/2138309847682871680\">spotlighted Pumila</a>, an experimental port that boots macOS to the Finder and opens built-in apps on a Raspberry Pi 3 Model B with 1GB of RAM.",
+     "badges": [
+      [
+       "4,313 views",
+       "https://x.com/rammcodes/status/2138309847682871680",
+       "x"
+      ],
+      [
+       "90 likes",
+       "https://x.com/rammcodes/status/2138309847682871680",
+       "x"
+      ],
+      [
+       "read 1:58 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "4,313 views · 90 likes · 63 bookmarks",
+     "byline": "@rammcodes · Dec 30",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/rammcodes/status/2138309847682871680"
+      ]
+     ],
+     "tags": [
+      "Raspberry Pi",
+      "Hack"
+     ]
+    },
+    {
+     "title": "A meetup pen plotter built in OpenAI Devs' Physical Builds",
+     "url": "https://x.com/aileenvl/status/2138683104273285208",
+     "body": "<a href=\"https://x.com/aileenvl\">@aileenvl</a> <a href=\"https://x.com/aileenvl/status/2138683104273285208\">built a pen plotter</a> for her Monterrey meetups after seeing one at a conference booth, as part of <a href=\"https://x.com/OpenAIDevs\">@OpenAIDevs</a>' Physical Builds program.",
+     "badges": [
+      [
+       "436 views",
+       "https://x.com/aileenvl/status/2138683104273285208",
+       "x"
+      ],
+      [
+       "10 likes",
+       "https://x.com/aileenvl/status/2138683104273285208",
+       "x"
+      ],
+      [
+       "read 1:58 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "436 views · 10 likes",
+     "byline": "@aileenvl · Dec 31",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/aileenvl/status/2138683104273285208"
+      ]
+     ],
+     "tags": [
+      "Plotter",
+      "Community"
+     ]
+    },
+    {
+     "title": "Espix: a small Unix-like operating system for the ESP32",
+     "url": "https://github.com/RoanBrand/espix",
+     "body": "<a href=\"https://github.com/RoanBrand/espix\">Espix</a> <a href=\"https://news.ycombinator.com/item?id=51128948\">hit Hacker News</a>: a tiny Unix-like OS for the ESP32.",
+     "badges": [
+      [
+       "29 points",
+       "https://news.ycombinator.com/item?id=51128948",
+       "hn"
+      ],
+      [
+       "read 1:56 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "29 points · 6 comments on HN",
+     "byline": "news.ycombinator.com",
+     "refs": [
+      [
+       "GitHub",
+       "https://github.com/RoanBrand/espix"
+      ],
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=51128948"
+      ]
+     ],
+     "tags": [
+      "ESP32",
+      "OS"
+     ]
+    },
+    {
+     "title": "Build your own robot duck with Arduino UNO Q (XGO-BD assembly guide)",
+     "url": "https://www.youtube.com/watch?v=cLZ1gkIgP78",
+     "img": "https://img.youtube.com/vi/cLZ1gkIgP78/hqdefault.jpg",
+     "img_alt": "Build your own robot duck with Arduino UNO Q (XGO-BD assembly guide)",
+     "caption": "CyberBionic Maker · 32:31",
+     "body": "<a href=\"https://www.youtube.com/watch?v=cLZ1gkIgP78\">CyberBionic Maker's full assembly guide</a> for the XGO-BD robot duck on an Arduino UNO Q.",
+     "badges": [
+      [
+       "10,116 views",
+       "https://www.youtube.com/watch?v=cLZ1gkIgP78",
+       "yt"
+      ],
+      [
+       "read 1:57 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "10,116 views · uploaded 21h ago (per YouTube, as of 1:57 AM ET Jan 1)",
+     "byline": "CyberBionic Maker · 32:31",
+     "refs": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=cLZ1gkIgP78"
+      ]
+     ],
+     "tags": [
+      "Arduino",
+      "Robot kit"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Viral in Physical AI",
+   "intro": "Grouped by platform (X → YouTube → Hacker News) with live engagement reads (ET). Reddit could not be searched this run: reddit.com returned HTTP 403 and the Arctic Shift archive returned HTTP 500 ('Technical difficulties'), so Reddit is omitted. LinkedIn web search surfaced no Dec 30 – Jan 1 posts with verifiable counts, so it is omitted rather than estimated.",
+   "items": [
+    {
+     "title": "Elon: Optimus could play soccer 'at FIFA elite level within a year or so'",
+     "url": "https://x.com/elonmusk/status/2138763675439968460",
+     "body": "<a href=\"https://x.com/elonmusk\">@elonmusk</a> <a href=\"https://x.com/elonmusk/status/2138763675439968460\">replied</a> after the Gen 3 reveal that Optimus \"will probably be able to play at FIFA elite level within a year or so\".",
+     "badges": [
+      [
+       "530K views",
+       "https://x.com/elonmusk/status/2138763675439968460",
+       "x"
+      ],
+      [
+       "12.1K likes",
+       "https://x.com/elonmusk/status/2138763675439968460",
+       "x"
+      ],
+      [
+       "read 1:58 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "530K views · 12.1K likes",
+     "byline": "@elonmusk · Dec 31",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/elonmusk/status/2138763675439968460"
+      ]
+     ],
+     "tags": [
+      "Humanoids",
+      "Tesla"
+     ]
+    },
+    {
+     "title": "'Every humanoid maker just got mogged' — the Gen 3 reaction post",
+     "url": "https://x.com/stonk_daddy/status/2138691199930171435",
+     "body": "<a href=\"https://x.com/stonk_daddy\">@stonk_daddy</a>'s <a href=\"https://x.com/stonk_daddy/status/2138691199930171435\">reaction</a> — \"looks like human in robot suit\" — was the most-viewed third-party take on Optimus Gen 3.",
+     "badges": [
+      [
+       "157.5K views",
+       "https://x.com/stonk_daddy/status/2138691199930171435",
+       "x"
+      ],
+      [
+       "2,021 likes",
+       "https://x.com/stonk_daddy/status/2138691199930171435",
+       "x"
+      ],
+      [
+       "read 1:58 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "157.5K views · 2,021 likes",
+     "byline": "@stonk_daddy · Dec 31",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/stonk_daddy/status/2138691199930171435"
+      ]
+     ],
+     "tags": [
+      "Humanoids",
+      "Reaction"
+     ]
+    },
+    {
+     "title": "3 minutes of uncut Optimus Gen 3 soccer",
+     "url": "https://x.com/TheHumanoidHub/status/2138704190499324111",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2138703592022581249/img/cGhFBTHDLVvEXDJn.jpg",
+     "img_alt": "Two Optimus robots playing soccer",
+     "caption": "Optimus A beats Optimus B, 4–1.",
+     "body": "<a href=\"https://x.com/TheHumanoidHub\">@TheHumanoidHub</a> <a href=\"https://x.com/TheHumanoidHub/status/2138704190499324111\">posted the uncut 3-minute match</a>: ball control, tackles and the small body movements of a human player.",
+     "badges": [
+      [
+       "57.3K views",
+       "https://x.com/TheHumanoidHub/status/2138704190499324111",
+       "x"
+      ],
+      [
+       "841 likes",
+       "https://x.com/TheHumanoidHub/status/2138704190499324111",
+       "x"
+      ],
+      [
+       "read 1:58 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "57.3K views · 841 likes · 110 bookmarks",
+     "byline": "@TheHumanoidHub · Dec 31",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/TheHumanoidHub/status/2138704190499324111"
+      ]
+     ],
+     "tags": [
+      "Humanoids",
+      "Video"
+     ]
+    },
+    {
+     "title": "11 years of humanoid progress in one video",
+     "url": "https://x.com/ctorobotics/status/2138243704636973562",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2138053236821045248/img/UwjkCd6Dzm-N8NES.jpg",
+     "img_alt": "Humanoid robots from DARPA 2015 to 2026",
+     "caption": "DARPA Robotics Challenge 2015 → 2026.",
+     "body": "<a href=\"https://x.com/ctorobotics\">@ctorobotics</a> <a href=\"https://x.com/ctorobotics/status/2138243704636973562\">cut together</a> the 2015 DARPA Robotics Challenge falls against 2026 humanoids running, boxing and playing football.",
+     "badges": [
+      [
+       "65.9K views",
+       "https://x.com/ctorobotics/status/2138243704636973562",
+       "x"
+      ],
+      [
+       "390 likes",
+       "https://x.com/ctorobotics/status/2138243704636973562",
+       "x"
+      ],
+      [
+       "read 1:58 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "65.9K views · 390 likes · 111 bookmarks",
+     "byline": "@ctorobotics · Dec 30",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/ctorobotics/status/2138243704636973562"
+      ]
+     ],
+     "tags": [
+      "Humanoids",
+      "Retrospective"
+     ]
+    },
+    {
+     "title": "Boston Dynamics: 11 years, same busy machine shop",
+     "url": "https://x.com/BostonDynamics/status/2138289325397725598",
+     "img": "https://pbs.twimg.com/media/Hay6ziYXwAErlvg.jpg",
+     "img_alt": "Boston Dynamics machine shop",
+     "caption": "A 1:19 look inside the shop.",
+     "body": "<a href=\"https://x.com/BostonDynamics\">@BostonDynamics</a> <a href=\"https://x.com/BostonDynamics/status/2138289325397725598\">showed its in-house machine shop</a>, still making parts one at a time after 11 years of change.",
+     "badges": [
+      [
+       "25.2K views",
+       "https://x.com/BostonDynamics/status/2138289325397725598",
+       "x"
+      ],
+      [
+       "224 likes",
+       "https://x.com/BostonDynamics/status/2138289325397725598",
+       "x"
+      ],
+      [
+       "read 1:58 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "25.2K views · 224 likes",
+     "byline": "@BostonDynamics · Dec 30",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/BostonDynamics/status/2138289325397725598"
+      ]
+     ],
+     "tags": [
+      "Hardware"
+     ]
+    },
+    {
+     "title": "Fourier's pocket-sized desktop companion robot",
+     "url": "https://x.com/TheHumanoidHub/status/2138726603756798345",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2138725856554151936/img/Azyt4z1tvdq91_ED.jpg",
+     "img_alt": "Small desktop companion robot",
+     "caption": "Part of Fourier's helper-robot lineup.",
+     "body": "<a href=\"https://x.com/TheHumanoidHub\">@TheHumanoidHub</a> <a href=\"https://x.com/TheHumanoidHub/status/2138726603756798345\">shared</a> Shanghai-based Fourier's tiny desktop companion alongside its wider lineup of helper robots.",
+     "badges": [
+      [
+       "9,326 views",
+       "https://x.com/TheHumanoidHub/status/2138726603756798345",
+       "x"
+      ],
+      [
+       "197 likes",
+       "https://x.com/TheHumanoidHub/status/2138726603756798345",
+       "x"
+      ],
+      [
+       "read 1:58 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "9,326 views · 197 likes · 63 bookmarks",
+     "byline": "@TheHumanoidHub · Dec 31",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/TheHumanoidHub/status/2138726603756798345"
+      ]
+     ],
+     "tags": [
+      "Companion robots"
+     ]
+    },
+    {
+     "title": "15 humanoid robot hands of 2026, with DoF and prices",
+     "url": "https://x.com/roboroute/status/2138500399862882638",
+     "body": "<a href=\"https://x.com/roboroute\">@roboroute</a> <a href=\"https://x.com/roboroute/status/2138500399862882638\">compared 15 robot hands</a>, from LEAP to Unitree and Boston Dynamics, with degrees of freedom and price points.",
+     "badges": [
+      [
+       "4,889 views",
+       "https://x.com/roboroute/status/2138500399862882638",
+       "x"
+      ],
+      [
+       "104 likes",
+       "https://x.com/roboroute/status/2138500399862882638",
+       "x"
+      ],
+      [
+       "read 1:58 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "4,889 views · 104 likes",
+     "byline": "@roboroute · Dec 31",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/roboroute/status/2138500399862882638"
+      ]
+     ],
+     "tags": [
+      "Dexterous hands"
+     ]
+    },
+    {
+     "title": "New York Post: Tesla unveils 'Optimus' with shocking soccer demo",
+     "url": "https://www.youtube.com/watch?v=3TueWahuJQM",
+     "img": "https://img.youtube.com/vi/3TueWahuJQM/hqdefault.jpg",
+     "img_alt": "New York Post: Tesla unveils 'Optimus' with shocking soccer demo",
+     "caption": "New York Post · 2:24",
+     "body": "<a href=\"https://www.youtube.com/watch?v=3TueWahuJQM\">The New York Post's cut</a> of the Gen 3 reveal — the top non-Tesla upload in YouTube search.",
+     "badges": [
+      [
+       "135,167 views",
+       "https://www.youtube.com/watch?v=3TueWahuJQM",
+       "yt"
+      ],
+      [
+       "read 1:57 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "135,167 views · uploaded 13h ago (per YouTube, as of 1:57 AM ET Jan 1)",
+     "byline": "YouTube · New York Post · 2:24",
+     "refs": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=3TueWahuJQM"
+      ]
+     ],
+     "tags": [
+      "Humanoids"
+     ]
+    },
+    {
+     "title": "JD.com to train 100,000 engineers to run robots remotely",
+     "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+     "body": "<a href=\"https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/\">Heavy Tech Asia reports</a> JD.com plans to train 100K teleoperators; the <a href=\"https://news.ycombinator.com/item?id=51119503\">HN thread</a> debated what remote operation means for 'autonomous' robots.",
+     "badges": [
+      [
+       "102 points",
+       "https://news.ycombinator.com/item?id=51119503",
+       "hn"
+      ],
+      [
+       "93 comments",
+       "https://news.ycombinator.com/item?id=51119503",
+       "hn"
+      ],
+      [
+       "read 1:56 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "102 points · 93 comments on HN",
+     "byline": "news.ycombinator.com",
+     "refs": [
+      [
+       "Source",
+       "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/"
+      ],
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=51119503"
+      ]
+     ],
+     "tags": [
+      "Teleoperation"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Cool Ideas & Concepts",
+   "intro": "Browser worlds, splats and sim explainers worth turning into Latent Worlds DevRel demos or content.",
+   "items": [
+    {
+     "title": "MuJoCo vs Isaac Sim vs Gazebo in one clip",
+     "url": "https://x.com/AlloyRobotics/status/2138515850592145547",
+     "img": "https://pbs.twimg.com/ext_tw_video_thumb/2138515762423705600/pu/img/1aVzU1gq4HtUe_kS.jpg",
+     "img_alt": "Side-by-side simulators",
+     "caption": "Idea: a Latent Worlds 'which sim when' explainer.",
+     "body": "<a href=\"https://x.com/AlloyRobotics\">@AlloyRobotics</a> <a href=\"https://x.com/AlloyRobotics/status/2138515850592145547\">contrasted the three sims</a>: MuJoCo for fast contact physics on a laptop, Isaac Sim + Isaac Lab for ray-traced sensors and massively parallel GPU training, Gazebo for ROS 2. <strong>DevRel idea:</strong> run the same task in each and show where a Latent Worlds environment slots in.",
+     "badges": [
+      [
+       "6,765 views",
+       "https://x.com/AlloyRobotics/status/2138515850592145547",
+       "x"
+      ],
+      [
+       "151 likes",
+       "https://x.com/AlloyRobotics/status/2138515850592145547",
+       "x"
+      ],
+      [
+       "read 1:58 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "6,765 views · 151 likes · 122 bookmarks",
+     "byline": "@AlloyRobotics · Dec 31",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/AlloyRobotics/status/2138515850592145547"
+      ]
+     ],
+     "tags": [
+      "Simulation",
+      "Explainer"
+     ]
+    },
+    {
+     "title": "A fully procedural photoreal jungle in Three.js — zero models, zero textures",
+     "url": "https://x.com/chirovisuals/status/2138277937304727678",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2138275995538866176/img/W52Pk3cHy8mu-tt_.jpg",
+     "img_alt": "Procedural jungle scene in a browser",
+     "caption": "Everything generated at runtime.",
+     "body": "<a href=\"https://x.com/chirovisuals\">@chirovisuals</a> <a href=\"https://x.com/chirovisuals/status/2138277937304727678\">built a procedural jungle</a> with Three.js and an AI coding model, with no premade 3D models or texture files. <strong>DevRel idea:</strong> a \"prompt a biome\" stream that generates terrain for a robot to navigate.",
+     "badges": [
+      [
+       "6,237 views",
+       "https://x.com/chirovisuals/status/2138277937304727678",
+       "x"
+      ],
+      [
+       "151 likes",
+       "https://x.com/chirovisuals/status/2138277937304727678",
+       "x"
+      ],
+      [
+       "read 1:58 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "6,237 views · 151 likes · 127 bookmarks",
+     "byline": "@chirovisuals · Dec 30",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/chirovisuals/status/2138277937304727678"
+      ]
+     ],
+     "tags": [
+      "Procedural",
+      "Three.js"
+     ]
+    },
+    {
+     "title": "Apple's FLiTo: one-step image-to-3D splats, running in the browser",
+     "url": "https://x.com/xenovacom/status/2138671536362168685",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2138468254536339456/img/3fPIoQkieN7D40tu.jpg",
+     "img_alt": "Photo converted to a 3D Gaussian splat",
+     "caption": "Exports .ply, .spz, .png or .mp4.",
+     "body": "<a href=\"https://x.com/xenovacom\">@xenovacom</a> <a href=\"https://x.com/xenovacom/status/2138671536362168685\">got Apple's FLiTo running</a> fully locally on WebGPU via Diffusers.js: pick a photo, get a Gaussian splat. <strong>DevRel idea:</strong> photo-to-prop pipeline that drops objects into a sim scene.",
+     "badges": [
+      [
+       "4,380 views",
+       "https://x.com/xenovacom/status/2138671536362168685",
+       "x"
+      ],
+      [
+       "133 likes",
+       "https://x.com/xenovacom/status/2138671536362168685",
+       "x"
+      ],
+      [
+       "read 1:58 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "4,380 views · 133 likes · 112 bookmarks",
+     "byline": "@xenovacom · Dec 31",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/xenovacom/status/2138671536362168685"
+      ]
+     ],
+     "tags": [
+      "Gaussian splats",
+      "WebGPU"
+     ]
+    },
+    {
+     "title": "Moore Threads' MT LambdaX takes on NVIDIA's robotics stack",
+     "url": "https://x.com/XRoboHub/status/2138359191559721388",
+     "img": "https://pbs.twimg.com/amplify_video_thumb/2138352695287410688/img/iwvNsp-8zPEQotND.jpg",
+     "img_alt": "Humanoid on Moore Threads hardware",
+     "caption": "Sim, training and onboard compute in one platform.",
+     "body": "<a href=\"https://x.com/XRoboHub\">@XRoboHub</a> <a href=\"https://x.com/XRoboHub/status/2138359191559721388\">covered MT LambdaX</a>, which bundles robot simulation, training and onboard compute; a humanoid ran Archon Robotics' Anchor 1 whole-body controller trained on Moore Threads GPUs. <strong>Content idea:</strong> a map of full-stack sim platforms beyond NVIDIA.",
+     "badges": [
+      [
+       "3,645 views",
+       "https://x.com/XRoboHub/status/2138359191559721388",
+       "x"
+      ],
+      [
+       "49 likes",
+       "https://x.com/XRoboHub/status/2138359191559721388",
+       "x"
+      ],
+      [
+       "read 1:58 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "3,645 views · 49 likes",
+     "byline": "@XRoboHub · Dec 30",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/XRoboHub/status/2138359191559721388"
+      ]
+     ],
+     "tags": [
+      "Simulation",
+      "Platforms"
+     ]
+    },
+    {
+     "title": "A desktop robot-arm simulator that AI agents drive over MCP",
+     "url": "https://x.com/ahm3dhub/status/2138367016801292572",
+     "body": "<a href=\"https://x.com/ahm3dhub\">@ahm3dhub</a> <a href=\"https://x.com/ahm3dhub/status/2138367016801292572\">shared an arm simulator</a> where agents control imported arms through the Model Context Protocol, tested with the SO-101. <strong>DevRel idea:</strong> an MCP bridge so agents can drive robots inside Latent Worlds scenes.",
+     "badges": [
+      [
+       "654 views",
+       "https://x.com/ahm3dhub/status/2138367016801292572",
+       "x"
+      ],
+      [
+       "7 likes",
+       "https://x.com/ahm3dhub/status/2138367016801292572",
+       "x"
+      ],
+      [
+       "read 1:58 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "654 views · 7 likes",
+     "byline": "@ahm3dhub · Dec 30",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/ahm3dhub/status/2138367016801292572"
+      ]
+     ],
+     "tags": [
+      "MCP",
+      "Robot arm"
+     ]
+    },
+    {
+     "title": "Gaussian-splat hair with physics on Google's GNM head model",
+     "url": "https://x.com/RiderRender/status/2138558419107713292",
+     "body": "<a href=\"https://x.com/RiderRender\">@RiderRender</a> <a href=\"https://x.com/RiderRender/status/2138558419107713292\">is building a tool</a> on Google's open-source GNM head reconstruction with video UV projection, a splat hair studio with physics and wet-skin effects.",
+     "badges": [
+      [
+       "3,357 views",
+       "https://x.com/RiderRender/status/2138558419107713292",
+       "x"
+      ],
+      [
+       "55 likes",
+       "https://x.com/RiderRender/status/2138558419107713292",
+       "x"
+      ],
+      [
+       "read 1:58 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "3,357 views · 55 likes · 59 bookmarks",
+     "byline": "@RiderRender · Dec 31",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/RiderRender/status/2138558419107713292"
+      ]
+     ],
+     "tags": [
+      "Gaussian splats",
+      "Avatars"
+     ]
+    },
+    {
+     "title": "From an MS Paint PNG to a 3D Gaussian splat",
+     "url": "https://x.com/ericpare/status/2138427364770017388",
+     "body": "<a href=\"https://x.com/ericpare\">@ericpare</a> <a href=\"https://x.com/ericpare/status/2138427364770017388\">turned a Paint doodle</a> into a splat you can export to Blender or SuperSplat — a fun 'kid's drawing to sim world' content hook.",
+     "badges": [
+      [
+       "337 views",
+       "https://x.com/ericpare/status/2138427364770017388",
+       "x"
+      ],
+      [
+       "3 likes",
+       "https://x.com/ericpare/status/2138427364770017388",
+       "x"
+      ],
+      [
+       "read 1:58 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "337 views · 3 likes",
+     "byline": "@ericpare · Dec 31",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/ericpare/status/2138427364770017388"
+      ]
+     ],
+     "tags": [
+      "Gaussian splats"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Viral in Tech",
+   "intro": "The biggest stories on Hacker News and X, Dec 30 – Jan 1.",
+   "items": [
+    {
+     "title": "Anthropic's head of engineering apologizes over privacy and anti-fraud mistakes",
+     "url": "https://x.com/AnthropicAI/status/2138823724597948788",
+     "body": "<a href=\"https://x.com/AnthropicAI\">@AnthropicAI</a> <a href=\"https://x.com/AnthropicAI/status/2138823724597948788\">posted a note from engineering lead Rahul Patil</a> saying the team found mistakes in its privacy and anti-fraud systems. Related HN threads: <a href=\"https://news.ycombinator.com/item?id=51130170\">'Claude Sift Beacon Evidence'</a> (1,350 points) and <a href=\"https://news.ycombinator.com/item?id=51127182\">a Reddit repost on Anthropic 'spyware'</a> (605 points).",
+     "badges": [
+      [
+       "2.16M views",
+       "https://x.com/AnthropicAI/status/2138823724597948788",
+       "x"
+      ],
+      [
+       "7,652 likes",
+       "https://x.com/AnthropicAI/status/2138823724597948788",
+       "x"
+      ],
+      [
+       "read 1:58 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "2.16M views · 7,652 likes · 3,326 bookmarks",
+     "byline": "@AnthropicAI · Jan 1",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/AnthropicAI/status/2138823724597948788"
+      ],
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=51130170"
+      ]
+     ],
+     "tags": [
+      "AI",
+      "Privacy"
+     ]
+    },
+    {
+     "title": "ChatGPT Desktop uploads local code with training and analytics off",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+     "body": "<a href=\"https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass\">A Mooth write-up</a> topped HN; <a href=\"https://x.com/kimmonismus\">@kimmonismus</a> <a href=\"https://x.com/kimmonismus/status/2138708396538835365\">relayed</a> OpenAI's confirmation that a Codex app bug had sent Git diffs since June (76K views).",
+     "badges": [
+      [
+       "1374 points",
+       "https://news.ycombinator.com/item?id=51133672",
+       "hn"
+      ],
+      [
+       "482 comments",
+       "https://news.ycombinator.com/item?id=51133672",
+       "hn"
+      ],
+      [
+       "read 1:56 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "1374 points · 482 comments on HN",
+     "byline": "news.ycombinator.com",
+     "refs": [
+      [
+       "Source",
+       "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+      ],
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=51133672"
+      ]
+     ],
+     "tags": [
+      "AI",
+      "Privacy"
+     ]
+    },
+    {
+     "title": "Grok 5",
+     "url": "https://spacexsi.com/news/grok-5",
+     "body": "<a href=\"https://spacexsi.com/news/grok-5\">The Grok 5 announcement</a> drew 638 HN comments; <a href=\"https://x.com/kimmonismus\">@kimmonismus</a>'s <a href=\"https://x.com/kimmonismus/status/2138741910730871072\">benchmark post</a> had 50.8K views.",
+     "badges": [
+      [
+       "897 points",
+       "https://news.ycombinator.com/item?id=51138528",
+       "hn"
+      ],
+      [
+       "638 comments",
+       "https://news.ycombinator.com/item?id=51138528",
+       "hn"
+      ],
+      [
+       "read 1:56 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "897 points · 638 comments on HN",
+     "byline": "news.ycombinator.com",
+     "refs": [
+      [
+       "Source",
+       "https://spacexsi.com/news/grok-5"
+      ],
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=51138528"
+      ]
+     ],
+     "tags": [
+      "AI",
+      "Models"
+     ]
+    },
+    {
+     "title": "River-1-Base: a 2.66T-parameter open-weight model",
+     "url": "https://river.ai/river-1-base",
+     "body": "<a href=\"https://river.ai/river-1-base\">River AI</a> released a 2.66T open-weight base model trained by four people in about 60 days, per <a href=\"https://x.com/kimmonismus/status/2138730982228242836\">@kimmonismus</a> (57.6K views).",
+     "badges": [
+      [
+       "774 points",
+       "https://news.ycombinator.com/item?id=51136885",
+       "hn"
+      ],
+      [
+       "186 comments",
+       "https://news.ycombinator.com/item?id=51136885",
+       "hn"
+      ],
+      [
+       "read 1:56 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "774 points · 186 comments on HN",
+     "byline": "news.ycombinator.com",
+     "refs": [
+      [
+       "Source",
+       "https://river.ai/river-1-base"
+      ],
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=51136885"
+      ]
+     ],
+     "tags": [
+      "AI",
+      "Open weights"
+     ]
+    },
+    {
+     "title": "Ladybird is now available for Windows",
+     "url": "https://ladybird.org/posts/windows-alpha/",
+     "body": "The independent <a href=\"https://ladybird.org/posts/windows-alpha/\">Ladybird browser</a> shipped a Windows alpha.",
+     "badges": [
+      [
+       "1265 points",
+       "https://news.ycombinator.com/item?id=51120999",
+       "hn"
+      ],
+      [
+       "593 comments",
+       "https://news.ycombinator.com/item?id=51120999",
+       "hn"
+      ],
+      [
+       "read 1:56 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "1265 points · 593 comments on HN",
+     "byline": "news.ycombinator.com",
+     "refs": [
+      [
+       "Source",
+       "https://ladybird.org/posts/windows-alpha/"
+      ],
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=51120999"
+      ]
+     ],
+     "tags": [
+      "Browsers"
+     ]
+    },
+    {
+     "title": "How LLMs work, an intuitive and visual guide",
+     "url": "https://www.jonathanlhuang.com/llms/",
+     "body": "<a href=\"https://www.jonathanlhuang.com/llms/\">Jonathan Huang's visual explainer</a> — a model for interactive DevRel explainers.",
+     "badges": [
+      [
+       "1130 points",
+       "https://news.ycombinator.com/item?id=51120884",
+       "hn"
+      ],
+      [
+       "244 comments",
+       "https://news.ycombinator.com/item?id=51120884",
+       "hn"
+      ],
+      [
+       "read 1:56 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "1130 points · 244 comments on HN",
+     "byline": "news.ycombinator.com",
+     "refs": [
+      [
+       "Source",
+       "https://www.jonathanlhuang.com/llms/"
+      ],
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=51120884"
+      ]
+     ],
+     "tags": [
+      "AI",
+      "Explainer"
+     ]
+    },
+    {
+     "title": "OpenAI drops 55 math papers, including a Lean proof on Penrose's cosmic censorship",
+     "url": "https://x.com/kimmonismus/status/2138772048495391073",
+     "img": "https://pbs.twimg.com/media/Ha5xvzaWkAAcWY7.jpg",
+     "img_alt": "OpenAI math papers",
+     "caption": "With a published Lean proof.",
+     "body": "<a href=\"https://x.com/kimmonismus\">@kimmonismus</a> <a href=\"https://x.com/kimmonismus/status/2138772048495391073\">summarized</a> OpenAI's year-end batch of 55 math papers, one claiming counterexamples to both versions of Penrose's 1969 cosmic censorship conjecture.",
+     "badges": [
+      [
+       "68.1K views",
+       "https://x.com/kimmonismus/status/2138772048495391073",
+       "x"
+      ],
+      [
+       "1,783 likes",
+       "https://x.com/kimmonismus/status/2138772048495391073",
+       "x"
+      ],
+      [
+       "read 1:58 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "68.1K views · 1,783 likes · 360 bookmarks",
+     "byline": "@kimmonismus · Dec 31",
+     "refs": [
+      [
+       "X post",
+       "https://x.com/kimmonismus/status/2138772048495391073"
+      ]
+     ],
+     "tags": [
+      "AI",
+      "Math"
+     ]
+    },
+    {
+     "title": "California will soon give customers a right to speak to a human",
+     "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+     "body": "<a href=\"https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/\">The Washington Post</a> on California's new 'speak to a human' rule.",
+     "badges": [
+      [
+       "611 points",
+       "https://news.ycombinator.com/item?id=51119124",
+       "hn"
+      ],
+      [
+       "306 comments",
+       "https://news.ycombinator.com/item?id=51119124",
+       "hn"
+      ],
+      [
+       "read 1:56 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "611 points · 306 comments on HN",
+     "byline": "news.ycombinator.com",
+     "refs": [
+      [
+       "Source",
+       "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/"
+      ],
+      [
+       "HN thread",
+       "https://news.ycombinator.com/item?id=51119124"
+      ]
+     ],
+     "tags": [
+      "Policy"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Videos",
+   "intro": "Clips uploaded Dec 30 – Jan 1 (view counts and upload ages from YouTube search, read 1:57 AM ET).",
+   "items": [
+    {
+     "title": "Optimus Soccer Match",
+     "url": "https://www.youtube.com/watch?v=KdCq9suNQmk",
+     "img": "https://img.youtube.com/vi/KdCq9suNQmk/hqdefault.jpg",
+     "img_alt": "Optimus Soccer Match",
+     "caption": "Tesla · 3:05",
+     "body": "<a href=\"https://www.youtube.com/watch?v=KdCq9suNQmk\">Tesla's full soccer match</a> between two Optimus Gen 3 robots.",
+     "badges": [
+      [
+       "442,482 views",
+       "https://www.youtube.com/watch?v=KdCq9suNQmk",
+       "yt"
+      ],
+      [
+       "read 1:57 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "442,482 views · uploaded 11h ago (per YouTube, as of 1:57 AM ET Jan 1)",
+     "byline": "Tesla · 3:05",
+     "refs": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=KdCq9suNQmk"
+      ]
+     ],
+     "tags": [
+      "Humanoids"
+     ]
+    },
+    {
+     "title": "Tesla's Optimus Gen 3 breakthrough is huge",
+     "url": "https://www.youtube.com/watch?v=EAzGx65lo7A",
+     "img": "https://img.youtube.com/vi/EAzGx65lo7A/hqdefault.jpg",
+     "img_alt": "Tesla's Optimus Gen 3 breakthrough is huge",
+     "caption": "Farzad · 15:54",
+     "body": "<a href=\"https://www.youtube.com/watch?v=EAzGx65lo7A\">Farzad's breakdown</a> of what changed in Gen 3.",
+     "badges": [
+      [
+       "99,241 views",
+       "https://www.youtube.com/watch?v=EAzGx65lo7A",
+       "yt"
+      ],
+      [
+       "read 1:57 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "99,241 views · uploaded 6h ago (per YouTube, as of 1:57 AM ET Jan 1)",
+     "byline": "Farzad · 15:54",
+     "refs": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=EAzGx65lo7A"
+      ]
+     ],
+     "tags": [
+      "Humanoids"
+     ]
+    },
+    {
+     "title": "Tesla's Optimus Gen 3 just crossed into sci-fi territory",
+     "url": "https://www.youtube.com/watch?v=hVnMLT4TzQU",
+     "img": "https://img.youtube.com/vi/hVnMLT4TzQU/hqdefault.jpg",
+     "img_alt": "Tesla's Optimus Gen 3 just crossed into sci-fi territory",
+     "caption": "Ryan Shaw · 13:49",
+     "body": "<a href=\"https://www.youtube.com/watch?v=hVnMLT4TzQU\">Ryan Shaw's reaction</a> to the reveal.",
+     "badges": [
+      [
+       "76,060 views",
+       "https://www.youtube.com/watch?v=hVnMLT4TzQU",
+       "yt"
+      ],
+      [
+       "read 1:57 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "76,060 views · uploaded 5h ago (per YouTube, as of 1:57 AM ET Jan 1)",
+     "byline": "Ryan Shaw · 13:49",
+     "refs": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=hVnMLT4TzQU"
+      ]
+     ],
+     "tags": [
+      "Humanoids"
+     ]
+    },
+    {
+     "title": "ESP32-S31: The best ESP32. Period!",
+     "url": "https://www.youtube.com/watch?v=9x8vEB14V7c",
+     "img": "https://img.youtube.com/vi/9x8vEB14V7c/hqdefault.jpg",
+     "img_alt": "ESP32-S31: The best ESP32. Period!",
+     "caption": "Volos Projects · 8:26",
+     "body": "<a href=\"https://www.youtube.com/watch?v=9x8vEB14V7c\">Volos Projects' first look</a> at Espressif's ESP32-S31.",
+     "badges": [
+      [
+       "80,994 views",
+       "https://www.youtube.com/watch?v=9x8vEB14V7c",
+       "yt"
+      ],
+      [
+       "read 1:57 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "80,994 views · uploaded 1d ago (per YouTube, as of 1:57 AM ET Jan 1)",
+     "byline": "Volos Projects · 8:26",
+     "refs": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=9x8vEB14V7c"
+      ]
+     ],
+     "tags": [
+      "ESP32"
+     ]
+    },
+    {
+     "title": "Optimus Gen 3: what the video actually proves (and what Tesla didn't say)",
+     "url": "https://www.youtube.com/watch?v=4YvRjmuhhns",
+     "body": "<a href=\"https://www.youtube.com/watch?v=4YvRjmuhhns\">A skeptical read</a> of the Gen 3 footage.",
+     "badges": [
+      [
+       "2,511 views",
+       "https://www.youtube.com/watch?v=4YvRjmuhhns",
+       "yt"
+      ],
+      [
+       "read 1:57 AM ET",
+       "",
+       "read"
+      ]
+     ],
+     "stat": "2,511 views · uploaded 7h ago (per YouTube, as of 1:57 AM ET Jan 1)",
+     "byline": "Elite Automation and Malachi Greb · 6:52",
+     "refs": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=4YvRjmuhhns"
+      ]
+     ],
+     "tags": [
+      "Humanoids"
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": "Compiled Friday, Jan 1, 2027 (1:55–2:10 AM ET) for Latent Worlds DevRel, covering Dec 30 – Jan 1. Sources: X public search and account posts, Hacker News Algolia API, YouTube search, GitHub. Reddit (HTTP 403; Arctic Shift HTTP 500) and LinkedIn (no verifiable counts) could not be searched and are omitted rather than estimated."
+}
