@@ -1,0 +1,868 @@
+{
+  "kind": "research",
+  "date": "2027-01-01",
+  "date_label": "Friday, January 1, 2027",
+  "title": "Physical AI Research — January 1, 2027",
+  "description": "Top 3: Sperid Labs' Mundus 3D world model (3,495 X likes), WoRV-0 robot control from simulated demonstrations (108 HF upvotes), and Xiaomi-Robotics-2. Also WorldBind, PointmapVLA, BEHAVIOR Humanoid and ViTai VT-TacGlove.",
+  "og_image": "https://pbs.twimg.com/amplify_video_thumb/2137946580049129472/img/aScnyPuNJjtoFNyA.jpg",
+  "top3_heading": "Top 3 today",
+  "lede": "<strong>Open world generation and generalist robot models led a quiet holiday stretch.</strong> This edition draws on releases since December 25, including <a href=\"https://github.com/speridlabs/mundus-dev\">Mundus</a>, <a href=\"https://arxiv.org/abs/2612.47164\">WoRV-0</a> and <a href=\"https://robotics.xiaomi.com/xiaomi-robotics-2.html\">Xiaomi-Robotics-2</a>.",
+  "top3": [
+    {
+      "title": "Mundus: open 3D world model generates explorable scenes on a single consumer GPU",
+      "url": "https://github.com/speridlabs/mundus-dev",
+      "body": "Sperid Labs announced <a href=\"https://x.com/speridlabs/status/2137957621554364627\">Mundus</a>, a 3D world model, and released the open version as <a href=\"https://github.com/speridlabs/mundus-dev\">Mundus Dev</a> under its own open-weights license. It creates scenes from text, photos or both on a Linux machine with a 24 GB NVIDIA GPU, using <a href=\"https://huggingface.co/speridlabs/mundus-dev\">downloadable weights</a>. The fast variant generates a scene in about a minute on an RTX 4090; the dev variant also fills in hidden areas so users can walk through the scene, taking 11 to 15 minutes.",
+      "refs": [
+        [
+          "GitHub",
+          "https://github.com/speridlabs/mundus-dev"
+        ],
+        [
+          "Hugging Face model",
+          "https://huggingface.co/speridlabs/mundus-dev"
+        ],
+        [
+          "Project page",
+          "https://speridlabs.com/research/mundus"
+        ],
+        [
+          "X · @speridlabs",
+          "https://x.com/speridlabs/status/2137957621554364627"
+        ]
+      ],
+      "meta": "Dec 29 · Sperid Labs · 3D world models",
+      "badges": [
+        [
+          "♥ 3,495 likes · 3,296,530 views on X · @speridlabs",
+          "https://x.com/speridlabs/status/2137957621554364627",
+          "x"
+        ],
+        [
+          "★ 202 GitHub stars",
+          "https://github.com/speridlabs/mundus-dev",
+          "gh"
+        ],
+        [
+          "▲ 3 HN points",
+          "https://news.ycombinator.com/item?id=51111478",
+          "hn"
+        ],
+        [
+          "Code + weights",
+          "https://github.com/speridlabs/mundus-dev",
+          "code"
+        ]
+      ]
+    },
+    {
+      "title": "WoRV-0: a 9B robot-control model trained only on simulated demonstrations",
+      "url": "https://arxiv.org/abs/2612.47164",
+      "body": "<a href=\"https://arxiv.org/abs/2612.47164\">WoRV-0</a> (<a href=\"https://huggingface.co/papers/2612.47164\">Hugging Face</a> · <a href=\"https://github.com/worv-ai/WoRV-0\">GitHub</a> · <a href=\"https://worv-ai.github.io/worv-0/\">project page</a>) is a 9B vision-language model that remembers objects no longer in view, infers rules from its actions and controls robots through a text-based action representation. Trained on 26K simulated demonstrations for 401 H200 GPU-hours, a single checkpoint reaches 93.1% success on RoboMME and 71.5% on LIBERO-PRO, as reported in the <a href=\"https://arxiv.org/abs/2612.47164\">WoRV-0 paper</a>. The authors released <a href=\"https://huggingface.co/worv-ai/WoRV-0-9B\">model weights</a>, inference code and <a href=\"https://huggingface.co/datasets/worv-ai/WoRV-0-RoboMME\">demonstration data</a> under Apache-2.0.",
+      "refs": [
+        [
+          "arXiv",
+          "https://arxiv.org/abs/2612.47164"
+        ],
+        [
+          "Hugging Face",
+          "https://huggingface.co/papers/2612.47164"
+        ],
+        [
+          "GitHub",
+          "https://github.com/worv-ai/WoRV-0"
+        ],
+        [
+          "Project page",
+          "https://worv-ai.github.io/worv-0/"
+        ]
+      ],
+      "meta": "Dec 29 · worv-ai · memory and reasoning",
+      "badges": [
+        [
+          "▲ 108 HF upvotes",
+          "https://huggingface.co/papers/2612.47164",
+          "hf"
+        ],
+        [
+          "★ 10 GitHub stars",
+          "https://github.com/worv-ai/WoRV-0",
+          "gh"
+        ],
+        [
+          "Code + weights + data (Apache-2.0)",
+          "https://github.com/worv-ai/WoRV-0",
+          "code"
+        ]
+      ]
+    },
+    {
+      "title": "Xiaomi-Robotics-2: one set of weights for more than 200 robot tasks",
+      "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+      "body": "<a href=\"https://robotics.xiaomi.com/xiaomi-robotics-2.html\">Xiaomi-Robotics-2</a> is Xiaomi's generalist robot foundation model. Xiaomi says a single set of weights completes more than 200 tasks in novel environments without fine-tuning. In the <a href=\"https://github.com/XiaomiRobotics/Xiaomi-Robotics-2\">project repository</a>, Xiaomi reports that two robots folded 3,294 boxes over 20 hours at its EV factory; a <a href=\"https://x.com/XiaomiTech_/status/2138251255244116344\">follow-up demo</a> shows that run. Xiaomi says it plans to open-source the model and offer API services later.",
+      "refs": [
+        [
+          "Technical blog",
+          "https://robotics.xiaomi.com/xiaomi-robotics-2.html"
+        ],
+        [
+          "GitHub",
+          "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2"
+        ],
+        [
+          "X · @XiaomiTech_",
+          "https://x.com/XiaomiTech_/status/2138243708571295982"
+        ],
+        [
+          "X factory demo",
+          "https://x.com/XiaomiTech_/status/2138251255244116344"
+        ]
+      ],
+      "meta": "Dec 30 · Xiaomi · robot foundation model",
+      "badges": [
+        [
+          "♥ 716 likes · 122,034 views on X · @XiaomiTech_",
+          "https://x.com/XiaomiTech_/status/2138251255244116344",
+          "x"
+        ],
+        [
+          "♥ 547 likes · 53,264 views on X · @XiaomiTech_",
+          "https://x.com/XiaomiTech_/status/2138243708571295982",
+          "x"
+        ],
+        [
+          "★ 68 GitHub stars",
+          "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
+          "gh"
+        ],
+        [
+          "▲ 2 HN points",
+          "https://news.ycombinator.com/item?id=51120105",
+          "hn"
+        ]
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "World Models / 3D / SLAM",
+      "items": [
+        {
+          "title": "Mundus: open 3D world model generates explorable scenes on a single consumer GPU",
+          "url": "https://github.com/speridlabs/mundus-dev",
+          "body": "Sperid Labs announced <a href=\"https://x.com/speridlabs/status/2137957621554364627\">Mundus</a>, a 3D world model, and released the open version as <a href=\"https://github.com/speridlabs/mundus-dev\">Mundus Dev</a> under its own open-weights license. It creates scenes from text, photos or both on a Linux machine with a 24 GB NVIDIA GPU, using <a href=\"https://huggingface.co/speridlabs/mundus-dev\">downloadable weights</a>. The fast variant generates a scene in about a minute on an RTX 4090; the dev variant also fills in hidden areas so users can walk through the scene, taking 11 to 15 minutes.",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/speridlabs/mundus-dev"
+            ],
+            [
+              "Hugging Face model",
+              "https://huggingface.co/speridlabs/mundus-dev"
+            ],
+            [
+              "Project page",
+              "https://speridlabs.com/research/mundus"
+            ],
+            [
+              "X · @speridlabs",
+              "https://x.com/speridlabs/status/2137957621554364627"
+            ]
+          ],
+          "meta": "Dec 29 · Sperid Labs · 3D world models",
+          "badges": [
+            [
+              "♥ 3,495 likes · 3,296,530 views on X · @speridlabs",
+              "https://x.com/speridlabs/status/2137957621554364627",
+              "x"
+            ],
+            [
+              "★ 202 GitHub stars",
+              "https://github.com/speridlabs/mundus-dev",
+              "gh"
+            ],
+            [
+              "▲ 3 HN points",
+              "https://news.ycombinator.com/item?id=51111478",
+              "hn"
+            ],
+            [
+              "Code + weights",
+              "https://github.com/speridlabs/mundus-dev",
+              "code"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2137946580049129472/img/aScnyPuNJjtoFNyA.jpg",
+          "img_alt": "Mundus launch video thumbnail (X, @speridlabs)",
+          "caption": "Mundus launch video thumbnail (X, @speridlabs)"
+        },
+        {
+          "title": "WorldBind: surface-anchored memory keeps generated worlds stable on revisits",
+          "url": "https://arxiv.org/abs/2612.47186",
+          "body": "<a href=\"https://arxiv.org/abs/2612.47186\">WorldBind</a> (<a href=\"https://huggingface.co/papers/2612.47186\">Hugging Face</a> · <a href=\"https://github.com/TencentARC/WorldBind\">GitHub</a> · <a href=\"https://jarrentwu1031.github.io/WorldBind\">project page</a>) is a Tencent video world model that couples 3D surface elements with textures from earlier keyframes. It tracks correspondences in 2D, updates 3D geometry only when multiple views agree, and reuses trusted keyframes to limit drift over repeated revisits. The team released inference and training code along with <a href=\"https://huggingface.co/TencentARC/WorldBind-Base\">WorldBind-Base</a> and <a href=\"https://huggingface.co/TencentARC/WorldBind-Fast\">WorldBind-Fast</a> weights.",
+          "refs": [
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.47186"
+            ],
+            [
+              "Hugging Face",
+              "https://huggingface.co/papers/2612.47186"
+            ],
+            [
+              "GitHub",
+              "https://github.com/TencentARC/WorldBind"
+            ],
+            [
+              "Project page",
+              "https://jarrentwu1031.github.io/WorldBind"
+            ]
+          ],
+          "meta": "Dec 29 · Tencent ARC Lab · persistent world models",
+          "badges": [
+            [
+              "▲ 14 HF upvotes",
+              "https://huggingface.co/papers/2612.47186",
+              "hf"
+            ],
+            [
+              "★ 9 GitHub stars",
+              "https://github.com/TencentARC/WorldBind",
+              "gh"
+            ],
+            [
+              "Code + weights",
+              "https://github.com/TencentARC/WorldBind",
+              "code"
+            ]
+          ],
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47186.png",
+          "img_alt": "WorldBind paper image (Hugging Face)",
+          "caption": "WorldBind paper image (Hugging Face)"
+        },
+        {
+          "title": "PanoExchange: a shared panoramic state for consistent multi-agent worlds",
+          "url": "https://arxiv.org/abs/2612.47118",
+          "body": "<a href=\"https://arxiv.org/abs/2612.47118\">PanoExchange</a> (<a href=\"https://huggingface.co/papers/2612.47118\">Hugging Face</a> · <a href=\"https://github.com/sunboy0617/PanoExchange\">GitHub</a> · <a href=\"https://haowensun-me.github.io/panoexchange\">project page</a>) jointly generates a shared panoramic view of a scene and the perspective views of individual agents, exchanging features between them using geometry-guided correspondences. The authors introduce PanoXAgent, a dataset pairing synchronized perspective and panoramic videos with camera poses, actions and text, available on <a href=\"https://huggingface.co/datasets/Sunboy0617/PanoXAgent\">Hugging Face</a>. Inference code is released; pretrained checkpoints and training code are still pending.",
+          "refs": [
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.47118"
+            ],
+            [
+              "Hugging Face",
+              "https://huggingface.co/papers/2612.47118"
+            ],
+            [
+              "GitHub",
+              "https://github.com/sunboy0617/PanoExchange"
+            ],
+            [
+              "Project page",
+              "https://haowensun-me.github.io/panoexchange"
+            ]
+          ],
+          "meta": "Dec 29 · Multi-agent world models",
+          "badges": [
+            [
+              "▲ 6 HF upvotes",
+              "https://huggingface.co/papers/2612.47118",
+              "hf"
+            ],
+            [
+              "★ 28 GitHub stars",
+              "https://github.com/sunboy0617/PanoExchange",
+              "gh"
+            ],
+            [
+              "Inference code + data",
+              "https://github.com/sunboy0617/PanoExchange",
+              "code"
+            ]
+          ],
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47118.png",
+          "img_alt": "PanoExchange paper image (Hugging Face)",
+          "caption": "PanoExchange paper image (Hugging Face)"
+        },
+        {
+          "title": "SLALOM: streaming camera localization and persistent object maps from RGB video",
+          "url": "https://arxiv.org/abs/2612.42257",
+          "body": "<a href=\"https://arxiv.org/abs/2612.42257\">SLALOM</a> (<a href=\"https://huggingface.co/papers/2612.42257\">Hugging Face</a> · <a href=\"https://fischer-tom.github.io/projects/slalom/\">project page</a>) localizes a camera and builds a persistent, metric-scale map of objects using only RGB video. A multi-view transformer predicts camera poses, full 3D object boxes and semantic embeddings. On CA-1M, it reports 20.7 AP15 for full-scene object mapping, compared with 16.5 for MapDet3D using ground-truth camera poses (<a href=\"https://arxiv.org/abs/2612.42257\">results</a>).",
+          "refs": [
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.42257"
+            ],
+            [
+              "Hugging Face",
+              "https://huggingface.co/papers/2612.42257"
+            ],
+            [
+              "Project page",
+              "https://fischer-tom.github.io/projects/slalom/"
+            ]
+          ],
+          "meta": "Dec 25 · Localization and object mapping",
+          "badges": [
+            [
+              "▲ 2 HF upvotes",
+              "https://huggingface.co/papers/2612.42257",
+              "hf"
+            ]
+          ],
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.42257.png",
+          "img_alt": "SLALOM paper image (Hugging Face)",
+          "caption": "SLALOM paper image (Hugging Face)"
+        },
+        {
+          "title": "VividWorld: cooperating agents build explorable, dynamic 3D worlds from text",
+          "url": "https://arxiv.org/abs/2612.46643",
+          "body": "<a href=\"https://arxiv.org/abs/2612.46643\">VividWorld</a> (<a href=\"https://huggingface.co/papers/2612.46643\">Hugging Face</a> · <a href=\"https://zylinh.github.io/VividWorld/\">project page</a>) uses several agents to construct an explorable dynamic 3D world from a single text prompt. A planner writes a shared specification, builder agents model and animate assets, and independent reviewers inspect rendered views, traversals and motion clips; see the <a href=\"https://zylinh.github.io/VividWorld/\">VividWorld project page</a>.",
+          "refs": [
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.46643"
+            ],
+            [
+              "Hugging Face",
+              "https://huggingface.co/papers/2612.46643"
+            ],
+            [
+              "Project page",
+              "https://zylinh.github.io/VividWorld/"
+            ]
+          ],
+          "meta": "Dec 29 · Alaya Lab · agentic 3D world generation",
+          "badges": [
+            [
+              "▲ 2 HF upvotes",
+              "https://huggingface.co/papers/2612.46643",
+              "hf"
+            ]
+          ],
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.46643.png",
+          "img_alt": "VividWorld paper image (Hugging Face)",
+          "caption": "VividWorld paper image (Hugging Face)"
+        }
+      ]
+    },
+    {
+      "heading": "VLAs & Robot Policies",
+      "items": [
+        {
+          "title": "WoRV-0: a 9B robot-control model trained only on simulated demonstrations",
+          "url": "https://arxiv.org/abs/2612.47164",
+          "body": "<a href=\"https://arxiv.org/abs/2612.47164\">WoRV-0</a> (<a href=\"https://huggingface.co/papers/2612.47164\">Hugging Face</a> · <a href=\"https://github.com/worv-ai/WoRV-0\">GitHub</a> · <a href=\"https://worv-ai.github.io/worv-0/\">project page</a>) is a 9B vision-language model that remembers objects no longer in view, infers rules from its actions and controls robots through a text-based action representation. Trained on 26K simulated demonstrations for 401 H200 GPU-hours, a single checkpoint reaches 93.1% success on RoboMME and 71.5% on LIBERO-PRO, as reported in the <a href=\"https://arxiv.org/abs/2612.47164\">WoRV-0 paper</a>. The authors released <a href=\"https://huggingface.co/worv-ai/WoRV-0-9B\">model weights</a>, inference code and <a href=\"https://huggingface.co/datasets/worv-ai/WoRV-0-RoboMME\">demonstration data</a> under Apache-2.0.",
+          "refs": [
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.47164"
+            ],
+            [
+              "Hugging Face",
+              "https://huggingface.co/papers/2612.47164"
+            ],
+            [
+              "GitHub",
+              "https://github.com/worv-ai/WoRV-0"
+            ],
+            [
+              "Project page",
+              "https://worv-ai.github.io/worv-0/"
+            ]
+          ],
+          "meta": "Dec 29 · worv-ai · memory and reasoning",
+          "badges": [
+            [
+              "▲ 108 HF upvotes",
+              "https://huggingface.co/papers/2612.47164",
+              "hf"
+            ],
+            [
+              "★ 10 GitHub stars",
+              "https://github.com/worv-ai/WoRV-0",
+              "gh"
+            ],
+            [
+              "Code + weights + data (Apache-2.0)",
+              "https://github.com/worv-ai/WoRV-0",
+              "code"
+            ]
+          ],
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47164.png",
+          "img_alt": "WoRV-0 paper image (Hugging Face)",
+          "caption": "WoRV-0 paper image (Hugging Face)"
+        },
+        {
+          "title": "Xiaomi-Robotics-2: one set of weights for more than 200 robot tasks",
+          "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+          "body": "<a href=\"https://robotics.xiaomi.com/xiaomi-robotics-2.html\">Xiaomi-Robotics-2</a> is Xiaomi's generalist robot foundation model. Xiaomi says a single set of weights completes more than 200 tasks in novel environments without fine-tuning. In the <a href=\"https://github.com/XiaomiRobotics/Xiaomi-Robotics-2\">project repository</a>, Xiaomi reports that two robots folded 3,294 boxes over 20 hours at its EV factory; a <a href=\"https://x.com/XiaomiTech_/status/2138251255244116344\">follow-up demo</a> shows that run. Xiaomi says it plans to open-source the model and offer API services later.",
+          "refs": [
+            [
+              "Technical blog",
+              "https://robotics.xiaomi.com/xiaomi-robotics-2.html"
+            ],
+            [
+              "GitHub",
+              "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2"
+            ],
+            [
+              "X · @XiaomiTech_",
+              "https://x.com/XiaomiTech_/status/2138243708571295982"
+            ],
+            [
+              "X factory demo",
+              "https://x.com/XiaomiTech_/status/2138251255244116344"
+            ]
+          ],
+          "meta": "Dec 30 · Xiaomi · robot foundation model",
+          "badges": [
+            [
+              "♥ 716 likes · 122,034 views on X · @XiaomiTech_",
+              "https://x.com/XiaomiTech_/status/2138251255244116344",
+              "x"
+            ],
+            [
+              "♥ 547 likes · 53,264 views on X · @XiaomiTech_",
+              "https://x.com/XiaomiTech_/status/2138243708571295982",
+              "x"
+            ],
+            [
+              "★ 68 GitHub stars",
+              "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
+              "gh"
+            ],
+            [
+              "▲ 2 HN points",
+              "https://news.ycombinator.com/item?id=51120105",
+              "hn"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2138220067020296192/img/pD6n0jykuOohPevi.jpg",
+          "img_alt": "Xiaomi-Robotics-2 announcement video thumbnail (X, @XiaomiTech_)",
+          "caption": "Xiaomi-Robotics-2 announcement video thumbnail (X, @XiaomiTech_)"
+        },
+        {
+          "title": "PointmapVLA: pretraining a vision-language-action model on robot-centric 3D pointmaps",
+          "url": "https://arxiv.org/abs/2612.43639",
+          "body": "<a href=\"https://arxiv.org/abs/2612.43639\">PointmapVLA</a> (<a href=\"https://huggingface.co/papers/2612.43639\">Hugging Face</a> · <a href=\"https://github.com/DAVIAN-Robotics/PointmapVLA\">GitHub</a> · <a href=\"https://godnpeter.github.io/PointmapVLA-projectpage/\">project page</a>) gives a vision-language-action model both RGB images and pointmaps expressed relative to the robot base. It was pretrained on 210.3K robot demonstrations and 10.7M 3D spatial question-answering examples, and the <a href=\"https://arxiv.org/abs/2612.43639\">authors report</a> 99.0% on LIBERO, 92.4% on LIBERO-Plus and 78.2% on RoboCasa. <a href=\"https://huggingface.co/DAVIAN-Robotics/PointmapVLA-Pretrained\">Checkpoints</a> are available on Hugging Face.",
+          "refs": [
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.43639"
+            ],
+            [
+              "Hugging Face",
+              "https://huggingface.co/papers/2612.43639"
+            ],
+            [
+              "GitHub",
+              "https://github.com/DAVIAN-Robotics/PointmapVLA"
+            ],
+            [
+              "Project page",
+              "https://godnpeter.github.io/PointmapVLA-projectpage/"
+            ],
+            [
+              "X · @dongyoon_ai",
+              "https://x.com/dongyoon_ai/status/2138081318407922100"
+            ]
+          ],
+          "meta": "Dec 27 · DAVIAN Robotics · ICLR 2027 · 3D VLAs",
+          "badges": [
+            [
+              "▲ 2 HF upvotes",
+              "https://huggingface.co/papers/2612.43639",
+              "hf"
+            ],
+            [
+              "★ 15 GitHub stars",
+              "https://github.com/DAVIAN-Robotics/PointmapVLA",
+              "gh"
+            ],
+            [
+              "♥ 144 likes · 7,380 views on X · @dongyoon_ai",
+              "https://x.com/dongyoon_ai/status/2138081318407922100",
+              "x"
+            ],
+            [
+              "Code + weights + data",
+              "https://github.com/DAVIAN-Robotics/PointmapVLA",
+              "code"
+            ]
+          ],
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.43639.png",
+          "img_alt": "PointmapVLA paper image (Hugging Face)",
+          "caption": "PointmapVLA paper image (Hugging Face)"
+        },
+        {
+          "title": "WeaveWAM: a 31B causal world action model trained on public human and robot data",
+          "url": "https://arxiv.org/abs/2612.48085",
+          "body": "<a href=\"https://arxiv.org/abs/2612.48085\">WeaveWAM</a> (<a href=\"https://huggingface.co/papers/2612.48085\">Hugging Face</a> · <a href=\"https://guanjiechen118.github.io/WeaveWAM/\">project page</a>) combines a sparse video backbone with a compact action expert, pretrained and mid-trained exclusively on public data. Its data pipeline processes more than 60,000 hours of egocentric video, and the model can update actions in a closed loop without generating video each time. <a href=\"https://guanjiechen118.github.io/WeaveWAM/\">The authors report</a> 96.37% on RoboTwin 2.0, the highest overall among the compared baselines.",
+          "refs": [
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.48085"
+            ],
+            [
+              "Hugging Face",
+              "https://huggingface.co/papers/2612.48085"
+            ],
+            [
+              "Project page",
+              "https://guanjiechen118.github.io/WeaveWAM/"
+            ]
+          ],
+          "meta": "Dec 30 · Riemann Dynamics · world action models",
+          "badges": [
+            [
+              "▲ 11 HF upvotes",
+              "https://huggingface.co/papers/2612.48085",
+              "hf"
+            ]
+          ],
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48085.png",
+          "img_alt": "WeaveWAM paper image (Hugging Face)",
+          "caption": "WeaveWAM paper image (Hugging Face)"
+        },
+        {
+          "title": "GoodRUA: more efficient reinforcement learning for robot-use agents",
+          "url": "https://arxiv.org/abs/2612.44628",
+          "body": "<a href=\"https://arxiv.org/abs/2612.44628\">GoodRUA</a> (<a href=\"https://huggingface.co/papers/2612.44628\">Hugging Face</a>) directs reinforcement-learning rollouts toward layouts likely to provide useful learning signals, uses a teacher to correct unsuccessful trajectories, and applies consistent visual augmentation. Compared with Fast-RUA, it reports a 2.42× speedup in overall online training and 88.12% success on LIBERO-PRO (<a href=\"https://arxiv.org/abs/2612.44628\">GoodRUA paper</a>).",
+          "refs": [
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.44628"
+            ],
+            [
+              "Hugging Face",
+              "https://huggingface.co/papers/2612.44628"
+            ]
+          ],
+          "meta": "Dec 28 · Xi'an Jiaotong University · robot-use agents",
+          "badges": [
+            [
+              "▲ 10 HF upvotes",
+              "https://huggingface.co/papers/2612.44628",
+              "hf"
+            ]
+          ]
+        },
+        {
+          "title": "PodeRUA: small vision-language models control robots by pointing and writing code",
+          "url": "https://arxiv.org/abs/2612.45377",
+          "body": "<a href=\"https://arxiv.org/abs/2612.45377\">PodeRUA</a> (<a href=\"https://huggingface.co/papers/2612.45377\">Hugging Face</a> · <a href=\"https://chongyu-fan.netlify.app/posts/poderua/\">project post</a>) turns small vision-language models into robot-use agents that manipulate objects by pointing and coding. Across 82 tasks, the 2B version reaches 90.2% success on LIBERO and 58.7% on the perturbed LIBERO-PRO suites. <a href=\"https://arxiv.org/abs/2612.45377\">The authors report</a> 84.4% success over three tasks on a real Franka arm.",
+          "refs": [
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.45377"
+            ],
+            [
+              "Hugging Face",
+              "https://huggingface.co/papers/2612.45377"
+            ],
+            [
+              "Project post",
+              "https://chongyu-fan.netlify.app/posts/poderua/"
+            ]
+          ],
+          "meta": "Dec 28 · OPTML Group, Michigan State University · robot-use agents",
+          "badges": [
+            [
+              "▲ 4 HF upvotes",
+              "https://huggingface.co/papers/2612.45377",
+              "hf"
+            ]
+          ],
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45377.png",
+          "img_alt": "PodeRUA paper image (Hugging Face)",
+          "caption": "PodeRUA paper image (Hugging Face)"
+        }
+      ]
+    },
+    {
+      "heading": "Sim & Robot Learning / Data",
+      "items": [
+        {
+          "title": "VisionCoder: learning physics by turning videos into executable simulations",
+          "url": "https://arxiv.org/abs/2612.48731",
+          "body": "<a href=\"https://arxiv.org/abs/2612.48731\">VisionCoder</a> (<a href=\"https://huggingface.co/papers/2612.48731\">Hugging Face</a>) trains a multimodal model to reconstruct an interactive 3D object from video as a program that runs in a physics engine. The team built VisionCoder-Sim, with 6,311 interactive objects across 1,309 categories, and trained the model with supervised fine-tuning and agentic reinforcement learning. <a href=\"https://arxiv.org/abs/2612.48731\">The paper</a> reports a 37% reduction in Chamfer distance on 3DHarnessBench and gains on spatial question answering.",
+          "refs": [
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.48731"
+            ],
+            [
+              "Hugging Face",
+              "https://huggingface.co/papers/2612.48731"
+            ]
+          ],
+          "meta": "Dec 30 · HexaFuture · real-to-sim · physical understanding",
+          "badges": [
+            [
+              "▲ 14 HF upvotes",
+              "https://huggingface.co/papers/2612.48731",
+              "hf"
+            ]
+          ],
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48731.png",
+          "img_alt": "VisionCoder paper image (Hugging Face)",
+          "caption": "VisionCoder paper image (Hugging Face)"
+        },
+        {
+          "title": "TOWER: a Jenga-based benchmark for contact-rich, long-horizon bimanual manipulation",
+          "url": "https://arxiv.org/abs/2612.47800",
+          "body": "<a href=\"https://arxiv.org/abs/2612.47800\">TOWER</a> (<a href=\"https://huggingface.co/papers/2612.47800\">Hugging Face</a> · <a href=\"https://github.com/tower-benchmark/TOWER\">GitHub</a> · <a href=\"https://tower-benchmark.com\">project page</a>) tests bimanual policies on Jenga structures, where each action changes contacts and structural stability. It spans six task families and includes 6,000 teleoperated real demonstrations and 6,000 scripted simulated ones, alongside a calibrated real-to-sim pipeline. Across paired evaluations, the <a href=\"https://arxiv.org/abs/2612.47800\">benchmark</a> reports a Pearson correlation of 0.880 between real and simulated results; <a href=\"https://huggingface.co/datasets/tower-benchmark/TOWER-SimData\">simulated data</a> is on Hugging Face.",
+          "refs": [
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.47800"
+            ],
+            [
+              "Hugging Face",
+              "https://huggingface.co/papers/2612.47800"
+            ],
+            [
+              "GitHub",
+              "https://github.com/tower-benchmark/TOWER"
+            ],
+            [
+              "Project page",
+              "https://tower-benchmark.com"
+            ]
+          ],
+          "meta": "Dec 30 · Peking University · bimanual benchmark",
+          "badges": [
+            [
+              "▲ 5 HF upvotes",
+              "https://huggingface.co/papers/2612.47800",
+              "hf"
+            ],
+            [
+              "★ 5 GitHub stars",
+              "https://github.com/tower-benchmark/TOWER",
+              "gh"
+            ],
+            [
+              "Simulated data released",
+              "https://huggingface.co/datasets/tower-benchmark/TOWER-SimData",
+              "code"
+            ]
+          ],
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47800.png",
+          "img_alt": "TOWER paper image (Hugging Face)",
+          "caption": "TOWER paper image (Hugging Face)"
+        },
+        {
+          "title": "BEHAVIOR Humanoid: 10,000 humanoid loco-manipulation demonstrations in simulation",
+          "url": "https://huggingface.co/datasets/Stanford-Behavior-Humanoid/BEHAVIOR-Humanoid",
+          "body": "<a href=\"https://huggingface.co/datasets/Stanford-Behavior-Humanoid/BEHAVIOR-Humanoid\">BEHAVIOR Humanoid</a> is an MIT-licensed dataset in LeRobot format, described in <a href=\"https://arxiv.org/abs/2612.44088\">its technical report</a>. It contains 10,000 episodes across 50 tasks and five scenes, totaling 161.2 hours at 50 Hz, recorded on a simulated Unitree G1 with Dex3-1 hands. The team also provides a <a href=\"https://github.com/BEHAVIOR-Humanoid/BEHAVIOR-Humanoid\">benchmark repository</a> and a <a href=\"https://behavior-humanoid.stanford.edu/leaderboard/\">leaderboard</a>.",
+          "refs": [
+            [
+              "Hugging Face dataset",
+              "https://huggingface.co/datasets/Stanford-Behavior-Humanoid/BEHAVIOR-Humanoid"
+            ],
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.44088"
+            ],
+            [
+              "GitHub",
+              "https://github.com/BEHAVIOR-Humanoid/BEHAVIOR-Humanoid"
+            ],
+            [
+              "Website",
+              "https://behavior-humanoid.stanford.edu/"
+            ]
+          ],
+          "meta": "Dec 29 · Stanford · humanoid simulation dataset",
+          "badges": [
+            [
+              "★ 22 GitHub stars",
+              "https://github.com/BEHAVIOR-Humanoid/BEHAVIOR-Humanoid",
+              "gh"
+            ],
+            [
+              "Dataset released (MIT)",
+              "https://huggingface.co/datasets/Stanford-Behavior-Humanoid/BEHAVIOR-Humanoid",
+              "code"
+            ]
+          ],
+          "img": "https://opengraph.githubassets.com/1/BEHAVIOR-Humanoid/BEHAVIOR-Humanoid",
+          "img_alt": "BEHAVIOR Humanoid benchmark repository",
+          "caption": "BEHAVIOR Humanoid benchmark repository"
+        },
+        {
+          "title": "Robota-PD: privileged distillation cuts training cost for robot-use agents",
+          "url": "https://arxiv.org/abs/2612.46308",
+          "body": "<a href=\"https://arxiv.org/abs/2612.46308\">Robota-PD</a> (<a href=\"https://huggingface.co/papers/2612.46308\">Hugging Face</a>) uses a frozen teacher to guide a student through rewards and advantages during reinforcement learning, aiming to shorten reasoning and reduce training cost. From RGB alone, <a href=\"https://arxiv.org/abs/2612.46308\">NVIDIA reports</a> 72.7% on three LIBERO suites in 4k+ GPU-hours, compared with 73.6% in 13k+ GPU-hours for the RL-trained PEAR agent.",
+          "refs": [
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.46308"
+            ],
+            [
+              "Hugging Face",
+              "https://huggingface.co/papers/2612.46308"
+            ]
+          ],
+          "meta": "Dec 29 · NVIDIA · reinforcement learning",
+          "badges": [
+            [
+              "▲ 6 HF upvotes",
+              "https://huggingface.co/papers/2612.46308",
+              "hf"
+            ]
+          ]
+        },
+        {
+          "title": "mujoco-robot-lab: a photoreal MuJoCo lab for contact-based computer assembly",
+          "url": "https://github.com/Everloom-129/mujoco-robot-lab",
+          "body": "<a href=\"https://github.com/Everloom-129/mujoco-robot-lab\">mujoco-robot-lab</a> simulates robots installing a graphics card, inserting a memory module, removing a server compute tray and plugging in a USB-C cable. Parts move only through contact, and each job has a measured success check. The whole room is one <a href=\"https://github.com/google-deepmind/mujoco\">MuJoCo</a> 4.2.0 model with 261 degrees of freedom; its procedural assets and MIT-licensed code are available, and a <a href=\"https://huggingface.co/spaces/Everloom/mujoco-robot-lab\">film of the lab</a> is posted on Hugging Face.",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/Everloom-129/mujoco-robot-lab"
+            ],
+            [
+              "Film",
+              "https://huggingface.co/spaces/Everloom/mujoco-robot-lab"
+            ]
+          ],
+          "meta": "Dec 29 · Everloom · MuJoCo simulation",
+          "badges": [
+            [
+              "★ 31 GitHub stars",
+              "https://github.com/Everloom-129/mujoco-robot-lab",
+              "gh"
+            ],
+            [
+              "Open-source code (MIT)",
+              "https://github.com/Everloom-129/mujoco-robot-lab",
+              "code"
+            ]
+          ],
+          "img": "https://opengraph.githubassets.com/1/Everloom/mujoco-robot-lab",
+          "img_alt": "mujoco-robot-lab GitHub repository",
+          "caption": "mujoco-robot-lab GitHub repository"
+        }
+      ]
+    },
+    {
+      "heading": "Hardware & Sensors",
+      "items": [
+        {
+          "title": "ViTai VT-TacGlove: full-hand tactile glove for collecting robot training data",
+          "url": "https://x.com/ViTaiRobotics/status/2138334309182505398",
+          "body": "<a href=\"https://x.com/ViTaiRobotics/status/2138334309182505398\">VT-TacGlove</a>, launched by ViTai Robotics on December 30, combines vision-based tactile sensors on the fingertips with piezoresistive pressure sensing on the palm. ViTai says the fingertip sensors average 2.8 mm in thickness and measure normal force, shear force, torque and slip. The company lists a 120 Hz sampling rate, 0.01 N minimum detectable force and 1 mm finger-tracking accuracy, and is taking reservations.",
+          "refs": [
+            [
+              "X · @ViTaiRobotics",
+              "https://x.com/ViTaiRobotics/status/2138334309182505398"
+            ]
+          ],
+          "meta": "Dec 30 · ViTai Robotics · tactile sensing",
+          "badges": [
+            [
+              "♥ 35 likes · 10,816 views on X · @ViTaiRobotics",
+              "https://x.com/ViTaiRobotics/status/2138334309182505398",
+              "x"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/media/Haxkdf7bAAA6ILF.jpg",
+          "img_alt": "ViTai VT-TacGlove tactile data collection glove (X, @ViTaiRobotics)",
+          "caption": "ViTai VT-TacGlove tactile data collection glove (X, @ViTaiRobotics)"
+        },
+        {
+          "title": "RT-AGV: open-source four-wheel transport robot with STM32 control and ROS navigation",
+          "url": "https://github.com/userjia123/RT-AGV",
+          "body": "<a href=\"https://github.com/userjia123/RT-AGV\">RT-AGV</a> is a four-wheel transport and inspection robot built to move goji berries between workstations. Operators mark stops on a map, send delivery destinations and review patrol snapshots. ROS handles tasks and navigation goals, using Cartographer SLAM, while an STM32F407 running RT-Thread closes the motor speed loops.",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/userjia123/RT-AGV"
+            ]
+          ],
+          "meta": "Dec 26 · Open hardware · autonomous mobile robots",
+          "badges": [
+            [
+              "★ 45 GitHub stars",
+              "https://github.com/userjia123/RT-AGV",
+              "gh"
+            ],
+            [
+              "Open-source (GPL-3.0)",
+              "https://github.com/userjia123/RT-AGV",
+              "code"
+            ]
+          ],
+          "img": "https://opengraph.githubassets.com/1/userjia123/RT-AGV",
+          "img_alt": "RT-AGV GitHub repository",
+          "caption": "RT-AGV GitHub repository"
+        },
+        {
+          "title": "XG-WLR: open-source wheel-legged robot running an Isaac Lab policy on a microcontroller",
+          "url": "https://github.com/oyzlight/XG-WLR",
+          "body": "<a href=\"https://github.com/oyzlight/XG-WLR\">XG-WLR</a> is a closed-chain wheel-legged robot with SolidWorks, STEP, URDF and USD models. Its reinforcement-learning policy is trained in <a href=\"https://github.com/isaac-sim/IsaacLab\">Isaac Lab</a> and runs at 500 Hz on a DM-MC02 controller with an STM32H723 microcontroller. The <a href=\"https://github.com/oyzlight/XG-WLR/blob/main/README_EN.md\">English documentation</a> shows simulated and real jumps, stair traversal and fall recovery.",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/oyzlight/XG-WLR"
+            ],
+            [
+              "English documentation",
+              "https://github.com/oyzlight/XG-WLR/blob/main/README_EN.md"
+            ]
+          ],
+          "meta": "Dec 28 · Open hardware · wheel-legged robots",
+          "badges": [
+            [
+              "★ 11 GitHub stars",
+              "https://github.com/oyzlight/XG-WLR",
+              "gh"
+            ],
+            [
+              "Code + CAD (MIT)",
+              "https://github.com/oyzlight/XG-WLR",
+              "code"
+            ]
+          ],
+          "img": "https://opengraph.githubassets.com/1/oyzlight/XG-WLR",
+          "img_alt": "XG-WLR GitHub repository",
+          "caption": "XG-WLR GitHub repository"
+        },
+        {
+          "title": "Switchback: a 12-servo robot that switches between four-legged and two-legged movement",
+          "url": "https://github.com/bherbruck/switchback",
+          "body": "<a href=\"https://github.com/bherbruck/switchback\">Switchback</a> walks on four legs and can hop onto its rear feet, move upright and return to four legs. Its chassis folds from a single aluminum blank, and the repository includes parametric CAD and a <a href=\"https://github.com/bherbruck/switchback\">parts list</a>. Users can also <a href=\"https://bherbruck.github.io/switchback/\">drive the simulated robot in a browser</a>.",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/bherbruck/switchback"
+            ],
+            [
+              "Browser simulation",
+              "https://bherbruck.github.io/switchback/"
+            ]
+          ],
+          "meta": "Dec 28 · Open hardware · legged robots",
+          "badges": [
+            [
+              "★ 5 GitHub stars",
+              "https://github.com/bherbruck/switchback",
+              "gh"
+            ],
+            [
+              "Code + CAD (MIT)",
+              "https://github.com/bherbruck/switchback",
+              "code"
+            ]
+          ],
+          "img": "https://opengraph.githubassets.com/1/bherbruck/switchback",
+          "img_alt": "Switchback GitHub repository",
+          "caption": "Switchback GitHub repository"
+        }
+      ]
+    }
+  ],
+  "footer": "Compiled January 1, 2027 (about 1:04 AM ET) for Latent Worlds DevRel from Hugging Face Daily Papers, models and datasets, arXiv, GitHub, X, Hacker News and YouTube; counts as fetched then."
+}

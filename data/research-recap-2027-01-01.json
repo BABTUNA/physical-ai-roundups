@@ -1,0 +1,1144 @@
+{
+  "kind": "research-recap",
+  "date": "2027-01-01",
+  "date_label": "Week of December 28, 2026 – January 1, 2027",
+  "title": "Physical AI Research Weekly Recap — Dec 28, 2026 – Jan 1, 2027",
+  "description": "Top 5 of the week: Unitree Dex5-S, Mundus, GWM-Elysium-v1, MimicNow and WoRV-0. The most important Physical AI papers and technical launches from December 28, 2026 to January 1, 2027.",
+  "og_image": "https://pbs.twimg.com/amplify_video_thumb/2137499640920739840/img/sHjXEZwhmvnFRmZH.jpg",
+  "lede": "<strong>The week in papers and launches (Mon Dec 28 – Fri Jan 1):</strong> open dexterous-hand control (<a href=\"https://github.com/unitreerobotics/unitree_dex5s_pen_spin\">Unitree Dex5-S</a>), generated interactive worlds (<a href=\"https://github.com/speridlabs/mundus-dev\">Mundus</a>, <a href=\"https://arxiv.org/abs/2612.45408\">GWM-Elysium-v1</a>), and robot learning from simulation (<a href=\"https://arxiv.org/abs/2612.47164\">WoRV-0</a>, <a href=\"https://github.com/wangyenjen/MimicNow\">MimicNow</a>). Daily editions this week: <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-28/research.html\">Mon Dec 28</a>, <a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-30/research.html\">Wed Dec 30</a> and <a href=\"https://babtuna.github.io/physical-ai-roundups/2027-01-01/research.html\">Fri Jan 1</a>.",
+  "top3_heading": "Top 5 of the week",
+  "top3": [
+    {
+      "title": "Unitree open-sources Dex5-S pen spinning and single-camera hand teleoperation",
+      "url": "https://github.com/unitreerobotics/unitree_dex5s_pen_spin",
+      "body": "Unitree released <a href=\"https://github.com/unitreerobotics/unitree_dex5s_pen_spin\">Dex5s Pen Spin</a>, a policy for its 22-DoF Dex5-S hand trained with SuperMimic world-model reinforcement learning on <a href=\"https://github.com/isaac-sim/IsaacLab\">Isaac Lab</a> and <a href=\"https://github.com/newton-physics/newton\">Newton</a>. Across ten motions, Unitree reports <a href=\"https://github.com/unitreerobotics/unitree_dex5s_pen_spin\">93.4% simulation success</a> nominally and 86.3% with disturbances; training code and a checkpoint are included. A companion <a href=\"https://github.com/unitreerobotics/unitree_dex5s_vision_teleop\">vision teleoperation repository</a> controls the hand from a standard USB camera, without a depth camera or gloves. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-30/research.html\">Wed Dec 30 edition</a>)",
+      "refs": [
+        [
+          "GitHub",
+          "https://github.com/unitreerobotics/unitree_dex5s_pen_spin"
+        ],
+        [
+          "Vision teleoperation",
+          "https://github.com/unitreerobotics/unitree_dex5s_vision_teleop"
+        ],
+        [
+          "X · @UnitreeRobotics",
+          "https://x.com/UnitreeRobotics/status/2137506962111955271"
+        ],
+        [
+          "Wed Dec 30 edition",
+          "https://babtuna.github.io/physical-ai-roundups/2026-12-30/research.html"
+        ]
+      ],
+      "meta": "Dec 28 · Unitree · dexterous hands · Isaac Lab / Newton",
+      "badges": [
+        [
+          "♥ 29,166 likes · 4,233,726 views on X · @UnitreeRobotics",
+          "https://x.com/UnitreeRobotics/status/2137506962111955271",
+          "x"
+        ],
+        [
+          "★ 118 GitHub stars",
+          "https://github.com/unitreerobotics/unitree_dex5s_pen_spin",
+          "gh"
+        ],
+        [
+          "Code + checkpoint (BSD-3-Clause)",
+          "https://github.com/unitreerobotics/unitree_dex5s_pen_spin",
+          "code"
+        ]
+      ]
+    },
+    {
+      "title": "Mundus: open 3D world model generates explorable scenes on a single consumer GPU",
+      "url": "https://github.com/speridlabs/mundus-dev",
+      "body": "Sperid Labs announced <a href=\"https://x.com/speridlabs/status/2137957621554364627\">Mundus</a>, a 3D world model, and released the open version as <a href=\"https://github.com/speridlabs/mundus-dev\">Mundus Dev</a> under its own open-weights license. It creates scenes from text, photos or both on a Linux machine with a 24 GB NVIDIA GPU, using <a href=\"https://huggingface.co/speridlabs/mundus-dev\">downloadable weights</a>. The fast variant generates a scene in about a minute on an RTX 4090; the dev variant also fills in hidden areas so users can walk through the scene, taking 11 to 15 minutes. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2027-01-01/research.html\">Fri Jan 1 edition</a>)",
+      "refs": [
+        [
+          "GitHub",
+          "https://github.com/speridlabs/mundus-dev"
+        ],
+        [
+          "Hugging Face model",
+          "https://huggingface.co/speridlabs/mundus-dev"
+        ],
+        [
+          "Project page",
+          "https://speridlabs.com/research/mundus"
+        ],
+        [
+          "X · @speridlabs",
+          "https://x.com/speridlabs/status/2137957621554364627"
+        ],
+        [
+          "Fri Jan 1 edition",
+          "https://babtuna.github.io/physical-ai-roundups/2027-01-01/research.html"
+        ]
+      ],
+      "meta": "Dec 29 · Sperid Labs · 3D world models",
+      "badges": [
+        [
+          "♥ 3,495 likes · 3,296,530 views on X · @speridlabs",
+          "https://x.com/speridlabs/status/2137957621554364627",
+          "x"
+        ],
+        [
+          "★ 202 GitHub stars",
+          "https://github.com/speridlabs/mundus-dev",
+          "gh"
+        ],
+        [
+          "▲ 3 HN points",
+          "https://news.ycombinator.com/item?id=51111478",
+          "hn"
+        ],
+        [
+          "Code + weights",
+          "https://github.com/speridlabs/mundus-dev",
+          "code"
+        ]
+      ]
+    },
+    {
+      "title": "GWM-Elysium-v1: an agent-driven world model for real-time interactive video and audio",
+      "url": "https://arxiv.org/abs/2612.45408",
+      "body": "<a href=\"https://github.com/OpenGWM/GWM-Elysium\">GWM-Elysium-v1</a> (<a href=\"https://arxiv.org/abs/2612.45408\">arXiv:2612.45408</a>, <a href=\"https://opengwm.github.io/GWM-Elysium-v1\">project page</a>) connects an agent planner to a few-step causal renderer that generates streaming audio and video across seven tasks, while keeping a persistent world state. The team reports that its transitions between instructions cut the visible seam-break rate from 17.5% to 0.6% across 238 multi-turn sessions. <a href=\"https://huggingface.co/OpenGWM/GWM-Elysium-v1\">Model checkpoints</a> are available on Hugging Face. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-30/research.html\">Wed Dec 30 edition</a>)",
+      "refs": [
+        [
+          "arXiv",
+          "https://arxiv.org/abs/2612.45408"
+        ],
+        [
+          "GitHub",
+          "https://github.com/OpenGWM/GWM-Elysium"
+        ],
+        [
+          "Project page",
+          "https://opengwm.github.io/GWM-Elysium-v1"
+        ],
+        [
+          "Hugging Face",
+          "https://huggingface.co/papers/2612.45408"
+        ],
+        [
+          "Wed Dec 30 edition",
+          "https://babtuna.github.io/physical-ai-roundups/2026-12-30/research.html"
+        ]
+      ],
+      "meta": "Dec 27–28 · OpenGWM · interactive world models",
+      "badges": [
+        [
+          "▲ 341 HF upvotes",
+          "https://huggingface.co/papers/2612.45408",
+          "hf"
+        ],
+        [
+          "★ 94 GitHub stars",
+          "https://github.com/OpenGWM/GWM-Elysium",
+          "gh"
+        ],
+        [
+          "Inference code + weights",
+          "https://huggingface.co/OpenGWM/GWM-Elysium-v1",
+          "code"
+        ]
+      ]
+    },
+    {
+      "title": "MimicNow: one G1 motion tracker for all 129,514 BONES-SEED clips, trained in 15 minutes on one RTX 5090",
+      "url": "https://github.com/wangyenjen/MimicNow",
+      "body": "UC Berkeley's Yen-Jen Wang and colleagues open-sourced <a href=\"https://github.com/wangyenjen/MimicNow\">MimicNow</a> (<a href=\"https://arxiv.org/abs/2612.39768\">arXiv:2612.39768</a>, <a href=\"https://mimicnow.github.io/\">project page</a>), which trains one motion-tracking policy for a 29-DoF Unitree G1 on all 129,514 BONES-SEED clips in 15 minutes on a single RTX 5090, with zero failed clips in simulation and self-collisions enabled. A world-model-guided curriculum screens the full library more than 10× faster than physics rollouts, and a collision-geometry barrier keeps imagined updates away from self-contact. Training runs on <a href=\"https://github.com/isaac-sim/IsaacLab\">Isaac Lab</a> with the Newton backend. For comparison, the paper puts SuperMimic at 19.6 GPU-hours for zero failures. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-28/research.html\">Mon Dec 28 edition</a>)",
+      "refs": [
+        [
+          "GitHub",
+          "https://github.com/wangyenjen/MimicNow"
+        ],
+        [
+          "arXiv",
+          "https://arxiv.org/abs/2612.39768"
+        ],
+        [
+          "Project page",
+          "https://mimicnow.github.io/"
+        ],
+        [
+          "X launch",
+          "https://x.com/wangyenjen/status/2135813449661956421"
+        ],
+        [
+          "Mon Dec 28 edition",
+          "https://babtuna.github.io/physical-ai-roundups/2026-12-28/research.html"
+        ]
+      ],
+      "meta": "Dec 23 · UC Berkeley · Isaac Lab (Newton backend) · humanoid motion tracking",
+      "badges": [
+        [
+          "★ 391 GitHub stars",
+          "https://github.com/wangyenjen/MimicNow",
+          "gh"
+        ],
+        [
+          "♥ 1,443 likes · 332,667 views on X · @wangyenjen",
+          "https://x.com/wangyenjen/status/2135813449661956421",
+          "x"
+        ],
+        [
+          "Open-source code (Apache-2.0)",
+          "https://github.com/wangyenjen/MimicNow",
+          "code"
+        ]
+      ]
+    },
+    {
+      "title": "WoRV-0: a 9B robot-control model trained only on simulated demonstrations",
+      "url": "https://arxiv.org/abs/2612.47164",
+      "body": "<a href=\"https://arxiv.org/abs/2612.47164\">WoRV-0</a> (<a href=\"https://huggingface.co/papers/2612.47164\">Hugging Face</a> · <a href=\"https://github.com/worv-ai/WoRV-0\">GitHub</a> · <a href=\"https://worv-ai.github.io/worv-0/\">project page</a>) is a 9B vision-language model that remembers objects no longer in view, infers rules from its actions and controls robots through a text-based action representation. Trained on 26K simulated demonstrations for 401 H200 GPU-hours, a single checkpoint reaches 93.1% success on RoboMME and 71.5% on LIBERO-PRO, as reported in the <a href=\"https://arxiv.org/abs/2612.47164\">WoRV-0 paper</a>. The authors released <a href=\"https://huggingface.co/worv-ai/WoRV-0-9B\">model weights</a>, inference code and <a href=\"https://huggingface.co/datasets/worv-ai/WoRV-0-RoboMME\">demonstration data</a> under Apache-2.0. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2027-01-01/research.html\">Fri Jan 1 edition</a>)",
+      "refs": [
+        [
+          "arXiv",
+          "https://arxiv.org/abs/2612.47164"
+        ],
+        [
+          "Hugging Face",
+          "https://huggingface.co/papers/2612.47164"
+        ],
+        [
+          "GitHub",
+          "https://github.com/worv-ai/WoRV-0"
+        ],
+        [
+          "Project page",
+          "https://worv-ai.github.io/worv-0/"
+        ],
+        [
+          "Fri Jan 1 edition",
+          "https://babtuna.github.io/physical-ai-roundups/2027-01-01/research.html"
+        ]
+      ],
+      "meta": "Dec 29 · worv-ai · memory and reasoning",
+      "badges": [
+        [
+          "▲ 108 HF upvotes",
+          "https://huggingface.co/papers/2612.47164",
+          "hf"
+        ],
+        [
+          "★ 10 GitHub stars",
+          "https://github.com/worv-ai/WoRV-0",
+          "gh"
+        ],
+        [
+          "Code + weights + data (Apache-2.0)",
+          "https://github.com/worv-ai/WoRV-0",
+          "code"
+        ]
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "World Models / 3D / SLAM",
+      "items": [
+        {
+          "title": "GWM-Elysium-v1: an agent-driven world model for real-time interactive video and audio",
+          "url": "https://arxiv.org/abs/2612.45408",
+          "body": "<a href=\"https://github.com/OpenGWM/GWM-Elysium\">GWM-Elysium-v1</a> (<a href=\"https://arxiv.org/abs/2612.45408\">arXiv:2612.45408</a>, <a href=\"https://opengwm.github.io/GWM-Elysium-v1\">project page</a>) connects an agent planner to a few-step causal renderer that generates streaming audio and video across seven tasks, while keeping a persistent world state. The team reports that its transitions between instructions cut the visible seam-break rate from 17.5% to 0.6% across 238 multi-turn sessions. <a href=\"https://huggingface.co/OpenGWM/GWM-Elysium-v1\">Model checkpoints</a> are available on Hugging Face. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-30/research.html\">Wed Dec 30 edition</a>)",
+          "refs": [
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.45408"
+            ],
+            [
+              "GitHub",
+              "https://github.com/OpenGWM/GWM-Elysium"
+            ],
+            [
+              "Project page",
+              "https://opengwm.github.io/GWM-Elysium-v1"
+            ],
+            [
+              "Hugging Face",
+              "https://huggingface.co/papers/2612.45408"
+            ],
+            [
+              "Wed Dec 30 edition",
+              "https://babtuna.github.io/physical-ai-roundups/2026-12-30/research.html"
+            ]
+          ],
+          "meta": "Dec 27–28 · OpenGWM · interactive world models",
+          "badges": [
+            [
+              "▲ 341 HF upvotes",
+              "https://huggingface.co/papers/2612.45408",
+              "hf"
+            ],
+            [
+              "★ 94 GitHub stars",
+              "https://github.com/OpenGWM/GWM-Elysium",
+              "gh"
+            ],
+            [
+              "Inference code + weights",
+              "https://huggingface.co/OpenGWM/GWM-Elysium-v1",
+              "code"
+            ]
+          ],
+          "img": "https://cdn-uploads.huggingface.co/production/uploads/66084749d81d611249a18239/0tZHTzN4TXAhMXNVU8aMF.png",
+          "img_alt": "Overview of the GWM-Elysium-v1 streaming world model (Hugging Face paper image)",
+          "caption": "Overview of the GWM-Elysium-v1 streaming world model (Hugging Face paper image)"
+        },
+        {
+          "title": "Mundus: open 3D world model generates explorable scenes on a single consumer GPU",
+          "url": "https://github.com/speridlabs/mundus-dev",
+          "body": "Sperid Labs announced <a href=\"https://x.com/speridlabs/status/2137957621554364627\">Mundus</a>, a 3D world model, and released the open version as <a href=\"https://github.com/speridlabs/mundus-dev\">Mundus Dev</a> under its own open-weights license. It creates scenes from text, photos or both on a Linux machine with a 24 GB NVIDIA GPU, using <a href=\"https://huggingface.co/speridlabs/mundus-dev\">downloadable weights</a>. The fast variant generates a scene in about a minute on an RTX 4090; the dev variant also fills in hidden areas so users can walk through the scene, taking 11 to 15 minutes. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2027-01-01/research.html\">Fri Jan 1 edition</a>)",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/speridlabs/mundus-dev"
+            ],
+            [
+              "Hugging Face model",
+              "https://huggingface.co/speridlabs/mundus-dev"
+            ],
+            [
+              "Project page",
+              "https://speridlabs.com/research/mundus"
+            ],
+            [
+              "X · @speridlabs",
+              "https://x.com/speridlabs/status/2137957621554364627"
+            ],
+            [
+              "Fri Jan 1 edition",
+              "https://babtuna.github.io/physical-ai-roundups/2027-01-01/research.html"
+            ]
+          ],
+          "meta": "Dec 29 · Sperid Labs · 3D world models",
+          "badges": [
+            [
+              "♥ 3,495 likes · 3,296,530 views on X · @speridlabs",
+              "https://x.com/speridlabs/status/2137957621554364627",
+              "x"
+            ],
+            [
+              "★ 202 GitHub stars",
+              "https://github.com/speridlabs/mundus-dev",
+              "gh"
+            ],
+            [
+              "▲ 3 HN points",
+              "https://news.ycombinator.com/item?id=51111478",
+              "hn"
+            ],
+            [
+              "Code + weights",
+              "https://github.com/speridlabs/mundus-dev",
+              "code"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2137946580049129472/img/aScnyPuNJjtoFNyA.jpg",
+          "img_alt": "Mundus launch video thumbnail (X, @speridlabs)",
+          "caption": "Mundus launch video thumbnail (X, @speridlabs)"
+        },
+        {
+          "title": "Uspace: One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+          "url": "https://h-embodvis.github.io/Uspace/",
+          "img": "https://h-embodvis.github.io/Uspace/static/images/og_image.jpg",
+          "img_alt": "Uspace streaming spatial reasoning and reconstruction",
+          "caption": "Uspace decodes depth and camera pose directly from an MLLM's hidden states (project page)",
+          "body": "<a href=\"https://h-embodvis.github.io/Uspace/\">Uspace</a> (<a href=\"https://arxiv.org/abs/2612.41456\">arXiv:2612.41456</a>, <a href=\"https://github.com/H-EmbodVis/Uspace\">code</a>) is a native multimodal LLM that does streaming spatial reasoning and 3D reconstruction together. In one causal pass over incoming video, heads decode per-frame dense depth and camera pose from the model's hidden states while the same states answer questions and decide when to respond, so no external geometry module is needed. StreamLink adds early temporal modeling to the vision encoder so frames are linked to past frames. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-28/research.html\">Mon Dec 28 edition</a>)",
+          "refs": [
+            [
+              "Project page",
+              "https://h-embodvis.github.io/Uspace/"
+            ],
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.41456"
+            ],
+            [
+              "GitHub",
+              "https://github.com/H-EmbodVis/Uspace"
+            ],
+            [
+              "Mon Dec 28 edition",
+              "https://babtuna.github.io/physical-ai-roundups/2026-12-28/research.html"
+            ]
+          ],
+          "meta": "Dec 24 · Streaming spatial reasoning + reconstruction",
+          "badges": [
+            [
+              "▲ 101 HF upvotes",
+              "https://huggingface.co/papers/2612.41456",
+              "hf"
+            ],
+            [
+              "★ 156 GitHub stars",
+              "https://github.com/H-EmbodVis/Uspace",
+              "gh"
+            ]
+          ]
+        },
+        {
+          "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+          "url": "https://github.com/Enderfga/PixRenderer",
+          "body": "<a href=\"https://github.com/Enderfga/PixRenderer\">PixRenderer</a> (<a href=\"https://arxiv.org/abs/2612.41443\">arXiv:2612.41443</a>, <a href=\"https://enderfga.cn/PixRenderer/\">project page</a>) turns the rough output of a game engine or simulator, from depth maps and point clouds to coarse boxes, into photorealistic video as the structure arrives. The 5B model, built on Wan2.2-TI2V-5B, runs no VAE at inference and renders each 12-frame chunk in four steps; a user-set adherence strength controls how closely each reference is followed. Code, <a href=\"https://huggingface.co/Enderfga/PixRenderer\">weights</a> and <a href=\"https://huggingface.co/datasets/Enderfga/PixRenderer-Data\">data</a> are released, which makes it relevant to photoreal rendering for sim-to-real perception. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-28/research.html\">Mon Dec 28 edition</a>)",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/Enderfga/PixRenderer"
+            ],
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.41443"
+            ],
+            [
+              "Project page",
+              "https://enderfga.cn/PixRenderer/"
+            ],
+            [
+              "Weights",
+              "https://huggingface.co/Enderfga/PixRenderer"
+            ],
+            [
+              "Mon Dec 28 edition",
+              "https://babtuna.github.io/physical-ai-roundups/2026-12-28/research.html"
+            ]
+          ],
+          "meta": "Dec 24–25 · Generative reference rendering · sim/engine to photoreal",
+          "badges": [
+            [
+              "★ 345 GitHub stars",
+              "https://github.com/Enderfga/PixRenderer",
+              "gh"
+            ],
+            [
+              "▲ 38 HF upvotes",
+              "https://huggingface.co/papers/2612.41443",
+              "hf"
+            ],
+            [
+              "Code + weights + data",
+              "https://huggingface.co/Enderfga/PixRenderer",
+              "code"
+            ]
+          ],
+          "img": "https://enderfga.cn/PixRenderer/brand/og.png",
+          "img_alt": "PixRenderer generative reference rendering overview",
+          "caption": "PixRenderer turns structure inputs such as depth, boxes or point clouds into photorealistic video (project page)"
+        },
+        {
+          "title": "PhyStory: 5B egocentric world model with minute-scale persistent memory",
+          "url": "https://github.com/EvoPhys-AI/PhyStory",
+          "img": "https://evophys.com/demos/phystory/atlas.webp",
+          "img_alt": "PhyStory egocentric world model demos",
+          "caption": "PhyStory keeps track of scene changes after objects leave view (project page)",
+          "body": "EvoPhys released inference code and weights for <a href=\"https://github.com/EvoPhys-AI/PhyStory\">PhyStory</a> (<a href=\"https://evophys.com/models/phystory/\">project page</a>, <a href=\"https://huggingface.co/EvoPhys-AI/PhyStory\">Hugging Face</a>), a 5B vision- and action-conditioned egocentric world model driven by 6-DoF head poses and bimanual 21-joint hand skeletons, with no text prompts. It models minute-scale causal persistence over unpruned chronological memory, so it remembers what a hand changed after the object leaves view, and distills into a 3-step real-time streaming model. The release includes CUDA and Moore Threads MUSA kernels. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-28/research.html\">Mon Dec 28 edition</a>)",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/EvoPhys-AI/PhyStory"
+            ],
+            [
+              "Project page",
+              "https://evophys.com/models/phystory/"
+            ],
+            [
+              "Hugging Face",
+              "https://huggingface.co/EvoPhys-AI/PhyStory"
+            ],
+            [
+              "Mon Dec 28 edition",
+              "https://babtuna.github.io/physical-ai-roundups/2026-12-28/research.html"
+            ]
+          ],
+          "meta": "Dec 21 · EvoPhys · egocentric world model",
+          "badges": [
+            [
+              "★ 164 GitHub stars",
+              "https://github.com/EvoPhys-AI/PhyStory",
+              "gh"
+            ],
+            [
+              "Inference code + weights",
+              "https://huggingface.co/EvoPhys-AI/PhyStory",
+              "code"
+            ]
+          ]
+        },
+        {
+          "title": "OmniNWM-fast: real-time 4D driving world model with simulated LiDAR and occupancy",
+          "url": "https://arxiv.org/abs/2612.46525",
+          "body": "<a href=\"https://omninwm-fast.pages.dev/\">OmniNWM-fast</a> (<a href=\"https://arxiv.org/abs/2612.46525\">arXiv:2612.46525</a>) generates a driving scene from one image and an ego trajectory, updating a 4D Gaussian scene that can be viewed from off-trajectory cameras. It also predicts semantic occupancy and LiDAR returns. On nuScenes, the <a href=\"https://arxiv.org/abs/2612.46525\">paper</a> reports 31.5 FPS with two generation steps on eight H100 GPUs and 70.3% lower long-horizon video Fréchet distance than HD-map-conditioned OmniDreams. The team provides <a href=\"https://github.com/Ma-Zhuang/OmniNWM/tree/fast\">code</a> and <a href=\"https://huggingface.co/Arlolo0/omninwm-fast\">weights</a>. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-30/research.html\">Wed Dec 30 edition</a>)",
+          "refs": [
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.46525"
+            ],
+            [
+              "GitHub",
+              "https://github.com/Ma-Zhuang/OmniNWM"
+            ],
+            [
+              "Project page",
+              "https://omninwm-fast.pages.dev/"
+            ],
+            [
+              "Code branch",
+              "https://github.com/Ma-Zhuang/OmniNWM/tree/fast"
+            ],
+            [
+              "Wed Dec 30 edition",
+              "https://babtuna.github.io/physical-ai-roundups/2026-12-30/research.html"
+            ]
+          ],
+          "meta": "Dec 29 · autonomous driving · world models",
+          "badges": [
+            [
+              "Code + weights",
+              "https://github.com/Ma-Zhuang/OmniNWM/tree/fast",
+              "code"
+            ]
+          ],
+          "img": "https://omninwm-fast.pages.dev/experiments/components-494.jpg?v=3",
+          "img_alt": "Video frames from the OmniNWM-fast driving world model (project page)",
+          "caption": "Video frames from the OmniNWM-fast driving world model (project page)"
+        }
+      ]
+    },
+    {
+      "heading": "VLAs & Robot Policies",
+      "items": [
+        {
+          "title": "Unitree open-sources Dex5-S pen spinning and single-camera hand teleoperation",
+          "url": "https://github.com/unitreerobotics/unitree_dex5s_pen_spin",
+          "body": "Unitree released <a href=\"https://github.com/unitreerobotics/unitree_dex5s_pen_spin\">Dex5s Pen Spin</a>, a policy for its 22-DoF Dex5-S hand trained with SuperMimic world-model reinforcement learning on <a href=\"https://github.com/isaac-sim/IsaacLab\">Isaac Lab</a> and <a href=\"https://github.com/newton-physics/newton\">Newton</a>. Across ten motions, Unitree reports <a href=\"https://github.com/unitreerobotics/unitree_dex5s_pen_spin\">93.4% simulation success</a> nominally and 86.3% with disturbances; training code and a checkpoint are included. A companion <a href=\"https://github.com/unitreerobotics/unitree_dex5s_vision_teleop\">vision teleoperation repository</a> controls the hand from a standard USB camera, without a depth camera or gloves. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-30/research.html\">Wed Dec 30 edition</a>)",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/unitreerobotics/unitree_dex5s_pen_spin"
+            ],
+            [
+              "Vision teleoperation",
+              "https://github.com/unitreerobotics/unitree_dex5s_vision_teleop"
+            ],
+            [
+              "X · @UnitreeRobotics",
+              "https://x.com/UnitreeRobotics/status/2137506962111955271"
+            ],
+            [
+              "Wed Dec 30 edition",
+              "https://babtuna.github.io/physical-ai-roundups/2026-12-30/research.html"
+            ]
+          ],
+          "meta": "Dec 28 · Unitree · dexterous hands · Isaac Lab / Newton",
+          "badges": [
+            [
+              "♥ 29,166 likes · 4,233,726 views on X · @UnitreeRobotics",
+              "https://x.com/UnitreeRobotics/status/2137506962111955271",
+              "x"
+            ],
+            [
+              "★ 118 GitHub stars",
+              "https://github.com/unitreerobotics/unitree_dex5s_pen_spin",
+              "gh"
+            ],
+            [
+              "Code + checkpoint (BSD-3-Clause)",
+              "https://github.com/unitreerobotics/unitree_dex5s_pen_spin",
+              "code"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2137499640920739840/img/sHjXEZwhmvnFRmZH.jpg",
+          "img_alt": "Unitree Dex5-S hand spinning a pen in simulation and teleoperation scenes (Unitree on X)",
+          "caption": "Unitree Dex5-S hand spinning a pen in simulation and teleoperation scenes (Unitree on X)"
+        },
+        {
+          "title": "WoRV-0: a 9B robot-control model trained only on simulated demonstrations",
+          "url": "https://arxiv.org/abs/2612.47164",
+          "body": "<a href=\"https://arxiv.org/abs/2612.47164\">WoRV-0</a> (<a href=\"https://huggingface.co/papers/2612.47164\">Hugging Face</a> · <a href=\"https://github.com/worv-ai/WoRV-0\">GitHub</a> · <a href=\"https://worv-ai.github.io/worv-0/\">project page</a>) is a 9B vision-language model that remembers objects no longer in view, infers rules from its actions and controls robots through a text-based action representation. Trained on 26K simulated demonstrations for 401 H200 GPU-hours, a single checkpoint reaches 93.1% success on RoboMME and 71.5% on LIBERO-PRO, as reported in the <a href=\"https://arxiv.org/abs/2612.47164\">WoRV-0 paper</a>. The authors released <a href=\"https://huggingface.co/worv-ai/WoRV-0-9B\">model weights</a>, inference code and <a href=\"https://huggingface.co/datasets/worv-ai/WoRV-0-RoboMME\">demonstration data</a> under Apache-2.0. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2027-01-01/research.html\">Fri Jan 1 edition</a>)",
+          "refs": [
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.47164"
+            ],
+            [
+              "Hugging Face",
+              "https://huggingface.co/papers/2612.47164"
+            ],
+            [
+              "GitHub",
+              "https://github.com/worv-ai/WoRV-0"
+            ],
+            [
+              "Project page",
+              "https://worv-ai.github.io/worv-0/"
+            ],
+            [
+              "Fri Jan 1 edition",
+              "https://babtuna.github.io/physical-ai-roundups/2027-01-01/research.html"
+            ]
+          ],
+          "meta": "Dec 29 · worv-ai · memory and reasoning",
+          "badges": [
+            [
+              "▲ 108 HF upvotes",
+              "https://huggingface.co/papers/2612.47164",
+              "hf"
+            ],
+            [
+              "★ 10 GitHub stars",
+              "https://github.com/worv-ai/WoRV-0",
+              "gh"
+            ],
+            [
+              "Code + weights + data (Apache-2.0)",
+              "https://github.com/worv-ai/WoRV-0",
+              "code"
+            ]
+          ],
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47164.png",
+          "img_alt": "WoRV-0 paper image (Hugging Face)",
+          "caption": "WoRV-0 paper image (Hugging Face)"
+        },
+        {
+          "title": "Xiaomi-Robotics-2: one set of weights for more than 200 robot tasks",
+          "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+          "body": "<a href=\"https://robotics.xiaomi.com/xiaomi-robotics-2.html\">Xiaomi-Robotics-2</a> is Xiaomi's generalist robot foundation model. Xiaomi says a single set of weights completes more than 200 tasks in novel environments without fine-tuning. In the <a href=\"https://github.com/XiaomiRobotics/Xiaomi-Robotics-2\">project repository</a>, Xiaomi reports that two robots folded 3,294 boxes over 20 hours at its EV factory; a <a href=\"https://x.com/XiaomiTech_/status/2138251255244116344\">follow-up demo</a> shows that run. Xiaomi says it plans to open-source the model and offer API services later. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2027-01-01/research.html\">Fri Jan 1 edition</a>)",
+          "refs": [
+            [
+              "Technical blog",
+              "https://robotics.xiaomi.com/xiaomi-robotics-2.html"
+            ],
+            [
+              "GitHub",
+              "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2"
+            ],
+            [
+              "X · @XiaomiTech_",
+              "https://x.com/XiaomiTech_/status/2138243708571295982"
+            ],
+            [
+              "X factory demo",
+              "https://x.com/XiaomiTech_/status/2138251255244116344"
+            ],
+            [
+              "Fri Jan 1 edition",
+              "https://babtuna.github.io/physical-ai-roundups/2027-01-01/research.html"
+            ]
+          ],
+          "meta": "Dec 30 · Xiaomi · robot foundation model",
+          "badges": [
+            [
+              "♥ 716 likes · 122,034 views on X · @XiaomiTech_",
+              "https://x.com/XiaomiTech_/status/2138251255244116344",
+              "x"
+            ],
+            [
+              "♥ 547 likes · 53,264 views on X · @XiaomiTech_",
+              "https://x.com/XiaomiTech_/status/2138243708571295982",
+              "x"
+            ],
+            [
+              "★ 68 GitHub stars",
+              "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
+              "gh"
+            ],
+            [
+              "▲ 2 HN points",
+              "https://news.ycombinator.com/item?id=51120105",
+              "hn"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2138220067020296192/img/pD6n0jykuOohPevi.jpg",
+          "img_alt": "Xiaomi-Robotics-2 announcement video thumbnail (X, @XiaomiTech_)",
+          "caption": "Xiaomi-Robotics-2 announcement video thumbnail (X, @XiaomiTech_)"
+        },
+        {
+          "title": "DM1-Flash: Dexmal releases a 5B model that combines reasoning and robot control",
+          "url": "https://arxiv.org/abs/2612.44337",
+          "body": "Dexmal released <a href=\"https://huggingface.co/Dexmal/DM1-Flash\">DM1-Flash</a> (<a href=\"https://arxiv.org/abs/2612.44337\">arXiv:2612.44337</a>) under Apache-2.0, with inference code in <a href=\"https://github.com/dexmal/opendm\">OpenDM</a>. The 5B-parameter model was pretrained on more than one million hours of embodied data plus multimodal corpora. Across <a href=\"https://arxiv.org/abs/2612.44337\">178 real-world tasks</a>, Dexmal reports 62.92% zero-shot success and 64 seconds per task on average, compared with 74.16% success and 1,028 seconds for GPT-6.3 Astra. <a href=\"https://x.com/vllm_project/status/2137474432440713387\">vLLM</a> announced day-zero serving support. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-30/research.html\">Wed Dec 30 edition</a>)",
+          "refs": [
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.44337"
+            ],
+            [
+              "GitHub",
+              "https://github.com/dexmal/opendm"
+            ],
+            [
+              "Weights",
+              "https://huggingface.co/Dexmal/DM1-Flash"
+            ],
+            [
+              "vLLM on X",
+              "https://x.com/vllm_project/status/2137474432440713387"
+            ],
+            [
+              "X · @Dexmal_AI",
+              "https://x.com/Dexmal_AI/status/2137499273877127423"
+            ],
+            [
+              "Wed Dec 30 edition",
+              "https://babtuna.github.io/physical-ai-roundups/2026-12-30/research.html"
+            ]
+          ],
+          "meta": "Dec 28 · Dexmal · robot foundation model",
+          "badges": [
+            [
+              "♥ 774 likes · 29,191 views on X · @Dexmal_AI",
+              "https://x.com/Dexmal_AI/status/2137499273877127423",
+              "x"
+            ],
+            [
+              "Inference code + weights (Apache-2.0)",
+              "https://huggingface.co/Dexmal/DM1-Flash",
+              "code"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/amplify_video_thumb/2137493498459013120/img/e3ZmI_qplrX_mgxw.jpg",
+          "img_alt": "DM1-Flash demonstration of a robot placing a green block assembly (Dexmal on X)",
+          "caption": "DM1-Flash demonstration of a robot placing a green block assembly (Dexmal on X)"
+        },
+        {
+          "title": "LeanRetarget: physics-based dexterous retargeting without dynamics curricula or contact supervision",
+          "url": "https://github.com/lean-retarget/lean-retarget",
+          "body": "<a href=\"https://github.com/lean-retarget/lean-retarget\">LeanRetarget</a> (<a href=\"https://arxiv.org/abs/2612.40583\">arXiv:2612.40583</a>, <a href=\"https://lean-retarget.github.io/\">project page</a>) asks whether physics-based dexterous retargeting needs dynamics curricula and contact supervision, and drops both. It runs in three stages: Lean IK fits the robot hand to the human demonstration, iLQR finds joint commands that track that motion under robot dynamics, and FlashSAC trains a residual policy on top to handle contact. The authors report 100% success across the 50 simulated DexRetargetBench tasks, and about 6 minutes to retarget a 20-second demonstration on an RTX 5090. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-28/research.html\">Mon Dec 28 edition</a>)",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/lean-retarget/lean-retarget"
+            ],
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.40583"
+            ],
+            [
+              "Project page",
+              "https://lean-retarget.github.io/"
+            ],
+            [
+              "X thread",
+              "https://x.com/yu_mingrui/status/2136531763132575977"
+            ],
+            [
+              "Mon Dec 28 edition",
+              "https://babtuna.github.io/physical-ai-roundups/2026-12-28/research.html"
+            ]
+          ],
+          "meta": "Dec 24–25 · Berkeley / Stanford / Tsinghua · dexterous retargeting",
+          "badges": [
+            [
+              "♥ 264 likes · 118,943 views on X · @yu_mingrui",
+              "https://x.com/yu_mingrui/status/2136531763132575977",
+              "x"
+            ],
+            [
+              "★ 138 GitHub stars",
+              "https://github.com/lean-retarget/lean-retarget",
+              "gh"
+            ],
+            [
+              "Open-source code",
+              "https://github.com/lean-retarget/lean-retarget",
+              "code"
+            ]
+          ],
+          "img": "https://lean-retarget.github.io/assets/media/teaser.jpg",
+          "img_alt": "LeanRetarget dexterous retargeting teaser",
+          "caption": "LeanRetarget turns human hand–object demonstrations into dexterous robot controllers (project page)"
+        },
+        {
+          "title": "XR-Harness: X Square Robot open-sources an agent framework for real robots",
+          "url": "https://github.com/X-Square-Robot/xr-harness",
+          "body": "X Square Robot introduced <a href=\"https://github.com/X-Square-Robot/xr-harness\">XR-Harness</a> (<a href=\"https://x2robot.com/en/pages/xr-harness\">project page</a>), which connects foundation-model reasoning, vision-language-action execution and real-time device control in one feedback loop. The agent can check results, recover from errors and revise its plan. The <a href=\"https://github.com/X-Square-Robot/xr-harness\">MIT-licensed core</a> is publicly available, and the project documents connections to both robots and simulators. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-30/research.html\">Wed Dec 30 edition</a>)",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/X-Square-Robot/xr-harness"
+            ],
+            [
+              "Project page",
+              "https://x2robot.com/en/pages/xr-harness"
+            ],
+            [
+              "X · @XSquareRobot",
+              "https://x.com/XSquareRobot/status/2137464290093482328"
+            ],
+            [
+              "Wed Dec 30 edition",
+              "https://babtuna.github.io/physical-ai-roundups/2026-12-30/research.html"
+            ]
+          ],
+          "meta": "Dec 28 launch · X Square Robot · robot agents",
+          "badges": [
+            [
+              "♥ 76 likes · 20,040 views on X · @XSquareRobot",
+              "https://x.com/XSquareRobot/status/2137464290093482328",
+              "x"
+            ],
+            [
+              "★ 150 GitHub stars",
+              "https://github.com/X-Square-Robot/xr-harness",
+              "gh"
+            ],
+            [
+              "Open-source code (MIT core)",
+              "https://github.com/X-Square-Robot/xr-harness",
+              "code"
+            ]
+          ],
+          "img": "https://raw.githubusercontent.com/X-Square-Robot/xr-harness/HEAD/docs/assets/architecture-light.png",
+          "img_alt": "XR-Harness architecture connecting reasoning, action and real-time control (GitHub)",
+          "caption": "XR-Harness architecture connecting reasoning, action and real-time control (GitHub)"
+        }
+      ]
+    },
+    {
+      "heading": "Sim & Robot Learning / Data",
+      "items": [
+        {
+          "title": "MimicNow: one G1 motion tracker for all 129,514 BONES-SEED clips, trained in 15 minutes on one RTX 5090",
+          "url": "https://github.com/wangyenjen/MimicNow",
+          "body": "UC Berkeley's Yen-Jen Wang and colleagues open-sourced <a href=\"https://github.com/wangyenjen/MimicNow\">MimicNow</a> (<a href=\"https://arxiv.org/abs/2612.39768\">arXiv:2612.39768</a>, <a href=\"https://mimicnow.github.io/\">project page</a>), which trains one motion-tracking policy for a 29-DoF Unitree G1 on all 129,514 BONES-SEED clips in 15 minutes on a single RTX 5090, with zero failed clips in simulation and self-collisions enabled. A world-model-guided curriculum screens the full library more than 10× faster than physics rollouts, and a collision-geometry barrier keeps imagined updates away from self-contact. Training runs on <a href=\"https://github.com/isaac-sim/IsaacLab\">Isaac Lab</a> with the Newton backend. For comparison, the paper puts SuperMimic at 19.6 GPU-hours for zero failures. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-28/research.html\">Mon Dec 28 edition</a>)",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/wangyenjen/MimicNow"
+            ],
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.39768"
+            ],
+            [
+              "Project page",
+              "https://mimicnow.github.io/"
+            ],
+            [
+              "X launch",
+              "https://x.com/wangyenjen/status/2135813449661956421"
+            ],
+            [
+              "Mon Dec 28 edition",
+              "https://babtuna.github.io/physical-ai-roundups/2026-12-28/research.html"
+            ]
+          ],
+          "meta": "Dec 23 · UC Berkeley · Isaac Lab (Newton backend) · humanoid motion tracking",
+          "badges": [
+            [
+              "★ 391 GitHub stars",
+              "https://github.com/wangyenjen/MimicNow",
+              "gh"
+            ],
+            [
+              "♥ 1,443 likes · 332,667 views on X · @wangyenjen",
+              "https://x.com/wangyenjen/status/2135813449661956421",
+              "x"
+            ],
+            [
+              "Open-source code (Apache-2.0)",
+              "https://github.com/wangyenjen/MimicNow",
+              "code"
+            ]
+          ],
+          "img": "https://mimicnow.github.io/media/hero_real.jpg",
+          "img_alt": "MimicNow policy on a real Unitree G1",
+          "caption": "MimicNow's single G1 motion-tracking policy (project page)"
+        },
+        {
+          "title": "LitchiCore: task-oriented physics engine for real-to-sim-to-real robot learning",
+          "url": "https://github.com/Litchi-AI/LitchiCore",
+          "img": "https://raw.githubusercontent.com/Litchi-AI/LitchiCore/main/.github/assets/dough-rolling-ego.webp",
+          "img_alt": "LitchiCore egocentric dough-rolling simulation",
+          "caption": "Egocentric view of a dough-rolling task in LitchiCore (GitHub)",
+          "body": "Litchi AI's <a href=\"https://github.com/Litchi-AI/LitchiCore\">LitchiCore</a> (<a href=\"https://arxiv.org/abs/2612.40699\">arXiv:2612.40699</a>; companion paper <a href=\"https://arxiv.org/abs/2612.38163\">Litchi</a>, <a href=\"https://huggingface.co/papers/2612.38163\">HF</a>) models, for each task, only the physical mechanisms that task needs, reusing existing solvers and adding new ones where they fall short, and calibrates scenes, contacts and sensors from real demonstrations and recordings. As the solver library grew across 75 tasks, the share of tasks needing a new solver fell from 68% to 24%. The repo is public, but the README still lists LitchiSim, LitchiMimic and LitchiHarness as \"coming soon\". (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-28/research.html\">Mon Dec 28 edition</a>)",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/Litchi-AI/LitchiCore"
+            ],
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.40699"
+            ],
+            [
+              "Litchi paper",
+              "https://arxiv.org/abs/2612.38163"
+            ],
+            [
+              "Mon Dec 28 edition",
+              "https://babtuna.github.io/physical-ai-roundups/2026-12-28/research.html"
+            ]
+          ],
+          "meta": "Dec 22–24 · Litchi AI · physics engine for robot learning",
+          "badges": [
+            [
+              "★ 327 GitHub stars",
+              "https://github.com/Litchi-AI/LitchiCore",
+              "gh"
+            ],
+            [
+              "▲ 11 HF upvotes",
+              "https://huggingface.co/papers/2612.38163",
+              "hf"
+            ]
+          ]
+        },
+        {
+          "title": "MimicDuo: differentiable physics trains a humanoid tracker on 129,514 motions in about 15 minutes",
+          "url": "https://arxiv.org/abs/2612.45358",
+          "body": "<a href=\"https://mimicduo.github.io\">MimicDuo</a> (<a href=\"https://arxiv.org/abs/2612.45358\">arXiv:2612.45358</a>, <a href=\"https://github.com/mimicduo/MimicDuo\">code</a>) co-designs a humanoid tracking policy with MotrixGrad, a differentiable physics solver, and trains without a learned world model. On one RTX 5090, the <a href=\"https://arxiv.org/abs/2612.45358\">authors</a> report zero failures across all 129,514 BONES-SEED motions after about 15 minutes, for each of three seeds. They evaluated in an independent <a href=\"https://github.com/google-deepmind/mujoco_warp\">MuJoCo Warp</a> simulation with self-collision forces enabled. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-30/research.html\">Wed Dec 30 edition</a>)",
+          "refs": [
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.45358"
+            ],
+            [
+              "GitHub",
+              "https://github.com/mimicduo/MimicDuo"
+            ],
+            [
+              "Project page",
+              "https://mimicduo.github.io"
+            ],
+            [
+              "X · @wangyenjen",
+              "https://x.com/wangyenjen/status/2138091599171334399"
+            ],
+            [
+              "Wed Dec 30 edition",
+              "https://babtuna.github.io/physical-ai-roundups/2026-12-30/research.html"
+            ]
+          ],
+          "meta": "Dec 28 · humanoid motion tracking · MuJoCo Warp",
+          "badges": [
+            [
+              "♥ 100 likes · 55,740 views on X · @wangyenjen",
+              "https://x.com/wangyenjen/status/2138091599171334399",
+              "x"
+            ],
+            [
+              "★ 51 GitHub stars",
+              "https://github.com/mimicduo/MimicDuo",
+              "gh"
+            ],
+            [
+              "Code released",
+              "https://github.com/mimicduo/MimicDuo",
+              "code"
+            ]
+          ],
+          "img": "https://mimicduo.github.io/assets/media/gallery_t800_acrobatic_roll_cycles_alabaster_poster.webp",
+          "img_alt": "Simulated humanoid performing an acrobatic roll under MimicDuo (project page)",
+          "caption": "Simulated humanoid performing an acrobatic roll under MimicDuo (project page)"
+        },
+        {
+          "title": "VisionCoder: learning physics by turning videos into executable simulations",
+          "url": "https://arxiv.org/abs/2612.48731",
+          "body": "<a href=\"https://arxiv.org/abs/2612.48731\">VisionCoder</a> (<a href=\"https://huggingface.co/papers/2612.48731\">Hugging Face</a>) trains a multimodal model to reconstruct an interactive 3D object from video as a program that runs in a physics engine. The team built VisionCoder-Sim, with 6,311 interactive objects across 1,309 categories, and trained the model with supervised fine-tuning and agentic reinforcement learning. <a href=\"https://arxiv.org/abs/2612.48731\">The paper</a> reports a 37% reduction in Chamfer distance on 3DHarnessBench and gains on spatial question answering. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2027-01-01/research.html\">Fri Jan 1 edition</a>)",
+          "refs": [
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.48731"
+            ],
+            [
+              "Hugging Face",
+              "https://huggingface.co/papers/2612.48731"
+            ],
+            [
+              "Fri Jan 1 edition",
+              "https://babtuna.github.io/physical-ai-roundups/2027-01-01/research.html"
+            ]
+          ],
+          "meta": "Dec 30 · HexaFuture · real-to-sim · physical understanding",
+          "badges": [
+            [
+              "▲ 14 HF upvotes",
+              "https://huggingface.co/papers/2612.48731",
+              "hf"
+            ]
+          ],
+          "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48731.png",
+          "img_alt": "VisionCoder paper image (Hugging Face)",
+          "caption": "VisionCoder paper image (Hugging Face)"
+        },
+        {
+          "title": "BEHAVIOR Humanoid: 10,000 humanoid loco-manipulation demonstrations in simulation",
+          "url": "https://huggingface.co/datasets/Stanford-Behavior-Humanoid/BEHAVIOR-Humanoid",
+          "body": "<a href=\"https://huggingface.co/datasets/Stanford-Behavior-Humanoid/BEHAVIOR-Humanoid\">BEHAVIOR Humanoid</a> is an MIT-licensed dataset in LeRobot format, described in <a href=\"https://arxiv.org/abs/2612.44088\">its technical report</a>. It contains 10,000 episodes across 50 tasks and five scenes, totaling 161.2 hours at 50 Hz, recorded on a simulated Unitree G1 with Dex3-1 hands. The team also provides a <a href=\"https://github.com/BEHAVIOR-Humanoid/BEHAVIOR-Humanoid\">benchmark repository</a> and a <a href=\"https://behavior-humanoid.stanford.edu/leaderboard/\">leaderboard</a>. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2027-01-01/research.html\">Fri Jan 1 edition</a>)",
+          "refs": [
+            [
+              "Hugging Face dataset",
+              "https://huggingface.co/datasets/Stanford-Behavior-Humanoid/BEHAVIOR-Humanoid"
+            ],
+            [
+              "arXiv",
+              "https://arxiv.org/abs/2612.44088"
+            ],
+            [
+              "GitHub",
+              "https://github.com/BEHAVIOR-Humanoid/BEHAVIOR-Humanoid"
+            ],
+            [
+              "Website",
+              "https://behavior-humanoid.stanford.edu/"
+            ],
+            [
+              "Fri Jan 1 edition",
+              "https://babtuna.github.io/physical-ai-roundups/2027-01-01/research.html"
+            ]
+          ],
+          "meta": "Dec 29 · Stanford · humanoid simulation dataset",
+          "badges": [
+            [
+              "★ 22 GitHub stars",
+              "https://github.com/BEHAVIOR-Humanoid/BEHAVIOR-Humanoid",
+              "gh"
+            ],
+            [
+              "Dataset released (MIT)",
+              "https://huggingface.co/datasets/Stanford-Behavior-Humanoid/BEHAVIOR-Humanoid",
+              "code"
+            ]
+          ],
+          "img": "https://opengraph.githubassets.com/1/BEHAVIOR-Humanoid/BEHAVIOR-Humanoid",
+          "img_alt": "BEHAVIOR Humanoid benchmark repository",
+          "caption": "BEHAVIOR Humanoid benchmark repository"
+        }
+      ]
+    },
+    {
+      "heading": "Hardware & Sensors",
+      "items": [
+        {
+          "title": "AGIBOT NORA: a 1.74 m performing humanoid with up to 103 degrees of freedom",
+          "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+          "body": "<a href=\"https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx\">AGIBOT unveiled NORA</a>, a bipedal humanoid built for live performances and audience interaction. It is 1.74 m tall, weighs 49 kg and has up to 103 degrees of freedom, including 29 in the head. AGIBOT says its unified AGILE controller coordinates the whole body, and the robot can <a href=\"https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx\">sing, play piano and perform more than 30 facial expressions</a>. A <a href=\"https://www.youtube.com/watch?v=ASSsxvWEdtY\">premiere video on YouTube</a> shows the robot on stage. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-30/research.html\">Wed Dec 30 edition</a>)",
+          "refs": [
+            [
+              "YouTube",
+              "https://www.youtube.com/watch?v=ASSsxvWEdtY"
+            ],
+            [
+              "X · @AGIBOTofficial",
+              "https://x.com/AGIBOTofficial/status/2137802177725022458"
+            ],
+            [
+              "Wed Dec 30 edition",
+              "https://babtuna.github.io/physical-ai-roundups/2026-12-30/research.html"
+            ]
+          ],
+          "meta": "Dec 29 · AGIBOT · humanoid hardware",
+          "badges": [
+            [
+              "♥ 392 likes · 57,741 views on X · @AGIBOTofficial",
+              "https://x.com/AGIBOTofficial/status/2137802177725022458",
+              "x"
+            ]
+          ],
+          "img": "https://img.youtube.com/vi/ASSsxvWEdtY/hqdefault.jpg",
+          "img_alt": "AGIBOT NORA on stage during its premiere video (YouTube)",
+          "caption": "AGIBOT NORA on stage during its premiere video (YouTube)"
+        },
+        {
+          "title": "UltraFast Embodied: low-latency inference for GR00T N1.7 VLAs and robot-use agents",
+          "url": "https://github.com/ultrafast-embodied/ultrafast-embodied",
+          "body": "<a href=\"https://github.com/ultrafast-embodied/ultrafast-embodied\">UltraFast Embodied</a> ships two inference frameworks. Its VLA runtime runs NVIDIA GR00T N1.7 on one RTX 4090 or RTX 5090 with CUDA and Triton kernels, reporting 10.200 ms end-to-end on the 4090 (1.79× faster than FlashRT) and 4.7207 ms on the 5090 (2.47×), with 89.6% and 89.4% LIBERO-10 success. Its RUA runtime runs the Lento 1.0 robot-use agent on eight A800 80 GB GPUs, cutting the mean action gap from 1,594.5 ms to 778.1 ms versus the official vLLM runtime. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-28/research.html\">Mon Dec 28 edition</a>)",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/ultrafast-embodied/ultrafast-embodied"
+            ],
+            [
+              "Mon Dec 28 edition",
+              "https://babtuna.github.io/physical-ai-roundups/2026-12-28/research.html"
+            ]
+          ],
+          "meta": "Dec 21 · Open-source · edge/GPU inference runtime",
+          "badges": [
+            [
+              "★ 188 GitHub stars",
+              "https://github.com/ultrafast-embodied/ultrafast-embodied",
+              "gh"
+            ],
+            [
+              "Open-source (Apache-2.0)",
+              "https://github.com/ultrafast-embodied/ultrafast-embodied",
+              "code"
+            ]
+          ]
+        },
+        {
+          "title": "TJU Aerial Robotics: open-source 3.5-inch LiDAR UAV hardware platform",
+          "url": "https://github.com/TJU-Aerial-Robotics/LiDAR-UAV-Hardware",
+          "img": "https://raw.githubusercontent.com/TJU-Aerial-Robotics/LiDAR-UAV-Hardware/main/quadrotor.jpg",
+          "img_alt": "TJU 3.5-inch LiDAR quadrotor",
+          "caption": "3.5-inch LiDAR quadrotor platform (GitHub)",
+          "body": "<a href=\"https://github.com/TJU-Aerial-Robotics/LiDAR-UAV-Hardware\">TJU Aerial Robotics</a> published an open hardware design for a small LiDAR drone built on the YOPO platform: 3.5-inch propellers, about 150 mm wheelbase, an NVIDIA Orin NX onboard computer and a Livox Mid-360 LiDAR, weighing about 1 kg with takeoff throttle around 35–40%. Assembly instructions and a parts list are included. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2026-12-28/research.html\">Mon Dec 28 edition</a>)",
+          "refs": [
+            [
+              "GitHub",
+              "https://github.com/TJU-Aerial-Robotics/LiDAR-UAV-Hardware"
+            ],
+            [
+              "Mon Dec 28 edition",
+              "https://babtuna.github.io/physical-ai-roundups/2026-12-28/research.html"
+            ]
+          ],
+          "meta": "Dec 24 · Open hardware · LiDAR UAV",
+          "badges": [
+            [
+              "★ 38 GitHub stars",
+              "https://github.com/TJU-Aerial-Robotics/LiDAR-UAV-Hardware",
+              "gh"
+            ],
+            [
+              "CAD + assembly docs",
+              "https://github.com/TJU-Aerial-Robotics/LiDAR-UAV-Hardware",
+              "code"
+            ]
+          ]
+        },
+        {
+          "title": "ViTai VT-TacGlove: full-hand tactile glove for collecting robot training data",
+          "url": "https://x.com/ViTaiRobotics/status/2138334309182505398",
+          "body": "<a href=\"https://x.com/ViTaiRobotics/status/2138334309182505398\">VT-TacGlove</a>, launched by ViTai Robotics on December 30, combines vision-based tactile sensors on the fingertips with piezoresistive pressure sensing on the palm. ViTai says the fingertip sensors average 2.8 mm in thickness and measure normal force, shear force, torque and slip. The company lists a 120 Hz sampling rate, 0.01 N minimum detectable force and 1 mm finger-tracking accuracy, and is taking reservations. (<a href=\"https://babtuna.github.io/physical-ai-roundups/2027-01-01/research.html\">Fri Jan 1 edition</a>)",
+          "refs": [
+            [
+              "X · @ViTaiRobotics",
+              "https://x.com/ViTaiRobotics/status/2138334309182505398"
+            ],
+            [
+              "Fri Jan 1 edition",
+              "https://babtuna.github.io/physical-ai-roundups/2027-01-01/research.html"
+            ]
+          ],
+          "meta": "Dec 30 · ViTai Robotics · tactile sensing",
+          "badges": [
+            [
+              "♥ 35 likes · 10,816 views on X · @ViTaiRobotics",
+              "https://x.com/ViTaiRobotics/status/2138334309182505398",
+              "x"
+            ]
+          ],
+          "img": "https://pbs.twimg.com/media/Haxkdf7bAAA6ILF.jpg",
+          "img_alt": "ViTai VT-TacGlove tactile data collection glove (X, @ViTaiRobotics)",
+          "caption": "ViTai VT-TacGlove tactile data collection glove (X, @ViTaiRobotics)"
+        }
+      ]
+    },
+    {
+      "heading": "Trend notes",
+      "items": [],
+      "notes": [
+        "<strong>Persistent, reusable 3D worlds were the main theme in world modeling.</strong> <a href=\"https://github.com/speridlabs/mundus-dev\">Mundus</a> generates walkable scenes on a consumer GPU, <a href=\"https://arxiv.org/abs/2612.47186\">WorldBind</a> anchors memory to surfaces and earlier keyframes, and <a href=\"https://arxiv.org/abs/2612.47118\">PanoExchange</a> shares one panoramic state across several agents.",
+        "<strong>Simulation and public data are reducing dependence on robot teleoperation.</strong> <a href=\"https://arxiv.org/abs/2612.47164\">WoRV-0</a> learned memory and control from 26K simulated demonstrations, while <a href=\"https://arxiv.org/abs/2612.48085\">WeaveWAM</a> trained a causal world action model exclusively on public human and robot data.",
+        "<strong>Robot policies are becoming general-purpose agents with memory and reasoning.</strong> <a href=\"https://arxiv.org/abs/2612.44337\">DM1-Flash</a>, <a href=\"https://robotics.xiaomi.com/xiaomi-robotics-2.html\">Xiaomi-Robotics-2</a> and <a href=\"https://github.com/X-Square-Robot/xr-harness\">XR-Harness</a> combine higher-level reasoning with robot control, while <a href=\"https://arxiv.org/abs/2612.44628\">GoodRUA</a> and <a href=\"https://arxiv.org/abs/2612.46308\">Robota-PD</a> reduce the cost of post-training such agents.",
+        "<strong>Humanoid motion learning and real-to-sim transfer continue to open up.</strong> <a href=\"https://github.com/wangyenjen/MimicNow\">MimicNow</a> and <a href=\"https://arxiv.org/abs/2612.45358\">MimicDuo</a> train trackers across large motion collections, <a href=\"https://github.com/Litchi-AI/LitchiCore\">LitchiCore</a> targets real-to-sim-to-real learning, and <a href=\"https://huggingface.co/datasets/Stanford-Behavior-Humanoid/BEHAVIOR-Humanoid\">BEHAVIOR Humanoid</a> supplies 10,000 simulated humanoid demonstrations.",
+        "<strong>New sensing and hand hardware expand how robot data can be collected.</strong> <a href=\"https://github.com/unitreerobotics/unitree_dex5s_pen_spin\">Unitree Dex5-S</a> combines released dexterous skills with single-camera teleoperation, and <a href=\"https://x.com/ViTaiRobotics/status/2138334309182505398\">ViTai VT-TacGlove</a> records full-hand tactile data from human demonstrations."
+      ]
+    }
+  ],
+  "footer": "Compiled January 1, 2027 (about 1:04 AM ET) for Latent Worlds DevRel from the Mon Dec 28, Wed Dec 30 and Fri Jan 1 Physical AI Research editions; metric counts refreshed from Hugging Face, GitHub and X."
+}
